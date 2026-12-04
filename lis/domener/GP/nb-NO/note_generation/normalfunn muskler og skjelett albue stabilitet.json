@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av stabilitet (muskler og skjelett, albue). Kommando: «Sett inn normalfunn Muskler og skjelett Albue Stabilitet». Også kalt normalfunn stabilitet, normal stabilitet, muskler og skjelett stabilitet.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Albueleddet er stabilt ved forsiktig valgus- og varusstress.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett albue stabilitet"
+}

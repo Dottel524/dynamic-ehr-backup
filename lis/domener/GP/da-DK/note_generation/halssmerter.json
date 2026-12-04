@@ -1,0 +1,7 @@
+{
+  "description": "Patient med ondt i halsen: symptomer, varighed, forkølelse, temperatur, rødme, hævelse, belægninger, halsadenit, evt. strep A og CRP og mistanke om mononukleose. Også kaldet ondt i halsen, tonsillit, svælgbetændelse.",
+  "macros": {
+    "Anamnese": "Symptomer\nVarighed\nForkølelse: XX\nTp:: XX\nCo: XX rødme:  XX Hævelse:  XX Belægninger: XX\nHalsadenit: XX\n\nEvt. Strep A: XX\nEvt crp: XX\nObs evt. mononukleose.\n\nRåd om smertestillende, skift af tandbørste efter 2 dage ved penicillin.\n\nDe klassiske Centor-kriterier: XX\nFeber over 38,5° C (1 point)\nRødmen af tonsiller og belægninger (1 point)\nAngulær lymfadenit (1 point)\nIkke hoste (1 point)\nAlder under 3 år (-1 point), 3-14 år (1 point), 15-44 år (0 point) over 45 år (-1 point)\n\nUd fra disse kriterier kan en score fastslås, og det afgøres, om patienten skal have foretaget Strep-A-test og evt. antibiotika.\nVed 4-5 point ved Centor-kriterierne kan man vælge at afstå fra Strep-A-test2"
+  },
+  "name": "halssmerter"
+}

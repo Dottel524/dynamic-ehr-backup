@@ -1,0 +1,14 @@
+{
+  "description": "Telefonråd om barn med feber i nokre dagar utan alvorlege teikn (slapp, tungpust, manglande urinproduksjon, utslett som ikkje bles vekk): symptomatisk behandling, observasjon og kontaktråd. Også kalla feberbarn, høg temperatur barn, feber barn telefon, varmt barn, telefonråd feber.",
+  "macros": {
+    "Anamnese": "Feber i ? dagar. Ikkje uttalt slapp/medteken, tungpusta, manmglande urinproduksjon, eller utslett som ikkje kan trykkjast bort.",
+    "Andre undersøkelser": "",
+    "Diagnose": "A03 Feber",
+    "Funn": "",
+    "Kontakttype": "Telefon – Syk/skade",
+    "Takst": "1bd",
+    "Tiltak": "Symptomatisk behandling (rikeleg drikke, paracet ved feber >39/påverka barn). Observasjon (allmenntilstand, evt vekkjast x2 om natta). Legekontakt ved uttalt slappheit/medteken, tungpust, manglande urinproduksjon eller utslett som ikkje kan trykkjast bort. Obs spebarn/barn med kroniske sjukdomar.",
+    "Vurdering": ""
+  },
+  "name": "feber hos barn"
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Lister av lab resultater og andre målinger\nblodtrykksmålinger\nHøydemålinger\nVektmålinger",
+  "macros": {
+    "example format": "Kort opplisting av KUN resultatverdier og tidspunkter i formatet mmm ÅÅÅÅ. Slik:\n{\n  \"summary\": \"Tema\\n- {{Resultat 1}} mmm ÅÅÅÅ\\n- {{Resultat 2}} mmm ÅÅÅÅ\\n- {{Resultat 3}} mmm ÅÅÅÅ\",\n  \"term_references\": [\n    {\"term\": \"Resultat 1\", \"note_ids\": [1, 5, 8]},\n    {\"term\": \"Resultat 2\", \"note_ids\": [8]},\n    {\"term\": \"Resultat 3\", \"note_ids\": [10]}\n  ]\n}",
+    "if none relevant": "hvis ingen relevante opplysninger, skriv \"Ingen informasjon om [temaet] i journalen.\""
+  },
+  "name": "listeformat"
+}

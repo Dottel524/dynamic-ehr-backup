@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for muskler og skjelett, håndledd og hånd (6 undersøkelser). Kommando: «Sett inn normalstatus håndledd og hånd». Også kalt normalstatus håndledd og hånd, status håndledd og hånd, normalfunn håndledd og hånd, muskel skjelett håndledd og hånd.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Inspeksjon og palpasjon: Ingen synlig hevelse, rødhet, atrofi eller feilstilling. Ingen palpasjonsømhet i undersøkte ledd og sener.\nBevegelighet: Håndledd og fingre har fri og smertefri aktiv bevegelighet.\nGripekraft og sensibilitet: Gripekraft og undersøkt sensibilitet er normal og symmetrisk sammenlignet med motsatt side.\nMedianusprovokasjon: Phalens test og Tinels tegn over karpaltunnelen utløser ikke prikking i medianusforsynte fingre.\nTommelsener: Finkelsteins test utløser ikke smerte over første dorsale senekulisse.\nTommelsadelledd: Ingen palpasjonsømhet over tommelens CMC-ledd; kompresjons- og rotasjonstest utløser ikke kjent smerte.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus muskler og skjelett håndledd og hånd"
+}

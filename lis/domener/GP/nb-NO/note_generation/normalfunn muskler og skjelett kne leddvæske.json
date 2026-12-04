@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av leddvæske (muskler og skjelett, kne). Kommando: «Sett inn normalfunn Muskler og skjelett Kne Leddvæske». Også kalt normalfunn leddvæske, normal leddvæske, muskler og skjelett leddvæske.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen kliniske tegn til leddvæske ved undersøkelse av patella og suprapatellare recess.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett kne leddvæske"
+}

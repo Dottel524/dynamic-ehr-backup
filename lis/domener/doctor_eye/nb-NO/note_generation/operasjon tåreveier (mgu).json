@@ -1,0 +1,11 @@
+{
+  "description": "Operasjonsnotat for gjennomspyling (diagnostisk irrigasjon) av tåreveiene ved tåreflod. Også kalt tåreveier, gjennomspyling tåreveier, skylling tåreveier, sondering, tåreflod, epiphora.",
+  "macros": {
+    "Anamnese": "Møter for gjennomspyling av tåreveier OU.",
+    "Diagnose": "H04.2 Tåreflod (Epiphora)",
+    "Funn": "Bedøver tårepunkt med xylovcain m/adrenalin. Dilaterer tårepunkter oppe og nede. Sonderer inn til tåresekken uten motstand. Skylles igjennom ukomplisert, ned til svelg.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Prosedyre": "CCFX00 Diagnostisk irrigasjon av tåreveiene\nCCC99 Annen operasjon på tåreveier"
+  },
+  "name": "operasjon tåreveier (mgu)"
+}

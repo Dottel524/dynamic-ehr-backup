@@ -1,0 +1,14 @@
+{
+  "description": "Vaksinasjon med Shingrix mot helvetesild (herpes zoster), vaksine nummer 1 eller 2 av 2 med 2 månaders mellomrom, med takst og observasjon i 20 minutt. Også kalla Shingrix, helvetesildvaksine, herpes zoster, zostervaksine, vaksine mot helvetesild.",
+  "macros": {
+    "Anamnese": "Kjem for Shingrixvaksine  nr 00 (av 2 vaksiner med 2 mnd. mellomrom).",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Takst": "Vaksinera",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon shingrix (med takst)"
+}

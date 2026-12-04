@@ -1,0 +1,15 @@
+{
+  "description": "Rutinekontroll av pasient med KOLS (røykelunger, tung pust). Spørsmål om røyking, tung pust, livsstil, motivasjon for endring og vurdering av medisin og spirometri. Også kalla KOLS-kontroll, røykelunger, kronisk bronkitt, emfysem.",
+  "macros": {
+    "Anamnese": "KOLS kontroll: Har det som før. Problem/utfordring? (røyking/tung pust/livsstil). Motivasjon for endring? Barrierer?",
+    "Andre undersøkelser": "",
+    "Diagnose": "R95 KOLS",
+    "Funn": "BT: 000/00 p: 00 Vekt: 00 kg BMI: 00 %SpO2: 00",
+    "Kontakttype": "Konsultasjon – Rutinekontroll",
+    "Lab": "Spirometri",
+    "Takst": "507c, 10c, 2cdd, 2cd, 2dd, 2ad",
+    "Tiltak": "Indikasjon for medisinendring? \nGjennomgang av device bruk.\nLike viktig er: Motiverande samtale livsstil/mosjon/vekt. \nPlan for endring:\nKontroll/vidare oppfølging:",
+    "Vurdering": ""
+  },
+  "name": "kols vanleg kontroll"
+}

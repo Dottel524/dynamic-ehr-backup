@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av synsfelt (øyne). Kommando: «Sett inn normalfunn Øyne Synsfelt». Også kalt normalfunn synsfelt, normal synsfelt, øyne synsfelt.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Synsfelt grovt intakte ved konfrontasjon bilateralt.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn øyne synsfelt"
+}

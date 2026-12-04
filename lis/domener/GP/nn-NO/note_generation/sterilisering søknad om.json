@@ -1,0 +1,15 @@
+{
+  "description": "Pasient som ynskjer sterilisering (kvinne eller mann, vasektomi, familieplanlegging). Samtale og informasjon om inngrepet, varigheit og alternativ, og søknad eller henvising. Også kalla vasektomi, tubeligering, familieplanlegging, IK-1134.",
+  "macros": {
+    "Anamnese": "Pas. ynskjer sterilisering.",
+    "Andre undersøkelser": "",
+    "Diagnose": "Y13 Familieplanlegging som omfatter sterilisering av mann\nW13 Familieplanlegging ved sterilisering av kvinne",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Annet",
+    "Skjema": "Begjæring om sterilisering (IK-1134)",
+    "Takst": "2ad, 2dd, 215",
+    "Tiltak": "Samtale/informasjon om inngrepet inkl irreversibilitet. Pas får Info_NEL om dette. Pas underskriv \"Begjæring om sterilisering\", tek den med seg til opr. Henviser til sterilisering.  ",
+    "Vurdering": ""
+  },
+  "name": "sterilisering søknad om"
+}

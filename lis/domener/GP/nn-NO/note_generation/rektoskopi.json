@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med blod i avføringa som kjem for rektoskopi (endetarmsundersøking, proktoskopi). Gjennomført undersøking med funn og vidare plan. Også kalla proktoskopi, endetarmsundersøking, blod i avføring.",
+  "macros": {
+    "Anamnese": "Kjem for rektoskopi jfr over. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "D16 Friskt blod i avføring",
+    "Funn": "Rektoskopi: Godt tømt. Kjem opp til  20cm. Overalt normale slimhinner utan tumor/ulcerasjoner.  ",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd, 104, 10c, 2cd, 2cdd",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "rektoskopi"
+}

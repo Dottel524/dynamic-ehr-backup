@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av rotatormansjett: kraft (muskler og skjelett, skulder). Kommando: «Sett inn normalfunn Muskler og skjelett Skulder Rotatormansjett: kraft». Også kalt normalfunn rotatormansjett: kraft, normal rotatormansjett: kraft, muskler og skjelett rotatormansjett: kraft.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Isometrisk abduksjon og innad- og utadrotasjon er smertefri med normal kraft sammenlignet med motsatt side.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett skulder rotatormansjett: kraft"
+}

@@ -1,0 +1,13 @@
+{
+  "description": "Pasient med raude og irriterte auge med puss (konjunktivitt, augebetennelse, infeksiøs) som ikkje er betre på saltvatn. Vurdering og behandling med augedråpar eller salve. Også kalla raudt auge, augebetennelse, auge med puss, konjunktivitt.",
+  "macros": {
+    "Anamnese": "00 dg utalt raud/irritasjon/puss på augene som ikkje er i betring på symptomatisk behandling med saltvatnsdråpar el l.",
+    "Andre undersøkelser": "",
+    "Diagnose": "F70 Infeksiøs konjunktivitt",
+    "Funn": "Auger: Konjunktival injeksjon.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Tiltak": "Rp Kloramfenikol dr/salve i 1 veke, Rekontakt ved forverring/manglande betring.",
+    "Vurdering": "Augebetennelse er oftast virusinfeksjon (spesielt når det går i barnehagen er det nesten alltid virusinfeksjon) og skal som hovudregel ikkje behandlast med antibiotikadråpar. Behandling: dryppa/skylla med kokt avkjølt vatn tilsett 1 ts salt /liter, ev kjøpt saltvatn/tårevæske x3-4 dgl. Dersom tiltakande/store problem trass dette: antibiotikadåpar. \"Vente-og-sjå-resept\" (startast ved forverring/manglande betring ila 1 veke dg) på Kloramfenikol/Fucithalmic."
+  },
+  "name": "konjunktivitt / augebetennelse"
+}

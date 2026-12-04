@@ -1,0 +1,12 @@
+{
+  "description": "Strukturert samtaleterapi om alternative meistringsstrategiar knytt til pasienten si grunnsjukdom eller psykiske problem (takst 615). Også kalla samtaleterapi, strukturert samtale, 615, meistringssamtale, psykisk helsesamtale.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Takst": "615",
+    "Tiltak": "Strukturert samtaleterapi vedk alternative mestringsstrategier i relasjon til pasienten sin grunnsjukdom/psyk problemer",
+    "Vurdering": ""
+  },
+  "name": "takst 615 - tekst"
+}

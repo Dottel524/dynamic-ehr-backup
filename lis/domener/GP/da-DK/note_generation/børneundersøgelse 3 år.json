@@ -1,0 +1,10 @@
+{
+  "description": "Børneundersøgelse ved 3 år: sygdomme siden sidst, psykomotorisk udvikling, objektiv undersøgelse, vurdering og plan. Også kaldet 3-års undersøgelse, børnecheck.",
+  "macros": {
+    "Journalnotat": "Børneundersøgelse 3 år\n\nIngen væsentlige sygdomme siden sidst. Alderssvarende psykomotorisk udvikling (renlig, klæder sig selv af og på, spiser med ske/gaffel, leger selvstændigt og med andre, taler i korte sætninger).",
+    "Objektivt": "Obj: God AT.\nØjne: Ingen skelen. Fixerede og koordinerede øjenbevægelser. Normal rød refleks uden tegn til  kataract/retinoblasto.\nOto: ia.\nCO: ia,\nSt p et c: ia\nAbd: ia\nYdre gen: testes i scrotum",
+    "Plan": "Plan: Fortsæt med D-vitamin tilskud 10ug til 4 årsalder - herefter 5-10ug dgl oktober til og med april.",
+    "Vurdering": "V: fin trivsel"
+  },
+  "name": "børneundersøgelse 3 år"
+}

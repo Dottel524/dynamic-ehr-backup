@@ -1,0 +1,14 @@
+{
+  "description": "Kontroll år etter fedmekirurgi (bariatrisk kirurgi, vektreduksjon, gastric bypass). Vektutvikling, ulemper, ernæring og blodprøvar for mangel på vitamin og mineral. Også kalla bariatrisk kirurgi, gastric bypass, sleeve, vektoperasjon, fedmeoperasjon.",
+  "macros": {
+    "Anamnese": "Kontroll 00 år etter fedmekirurgi: Gjekk ned i vekt frå 00 kg til 00 kg, no stabil 00 kg. Ulemper:  ",
+    "Andre undersøkelser": "",
+    "Diagnose": "T82 Fedme opr - kontroll",
+    "Funn": "God allmenntilstand. Vanleg hald. Høyde: 00 cm Vekt: 00 kg BMI: 00 BT: 000/00  P:  Cor/Pulm/Abdomen: ua. Ikkje gl.svulst. ",
+    "Kontakttype": "Konsultasjon – Rutinekontroll",
+    "Takst": "701a, 2ad, 2dd, 701c",
+    "Tiltak": "Blodprøver. Beskjed ved patologi. ",
+    "Vurdering": ""
+  },
+  "name": "kontroll etter fedme kirurgi"
+}

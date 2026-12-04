@@ -1,0 +1,7 @@
+{
+  "description": "standard example of a summary (not a custom summary)",
+  "macros": {
+    "example of a general summary": "{\n  \"summary\": \"FORSLAG til journalresyme fra EG Infodoc AI, IKKE ferdig redigert\\n\\nTidligere sykdommer\\nHjerte-kar\\n- {{K74 ANGINA PECTORIS}}, nov 2021 med {{myocardscintigrafi}} des 2021 som viste reversibel ischemi\\n- {{K83 AORTAKLAFFEFEIL}} med moderat {{aortastenose}} og {{aortainsuffisiens}} grad 1-2, apr 2024\\n\\nFamilie/sosialt/arv\\n- {{Far døde av hjerteinfarkt}} 52 år gammel\\n- Tidligere {{bygningsarbeider}} med betydelig eksponering for {{asbest}}\\n\\nPågående oppfølging\\n- Planlagt {{kataraktoperasjon}} etter henvisning til øyelege jan 2025\\n- Kontroll av {{diabetes type 2}} hver 6. mnd på HUS\",\n  \"term_references\": [\n    {\"term\": \"K74 ANGINA PECTORIS\", \"note_ids\": [2, 3, 4]},\n    {\"term\": \"myocardscintigrafi\", \"note_ids\": [8]},\n    {\"term\": \"K83 AORTAKLAFFEFEIL\", \"note_ids\": [8, 9]},\n    {\"term\": \"aortastenose\", \"note_ids\": [10]},\n    {\"term\": \"aortainsuffisiens\", \"note_ids\": [8, 9, 10]},\n    {\"term\": \"Far døde av hjerteinfarkt\", \"note_ids\": [17, 19]},\n    {\"term\": \"bygningsarbeider\", \"note_ids\": [34]},\n    {\"term\": \"asbest\", \"note_ids\": [18, 19]},\n    {\"term\": \"kataraktoperasjon\", \"note_ids\": [6, 7, 8, 9, 10]},\n    {\"term\": \"diabetes type 2\", \"note_ids\": [34, 35, 46, 70, 83]}\n  ]\n}"
+  },
+  "name": "standard"
+}

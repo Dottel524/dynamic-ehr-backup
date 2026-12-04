@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av selvmordsrisiko (psykisk helse). Kommando: «Sett inn normalfunn Psykisk helse Selvmordsrisiko». Også kalt normalfunn selvmordsrisiko, normal selvmordsrisiko, psykisk helse selvmordsrisiko, suicidrisiko, selvmordsvurdering.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Benekter aktuelle selvmordstanker og planer. Risikovurdering: TEKST; relevante risiko- og beskyttelsesfaktorer: TEKST.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn psykisk helse selvmordsrisiko"
+}

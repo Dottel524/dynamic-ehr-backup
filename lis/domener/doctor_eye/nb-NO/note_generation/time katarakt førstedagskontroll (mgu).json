@@ -1,0 +1,10 @@
+{
+  "description": "Førstedagskontroll etter bilateral kataraktoperasjon med visus, AR, tensjon og spaltelampe. Også kalt førstedagskontroll, første dag etter operasjon, postoperativ kontroll katarakt, dag 1 kontroll.",
+  "macros": {
+    "Anamnese": "Pasient møter til planlagt førstedagskontroll etter bilateral kataraktoperasjon.",
+    "Diagnose": "Z96.1 Status med intraokulært linseimplantat",
+    "Funn": "Visus: XX // XX\n\nAR: XX // XX\n\nTensjon (iCare): XX // XX mmHg\n\n\n\nOD: Ingenting å bemerke externa. Blek bulbus. Kornea klar, blank og jevnt skinnende. Veldannet forkammer med lett homogen korpuskulær lysvei. Iris u.a. IOL velplassert i bag.\n\n      Rent i korpusrom. Innsyn til velavgrenset pen papille. Rent i macula. Normale kararkader og tilliggende perifer netthinne.\n\nOS: Ingenting å bemerke externa. Blek bulbus. Kornea klar, blank og jevnt skinnende. Veldannet forkammer med lett homogen korpuskulær lysvei. Iris u.a. IOL velplassert i bag.\n\n      Rent i korpusrom. Innsyn til velavgrenset pen papille. Rent i macula. Normale kararkader og tilliggende perifer netthinne.",
+    "Kontakttype": "Konsultasjon – Kontroll"
+  },
+  "name": "time katarakt førstedagskontroll (mgu)"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Vaksinasjon mot influensa og covid-19 innanfor vaksinasjonsprogrammet, med takst og observasjon i 20 minutt. Også kalla influ og covid, influensavaksine og koronavaksine, vaksine i program, sesongvaksine.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Takst": "Pvi, Pvcs",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon influ + covid (med takst) i program"
+}

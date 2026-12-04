@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med skade i tå etter spark mot noko (tåskade, tåbrot, blå og hoven tå). Undersøking, røntgen og buddytaping. Også kalla tåbrot, stua tå, spark mot tå.",
+  "macros": {
+    "Anamnese": "Skade 00. tå høgre/venstre fot ved spark mot 00 i dag, etter dette smerter/blå tå. Klarer belasta. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "L81 Skade tå musk-skj-syst INA",
+    "Funn": "Haltar. Hø fot: 00. tå er blå utan feilstilling. Palp.øm. Ikkje skade stortå eller basis 5. MT.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Dersom stortå: Fraktur må utelukkast: Rtg ØH deretter Kir pol VS.\nElles: Symptomatisk behandling med avlasting avhg av smertene. evt tape til nabotåa 2 veker. Informert om evt langvarig forløp også ved forstuvning. Gradvis aukande belasting/bruk. Rekontakt ved forverring/manglande betring. ",
+    "Vurdering": "Fraktur/forstuvning - kun betydningsfullt hvis det gjeld stortåa - elles ikkje indik for rtg (som ikkje har konsekvens).  "
+  },
+  "name": "skade/brudd tå"
+}

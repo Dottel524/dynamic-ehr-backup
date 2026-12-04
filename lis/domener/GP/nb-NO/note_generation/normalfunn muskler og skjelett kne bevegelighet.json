@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av bevegelighet (muskler og skjelett, kne). Kommando: «Sett inn normalfunn Muskler og skjelett Kne Bevegelighet». Også kalt normalfunn bevegelighet, normal bevegelighet, muskler og skjelett bevegelighet.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Full og smertefri fleksjon og ekstensjon.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett kne bevegelighet"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av gripekraft og sensibilitet (muskler og skjelett, håndledd og hånd). Kommando: «Sett inn normalfunn Muskler og skjelett Håndledd og hånd Gripekraft og sensibilitet». Også kalt normalfunn gripekraft og sensibilitet, normal gripekraft og sensibilitet, muskler og skjelett gripekraft og sensibilitet.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Gripekraft og undersøkt sensibilitet er normal og symmetrisk sammenlignet med motsatt side.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett håndledd og hånd gripekraft og sensibilitet"
+}

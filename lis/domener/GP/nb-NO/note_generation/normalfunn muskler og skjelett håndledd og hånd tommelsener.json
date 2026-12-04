@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av tommelsener (muskler og skjelett, håndledd og hånd). Kommando: «Sett inn normalfunn Muskler og skjelett Håndledd og hånd Tommelsener». Også kalt normalfunn tommelsener, normal tommelsener, muskler og skjelett tommelsener.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Finkelsteins test utløser ikke smerte over første dorsale senekulisse.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett håndledd og hånd tommelsener"
+}

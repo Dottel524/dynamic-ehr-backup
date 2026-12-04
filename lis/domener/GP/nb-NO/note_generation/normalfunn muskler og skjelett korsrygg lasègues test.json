@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av lasègues test (muskler og skjelett, korsrygg). Kommando: «Sett inn normalfunn Muskler og skjelett Korsrygg Lasègues test». Også kalt normalfunn lasègues test, normal lasègues test, muskler og skjelett lasègues test, strakt benløft, ischiasprøve.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Strakt benløft gir ingen radierende smerter under kneet bilateralt.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett korsrygg lasègues test"
+}

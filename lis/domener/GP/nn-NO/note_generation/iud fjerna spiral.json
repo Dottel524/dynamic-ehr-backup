@@ -1,0 +1,14 @@
+{
+  "description": "Kvinne som kjem for fjerning av spiral (IUD, hormonspiral eller kobberspiral) etter fleire års bruk. Underlivsundersøking, prøvetaking og prevensjonsrådgjeving. Også kalla IUD fjerna, uttak av spiral, fjerne p-spiral, hormonspiral, Mirena, kobberspiral.",
+  "macros": {
+    "Anamnese": "Kjem for IUD-fjerning pga TEKST. Hatt IUD type xx i x år. Frisk/underlivsfrisk.",
+    "Andre undersøkelser": "",
+    "Diagnose": "W12 Prevensjon spiral fjerning",
+    "Funn": "GU: u.a. IUD trådane synlege.",
+    "Kontakttype": "Konsultasjon – Prevensjon",
+    "Takst": "2cd, 2cdd, 10c, 100, 2ad, 2dd, 105",
+    "Tiltak": "Prev.veil. Fjernar gammal IUD. Ukomplisert. Vidare: ",
+    "Vurdering": ""
+  },
+  "name": "iud fjerna spiral"
+}

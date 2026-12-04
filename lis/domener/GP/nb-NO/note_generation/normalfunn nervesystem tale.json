@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av tale (nervesystem). Kommando: «Sett inn normalfunn Nervesystem Tale». Også kalt normalfunn tale, normal tale, nervesystem tale.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Talen er klar og forståelig uten påvisbar dysartri eller afasi i samtalen.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn nervesystem tale"
+}

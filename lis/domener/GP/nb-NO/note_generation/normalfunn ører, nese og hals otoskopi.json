@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av otoskopi (ører, nese og hals). Kommando: «Sett inn normalfunn Ører, nese og hals Otoskopi». Også kalt normalfunn otoskopi, normal otoskopi, ører, nese og hals otoskopi, oto, trommehinner.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Trommehinner hele og grålige med normale lysreflekser bilateralt.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn ører, nese og hals otoskopi"
+}

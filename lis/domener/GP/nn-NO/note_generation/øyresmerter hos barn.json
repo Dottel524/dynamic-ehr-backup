@@ -1,0 +1,14 @@
+{
+  "description": "Telefonråd om barn med øyreverk i nokre dagar, eventuelt feber eller renning, utan alvorlege teikn, med vurdering av risikofaktorar (spebarn, dobbeltsidig, gjentekne øyrebetennelsar). Også kalla øyrebetennelse, otitt, øyreverk barn, vondt i øyret, mellomøyrebetennelse, telefonråd.",
+  "macros": {
+    "Anamnese": "Øyreverk i ? dagar, ev feber/renning. ØLI. Ikkje uttalt slapp/medteken/høg feber. Obs alm.tilstand/spebarn <1 år/barn <2 år med dobbelsidig/øyrebarn (>2 øyrebetennelser siste 6 mnd eller >3 øyrebetennelser siste året). ",
+    "Andre undersøkelser": "",
+    "Diagnose": "H01 Øresmerte/øreverk",
+    "Funn": "",
+    "Kontakttype": "Telefon – Syk/skade",
+    "Takst": "1bd",
+    "Tiltak": "Symptomatisk beh (nasespray, paracet v/smerter/høg feber) dei første 3 dg. Legetime for ev antibiotika dersom:\n->3 dg utan betring \n-uttalte symptom/nedsett allmenntilstand \n-spebarn <1 år \n-barn <2 år med dobbelsidig øyrebetennelse \n-øyrebarn ",
+    "Vurdering": ""
+  },
+  "name": "øyresmerter hos barn"
+}

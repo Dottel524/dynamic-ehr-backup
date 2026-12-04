@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av menisk (muskler og skjelett, kne). Kommando: «Sett inn normalfunn Muskler og skjelett Kne Menisk». Også kalt normalfunn menisk, normal menisk, muskler og skjelett menisk.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "McMurrays test utløser ikke kjent smerte eller klikk. Ingen ømhet i leddspalten.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett kne menisk"
+}

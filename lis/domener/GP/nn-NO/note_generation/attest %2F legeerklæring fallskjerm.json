@@ -1,0 +1,15 @@
+{
+  "description": "Pasient som treng helseattest for fallskjermhopping. Gjennomgang av sosial bakgrunn, familie, sjukdom, medisin og helse, med undersøking og legeerklæring for fallskjermaktivitet. Også kalla helseattest fallskjermhopping, skydiving, hoppattest.",
+  "macros": {
+    "Anamnese": "Kjem for fallskjermattest:  \nSOS:  Pas er frå XXXXX. Bur på Voss. Arbeid: Snakkar godt norsk/engelsk.  \nFAM: Frisk slekt.\nTIDL: Tidl frisk.\nMED: -\nCAVE: -\nFysisk: god/allminneleg/dårleg\nTobakk: -\nAlkohol: måtehald\nRus: -",
+    "Andre undersøkelser": "Brystomkrets inspirasjon: 00 cm ekspirasjon 00 cm differanse: 00 cm (min 6 cm)\neller\nSpirometri.\n\nHyperventilasjonstest 3 min: N\n\nFysisk form/kondisjon vurdert som  God/Alminneleg, evt Step test.",
+    "Diagnose": "A97 Attest/undersøkelse helbred INA",
+    "Funn": "God allmenntilstand.  BT: 000/00-000/00-000/00 P: 00-00-XXrm  Auger/oto/munn/collum/axiller/thorax/cor/pulm/abdomen/rygg/perifer puls/reflekser: N\nRomberg: N\nHørsel: Kviskrestemme 2 m: N bilat Tubefunksjon: N Valsalva: N \nVisus ukorr od: 1,0  os: 1,0 ou: 1,0 Visus korr (eigne briller +/-) od: os:  ou: \nHøyde: 00 cm\nVekt: 00 kg\nBMI: 00",
+    "Kontakttype": "Annet – Attest",
+    "Labkoder": "NPU14924 U-Strimmeltest",
+    "Takst": "Div",
+    "Tiltak": "Fallskjermattest.",
+    "Vurdering": "Skikka."
+  },
+  "name": "attest / legeerklæring fallskjerm"
+}

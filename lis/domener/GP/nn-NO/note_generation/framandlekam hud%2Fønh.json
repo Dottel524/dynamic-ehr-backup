@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med framandlekam (fremmedlegeme) i hud, øyre, nase eller hals. Vurdering, undersøking og fjerning, med spørsmål om kva som er komme inn og når. Også kalla fremmedlegeme, noko fast i øyret, nasen eller halsen, ØNH.",
+  "macros": {
+    "Anamnese": "Framandlekam i hud/øyre/nase/hals.",
+    "Andre undersøkelser": "",
+    "Diagnose": "S15 Fremmedlegeme i huden\nR87 Fremmedlegeme nese\nH76 Fremmedlegeme i øre\nD79 Fremmedlegeme i munn\nD79 Fremmedlegeme svelget",
+    "Funn": "Framandlekam i hud/øyre/nase/hals.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd, 100",
+    "Tiltak": "Fjernar framandlekam med pinsett/flisepinsett/vinkla pinsett/framandlekampinsett/cerumenhake. \nVed manglande suksess: Henv Kirurgisk poliklinikk Voss sjukehus ØH/ØNH HUS.",
+    "Vurdering": ""
+  },
+  "name": "framandlekam hud/ønh"
+}

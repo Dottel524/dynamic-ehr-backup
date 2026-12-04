@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for muskler og skjelett, generelt (3 undersøkelser). Kommando: «Sett inn normalstatus generelt». Også kalt normalstatus generelt, status generelt, normalfunn generelt, muskel skjelett generelt.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Inspeksjon: Undersøkt område uten synlig hevelse, feilstilling, rødhet eller muskelatrofi.\nPalpasjon: Ingen palpasjonsømhet eller økt varme over undersøkt område.\nGange og funksjon: Går uanstrengt uten synlig halting. Utfører TEKST uten vansker.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus muskler og skjelett generelt"
+}

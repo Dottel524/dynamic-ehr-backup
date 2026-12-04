@@ -1,0 +1,11 @@
+{
+  "description": "Hodepine: anamnese, funn, vurdering, tiltak, råd og oppfølging. Også kalt hodepine, migrene, spenningshodepine, vondt i hodet.",
+  "macros": {
+    "Anamnese": "Hodepine med debut TEKST, varighet 00 timer/dager/uker/måneder og hyppighet TEKST. Lokalisasjon TEKST, intensitet TEKST og karakter TEKST. Tidligere hodepine ja/nei.\nKvalme ja/nei, lys-/lydømfintlighet ja/nei, synsforstyrrelse ja/nei og nevrologiske symptomer ja/nei. Bruk av hodepinelegemidler TEKST.\nPlutselig maksimal hodepine ja/nei, feber eller nakkestivhet ja/nei, nytt nevrologisk utfall ja/nei, traume ja/nei og øvrige risikofaktorer TEKST.",
+    "Andre undersøkelser": "",
+    "Funn": "Våken og orientert. Undersøkt nevrologisk status uten påvisbare fokale utfall. Undersøkelsens omfang: TEKST.",
+    "Tiltak": "Avtalt anfallsbehandling TEKST, eventuell forebygging TEKST og hodepinedagbok TEKST.\nDrøftet søvn, regelmessige måltider, væske og bruk av smertestillende. Konkrete råd: TEKST.\nKontroll ved vedvarende plager. Informert om umiddelbar akutt vurdering ved plutselig maksimal hodepine eller akutte nevrologiske symptomer.",
+    "Vurdering": "Vurderes som TEKST. Sekundære årsaker og mulig legemiddeloverforbruk vurdert: TEKST."
+  },
+  "name": "hodepine"
+}

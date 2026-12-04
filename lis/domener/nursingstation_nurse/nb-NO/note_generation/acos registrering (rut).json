@@ -1,0 +1,8 @@
+{
+  "description": "Registrering av svar i ACOS WebSak, kommunens saks- og arkivsystem, etter svar sendt til NPS. Også kalt journalføring i sak- og arkivsystem, arkivering, svar fra NPS.",
+  "macros": {
+    "Aktuelt": "Svar sendes til NPS og registreres i ACOS WebSak kommunens saks- og arkivsystem.",
+    "Brevmal": "Åpner brevmal (ID: 9329365f-dbe8-4546-8332-4f4f9c735c52)"
+  },
+  "name": "acos registrering (rut)"
+}

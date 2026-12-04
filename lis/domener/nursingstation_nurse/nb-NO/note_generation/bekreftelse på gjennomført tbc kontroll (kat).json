@@ -1,0 +1,7 @@
+{
+  "description": "Brevmal med bekreftelse på at tuberkulosekontroll (TBC, TB) er gjennomført. Også kalt TB-attest, tuberkulosekontroll, bekreftelse til arbeidsgiver, skole eller NAV.",
+  "macros": {
+    "Brevmal": "Åpner brevmal (ID: 605f4f49-70c9-46dd-93eb-ec73d31c66d8)"
+  },
+  "name": "bekreftelse på gjennomført tbc kontroll (kat)"
+}

@@ -1,0 +1,13 @@
+{
+  "description": "Bakteriell keratitt som øyeblikkelig hjelp (diagnose: annen overfladisk keratitt uten konjunktivitt). Med standardtekst for anamnese, vurdering, funn. Også kalt bakteriell keratitt som øyeblikkelig hjelp, hornhinnebetennelse, infeksjon i hornhinnen.",
+  "macros": {
+    "Anamnese": "Henvist til undersøkelse som øyeblikkelig hjelp. Rødt venstre/høyre øye siste 00 dager. Renning og ruskfølelse. Bruker/bruker ikke kontaktlinser.",
+    "Diagnose": "H16.1 Annen overfladisk keratitt uten konjunktivitt",
+    "Funn": "Od/Os\nGENERELT: Lett injisert øye. \nKORNEA: Klar, blank jevnt speilende. Normal korneasensibilitet. Gråhvitt infiltrat med noe uklare kanter. Epiteldefekt med fluorescein-opptak.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi\nCXDP00 Fotografisk opptak av øyets ytre deler",
+    "Takst": "3ad, FG01",
+    "Vurdering": "Bakteriell keratitt venstre/høyre øye p.g.a. kontaktlinsebruk. Anbefales kloramfenikol øyedråper x 8-10 og Kloramfenikol salve om kvelden i 00 dager, så Kloramfenikol øyedråper x 4 i 00 dager eller til to dager etter symptomfrihet. Rådes om å ikke bruke kontaktlinser på 00 uker. Kontroll ved behov eller ved forverring/ manglende bedring."
+  },
+  "name": "bakteriell keratitt som øyeblikkelig hjelp"
+}

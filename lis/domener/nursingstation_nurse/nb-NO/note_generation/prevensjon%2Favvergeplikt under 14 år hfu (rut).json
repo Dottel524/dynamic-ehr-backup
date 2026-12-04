@@ -1,0 +1,7 @@
+{
+  "description": "Sjekkliste for prevensjonsveiledning til jenter under 14 år i helsestasjon for ungdom (HFU): seksuell debut, frivillighet, partners alder, foreldres tilgang til resepter på Helsenorge og avvergeplikten (straffeloven § 196). Også kalt p-piller under 14, seksuell helse.",
+  "macros": {
+    "Aktuelt": "Sjekkliste- Prevensjonsveiledning til jenter under 14 år \n\nSjekke opp om de har debutert seksuelt: XX\nFrivillighet: XX\nAlder på partner: XX\nInformer om at foreldre har tilgang resepter på Helsenorge:  XX\nInformasjon om avvergeplikt:  XX\nStraffeloven § 196 (lovdata.no)?fastsetter en plikt til å avverge overtredelser av nærmere angitte bestemmelser i straffeloven (avvergeplikten). Seksuell omgang med barn under 14 år er omfattet av denne bestemmelsen (jf.?straffeloven § 299 (lovdata.no). Det er gjort unntak for tilfeller der de involverte er omtrent jevnbyrdige i alder og utvikling (jf.?straffeloven § 308 (lovdata.no). \n\nOm behov for avverging, meldt til:  XX\n\nNy oppfølgingstime: XX"
+  },
+  "name": "prevensjon/avvergeplikt under 14 år hfu (rut)"
+}

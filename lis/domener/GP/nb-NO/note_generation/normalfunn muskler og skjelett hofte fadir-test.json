@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av fadir-test (muskler og skjelett, hofte). Kommando: «Sett inn normalfunn Muskler og skjelett Hofte FADIR-test». Også kalt normalfunn fadir-test, normal fadir-test, muskler og skjelett fadir-test, hofteprøve impingement.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "FADIR-test utløser ikke kjent smerte.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett hofte fadir-test"
+}

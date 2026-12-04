@@ -1,0 +1,9 @@
+{
+  "description": "Brev om plikt til tuberkuloseundersøkelse (TB, TBC) etter forskrift om tuberkulosekontroll § 3-1, med registrering og time til undersøkelse. Også kalt registreringsbevis, innkalling TB.",
+  "macros": {
+    "Aktuelt": "Gjelder plikt til tuberkuloseundersøkelse, jf. forskrift om tuberkulosekontroll § 3-1, bokstav a.",
+    "Kontakttype": "Brev – Registrering",
+    "Tiltak": "Tildeler time XX via XX"
+  },
+  "name": "tb registreringsbevis / registrering til undersøkelse (maf)"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Pasient som leverer urinprøve etter konsultasjon utan symptom på urinvegsinfeksjon eller andre vannlatingsplager. Også kalla urinprøve, innlevert urinprøve, urinprøve utan symptom, urinstix, UVI-kontroll.",
+  "macros": {
+    "Anamnese": "Pas. leverer urinprøve etter konsultasjon DD.MM.YYYY. Pas. oppgir å ikkje ha symptom på UVI/andre vannlatingsplager. ",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "urinprøve innlevert - ingen symptom"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Pasient som ikkje møtte til avtalt time og ikkje avbestilte minst 24 timar før (uteblitt, no-show). Registrering med gebyr. Også kalla IM, uteblitt, no-show, møtte ikkje.",
+  "macros": {
+    "Anamnese": "Ikkje møtt. Ikkje avbestilt >24 timar før.",
+    "Andre undersøkelser": "",
+    "Diagnose": "A99 Helseproblem/sykdom ikke spesifisert/lokalisert",
+    "Funn": "",
+    "Kontakttype": "Annet – Ikke møtt",
+    "Takst": "IM",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "ikkje møtt"
+}

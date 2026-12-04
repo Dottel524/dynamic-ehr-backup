@@ -1,0 +1,14 @@
+{
+  "description": "Pasient som kjem for frysebehandling med flytande nitrogen (kryoterapi) av vorter eller andre hudforandringar. Gjennomført behandling og informasjon om kontroll. Også kalla kryo, flytande nitrogen, vortebehandling, frysing av vorter.",
+  "macros": {
+    "Anamnese": "Kjem for frysebehandling av",
+    "Andre undersøkelser": "",
+    "Diagnose": "S03 Vorter",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd, 10c, 111",
+    "Tiltak": "Frysebeh. med Histofreezer 40 sek x1. Ny frysebeh. om 2 veker.",
+    "Vurdering": ""
+  },
+  "name": "frysebehandling - kryoterapi"
+}

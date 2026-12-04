@@ -1,0 +1,11 @@
+{
+  "description": "Råd om stegvis smertebehandling: paracet, deretter NSAID (Ibux eller Voltaren) og ved behov tramadol, med informasjon om biverknader. Også kalla smertestillande, analgetika, paracet og ibux, smertelindring, smertetrapp, smertemedisin.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Smertebehandling: Paracet 1g x3-4. Hvis ikkje det er nok legg du til Ibux 400-600mg x3-4 (eller Voltaren). Hvis ikkje det er nok legg du i tillegg til Tramadol v behov (inntil 1-2 x3-4 dgl - men obs den har raud trekant - du kan ikkje køyra bil når du brukar Tramadol). Rekontakt ved forverring/uhaldbare plager/manglande betring.",
+    "Vurdering": ""
+  },
+  "name": "smertebehandling"
+}

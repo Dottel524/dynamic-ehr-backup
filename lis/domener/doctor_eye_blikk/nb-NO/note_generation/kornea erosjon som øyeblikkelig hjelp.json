@@ -1,0 +1,13 @@
+{
+  "description": "Kornea erosjon som øyeblikkelig hjelp (diagnose: skade på conjunctiva og hornhinneabr. uten oppl. om fr.leg.). Med standardtekst for anamnese, vurdering, funn. Også kalt kornea erosjon som øyeblikkelig hjelp, hornhinneskade, skrape på hornhinnen.",
+  "macros": {
+    "Anamnese": "Henvist til undersøkelse som øyeblikkelig hjelp grunnet traume mot venstre/høyre øye i form av TEKST. Akutt innsettende sterk, skarp smerte. Fotofobi: ja/nei Fremmedlegeme-følelse: ja/nei. Økt tåresekresjon: ja/nei.",
+    "Diagnose": "S05.0 Skade på conjunctiva og hornhinneabr. uten oppl. om fr.leg.",
+    "Funn": "Od/Os\nGENERELT: Injisert øye.\nKORNEA: Klar, blank jevnt speilende. Avflakket epitel mm. Ikke tegn på perforasjon. Foto tatt.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Optomap innsyn til velavgrensede papiller, normalt karforløp, pene forhold i makula og ingen sikre forandringer ellers i fundus ou.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCXDP00 Fotografisk opptak av øyets ytre deler",
+    "Takst": "400, 4e, 3ad, 4b1, 100, 10c, 404a",
+    "Vurdering": "Salvebandasje med lett kompresjon. Den kan fjernes etter 1 døgn. Deretter Kloramfenikol salve x 4-5 i 00 dager. For å redusere risiko for residiverende korneaerosjon bør pasienten bruke hyppig kunstig tårevæske daglig og særlig salve om kvelden (Simplex øyesalve, VitA-POS® øyesalve, eller Viscotears; hindrer sammenvoksning) i ca. 00 måneder. Pasienten informeres om å åpne øynene forsiktig om morgenen. Kontroll ved behov eller ved forverring/ manglende bedring."
+  },
+  "name": "kornea erosjon som øyeblikkelig hjelp"
+}

@@ -1,0 +1,7 @@
+{
+  "description": "Fornyet medicin; passer med udleveringsinterval. Også kaldet receptfornyelse, medicinfornyelse.",
+  "macros": {
+    "Journalnotat": "Fornyet medicin. Passer med udleveringsinterval."
+  },
+  "name": "medicin"
+}

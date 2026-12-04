@@ -1,0 +1,15 @@
+{
+  "description": "Kvinne som ynskjer abort etter uønskt svangerskap. Samtale og informasjon, graviditetstest, underlivsundersøking, prøvetaking og time ved gynekologisk poliklinikk for svangerskapsavbrot. Også kalla abort, ab. prøve, provosert abort, ynskje om avbrot.",
+  "macros": {
+    "Anamnese": "Ynskjer ab. prov. Gravid med s. mens. DD.MM.YYYY. Frisk/underlivsfrisk.",
+    "Andre undersøkelser": "",
+    "Diagnose": "W79 Uønsket svangerskap",
+    "Funn": "BT: 000/00 p: 00 GU: uterusstr tilsv. amenoreen. Tek chlam/cyt.",
+    "Kontakttype": "Konsultasjon – Annet",
+    "Skjema": "Begjæring om svangerskapsavbrudd",
+    "Takst": "2ad, 2dd, 215, 110, 705h, 701a, 701c, 103b",
+    "Tiltak": "Lang samtale/info. Time Gyn.pol. VS DD.MM.YYYY kl HH:MM. Prev.veil.",
+    "Vurdering": ""
+  },
+  "name": "ab prov ynskje om"
+}

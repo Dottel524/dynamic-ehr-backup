@@ -1,0 +1,13 @@
+{
+  "description": "Vaksinasjon med Boostrix-Polio (stivkrampe, difteri, kikhoste og polio) utan takst, med observasjon i 20 minutt. Også kalla Boostrix Polio, boostervaksine, difteri tetanus kikhoste polio, stivkrampevaksine, dTpa-IPV.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon boostrix polio utan takst"
+}

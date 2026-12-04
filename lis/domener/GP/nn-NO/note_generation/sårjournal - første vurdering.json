@@ -1,0 +1,14 @@
+{
+  "description": "Første vurdering av pasient med sår (leggsår, venøst sår, arterielt sår, diabetessår, trykksår, kronisk hudsår, traumatisk sår). Sårdiagnose, smerter, varigheit, undersøking, sårrens og plan for forband. Også kalla leggsår, trykksår, diabetessår, sårskift, kronisk sår, dekubitus.",
+  "macros": {
+    "Anamnese": "SÅRJOURNAL FØRSTE VURDERING:\nSårdiagnose: Traumatisk/Venøst/Arteriellt/Diabetes/Trykksår/Anna\nNår og korleis såret oppstod: \nPrøvd behandling hittil: \nErnæringsstatus: god/dårleg\nSmerter VAS(0-10):\nSmerter under sårskift VAS(0-10):\n\nTidlegare sår: \nAndre sjukdomar relevant for såret: \nKompresjonsstrømper: kort/lang/fleirlags klasse 1/2/3\nOrtopediske hjelpemidler: Fotseng? Sist fornya?\n§5-22 Bandasjerefusjon:",
+    "Andre undersøkelser": "Aktuelle undersøkingar som er gjort/bør bli gjort (baktus, AAI, CRP, monofilament): \nFoto?",
+    "Diagnose": "S97 Hudsår INA\nS97 Leggsår varikøst\nK92 Aterosklerose/perifer karsykdom\nS97 Dekubitalsår\nS16 Overflateskade hud\nS18 Sårskade hud dyp\nS97 Kronisk hudsår",
+    "Funn": "Areal: 00 x 00 cm \nDjupn: 00 mm\nT: Sårbotn: frisk raud/rosa/gul/svart, hard/læraktig, tørr/fuktig, hypergranulasjonsvev, ikkje synleg bein/sene\nBelegg:\n-Biofilm (blank hinne): ja/nei\n-Fibrin (gul/let seg lett fjerna): ja/nei\n-Nekrose: gul (fast), svart (tørr/fuktig): ja/nei\nEpitelialisering (tynn voksaktig hinne langs sårkantane): ja/nei\n\nI: Infeksjonsteikn (rubor/tumor/calor/dolor, sekresjon m lukt, puss, CRP)\nM: Sekresjon: lite/moderat/kraftig, tyntflytande/klar eller seig/blakka/grøn/blodig\nE: Sårkantar: tørre/masererte/underminerte\nS: Omkringliggande hud: tørr/oppbløytt/ødematøs/raud/eksem/fargeforandring",
+    "Kontakttype": "Konsultasjon – Oppfølging/kontroll",
+    "Takst": "2ad, 2dd, 2cd, 2cdd, 105, 10d",
+    "Tiltak": "Sårprosedyre:\n-Fjern den gamle bandasjen (lukt?). \n-Bruk ein liten tupfer til å fjerna restar av den gamle hydrogelen\n-Bruk ein ny tupfer fukta med litt saltvatn til å vaska lett over såret\n-Debrider med skarp skei el l (fjern sårskorpe/fibrin/nekrose/biofilm).  \n-Tørk med tørr tupfer.\n-Pensle barrierefilm (Cavilon/Sink) rundt sårkanten\n-Silikon/skum/sølvbandasje type:  \n\nVidare sårprosedyre:\nVidare oppfølging: Her ved legesenteret/Heimesjukepleien kvar 3-7. dag. \nVed teikn til forverring: snarleg tilbakemelding.\n(Henvisa til sårpoliklinikk?)\n(Henvisa til karkirurgisk vurdering?)",
+    "Vurdering": ""
+  },
+  "name": "sårjournal - første vurdering"
+}

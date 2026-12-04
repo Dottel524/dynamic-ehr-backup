@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med B12-vitaminmangel som kjem berre for å få vitamin B12-injeksjon (sprøyte). Enkel kontakt utan full legekonsultasjon. Også kalla vitamin B12-sprøyte, cobalamin, Behepan.",
+  "macros": {
+    "Anamnese": "Kjem for B12-inj.",
+    "Andre undersøkelser": "",
+    "Diagnose": "T91 B12-vitaminmangel",
+    "Funn": "",
+    "Kontakttype": "Enkel kontakt – Oppfølging/kontroll",
+    "Takst": "1ad",
+    "Tiltak": "B12-inj depot 1ml i.m. glutealt høyre/venstre side. Ny inj 3 mnd.",
+    "Vurdering": ""
+  },
+  "name": "b12 inj enkel"
+}

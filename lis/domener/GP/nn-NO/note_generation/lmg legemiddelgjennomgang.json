@@ -1,0 +1,12 @@
+{
+  "description": "Systematisk legemiddelgjennomgang (LMG) etter gjeldande retningslinjer med vurdering av indikasjon, kontraindikasjon, effekt, biverknader og interaksjonar. Også kalla LMG, medisingjennomgang, legemiddelgjennomgang, medikamentgjennomgang, polyfarmasi.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Takst": "2ld",
+    "Tiltak": "LMG: Systematisk legemiddelgjennomgang etter gjeldande retningslinjer inkl vurdering av indikasjon/kontraindikasjon/effekt/biverknader/interaksjoner. ",
+    "Vurdering": ""
+  },
+  "name": "lmg legemiddelgjennomgang"
+}

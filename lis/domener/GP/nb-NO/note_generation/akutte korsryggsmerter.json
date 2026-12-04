@@ -1,0 +1,11 @@
+{
+  "description": "Akutte korsryggsmerter: anamnese, funn, vurdering, tiltak, råd og oppfølging. Også kalt akutte korsryggsmerter, lumbago, ryggsmerter, hekseskudd, vondt i ryggen.",
+  "macros": {
+    "Anamnese": "Korsryggsmerter med debut TEKST, varighet 00 timer/dager/uker/måneder og lokalisasjon TEKST. Utstråling TEKST, funksjon TEKST og eventuell skade eller traume ja/nei.\nVannlatings-/avføringsforstyrrelse ja/nei, endret følelse i ridebukseområdet ja/nei, progredierende kraftsvikt ja/nei, feber ja/nei, kreftsykdom ja/nei og traume ja/nei.",
+    "Andre undersøkelser": "",
+    "Funn": "Rygg uten synlig feilstilling. Bevegelighet normal/redusert. Kraft, sensibilitet og reflekser i undersøkte områder uten påvisbare utfall.\nStrakt benløft uten radierende smerter under kneet bilateralt. Eventuelle begrensninger eller avvik: TEKST.",
+    "Tiltak": "Avtalt smertelindring TEKST, aktivitet TEKST og arbeids-/fysioterapitiltak TEKST. Behov for bildediagnostikk vurdert: ja/nei.\nInformert om forventet forløp og anbefalt gradvis aktivitet innenfor tålegrensen.\nKontroll ved manglende bedring. Informert om umiddelbar akutt vurdering ved mistanke om cauda equina eller raskt progredierende nevrologiske utfall.",
+    "Vurdering": "Vurderes som TEKST. Tegn til nerverotsaffeksjon ja/nei; risikofaktorer for alvorlig sykdom og eventuell diagnostisk usikkerhet TEKST."
+  },
+  "name": "akutte korsryggsmerter"
+}

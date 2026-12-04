@@ -1,0 +1,14 @@
+{
+  "description": "Rutinekontroll av pasient med stabil angina pectoris (iskemisk hjartesjukdom, brystsmerter ved anstrenging). Spørsmål om symptom, biverknader av medisin og fysisk aktivitet, og vurdering av behandling. Også kalla hjartekrampe, kransåresjukdom, KHS, iskemisk hjartesjukdom, brystsmerter.",
+  "macros": {
+    "Anamnese": "Angina ktr. Stabil angina. Har det bra. Biverknad: - Fysisk aktiv: dgl.",
+    "Andre undersøkelser": "",
+    "Diagnose": "K74 Iskemisk hjertesykdom med angina pectoris",
+    "Funn": "BT: 000/00 p: 00 rm Vekt: 00 Ødem: -",
+    "Kontakttype": "Konsultasjon – Rutinekontroll",
+    "Takst": "2ad, 2dd, 101",
+    "Tiltak": "Kont med. som no. Ktr 3 mnd.\nLike viktig er: Motiverande samtale livsstil/kost/mosjon dgl. ",
+    "Vurdering": ""
+  },
+  "name": "angina (iskemisk hjertesjukdom) kontroll"
+}

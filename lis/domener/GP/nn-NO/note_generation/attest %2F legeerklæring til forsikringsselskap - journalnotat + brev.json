@@ -1,0 +1,13 @@
+{
+  "description": "Førespurnad frå forsikringsselskap om legeerklæring, med fullmakt frå pasienten, til dømes ved forsikringssak, uføre- eller sjukdomsforsikring. Journalnotat om mottatt førespurnad og at legeerklæring blir skriven. Også kalla legeerklæring forsikring, attest til forsikringsselskap, forsikringsattest, erklæring til forsikring.",
+  "macros": {
+    "Anamnese": "Motteke førespurnad om legeerklæring frå forsikringsselskap datert DD.MM.YYYY vedlagt fullmakt frå pas. i samband med:  ",
+    "Andre undersøkelser": "",
+    "Diagnose": "A97 Attest/undersøkelse forsikring",
+    "Funn": "",
+    "Kontakttype": "Annet – Attest",
+    "Tiltak": "Legeerklæring til forsikringsselskap:",
+    "Vurdering": ""
+  },
+  "name": "attest / legeerklæring til forsikringsselskap - journalnotat + brev"
+}

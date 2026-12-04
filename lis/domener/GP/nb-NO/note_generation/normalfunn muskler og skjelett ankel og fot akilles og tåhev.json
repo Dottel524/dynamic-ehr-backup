@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av akilles og tåhev (muskler og skjelett, ankel og fot). Kommando: «Sett inn normalfunn Muskler og skjelett Ankel og fot Akilles og tåhev». Også kalt normalfunn akilles og tåhev, normal akilles og tåhev, muskler og skjelett akilles og tåhev.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Akilles uten palpabel defekt eller ømhet. Enbens tåhev kan utføres.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett ankel og fot akilles og tåhev"
+}

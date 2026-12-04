@@ -1,0 +1,11 @@
+{
+  "description": "Kort journalnotat: Telefonsamtale med pasient. Også kalt telefonsamtale med pasient.",
+  "macros": {
+    "Anamnese": "Telefonsamtale med pasienten.",
+    "Diagnose": "Z02.9 Uspesifisert undersøkelse for administrative formål",
+    "Kontakttype": "Telefon – Oppfølging",
+    "Prosedyre": "OBBO00 Individuell rådgivning",
+    "Takst": "1bd"
+  },
+  "name": "telefonsamtale med pasient (sos)"
+}

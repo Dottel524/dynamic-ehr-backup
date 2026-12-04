@@ -1,0 +1,14 @@
+{
+  "description": "Kontroll etter akutt mellomøyrebetennelse (otitis media, AOM) om 2–3 månader. Vurdering av høyrsel, symptom og trommehinne. Også kalla AOM-kontroll, otitt kontroll, øyrekontroll.",
+  "macros": {
+    "Anamnese": "Kontroll etter otitis med ac høgre/venstre s. 2-3 mnd s. Frisk. God hørsel.",
+    "Andre undersøkelser": "",
+    "Diagnose": "H71 Mellomørebetennelse IKA kontroll",
+    "Funn": "Oto: u.a.",
+    "Kontakttype": "Konsultasjon – Oppfølging/kontroll",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Samtale/info. Ingen vidare ktr.\nBarn med sekretorisk otitt > 3 mnd etter AOM: henv ØNH spes.",
+    "Vurdering": ""
+  },
+  "name": "øyrebetennelse (aom) kontroll"
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Telefon- eller sekretariatsbrug ved obs cystitis: symptomer (dysuri, pollakisuri, feber, flankesmerter), varighed, tidligere pyelonefrit, urinstix, dyrkning (Flexicult, borsyre) og opstart af behandling. Også kaldet blærebetændelse, urinvejsinfektion, UVI.",
+  "macros": {
+    "Anamnese": "Symptomer: XX\n(dysuri, pollakisuri, feber, flankesmerter)\nVarighed af symptomer: XX\n\nTidligere pyelonefrit eller flergangscystit: Ja/Nej\n\nUrinstix: XX\nUrin mik (Leukocytter, erythrocytter, bakterier antal/form/bevægelse):",
+    "Plan": "Plan: (Dyrkning flexicult, Borsyre)\nSvar på mail - Pt. ringer i morgen\nOpstartet behandling med: XX\n\nNy kontakt til læge ved manglende bedring.\nEvt. udleveret selexid i XX antal dage\n\nOBS CAVE: XX"
+  },
+  "name": "urin – obs cystit (til brug i sekretariatet)"
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Individuell kontakt med journalvedlegg (skjema) for gestagenpiller eller p-stav ved prevensjonsveiledning. Også kalt minipille, prevensjonsstav, hormonell prevensjon.",
+  "macros": {
+    "Kontakttype": "Individuell",
+    "Skjema": "Journalvedlegg for gestagenpiller eller p-stav"
+  },
+  "name": "journalvedlegg gestagenpiller eller p-stav, individuell (gok)"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av koordinasjon (nervesystem). Kommando: «Sett inn normalfunn Nervesystem Koordinasjon». Også kalt normalfunn koordinasjon, normal koordinasjon, nervesystem koordinasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Finger-nese- og hæl-kne-prøve utføres uten ataksi.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn nervesystem koordinasjon"
+}

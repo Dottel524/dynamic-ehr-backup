@@ -1,0 +1,8 @@
+{
+  "description": "Ortoptisk skjeleundersøkelse (META) ved esotropie (innoverskjeling) uten briller: visus, cover test, motilitet, konvergens og stereosyn. Også kalt esotropi, innoverskjeling, skjeling innover, META esotropie uten briller, skjelekontroll uten briller.",
+  "macros": {
+    "Funn": "VOD: XX\n\nVOS: XX\n\nCT: XX N: esotropie\n\n      A: esotropie\n\nMot: XX\n\nConv.: XX cm inn til nese\n\nPCT: XX N : eso\n\n        A : eso",
+    "Kontakttype": "Konsultasjon – Kontroll"
+  },
+  "name": "meta: esotropie u briller (mh)"
+}

@@ -1,0 +1,12 @@
+{
+  "description": "Registrering av MADRS-skår (Montgomery-Åsberg Depression Rating Scale) for alvorsgrad av depresjon. Også kalla MADRS, depresjonsskår, depresjonsskala, depresjonsvurdering.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "MADRS: ",
+    "Funn": "",
+    "Skjema": "MADRS",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "madrs"
+}

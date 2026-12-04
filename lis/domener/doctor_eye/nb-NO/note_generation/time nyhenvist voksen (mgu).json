@@ -1,0 +1,9 @@
+{
+  "description": "Førstegangsvurdering av nyhenvist voksen pasient med anamnese (sykdommer, medikamenter, hereditet), visus, AR, tensjon og spaltelampe. Også kalt nyhenvist voksen, ny henvisning voksen, førstegangsvurdering, ny pasient voksen.",
+  "macros": {
+    "Anamnese": "Pasient møter til planlagt førstegangsvurdering. Henvist fra\n\nTidligere sykdommer: XX\n\nTidligere øyesykdommer: XX\n\nFaste medikamenter: XX\n\nHereditet: XX",
+    "Funn": "Visus: XX // XX\n\nAR: XX // XX\n\nTensjon (iCare): XX // XX mmHg\n\n\n\nOD: Ingenting å bemerke externa. Blek bulbus. Kornea klar, blank og jevnt skinnende. Veldannet forkammer uten tegn til reaksjon. Iris u.a. Egen klar linse.\n\n      Rent i korpusrom. Innsyn til velavgrenset pen papille. Rent i macula. Normale kararkader og tilliggende perifer netthinne.\n\nOS: Ingenting å bemerke externa. Blek bulbus. Kornea klar, blank og jevnt skinnende. Veldannet forkammer uten tegn til reaksjon. Iris u.a. Egen klar linse.\n\n      Rent i korpusrom. Innsyn til velavgrenset pen papille. Rent i macula. Normale kararkader og tilliggende perifer netthinne.",
+    "Kontakttype": "Konsultasjon – Kontroll"
+  },
+  "name": "time nyhenvist voksen (mgu)"
+}

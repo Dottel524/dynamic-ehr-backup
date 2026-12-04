@@ -1,0 +1,13 @@
+{
+  "description": "Voksen henvisning (diagnose: observasjon ved mistanke om annen spes. sykdom og tilstand). Med standardtekst for anamnese, vurdering, funn. Også kalt voksen henvisning, henvise, sende henvisning.",
+  "macros": {
+    "Anamnese": "Henvist for kontroll grunnet TEKST.",
+    "Diagnose": "Z03.8 Observasjon ved mistanke om annen spes. sykdom og tilstand",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Godt innsyn til pene velavgrensede papiller, normalt karforløp, pene forhold i makula og ingen sikre forandringer ellers i fundus ou.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
+    "Kontakttype": "Kontroll",
+    "Prosedyre": "XCW99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi",
+    "Takst": "400, 3ad, 4b1, 404b*2, 4e",
+    "Vurdering": "Normal øyeundersøkelse for alderen. Ingen avtalt kontroll. "
+  },
+  "name": "voksen henvisning"
+}

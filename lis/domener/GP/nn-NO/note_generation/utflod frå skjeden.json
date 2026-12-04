@@ -1,0 +1,14 @@
+{
+  "description": "Telefonråd ved utflod frå skjeden med kløe og svie utan magesmerter, feber eller mistanke om kjønnssjukdom: reseptfri soppkur og kontaktråd. Også kalla vaginal utflod, soppinfeksjon underliv, kløe i underlivet, sopp i underlivet, flour, telefonråd.",
+  "macros": {
+    "Anamnese": "Tlf frå pas: Utflod i ? dg, kløe/svie. Ikkje magesmerter/feber. Ikkje hyppig vannlating/svie ved vannlating. Ikkje mistanke om kjønnssjukdom.",
+    "Andre undersøkelser": "",
+    "Diagnose": "X14 Utflod fra skjeden",
+    "Funn": "",
+    "Kontakttype": "Telefon – Syk/skade",
+    "Takst": "1bd",
+    "Tiltak": "Reseptfri soppkur. Legekontakt ved manglande effekt, ved magesmerter, feber, UVI-symptom, eller risiko for kjønnssjukdom.",
+    "Vurdering": ""
+  },
+  "name": "utflod frå skjeden"
+}

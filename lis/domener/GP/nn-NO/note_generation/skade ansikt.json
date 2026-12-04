@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med skade i ansikt etter fall eller direkte traume (ansiktstraume, hovudskade, hevelse, smerter). Spørsmål om bevisstløyse og hukommelse, og undersøking av ansiktsbein, auge og tenner. Også kalla ansiktsskade, hovudskade, slag mot ansiktet, kjeve, nasebrot.",
+  "macros": {
+    "Anamnese": "Skade ansikt ved TEKST i dag, direkte traume mot 00, etter dette smerter/hevelse XXXXX. Ikkje bevisstlaus/amnesi. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "L81 Skade ansikt INA",
+    "Funn": "Ansikt: Inspeksjon: Palpasjon: Ikkje diplopi/orbitalt step/innslått kinnknute/sens.tap i ansiktet/bittendring/lause tenner. Klarer gapa. ",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Ved frakturmistanke: Henv Kir pol VS ØH for vurdering rtg/CT. \nUtan frakturmistanke: Symptomatisk behandling (kalde omslag/paracet). Observasjon. Rekontakt ved forverring/manglande betring. ",
+    "Vurdering": "Fraktur må utelukkast? "
+  },
+  "name": "skade ansikt"
+}

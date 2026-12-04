@@ -1,0 +1,10 @@
+{
+  "description": "Reisevaksinasjon og reiseråd før utenlandsreise: reiseanamnese (destinasjon, varighet, type reise), vaksinering og råd om hygiene, mat og vann og beskyttelse mot myggstikk. Også kalt reisemedisin, malariaprofylakse, vaksine før reise.",
+  "macros": {
+    "Aktuelt": "Utenlandsreise.",
+    "Funn": "REISEANAMENESE\nDestinasjon/land/avreise/varighet: XX\nType reise (forretningsreise/turistreise/ryggsekktur/besøk i tidligere hjemland): XX \nReise til områder med forventet god eller dårlig tilgang til og kvalitet på helsetjenester: XX\nPlanlagt nærkontakt med dyr: XX\nForventet god eller dårlig hotellstandard, hygieniske og sanitære forhold: XX\nForventet nær og/eller langvarig kontakt med lokalbefolkningen (eks. ved arbeidsopphold, ryggsekktur, på besøk i tidligere hjemland, risiko for seksuelt overførbare infeksjoner, SOI): XX",
+    "Kontakttype": "Individuell – Vaksinasjon",
+    "Veiledning": "Informerer om fordeler ved vaksinasjon og mulige bivirkninger etter vaksinasjon, god hånd-, mat- og vannhygiene, samt beskyttelse mot myggstikk generelt. Såpevann/håndsprit før måltid. Flaskevann eller kokt vann. Unngå isbiter, kuleis og softis. Mat må være kokt, stekt eller selvskrellet. Tropisk myggspray, dekke seg til om kvelden, bruke lyse klær og ligge i myggnett. Unngå å oppsøke kontakt med dyr. Såpevask i 15 minutter ved mistanke om rabiessmitte. Deretter oppsøke helsetjenesten, uten opphold."
+  },
+  "name": "utenlandsreise (1) (maf)"
+}

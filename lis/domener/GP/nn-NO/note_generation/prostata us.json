@@ -1,0 +1,11 @@
+{
+  "description": "Rektal undersøking av prostata med normalt eller lett forstørra kjertel og palpabel midtfure. Også kalla prostataundersøking, rektal prostata, prostatastatus, DRE, rektalpalpasjon prostata.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Rektalekspl: Prostata normalt lett adenomatøst forstørra utan harde parti/knutar. Midtfure palpabel.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "prostata us"
+}

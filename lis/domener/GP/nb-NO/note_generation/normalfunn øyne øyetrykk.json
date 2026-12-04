@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av øyetrykk (øyne). Kommando: «Sett inn normalfunn Øyne Øyetrykk». Også kalt normalfunn øyetrykk, normal øyetrykk, øyne øyetrykk, tensjon, IOP.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Øyetrykk høyre 00 mmHg og venstre 00 mmHg, målt med TEKST.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn øyne øyetrykk"
+}

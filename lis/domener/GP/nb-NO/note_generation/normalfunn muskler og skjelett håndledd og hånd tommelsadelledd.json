@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av tommelsadelledd (muskler og skjelett, håndledd og hånd). Kommando: «Sett inn normalfunn Muskler og skjelett Håndledd og hånd Tommelsadelledd». Også kalt normalfunn tommelsadelledd, normal tommelsadelledd, muskler og skjelett tommelsadelledd.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen palpasjonsømhet over tommelens CMC-ledd; kompresjons- og rotasjonstest utløser ikke kjent smerte.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett håndledd og hånd tommelsadelledd"
+}

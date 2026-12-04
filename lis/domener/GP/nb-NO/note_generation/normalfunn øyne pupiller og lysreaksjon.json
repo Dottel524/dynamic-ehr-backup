@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av pupiller og lysreaksjon (øyne). Kommando: «Sett inn normalfunn Øyne Pupiller og lysreaksjon». Også kalt normalfunn pupiller og lysreaksjon, normal pupiller og lysreaksjon, øyne pupiller og lysreaksjon, pupiller, lysrefleks.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Pupiller like store og runde, med normal direkte og indirekte lysreaksjon bilateralt.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn øyne pupiller og lysreaksjon"
+}

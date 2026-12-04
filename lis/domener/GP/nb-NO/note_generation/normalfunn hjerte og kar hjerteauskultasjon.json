@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av hjerteauskultasjon (hjerte og kar). Kommando: «Sett inn normalfunn Hjerte og kar Hjerteauskultasjon». Også kalt normalfunn hjerteauskultasjon, normal hjerteauskultasjon, hjerte og kar hjerteauskultasjon, cor, hjertelyd, hjerteundersøkelse.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Regelmessig rytme. Normale hjertetoner, ingen hørbare bilyder.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn hjerte og kar hjerteauskultasjon"
+}

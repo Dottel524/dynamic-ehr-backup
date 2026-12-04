@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av halsvener (hjerte og kar). Kommando: «Sett inn normalfunn Hjerte og kar Halsvener». Også kalt normalfunn halsvener, normal halsvener, hjerte og kar halsvener.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen synlig halsvenestuvning i undersøkt stilling.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn hjerte og kar halsvener"
+}

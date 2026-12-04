@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av ligamentstabilitet (muskler og skjelett, ankel og fot). Kommando: «Sett inn normalfunn Muskler og skjelett Ankel og fot Ligamentstabilitet». Også kalt normalfunn ligamentstabilitet, normal ligamentstabilitet, muskler og skjelett ligamentstabilitet.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Fremre skuffetest i ankel uten økt fremre translasjon sammenlignet med motsatt side.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett ankel og fot ligamentstabilitet"
+}

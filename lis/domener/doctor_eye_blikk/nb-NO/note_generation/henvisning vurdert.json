@@ -1,0 +1,8 @@
+{
+  "description": "Henvisning vurdert (diagnose: uspesifisert undersøkelse for administrative formål). Også kalt henvisning vurdert, henvise, sende henvisning.",
+  "macros": {
+    "Diagnose": "Z02.9 Uspesifisert undersøkelse for administrative formål",
+    "Prosedyre": "OBDB00 Individuell rådgivning i forebyggende hensikt"
+  },
+  "name": "henvisning vurdert"
+}

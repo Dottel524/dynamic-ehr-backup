@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av patellofemoral funksjon (muskler og skjelett, kne). Kommando: «Sett inn normalfunn Muskler og skjelett Kne Patellofemoral funksjon». Også kalt normalfunn patellofemoral funksjon, normal patellofemoral funksjon, muskler og skjelett patellofemoral funksjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Knebøy utføres uten kjent smerte. Ingen påfallende patellainstabilitet ved undersøkt bevegelse.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett kne patellofemoral funksjon"
+}

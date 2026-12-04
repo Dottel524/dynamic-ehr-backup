@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med skade i hofte etter fall (hoftebrot, hofteskade, smerter, klarer ikkje belaste). Vurdering for hoftebrot og henvising til sjukehus. Også kalla hoftebrot, lårhalsbrot, kan ikkje gå etter fall.",
+  "macros": {
+    "Anamnese": "Skade høgre/venstre hofte i dag kl HH:MM ved fall, etter dette smerter i hofta, klarer ikkje belasta.",
+    "Andre undersøkelser": "",
+    "Diagnose": "L81 Skade hofte",
+    "Funn": "høgre/venstre underekstremitet: forkorta/utrotert. Smerter ved forsøk på aktiv/passiv bev, og ved palp. over trochanter major. ",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "8, 2ad, 2dd",
+    "Tiltak": "Rtg ØH deretter Kir pol VS.",
+    "Vurdering": "Fraktur må utelukkast."
+  },
+  "name": "skade/brudd hofte"
+}

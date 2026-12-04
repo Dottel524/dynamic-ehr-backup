@@ -1,0 +1,12 @@
+{
+  "description": "BK_YAG capsulotomi (diagnose: etterstær). Med standardtekst for anamnese, vurdering, funn. Også kalt bk_yag capsulotomi, laserbehandling, laser etter linseoperasjon, etterstær, sekundær katarakt.",
+  "macros": {
+    "Anamnese": "Kommer til avtalt YAG-capsulotomi grunnet etterstær. Informeres grundig om behandling karakter, risiko og forventet resultat og aksepterer dette.",
+    "Diagnose": "H26.4 Etterstær",
+    "Funn": "Etter informert samtykke gjøres YAG-capsulotomi:\nOD:  Burst,   XX mJ, totalt XX mJ\nOS:  Burst,   XX mJ, totalt XX mJ\nUkomplisert. Lager sentralt kryss.",
+    "Prosedyre": "CJB10 Laserdiscisjon av sekundær katarakt\nCXX99 Annen øyeundersøkelse",
+    "Takst": "407",
+    "Vurdering": "Kontroll her om 00 mnd."
+  },
+  "name": "bk_yag capsulotomi (bk)"
+}

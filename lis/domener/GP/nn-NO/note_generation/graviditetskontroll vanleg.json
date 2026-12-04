@@ -1,0 +1,14 @@
+{
+  "description": "Vanleg kontroll hjå jordmor eller lege i svangerskapet (graviditetskontroll, veke XX). Blodtrykk, urinprøve, vekt, fosterlyd og symfyse-fundus-mål. Også kalla SVK, svangerskapskontroll, gravidkontroll, graviditetskontroll.",
+  "macros": {
+    "Anamnese": "Graviditetsktr. veke 00 + 0. Alt vel.",
+    "Andre undersøkelser": "",
+    "Diagnose": "W78 Svangerskapskontroll",
+    "Funn": "BT: 000/00 p: 00 Vekt: 00 kg Ødem: 0 SF: Fosterlyd: Leie:",
+    "Kontakttype": "Konsultasjon – Svangerskapskontroll",
+    "Takst": "2ad, 2dd, 2cd, 2cdd, 217b",
+    "Tiltak": "Samtale/info. Vanleg ktr. Neste ktr her 00 veker, elles jordmor.",
+    "Vurdering": ""
+  },
+  "name": "graviditetskontroll vanleg"
+}

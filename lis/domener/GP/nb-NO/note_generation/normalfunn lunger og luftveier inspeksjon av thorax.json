@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av inspeksjon av thorax (lunger og luftveier). Kommando: «Sett inn normalfunn Lunger og luftveier Inspeksjon av thorax». Også kalt normalfunn inspeksjon av thorax, normal inspeksjon av thorax, lunger og luftveier inspeksjon av thorax.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Thorax beveger seg symmetrisk ved respirasjon.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn lunger og luftveier inspeksjon av thorax"
+}

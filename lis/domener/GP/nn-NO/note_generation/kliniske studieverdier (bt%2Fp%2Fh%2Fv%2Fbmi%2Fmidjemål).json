@@ -1,0 +1,11 @@
+{
+  "description": "Registrering av kliniske studieverdiar: blodtrykk, puls, høgd, vekt, BMI og midjemål. Også kalla studieverdiar, studiemål, BT puls høgd vekt BMI midjemål, forskingsmålingar.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "BT: 000/00  p: 00  Høyde: 00 cm Vekt: 00 kg BMI: 00 Midjemål: 00 cm",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "kliniske studieverdier (bt/p/h/v/bmi/midjemål)"
+}

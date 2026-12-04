@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av sensibilitet (nervesystem). Kommando: «Sett inn normalfunn Nervesystem Sensibilitet». Også kalt normalfunn sensibilitet, normal sensibilitet, nervesystem sensibilitet.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Berøringssans intakt og symmetrisk i undersøkte områder TEKST.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn nervesystem sensibilitet"
+}

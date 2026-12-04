@@ -1,0 +1,11 @@
+{
+  "description": "Registrering av høgd, vekt og BMI. Også kalla høgde, vekt, BMI, kroppsmasseindeks, antropometri.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Høyde:  00 cm Vekt: 00 kg BMI: 00 ",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "høgd/vekt/bmi"
+}

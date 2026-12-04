@@ -1,0 +1,12 @@
+{
+  "description": "DiabetesII kontroll (diagnose: diabetes mellitus type 2 uten kompl). Med standardtekst for anamnese, vurdering, funn. Også kalt diabetesii kontroll, sukkersyke, diabetesretinopati, netthinnekontroll ved diabetes, oppfølging, kontrolltime.",
+  "macros": {
+    "Anamnese": "Henvist til kontroll grunnet diabetes type II siden 00. HbA1c 00 %.",
+    "Diagnose": "E11.9 Diabetes mellitus type 2 uten kompl",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Godt innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi",
+    "Takst": "400, 3ad, 4b1, 404b*2, 409*2, 4e",
+    "Vurdering": "Ingen tegn på diabetes retinopati. Kontroll om 00 år."
+  },
+  "name": "diabetes mellitus type 2 kontroll"
+}

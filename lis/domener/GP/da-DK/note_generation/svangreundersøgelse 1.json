@@ -1,0 +1,7 @@
+{
+  "description": "1. svangreundersøgelse: svar på blodprøver, paritet, rhesus, tidligere stofskiftesygdom og hyperemesis, hæmoglobinopati-undersøgelse, herpes, vandrejournal og svangrejournal, fødested og niveau. Også kaldet første graviditetskontrol, svangerskabskontrol, graviditetsundersøgelse.",
+  "macros": {
+    "Journalnotat": "1. svangre\nSvar på blodprøver, som er normale. ( taget d.d.- mangler svar)\nXX para XX gravida\nRhesus: XX\nTidligere stofskifte sygdom: Ja/Nej Hyperemesis: Ja/Nej (Supler med TSH og TPO)\n\nUndersøgelse for hæmoglobinopati af gravide med ikke-vestlig oprindelse.\nLink: XX https://www.sundhed.dk/sundhedsfaglig/information-til-praksis/hovedstaden/almen-praksis/patientforloeb/forloebsbeskrivelser-icpc/b-blod-lymfe-og-immunsystem/haemoglobinopatier/\n\nVed herpes gen.: pt informeres om at ved udbrud i løbet af graviditeten, skal der tages kontakt og der skal gives profylaktisk behandling fra uge 36 og frem til fødslen.\n\nVandrejournal: udfyldt\nSvangrejournal: udfyldt\nFødested: Herlev\nNiveau: XX\nVejledt omkring bestilling af nakkefoldsskanning\nGivet råd og vejledning om kost og vitaminer.\nGraviditetplan medgivet.\nMedicinliste ajourført.\n\nInfo om Kighostevaccine ved 2. grav. og RS vacc ved 3. grav. + infl. vacc i sæson"
+  },
+  "name": "svangreundersøgelse 1"
+}

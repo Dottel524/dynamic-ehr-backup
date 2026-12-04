@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for hud (6 undersøkelser). Kommando: «Sett inn normalstatus Hud». Også kalt normalstatus hud, status hud, normalfunn hud, hudstatus, dermatologi.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Hud generelt: Huden er hel og upåfallende i undersøkt område.\nUtslett: Ingen synlig rødhet, utslett eller avskalling i undersøkt område.\nFøflekker: Undersøkte pigmenterte lesjoner uten åpenbare kliniske faresignaler. Lokalisasjon og eventuelt dermatoskopifunn: TEKST.\nSår: Undersøkt område uten åpne sår eller tegn til lokal infeksjon.\nNegler: Undersøkte negler uten synlige patologiske forandringer.\nLymfeknuter: Ingen palpabel patologisk forstørrede lymfeknuter i undersøkte regioner TEKST.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus hud"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Registrering av resultat frå Trail Making Test A og B (tid i sekund, med tolking av normalt, tvilsamt og unormalt) ved vurdering av kognitiv funksjon og køyreevne. Også kalla Trail Making Test, TMT, trail A og B, trail test, kognitiv test, køyreevne.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "Trail Making test A: 00 sek (=111 sek er uforeinleg, 61-110 sek er tvilsone, = 60 sek er foreinleg)\nTrail Making test B: 00 sek (=301 sek er uforeinleg, 171-300 sek er tvilsone, =170 sek er foreinleg) ",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "trail innskriving"
+}

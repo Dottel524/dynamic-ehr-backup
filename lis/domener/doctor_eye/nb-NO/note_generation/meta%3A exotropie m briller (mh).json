@@ -1,0 +1,9 @@
+{
+  "description": "Ortoptisk skjeleundersøkelse (META) ved exotropie (utoverskjeling) med briller: visus, cover test, motilitet, konvergens og stereosyn. Også kalt exotropi, utoverskjeling, skjeling utover, META exotropie med briller, skjelekontroll med briller.",
+  "macros": {
+    "Diagnose": "H55 Nystagmus og andre irregulære øyebevegelser\nH50.1 Divergent konkomiterende skjeling",
+    "Funn": "VOD: XX c.c.: XX\n\nVOS: XX c.c.: XX\n\nCT: N c.c.: exotropie            s.c.: exotropie\n\n      A c.c.: exotropie\n\nMot: XX\n\nConv: XX cm inntill nese\n\nPCT: N c.c.: exo          s.c.: exo\n\n        A c.c.: exo",
+    "Kontakttype": "Konsultasjon – Kontroll"
+  },
+  "name": "meta: exotropie m briller (mh)"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av bevissthet og orientering (nervesystem). Kommando: «Sett inn normalfunn Nervesystem Bevissthet og orientering». Også kalt normalfunn bevissthet og orientering, normal bevissthet og orientering, nervesystem bevissthet og orientering.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Våken og klar, orientert for tid, sted og situasjon.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn nervesystem bevissthet og orientering"
+}

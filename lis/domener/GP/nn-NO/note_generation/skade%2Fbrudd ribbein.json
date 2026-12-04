@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med smerter i brystkassen etter skade (ribbeinsbrudd, ribbeinskontusjon, traume mot brystkassen). Undersøking av lunger og pust, røntgen og smertelindring. Også kalla ribbeinsbrot, brystkasseskade, vondt i ribbeina.",
+  "macros": {
+    "Anamnese": "Smerter i brystkassen høgre/venstre side etter skade XXXX ved gange/løping, direkte traume mot brystkassen, etter dette smerter i brystkassen høgre/venstre side, verre ved resp/beveglelse/direkte trykk. Ikkje tungpusta.",
+    "Andre undersøkelser": "",
+    "Diagnose": "L76 Brudd ribben",
+    "Funn": "God allmenntilstand. Respirasjon/sirkulasjon ua. Thorax: Smerter ved palpasjon over costa 00 i MCL høgre/venstre side, og indirekte smerter same stad ved thoraxkompresjon. Cor/Pulm: ua. Ikkje mistanke om skade på indre organ. ",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Samtale/info om tilstand (og forventa forløp: forverring første veka, deretter betring)/behandlingsmogelegheiter. Tidleg mobilisering.   \nSymptomatisk behandling (smertebehandling). Observasjon. Rekontakt ved forverring/manglande betring. ",
+    "Vurdering": "Klinisk som ribbeinsbrist/brudd utan mistanke om skade på indre organ."
+  },
+  "name": "skade/brudd ribbein"
+}

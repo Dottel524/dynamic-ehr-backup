@@ -1,0 +1,11 @@
+{
+  "description": "Studiebesøk M4 i PhD-studie: avsluttende 6-ukers kontroll med visus, refraksjon, OSDI, Tear lab, Lipiview og NIKBUT. Også kalt studie M4, M4, avsluttende kontroll studie, 6 ukers kontroll, PhD-studie M4.",
+  "macros": {
+    "Anamnese": "Møter til avsluttende 6 ukers ktr / M4.\n\nStudiepasient PhD,",
+    "Andre us": "Temp/luftfuktighet: XX kontor XX: XX TØ rom: XX Kontor XX: XX",
+    "Diagnose": "M35.0 Sicca-syndrom\nH25.1 Kjernestær hos eldre",
+    "Funn": "Ukorrigert visus: XX\n\nSubjektiv refraksjon: XX\n\nOD  Visus: XX\n\nOS  Visus: XX\n\nOSDI: XX Speed 2: XX\n\nTear lab (>308 mMol/L eller interdiff >8):\n\nLipiview: XX\n\nNIKBUT (1 st breakup/average): XX Bulbar rødhet (BR): XX Tåremenisk høyde (TMH): XX\n\nHD-analyzer: Mean OSI XX St.dev:                  XX Diff:                 XX VBUT:                    XX Max/Min: XX\n\nSchirmer 1: XX\n\nOSS-cornea (vitalfarge cornea, oxford grading 0-5):\n\nCochet bonet (hornhinnesensibilitet):\n\nMeiboscore:                     XX Kvalitet:                       XX Ekspessibilitet: XX\n\nlensstar, Verion og anterion utført.",
+    "Kontakttype": "Konsultasjon – Kontroll"
+  },
+  "name": "studie m4 (mgu)"
+}

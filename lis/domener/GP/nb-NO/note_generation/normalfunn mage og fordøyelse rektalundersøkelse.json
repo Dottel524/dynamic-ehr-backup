@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av rektalundersøkelse (mage og fordøyelse). Kommando: «Sett inn normalfunn Mage og fordøyelse Rektalundersøkelse». Også kalt normalfunn rektalundersøkelse, normal rektalundersøkelse, mage og fordøyelse rektalundersøkelse, rektal, endetarmsundersøkelse.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Perianalt upåfallende. Normal sfinktertonus og ingen palpabel oppfylning i tilgjengelig del av rektum.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn mage og fordøyelse rektalundersøkelse"
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Metakognitiv terapi, samtale 1: problemstilling, metaforer, sagsformulering med trigger, strategier (CAS) og symptomer, information om bog/lydbog og plan. Også kaldet MCT, metakognitiv samtale 1.",
+  "macros": {
+    "Journalnotat": "Metakognitiv terapi samtale 1\n\nProblemstilling: XX\nIntro: metaforer\nSagsformulering: trigger / strategier (CAS) / symptomer\n\nInfo: XX Pia Callesen Bog/lydbog: Lev mere, tænk mindre + Artikel Månedskriftet",
+    "Plan": "Konklusion/plan: XX"
+  },
+  "name": "metakognitiv terapi 1"
+}

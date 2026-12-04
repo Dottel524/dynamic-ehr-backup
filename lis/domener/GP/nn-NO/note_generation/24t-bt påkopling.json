@@ -1,0 +1,14 @@
+{
+  "description": "Enkel kontakt for oppstart av 24-timars blodtrykksmåling. Påkopling av apparatet på overarm ved mistanke om forhøgt blodtrykk, og avtale om avkopling og legetime dagen etter. Også kalla 24t-BT, ABPM, ambulatorisk BT-måling, langtids blodtrykksmåling.",
+  "macros": {
+    "Anamnese": "OPPSTART 24t-BT-måling: Påkopling av apparatet.",
+    "Andre undersøkelser": "",
+    "Diagnose": "K85 Forhøyet blodtrykk IKA?",
+    "Funn": "",
+    "Kontakttype": "Enkel kontakt – Oppfølging/kontroll",
+    "Takst": "1ad",
+    "Tiltak": "Påkopling av WA APBM 7100 på venstre arm.  \nAvtalt avkopling/legetime neste dag.",
+    "Vurdering": ""
+  },
+  "name": "24t-bt påkopling"
+}

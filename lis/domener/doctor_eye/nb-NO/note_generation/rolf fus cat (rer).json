@@ -1,0 +1,13 @@
+{
+  "description": "Privat utredning for kataraktoperasjon (FUS katarakt) med anamnese, refraksjon, IOP, spaltelampe og vurdering. Også kalt ROLF FUS CAT, FUS katarakt, privat kataraktutredning, kataraktvurdering.",
+  "macros": {
+    "Anamnese": "HELFO\n\nPasienten er henvist for katarakt operasjon OU fra\n\nSubj opplever pasienten økende grad av slørsyn som ikke korigeres med briller.\n\nOH: XX\n\nGH: XX\n\nFamilie: XX",
+    "Andre us": "Eyestar / Argos / Optomap utført",
+    "Diagnose": "H25.1 Kjernestær hos eldre",
+    "Funn": "IOP: XX mmHg\n\nAR: XX\n\n\n\nSL OD: Eksterna uten anmerkning, C/L rolig, cornea klar, rolig forkammer, rund og egal pupille, kjernesklerose / kortikonukleær katarakt, NEG PEX, klar vitreous.\n\nSL OS: Eksterna uten anmerkning, C/L rolig, cornea klar, rolig forkammer, rund og egal pupille, kjernesklerose / kortikonukleær katarakt, NEG PEX, klar vitreous.\n\nFUNDUS OD: Vital papille, ren macula, normalt karforløp, tilliggende netthinne\n\nFUNDUS OS: Vital papille, ren macula, normalt karforløp, tilliggende netthinne",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Lab": "AD: XX",
+    "Vurdering": "1) Klar indikasjon for katarakt operasjon. Opereres i dag OU som planlagt.\n\n1) Klar indikasjon for cataract operasjon. Settes opp til cataract operasjon. Infobrosjyre og dryppeinformasjon utlevert. Utlevert Thealoz Duo x1, Spersadex x2, Yellox x1.\n\n2) Indikasjon for TIOL:   Ønsker og får TIOL copayment\n\n3) Postop kontroll avtalt her / hos henvisende øyelege."
+  },
+  "name": "rolf fus cat (rer)"
+}

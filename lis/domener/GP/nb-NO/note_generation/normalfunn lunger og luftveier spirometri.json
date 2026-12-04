@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av spirometri (lunger og luftveier). Kommando: «Sett inn normalfunn Lunger og luftveier Spirometri». Også kalt normalfunn spirometri, normal spirometri, lunger og luftveier spirometri, FEV1, lungefunksjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Spirometri: FEV1 00 L (00 % forventet), FVC 00 L (00 % forventet), FEV1/FVC 00. Tolkning: TEKST, vurdert mot relevante referanseverdier.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn lunger og luftveier spirometri"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Kontroll etter gjennomført ECG247 hjarterytmeovervaking i 1–2 veker. Gjennomgang av resultat ved mistanke om atrieflimmer, hjartebank eller auka risiko, og vidare behandling. Også kalla EKG-overvaking, hjarterytmemonitor, rytmeovervaking, EKG 247, ECG 247.",
+  "macros": {
+    "Anamnese": "KONTROLL ETTER GJENNOMFØRT ECG247 hjerterytmeovervaking i 1-2 veker pga:\n-Auka risiko for atrieflimmer (alder >65 år, hypertensjon, diabetes, tidlegare hjerneslag, hjerte/kar-sjukdom)\n-Auka risiko for hjerneslag (d s)\n-Hjertebank\n-Rask eller lav puls\n-Uregelmessig puls\n\nHatt symptom under registreringa?",
+    "Andre undersøkelser": "",
+    "Diagnose": "K04 Hjertebank\nK78 Atrieflimmer?",
+    "Funn": "ECG247: Normal. Ingen rytmeforstyrrelser. \nev patologi:\nRAUD:\nVentrikkeltakykardi =30 s \nPause >4 s \nBradykardi (< 30 slag/min) =30 s\nSupraventrikulær takykardi =30 s\n\nORANGE:\nAtrieflimmer =30 s\nAtrieflutter =30 s\n\nGUL:\nVentrikkeltakykardi > 4 slag\nSupraventrikulær takykardi 15-30 s\nHjertefrekvens (>180 slag/min) =5 min \n\nGRØN:\nHjertefrekvens  (>180 slag/min) 15 s – 5 min\nUregelmessig slag \nVentrikulær ekstrasystole\nSupraventrikulær ekstrasystole",
+    "Kontakttype": "Konsultasjon – Oppfølging/kontroll",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Pas avsluttar test.\nLegen loggar inn på ECG247.no, avles \nKonklusjon:\nTiltak: ",
+    "Vurdering": ""
+  },
+  "name": "ecg247 avkopling"
+}

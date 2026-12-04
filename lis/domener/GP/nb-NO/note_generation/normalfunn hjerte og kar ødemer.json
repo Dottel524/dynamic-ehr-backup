@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av ødemer (hjerte og kar). Kommando: «Sett inn normalfunn Hjerte og kar Ødemer». Også kalt normalfunn ødemer, normal ødemer, hjerte og kar ødemer, hevelse ankler, pittingødem.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen pittingødemer over ankler eller legger.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn hjerte og kar ødemer"
+}

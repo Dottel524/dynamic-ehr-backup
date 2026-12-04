@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med mogeleg mangel på vitamin B12 (cobalamin, perniciøs anemi). Kartlegging av symptom som tretthet og nummenheit, årsak, og avklaring med blodprøvar og behandling. Også kalla cobalaminmangel, perniciøs anemi, vitamin B12-test.",
+  "macros": {
+    "Anamnese": "Mogeleg B12 mangel? Symptom? Årsak?",
+    "Andre undersøkelser": "",
+    "Diagnose": "T91 B12-vitaminmangel",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Oppfølging/kontroll",
+    "Takst": "2ad",
+    "Tiltak": "Samtale/info. B12-inj x1/veke i 4 veker, deretter ny blodprøve (inkl MMA/HCY), og ny time for evaluering.",
+    "Vurdering": ""
+  },
+  "name": "b12 mangel?"
+}

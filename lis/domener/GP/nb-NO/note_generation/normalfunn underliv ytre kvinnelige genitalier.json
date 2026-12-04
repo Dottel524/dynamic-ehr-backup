@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av ytre kvinnelige genitalier (underliv). Kommando: «Sett inn normalfunn Underliv Ytre kvinnelige genitalier». Også kalt normalfunn ytre kvinnelige genitalier, normal ytre kvinnelige genitalier, underliv ytre kvinnelige genitalier.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ytre genitalier uten synlige sår, utslett eller andre påfallende forandringer.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn underliv ytre kvinnelige genitalier"
+}

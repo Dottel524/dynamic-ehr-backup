@@ -1,0 +1,14 @@
+{
+  "description": "Konsultasjon for oppfølging av B12-vitaminmangel (cobalamin) med injeksjonsbehandling. Vurdering av symptom, effekt av behandling og vidare plan for B12-sprøyter. Også kalla vitamin B12-sprøyte, cobalamin, Behepan.",
+  "macros": {
+    "Anamnese": "Kjem for oppfølging B12.",
+    "Andre undersøkelser": "",
+    "Diagnose": "T91 B12-vitaminmangel",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Oppfølging/kontroll",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Samtale/info. B12-inj depot 1ml i.m. glutealt 00 side. Ny inj 3 mnd.",
+    "Vurdering": ""
+  },
+  "name": "b12 inj kons"
+}

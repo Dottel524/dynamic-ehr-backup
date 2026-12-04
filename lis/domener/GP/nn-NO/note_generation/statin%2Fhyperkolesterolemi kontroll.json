@@ -1,0 +1,14 @@
+{
+  "description": "Rutinekontroll av pasient med høgt kolesterol (hyperkolesterolemi, dyslipidemi) som bruker statin. Biverknader, fysisk aktivitet, lipidprøvar og vurdering av behandling. Også kalla kolesterol, statinkontroll, lipidar, høgt kolesterol.",
+  "macros": {
+    "Anamnese": "Statin/hyperkolesterolemi ktr. Har det bra. Biverknad: - Fysisk aktiv: -",
+    "Andre undersøkelser": "",
+    "Diagnose": "T93 Hyperkolesterolemi",
+    "Funn": "BT: 000/00 p: 00 rm",
+    "Kontakttype": "Konsultasjon – Rutinekontroll",
+    "Takst": "2ad, 2dd, 701a, 101",
+    "Tiltak": "Kont med. som no. Årleg årsktr. elles kontakt ved behov. \nLike viktig er: Motiverande samtale livsstil/kost/mosjon dgl.",
+    "Vurdering": ""
+  },
+  "name": "statin/hyperkolesterolemi kontroll"
+}

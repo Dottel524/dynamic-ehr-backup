@@ -1,0 +1,9 @@
+{
+  "description": "Metakognitiv terapi, samtale 3-6: aktuelt siden sidst, associationsøvelse, kuglepenøvelse, rudeøvelse, tilbagefaldsforebyggelse og konklusion/plan. Også kaldet MCT, metakognitiv samtale, angst og depression.",
+  "macros": {
+    "Anamnese": "Aktuelt/ siden sidst: XX\n\nEvt.\nAssociationsøvelse: XX\nKuglepenøvelse: XX\nRudeøvelse: XX\n\nEvt. Tilbagefaldsforebyggelse: (gammel strategi vs. ny strategi).",
+    "Journalnotat": "Metakognitiv Terapi Samtale",
+    "Plan": "Konklusion/ plan: XX"
+  },
+  "name": "metakognitiv terapi 3-6"
+}

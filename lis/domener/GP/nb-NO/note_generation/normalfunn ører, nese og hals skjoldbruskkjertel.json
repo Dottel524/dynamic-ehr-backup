@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av skjoldbruskkjertel (ører, nese og hals). Kommando: «Sett inn normalfunn Ører, nese og hals Skjoldbruskkjertel». Også kalt normalfunn skjoldbruskkjertel, normal skjoldbruskkjertel, ører, nese og hals skjoldbruskkjertel, thyroidea, strumaundersøkelse.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen palpabel forstørrelse eller sikre knuter i skjoldbruskkjertelen.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn ører, nese og hals skjoldbruskkjertel"
+}

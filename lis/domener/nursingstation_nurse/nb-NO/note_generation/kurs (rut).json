@@ -1,0 +1,9 @@
+{
+  "description": "Deltakelse på svangerskapskurs (kurs for gravide, fødselsforberedende kurs) i regi av helsestasjonen. Også kalt gruppeundervisning, foreldrekurs.",
+  "macros": {
+    "Aktuelt": "Deltatt på svangerskapskurs.",
+    "Diagnose": "W781 Svangerskapskontroll",
+    "Kontakttype": "Gruppe – Informasjon"
+  },
+  "name": "kurs (rut)"
+}

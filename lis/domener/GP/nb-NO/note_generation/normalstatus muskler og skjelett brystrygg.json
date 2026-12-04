@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for muskler og skjelett, brystrygg (2 undersøkelser). Kommando: «Sett inn normalstatus brystrygg». Også kalt normalstatus brystrygg, status brystrygg, normalfunn brystrygg, muskel skjelett brystrygg.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Inspeksjon og palpasjon: Brystryggen uten synlig feilstilling eller palpasjonsømhet over torakalcolumna og paravertebral muskulatur.\nBevegelighet: Rotasjon og sidebøy i brystryggen er fri og smertefri.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus muskler og skjelett brystrygg"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av inspeksjon (mage og fordøyelse). Kommando: «Sett inn normalfunn Mage og fordøyelse Inspeksjon». Også kalt normalfunn inspeksjon, normal inspeksjon, mage og fordøyelse inspeksjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Abdomen upåfallende ved inspeksjon, uten synlig distensjon.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn mage og fordøyelse inspeksjon"
+}

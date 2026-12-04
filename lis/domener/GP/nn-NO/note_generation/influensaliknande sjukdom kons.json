@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med influensaliknande sjukdom (ILI, feber, hoste, muskelverk, forkjøling) i ei veke utan betring. Vurdering av allmenntilstand og eventuell tilleggsundersøking. Også kalla ILI, influensa, flu, covid-liknande sjukdom.",
+  "macros": {
+    "Anamnese": "1 veke influensaliknande sjukdom. Ikkje betring.",
+    "Andre undersøkelser": "",
+    "Diagnose": "R80 Influensaliknende sykdom",
+    "Funn": "God AT. Respirasjon/sirkulasjon ua. Tørr/varm i huda. Fauces: inj utan puss/adenitt. Pulm: ua. Ikkje nakke/ryggstiv eller utslett. Ikkje gl.svulst.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Symptomatisk behandling. Observasjon. Rekontakt ved forverring/manglande betring.",
+    "Vurdering": ""
+  },
+  "name": "influensaliknande sjukdom kons"
+}

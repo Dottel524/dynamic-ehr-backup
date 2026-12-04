@@ -1,0 +1,7 @@
+{
+  "description": "Objektiv undersøgelse af prostata ved rektal eksploration: størrelse, konsistens, regelmæssighed og ømhed. Også kaldet ER, rektalundersøgelse, prostatapalpation.",
+  "macros": {
+    "Journalnotat": "ER Prostata føles regelmæssig med nat størrelse og konsistens. Ingen smerter"
+  },
+  "name": "objektiv undersøgelse – prostata"
+}

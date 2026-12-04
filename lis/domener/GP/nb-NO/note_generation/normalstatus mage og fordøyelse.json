@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for mage og fordøyelse (7 undersøkelser). Kommando: «Sett inn normalstatus Mage og fordøyelse». Også kalt normalstatus mage og fordøyelse, status mage og fordøyelse, normalfunn mage og fordøyelse, abdomen, mage, buk.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Inspeksjon: Abdomen upåfallende ved inspeksjon, uten synlig distensjon.\nAuskultasjon: Normale tarmlyder ved auskultasjon.\nPalpasjon: Abdomen myk og uøm, uten palpabel oppfylning eller slippømhet.\nPerkusjon: Overveiende tympanittisk perkusjonslyd. Ingen sikker perkusjonsømhet.\nLever og milt: Ingen palpabel lever- eller miltforstørrelse.\nHernieporter: Ingen synlig eller palpabel brokk i undersøkte lyskeregioner ved hostestøt.\nRektalundersøkelse: Perianalt upåfallende. Normal sfinktertonus og ingen palpabel oppfylning i tilgjengelig del av rektum.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus mage og fordøyelse"
+}

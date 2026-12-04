@@ -1,0 +1,15 @@
+{
+  "description": "Pasient forkjøla med tett og rennande nase og hoste i nokre dagar (øvre luftvegsinfeksjon, ØLI, vanleg forkjøling). Vurdering av allmenntilstand og symptomlindring. Også kalla ØLI, forkjøling, snørr og hoste, luftvegsinfeksjon.",
+  "macros": {
+    "Anamnese": "Forkjøla med tett rennande nase/hoste i ? dg. Ikkje uttalt slapp/medteken/høgfebril.",
+    "Andre undersøkelser": "",
+    "Diagnose": "R74 ØLI",
+    "Funn": "God alm.tilstand. Fauces: lett inj utan puss/adenitt. Pulm: u.a.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Labkoder": "NPU19748 P-CRP (mg/L)",
+    "Takst": "2ad, 2dd, 705k, 701a",
+    "Tiltak": "Symptomatisk behandling (nasespray, ev paracet, ev hostesaft). Legekontakt ved forverring (allmenntilstand/høgfebril/anna).",
+    "Vurdering": ""
+  },
+  "name": "øli"
+}

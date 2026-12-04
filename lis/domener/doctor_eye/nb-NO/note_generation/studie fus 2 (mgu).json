@@ -1,0 +1,11 @@
+{
+  "description": "Studiebesøk FUS 2 i PhD-prevalensstudie (FUS cataract): visus, refraksjon, OSDI, Tear lab, Lipiview og NIKBUT. Også kalt studie FUS 2, FUS 2, PhD-studie, prevalensstudie, studiebesøk.",
+  "macros": {
+    "Anamnese": "Møter til FUS cataract\n\nPhD prevalensstudie\n\nStatus syn: Ser nå uklart på alle avstander\n\nØyehistorikk: XX\n\nHelse: XX\n\nMedikamenter: XX",
+    "Andre us": "Temp/luftfuktighet: XX kontor XX: XX TØ rom: XX Kontor XX: XX",
+    "Diagnose": "M35.0 Sicca-syndrom\nH25.1 Kjernestær hos eldre",
+    "Funn": "Ukorrigert visus: XX\n\nSubjektiv refraksjon: XX\n\nOD  Visus: XX\n\nOS  Visus: XX\n\nOSDI: XX Speed 2: XX\n\nTear lab (>308 mMol/L eller interdiff >8):\n\nLipiview: XX\n\nNIKBUT (1 st breakup/average): XX Bulbar rødhet (BR): XX Tåremenisk høyde (TMH): XX\n\nHD-analyzer: Mean OSI XX St.dev:                  XX Diff:                 XX VBUT:                    XX Max/Min: XX\n\nSchirmer 1: XX\n\nOSS-cornea (vitalfarge cornea, oxford grading 0-5):\n\nCochet bonet (hornhinnesensibilitet):\n\nMeiboscore:                     XX Kvalitet:                       XX Ekspessibilitet: XX\n\nlensstar, Verion og anterion utført.",
+    "Kontakttype": "Konsultasjon – Kontroll"
+  },
+  "name": "studie fus 2 (mgu)"
+}

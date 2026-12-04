@@ -1,0 +1,10 @@
+{
+  "description": "Opstart af p-piller: alder, præventionsbehov, tidligere prævention, menstruationscyklus, kontraindikationer, BT, vægt, højde og BMI, information om tegn på DVT/LE og arteriel trombose og om øget risiko. Også kaldet prævention, p-pille, hormonel prævention.",
+  "macros": {
+    "Journalnotat": "P-pille opstart\nXX år. Præventionsbehov . Erfaring med tidligere prævention. Menstruationscyklus\nIngen kontraindikationer i form af tromboemboli hos pt, cancer uteri, migræne, nedsat leverfunktion, c. mamma, vaginalblødning, rygning, hypertension/DM med vaskulære komplikationer.\nIngen disp for tromboembolisk sygdom (arteriel/venøs), trombofili el hyperlipidæmi.\nIngen åreknuder\nIkke ryger",
+    "Objektivt": "Obj\nBT\nVægt\nHøjde\nBMI\n\nInformeret om tegn til DVT/LE og arteriel trombose.\n Info om øget risiko ved immobilisering og at oplyse om brug af P-piller ved operation.\n\nevt GU og/eller podning klamydia\nevt lipidprofil ved disposition til arteriel trombose\nevt trombofiliudredning ved disposition til venøs tromboemboli",
+    "Plan": "Plan: Recept til 3 mdr herefter opfølgning ved sgpl vedr bivirkninger (humør acne blødningsmønster).",
+    "Ydelse": "0101 + 2142 + evt. 2133 (podning)"
+  },
+  "name": "p-piller (opstart)"
+}

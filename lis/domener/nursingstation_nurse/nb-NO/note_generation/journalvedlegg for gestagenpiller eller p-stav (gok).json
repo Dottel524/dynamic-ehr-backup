@@ -1,0 +1,7 @@
+{
+  "description": "Journalvedlegg (skjema) for gestagenpiller eller p-stav, brukt ved prevensjonsveiledning. Også kalt minipille, prevensjonsstav, Nexplanon, hormonell prevensjon.",
+  "macros": {
+    "Skjema": "Journalvedlegg for gestagenpiller eller p-stav"
+  },
+  "name": "journalvedlegg for gestagenpiller eller p-stav (gok)"
+}

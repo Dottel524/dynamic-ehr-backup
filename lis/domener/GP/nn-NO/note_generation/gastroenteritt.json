@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med oppkast og diare i nokre dagar (mage-tarm-infeksjon, omgangssjuke, gastroenteritt). Vurdering av væskebalanse, allmenntilstand og råd om behandling. Også kalla mage-tarm-infeksjon, magesjuke, omgangssjuke, diaré og oppkast, GE.",
+  "macros": {
+    "Anamnese": "Oppkast/diare i ? dagar. Ikkje uttalt slapp/medteken eller sterke smerter. Har urinproduksjon. Har ikkje vore på utanlandstur. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "D73 Gastroenteritt antatt infeksiøs",
+    "Funn": "God allmenntilstand. Ikkje dehydrert. Abdomen: lett diffust palp.øm, elles ua.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Symptomatisk behandling: Rikeleg drikke (hyppig/lite om gongen), Biola x3. Ev flytande kost, etterkvart fast føde att. Legekontakt ved tiltakande slappheit/medteken/dårleg allmenntilstand.\nHandhygiene!\n\n(Us på tarmpatogene mikrober feces er kun aktuelt hos personar i risikoyrker, svært dårleg pas. eller symptomer > 1 veke )\n(Væske:\n-GEM eller RESORB (apotek) væskeerstatning (kan blandast med sukkerfri saft om saltsmaken er problematisk).\n-Blanding av like deler eplemost og Farris kan brukast (men tilfører altfor lite salt).\n-det viktigaste er å få i drikke (uansett type))\n(Imodium: Behandling med Loperamidbør bør unngåast i akuttfasen av infeksiøs diare, og bør diskuterast med lege:\n-Skal kun gjevast ved spesielle behov til personar > 12 år med hyppige vandige diarear, for eksempel ved spesielt vanskelege toalettforhold som under reiser.\n-Er kun symptomdempande\n-Skal ikkje brukast ved feber eller blodig avføring\n-Initialt 2 kapslar, deretter 1 kapsel etter kvar avføring, maks 8 i døgnet. Det bør gå 2–3 timar frå første dosering til neste)\n\n(Arbeidsliv: Personar som arbeider med mat, i helsevesenet med pasientar som er særlig utsett (premature, immunsupprimerte, intensivpasientar), og i andre yrke der ein kan risikera å smitta mange eller personar som er særleg utsett, bør omplasserast eller bruka eigenmelding/sjukmeldast til 2 døgn etter symptomfridom.)\n(Barnehage: Barn bør haldast heime ved symptom og i 48 timar etter opphøyr av oppkast og diare. Informer barnehagen slik at dei kan intensivera handvask og renigjering av stellebord og leiker).",
+    "Vurdering": "Gastroenteritt?"
+  },
+  "name": "gastroenteritt"
+}

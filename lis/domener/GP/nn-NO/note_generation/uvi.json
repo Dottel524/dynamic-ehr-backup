@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med hyppig vasslating og svie i nokre dagar (urinvegsinfeksjon, UVI, blærekatarr, cystitt) utan feber eller smerter i nyreregionen. Urinprøve og behandling. Også kalla UVI, urinveisinfeksjon, blærekatarr, cystitt, svie ved vasslating, UVI.",
+  "macros": {
+    "Anamnese": "Hyppig vannlating/svie i 00 dg. Ikkje feber/smerter i nyreregionen.",
+    "Andre undersøkelser": "",
+    "Diagnose": "U71 Cystitt/urinveisinfeksjon IKA",
+    "Funn": "God alm.tilstand. Ikkje bankeøm nyrelosjer.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "AB i 5 dg + drikka rikeleg (gjerne surt/appelsinjuice/c-vit), ev paracet. Rekontakt ved forverring/manglande betring. Obs barn/rec UVI: utgreiing?",
+    "Vurdering": ""
+  },
+  "name": "uvi"
+}

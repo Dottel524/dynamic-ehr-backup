@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av palpasjon (muskler og skjelett, generelt). Kommando: «Sett inn normalfunn Muskler og skjelett Generelt Palpasjon». Også kalt normalfunn palpasjon, normal palpasjon, muskler og skjelett palpasjon, abdomen palpasjon, magepalpasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen palpasjonsømhet eller økt varme over undersøkt område.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett generelt palpasjon"
+}

@@ -1,0 +1,10 @@
+{
+  "description": "Patient med ondt i halsen og mistanke om tonsillit: symptomer, objektiv undersøgelse (rødme, belægning, glandler), Centor-kriterier, strep A-test, diagnose streptokoktonsillit og behandling med penicillin. Også kaldet halsbetændelse, angina, mandelbetændelse.",
+  "macros": {
+    "Journalnotat": "Symptom: XX",
+    "Objektivt": "Objektivt: AT god.  ingen trismus. c.oris: Rødme og hævelse af tonsil , med hvidlig belægning. Uvula midtstillet, ingen sideforskel. ømme glandler på halsen\nAntal Centor kriterier opfyldt: XX\nStrep. A: positiv",
+    "Plan": "P: XX rp: primcillin 800 mg x 4 i 5 dage\nInformeret om bivirkninger og samtykker, ivmf. om 2-3 dage.",
+    "Vurdering": "V: streptokoktonsillit"
+  },
+  "name": "tonsillit"
+}

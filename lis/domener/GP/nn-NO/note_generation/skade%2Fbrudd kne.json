@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med skade i kne etter hopping, løping eller gange (kneskade, kneforvridning, hevelse, smerter, klarer ikkje belaste). Undersøking, røntgen og vurdering av leddbånd og menisk. Også kalla kneskade, kneforvridning, menisk, korsband.",
+  "macros": {
+    "Anamnese": "Skade høgre/venstre kne i dag ved hopping/løping/gange, etter dette smerter/hevelse, og klarer ikkje belasta.",
+    "Andre undersøkelser": "",
+    "Diagnose": "L81 Skade kne musk-skj-system INA",
+    "Funn": "høgre/venstre kne: Inspeksjon ua. Ikkje hydrops. Ikkje palp.øm. Stabilt. McMurray neg. ",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "8, 2ad, 2dd",
+    "Tiltak": "Rtg ØH deretter Kir pol VS.\nVed klinisk ikkje frakturmistanke: RICE + tidleg mobilisering. Ev ny undersøking 3-5 dagar etter skaden.",
+    "Vurdering": "Fraktur må utelukkast."
+  },
+  "name": "skade/brudd kne"
+}

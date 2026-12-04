@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med korsryggsmerter utan utstråling (lumbago, hekseskot, ryggsmerter, akutt forverring). Undersøking for å utelukke alvorleg årsak, og råd om aktivitet og smertelindring. Også kalla hekseskot, korsryggsmerter, ryggskott, vondt i ryggen.",
+  "macros": {
+    "Anamnese": "Korsryggsmerter utan utstråling siste vekene. Akutt forverring DD.MM.YYYY. Ikkje utstrålande smerter/lammelser. F nat ua. Ikkje skade. Elles frisk.",
+    "Andre undersøkelser": "",
+    "Diagnose": "L84 Lumbago",
+    "Funn": "Går forsiktig med avvergeskoliose. Rygg: avvergeskoliose, alle bev gir smerter, bankeøm LS-overgangen, Trendelenburg/hæl-tågang/huksittande u.a. Lasegue/hofter/reflekser: u.a.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Kognitivt beroligande samtale.\nSamtale/info om tilstand/behandlingsmogelegheiter.   \nOppfordrar til aktivitet (gå tur). Rekontakt ved forverring/manglande betring 1 mnd, eller ved behov for SM utover eigenmeldingsperioden. \nVed behov for smertestillande: Paracet 1g + Ibux 600mg x3-4, ev Tramadol i tillegg v behov. \nInformert om akutt kontakt med lege ved lammelser/manglande kontroll på vannlating/avføring.",
+    "Vurdering": "Muskulært? Ikkje raude flagg for alvorleg sjukdom."
+  },
+  "name": "lumbago/ryggsmerter"
+}

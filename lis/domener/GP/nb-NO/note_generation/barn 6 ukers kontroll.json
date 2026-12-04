@@ -1,0 +1,11 @@
+{
+  "description": "barn 6 ukers kontroll, kontroll etter 6 uker. helsestasjonskontroll 6 uker. ",
+  "macros": {
+    "Anamnese": "Spontan fødsel uke 00+0. Fødselsvekt 00 g. Apgar 00-00-00.\n\n6 uker gammel gutt/jente kommer i følge med mor/far. Tiden etter fødsel har gått fint. Foreldrene har ingen spesielle spørsmål eller bekymringer. Barnet gir blikkontakt, gir signaler om sine behov og virker å være i god trivsel.\nErnæring: Fullamming\nNaturlige funksjoner: Regelmessig, som normalt.",
+    "Andre undersøkelser": "",
+    "Funn": "Klinisk undersøkelse\nØyne: Rød refleks tilstede symmetrisk.\nFontanelle: Åpen og normalspent\nMunnhule: Bleke, fuktige slimhinner. Ingen LGS.\nOtoskopi: Grålig tromminne begge sider, lysrefleks tilstede.\nBarlow Ortolani: Negativ. Abduksjon: Symmetrisk.\nReflekser: Mororefleks tilstede. Galeazzis: symmetrisk/asymmetrisk.\nAbduksjon: Symmetrisk og sidelik.\n\nKurver: XX",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "barn 6 ukers kontroll"
+}

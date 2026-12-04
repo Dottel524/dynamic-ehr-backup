@@ -1,0 +1,9 @@
+{
+  "description": "1. konsultation ved hjernerystelse (commotio): skadeanamnese (dato), symptomer og symptomdebut, fokuseret neurologisk undersøgelse, komorbiditet, information om god prognose, folder, Rivermead PCS og søvnhygiejne. Også kaldet hovedtraume, commotio cerebri, whiplash.",
+  "macros": {
+    "Anamnese": "Symptomer: XX\nSymptomdebut: XX",
+    "Journalnotat": "1. Konsultation hjernerystelse\nSkadeanamnese (dato:)",
+    "Objektivt": "Obj: fokuseret neurologisk undersøgelse, evt. Dix-hallpikes, nakke\n\nComorbiditet: tidl. commotio/whiplash: XX Langvarige SM: XX Tidligere angst eller depression: Ja/Nej, migræne: XX\n\nInformation om god prognose. Råd om at holde sig i ro de første 2 dage herefter gradvist genoptage både fysiske og kognitive aktiviteter under hensyn til opblussen i symptomer og med hyppige pauser.\n\nUdlever informationsfolder (https://dcfh.dk/information-om-hjernerystelse-til-patienter-og-paaroerende/vejleding-om-hjernerystelse/)\nUdlever Rivermead PCS questionnaire\nUdlever ark/link søvnhygiejniske råd.\n\nStillingtagen til SM.\nEvt. Henvisning til fys/kiropraktor mhp manuel behandling og eller vestibulær træning.\nOpfølgning om 2-4 uger ved fortsatte symptomer."
+  },
+  "name": "hjernerystelse, commotio – 1. kons"
+}

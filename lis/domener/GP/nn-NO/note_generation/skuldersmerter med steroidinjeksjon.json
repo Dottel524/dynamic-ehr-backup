@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med forverring av langvarige skuldersmerter (impingement, bursitt, rotatorcuff, funksjonssmerter ved løft). Undersøking og injeksjon av steroid i skuldra. Også kalla impingement, kortison, steroidsprøyte, frossen skulder, vondt i skuldra.",
+  "macros": {
+    "Anamnese": "Forverring av mangeårige skulderplager: Skuldersmerter høgre/venstre side siste xx dagane/vekene: funksjonssmerter (løfting av armen), men ikkje verk i ro/natteverk. Kom etter tungt fysisk arb. Elles frisk.",
+    "Andre undersøkelser": "",
+    "Diagnose": "L08 Skuldersmerte INA",
+    "Funn": "høgre/venstre skulder:  Inspeksjon: u.a. Aktivt: smerter ved abduksjon > 90 grader. Klarer leggja hand på nakke/korsrygg, men med smerter. Passivt: normale bev.utslag. Isometrisk: smerter ved abd/lat.rot. UL: tendinose i SS med forkalkingar.",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd, 2cd, 2cdd, 149a, 100, 10c, 108",
+    "Tiltak": "UL-veileda  Inj Kenacort 40mg/Xylocain 1/5ml i bursa subacromialis. Ro første veka. Ev ny inj om 2-4 veker ved manglande effekt.",
+    "Vurdering": ""
+  },
+  "name": "skuldersmerter med steroidinjeksjon"
+}

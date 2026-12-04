@@ -1,0 +1,8 @@
+{
+  "description": "eksempel på ideell notatstruktur",
+  "macros": {
+    "standard notat": "Anamnese:\nFølgende symptomer og plager startet for så og så lenge siden. Det brukes presise tidsangivelser. Det er følgende utløsende faktorer eller andre relaterte plager. Ingen sånne eller slik ledsagende symptomer. Kapittelet gjengir subjektiv opplevelse og beskrivelse av symptomene og plagene.\nKan ha linjeskift for bedre lesbarhet. Har kanskje forsøkt følgende tiltak eller behandling som hadde en aller annen påvirkning eller effekt. Det også mulig at det ønskes en viss behandling eller håndtering som også dokumenteres her. Hvis samtalen er lang er kapittelet langt. Hvis samtalen er kort er kapittelet ganske kort.\n\nFunn:\nUndersøkelse 1: Resultat 1, resultat 2\nUndersøkelse 2: Resultat 3\nUndersøkelse 3: Resultat 4, resultat 5\n\nAndre undersøkelser:\n\nTiltak:\n- (Medikament) forskrevet, dosering X+X+X+XxY dager, eventuelt annet tiltak som henvisning sendt\n- Tiltak gjort og rådet pasienten til A og B, samt ta kontakt igjen hvis forutsetning C inntreffer.",
+    "type notat": "eksempelnotat"
+  },
+  "name": "standard"
+}

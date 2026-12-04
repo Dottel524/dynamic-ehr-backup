@@ -1,0 +1,14 @@
+{
+  "description": "Kontroll for å gå gjennom svar etter utgreiing med blodprøvar, røntgen, CT eller MR. Plagar er betre, uendra eller verre, og vidare plan etter funn. Også kalla svar på blodprøve, svar på røntgen, CT, MR, gjennomgang av prøvesvar.",
+  "macros": {
+    "Anamnese": "Kontroll etter utgreiing av TEKST jfr over: Blodprøver/Rtg/CT/MR viser: xxxxx Plager: betre/uendra/verre.",
+    "Andre undersøkelser": "",
+    "Diagnose": "A63 Observasjon/oppfølging IKA",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Oppfølging/kontroll",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Info om prøvesvar. Samtale/info om tilstand/behandlingsmogelegheiter. Vidare: Observasjon. Rekontakt ved forverring/manglande betring. ",
+    "Vurdering": ""
+  },
+  "name": "kontroll etter blodprøver/røntgen/ct/mr etc"
+}

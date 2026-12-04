@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med skade i albue etter fall (albueskade, albuebrudd, smerter, hevelse). Spørsmål om skademekanisme og funksjon, undersøking og røntgen. Også kalla alboge, albueskade, albuebrot, fall på albuen.",
+  "macros": {
+    "Anamnese": "Skade alboge høgre/venstre side ved fall i dag ved gange/løping, direkte traume/tok seg føre med handa, etter dette smerter i albogen, klarer ikkje bruka armen.",
+    "Andre undersøkelser": "",
+    "Diagnose": "L81 Skade albue muskel-skj-syst INA",
+    "Funn": "høgre/venstre alboge: Smerter ved palpasjon over XXXX. Aktive bev: Passive bev: Isometrisk bev: Ikkje sikker feilstilling. Distal nevrovaskulær status N.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd, 8",
+    "Tiltak": "Rtg ØH deretter Kir pol VS.",
+    "Vurdering": "Fraktur må utelukkast."
+  },
+  "name": "skade/brudd alboge"
+}

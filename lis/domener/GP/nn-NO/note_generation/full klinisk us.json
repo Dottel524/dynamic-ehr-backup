@@ -1,0 +1,11 @@
+{
+  "description": "Full klinisk undersøking med allmenntilstand, blodtrykk, puls, hud, lymfeknutar og orienterande status av øyre, svelg, hals, thorax, hjarte, lungar og abdomen. Også kalla full status, generell status, fullstendig undersøking, allmennundersøking, klinisk status.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "God allmenntilstand. Vaken/klar/orientert. Vanleg hald. Respirasjon/sirkulasjon ua. Tørr/varm i huda. BT:  000/00 p:  Ikkje gl.svulst/ødem. Oto/Fauces/Coll/Thorax/Axiller/Cor/pulm/Abdomen: ua.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "full klinisk us"
+}

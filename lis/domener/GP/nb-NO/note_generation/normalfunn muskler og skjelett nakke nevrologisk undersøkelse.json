@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av nevrologisk undersøkelse (muskler og skjelett, nakke). Kommando: «Sett inn normalfunn Muskler og skjelett Nakke Nevrologisk undersøkelse». Også kalt normalfunn nevrologisk undersøkelse, normal nevrologisk undersøkelse, muskler og skjelett nevrologisk undersøkelse.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Kraft, sensibilitet og reflekser i undersøkte deler av overekstremitetene er symmetriske og uten påvisbare utfall.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett nakke nevrologisk undersøkelse"
+}

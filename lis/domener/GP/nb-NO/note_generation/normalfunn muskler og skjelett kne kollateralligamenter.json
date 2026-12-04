@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av kollateralligamenter (muskler og skjelett, kne). Kommando: «Sett inn normalfunn Muskler og skjelett Kne Kollateralligamenter». Også kalt normalfunn kollateralligamenter, normal kollateralligamenter, muskler og skjelett kollateralligamenter.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Stabilt ved varus- og valgusstress, uten smerte eller økt sideåpning sammenlignet med motsatt side.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett kne kollateralligamenter"
+}

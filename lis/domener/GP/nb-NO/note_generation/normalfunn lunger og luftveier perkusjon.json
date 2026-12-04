@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av perkusjon (lunger og luftveier). Kommando: «Sett inn normalfunn Lunger og luftveier Perkusjon». Også kalt normalfunn perkusjon, normal perkusjon, lunger og luftveier perkusjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Sonor perkusjonslyd over undersøkte lungefelt bilateralt.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn lunger og luftveier perkusjon"
+}

@@ -1,0 +1,12 @@
+{
+  "description": "Registrering av MMS-skår (Mini Mental Status) for kognitiv funksjon ved mistanke om demens eller kognitiv svikt. Også kalla MMS, MMSE, mini mental status, demenstest, kognitiv test, hukommingstest.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "MMS: ",
+    "Funn": "",
+    "Skjema": "Mini mental status",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "mms"
+}

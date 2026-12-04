@@ -1,0 +1,13 @@
+{
+  "description": "Vaksinasjon mot influensa utan takst, med observasjon i 20 minutt. Også kalla influensavaksine, influvaksine, sesonginfluensa, influ, vaksine influensa.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon influensa utan takst"
+}

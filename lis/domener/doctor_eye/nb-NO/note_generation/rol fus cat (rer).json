@@ -1,0 +1,12 @@
+{
+  "description": "FBV-utredning for kataraktoperasjon (henvist), med anamnese, IOP, AR, spaltelampe og vurdering av indikasjon for operasjon. Også kalt ROL FUS CAT, FUS katarakt, FBV katarakt, kataraktutredning, utredning før kataraktoperasjon.",
+  "macros": {
+    "Anamnese": "FBV\n\nHELFO\n\nPasienten er henvist for cataract operasjon fra\n\nSubj opplever pasienten økende grad av slørsyn som ikke korigeres med briller.\n\nOH: XX\n\nGH: XX\n\nFamilie: XX",
+    "Andre us": "Biometri / Verion tatt",
+    "Diagnose": "H25.1 Kjernestær hos eldre",
+    "Funn": "IOP: XX mmHg\n\nAR OD: XX VA XX\n\nAR OS: XX VA XX\n\nSL OD: Eksterna uten anmerkning, C/L rolig, cornea klar, rolig forkammer, rund og egal pupille, kjernesklerose, klar vitreous.\n\nSL OS: Eksterna uten anmerkning, C/L rolig, cornea klar, rolig forkammer, rund og egal pupille, kjernesklerose, klar vitreous.\n\nFUNDUS OD: Vital papille, ren macula, normalt karforløp, tilliggende netthinne\n\nFUNDUS OS: Vital papille, ren macula, normalt karforløp, tilliggende netthinne",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Vurdering": "1) Klar indikasjon for cataract operasjon. Opereres i dag ou som planlagt.\n\n2) Klar indikasjon for cataract operasjon. Settes opp til cataract operasjon. Utlevert Thealoz Duo x1, Tobrasone x2, Yellox x1. Infobrosjyre og dryppeinformasjon utlevert.\n\n2) Indikasjon for TIOL   Ønsker og får TIOL copayment\n\n3) Postop kontroll avtalt"
+  },
+  "name": "rol fus cat (rer)"
+}

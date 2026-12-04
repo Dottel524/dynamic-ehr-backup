@@ -1,0 +1,14 @@
+{
+  "description": "DiabetesI kontroll (diagnose: diabetes mellitus type 1 uten komplikasjoner; Nærsynthet). Med standardtekst for anamnese, vurdering, funn, lab. Også kalt diabetesi kontroll, sukkersyke, diabetesretinopati, netthinnekontroll ved diabetes, oppfølging, kontrolltime.",
+  "macros": {
+    "Anamnese": "Henvist til kontroll grunnet diabetes type I siden 00. HbA1 00%. ",
+    "Brevmal": "Åpner brevmal: Brevmal 1",
+    "Diagnose": "E10.9 Diabetes mellitus type 1 uten komplikasjoner\nH52.1 Nærsynthet",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet.\nCORNEA: Klar, blank jevnt speilende. Åpne kammervinkler i spaltelampe.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nPUPILLE: Reagerer normalt på lys direkte og indirekte. Ingen rubeose.\nLINSEN: På plass og normal. Ikke px. \nOFTALMOSKOPI: Godt innsyn til en pen velavgrenset papille, normalt karforløp, pene forhold i macula og ingen sikre forandringer ellers i fundus ou. Ingen tegn diabetesretinopati.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg. ",
+    "Lab": "Autorefraktor:  OD: -/+0,00, OS: -/+0,00.\nSubjektiv refraksjon: OD -/+0,00, OS -/+0,00.\nVisus: OS 0,0, OS: 0,0.",
+    "Prosedyre": "XCW99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi\nCXDE00 Ultralydundersøkelse av øye",
+    "Takst": "400, 3ad, 4b1, 404b*2, 412*2, 409*2, 4e",
+    "Vurdering": "Ingen tegn på diabetes retinopati. Pent i makula på OCT. Kontroll om 00 år."
+  },
+  "name": "diabetes mellitus type 1 kontroll"
+}

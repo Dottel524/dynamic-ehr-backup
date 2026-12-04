@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for muskler og skjelett, skulder (7 undersøkelser). Kommando: «Sett inn normalstatus skulder». Også kalt normalstatus skulder, status skulder, normalfunn skulder, muskel skjelett skulder.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Inspeksjon og palpasjon: Ingen synlig atrofi, hevelse eller feilstilling. Ingen palpasjonsømhet over undersøkte strukturer.\nAktiv og passiv bevegelighet: Aktiv og passiv elevasjon, abduksjon samt innad- og utadrotasjon er fri og smertefri.\nSmertebue: Ingen smertebue ved aktiv abduksjon.\nRotatormansjett: kraft: Isometrisk abduksjon og innad- og utadrotasjon er smertefri med normal kraft sammenlignet med motsatt side.\nHawkins–Kennedys test utløser ikke kjent skuldersmerte.\nNeers test utløser ikke kjent skuldersmerte.\nAC-ledd: Ingen palpasjonsømhet over AC-leddet. Horisontal adduksjon utløser ikke kjent smerte over leddet.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus muskler og skjelett skulder"
+}

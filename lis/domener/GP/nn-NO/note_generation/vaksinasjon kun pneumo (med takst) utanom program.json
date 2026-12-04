@@ -1,0 +1,14 @@
+{
+  "description": "Vaksinasjon mot pneumokokkar utanfor vaksinasjonsprogrammet, med takst og observasjon i 20 minutt. Også kalla pneumokokkvaksine, pneumo utanom program, lungebetennelsesvaksine, pneumovaksine.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Takst": "Vaksinera, pne",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon kun pneumo (med takst) utanom program"
+}

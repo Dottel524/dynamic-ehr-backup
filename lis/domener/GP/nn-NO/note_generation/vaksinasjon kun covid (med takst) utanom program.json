@@ -1,0 +1,14 @@
+{
+  "description": "Vaksinasjon mot covid-19 utanfor vaksinasjonsprogrammet, med takst og observasjon i 20 minutt. Også kalla covid-vaksine utanom program, koronavaksine, korona, covid.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Takst": "61c",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon kun covid (med takst) utanom program"
+}

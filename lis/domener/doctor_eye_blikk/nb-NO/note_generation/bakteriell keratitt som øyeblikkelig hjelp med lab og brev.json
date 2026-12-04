@@ -1,0 +1,15 @@
+{
+  "description": "Bakteriell keratitt som øyeblikkelig hjelp med lab og brev (diagnose: annen overfladisk keratitt uten konjunktivitt). Med standardtekst for anamnese, vurdering, funn, lab. Også kalt bakteriell keratitt som øyeblikkelig hjelp med lab og brev, hornhinnebetennelse, infeksjon i hornhinnen, brevmal, skrive brev.",
+  "macros": {
+    "Anamnese": "Henvist til undersøkelse som øyeblikkelig hjelp. Rødt venstre/høyre øye siste 00 dager. Renning og ruskfølelse. Bruker kontaktlinser.",
+    "Brevmal": "Åpner brevmal: Brevmal 1",
+    "Diagnose": "H16.1 Annen overfladisk keratitt uten konjunktivitt",
+    "Funn": "Od/Os\nGENERELT: Lett injisert øye.\nKORNEA: Klar, blank jevnt speilende. Normal korneasensibilitet. Gråhvitt infiltrat med noe uklare kanter. Epiteldefekt med fluorescein-opptak.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Lab": "Autorefraktor,  O.D: XX, O.S: XX\nAutorefraktor,  O.D:   XX, O.S:   XX  (nattsyn)\nVisus o.d: XX, Visus o.s: XX,\nSubjektiv refraksjon: o.d. XX, o.s. XX\nKeratometri o.d; K1 XX K2 XX\nKeratometri o.s; K1 XX K2 XX",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi\nCXDP00 Fotografisk opptak av øyets ytre deler",
+    "Takst": "3ad, FG01",
+    "Vurdering": "Bakteriell keratitt venstre/høyre øye p.g.a. kontaktlinsebruk. Kloramfenikol øyedråper x 8-10 og Kloramfenikol salve om kvelden i 00 dager, så Kloramfenikol øyedråper x 4 i 00 dager eller til to dager etter symptomfrihet. Rådes om å ikke bruke kontaktlinser på 00 uker. Kontroll ved behov eller ved forverring/ manglende bedring."
+  },
+  "name": "bakteriell keratitt som øyeblikkelig hjelp med lab og brev"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Registrering av EKG-funn, til dømes normalt EKG med sinusrytme og pulsfrekvens utan teikn til venstre ventrikkelhypertrofi. Også kalla EKG, hjartefilm, elektrokardiogram, hjarterytme.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "EKG: Normalt (SR 70/min, ikkje VVH). ",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "ekg"
+}

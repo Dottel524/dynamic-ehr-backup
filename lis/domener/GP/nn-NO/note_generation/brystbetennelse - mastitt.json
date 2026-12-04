@@ -1,0 +1,14 @@
+{
+  "description": "Ammande kvinne med raudt, ømt bryst, feber og allmenn sjukdomskjensle (mastitt, brystbetennelse i barseltid). Vurdering av amming, undersøking, prøvetaking og behandling. Også kalla mastitt, melkestuvning, ammebetennelse.",
+  "macros": {
+    "Anamnese": "Raud/ømt 00 bryst siste 00 dagane. Feber/allmenn sjukdomskjensle? Amminga har gått fint. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "W94 Brystbetennelse i barseltid",
+    "Funn": "God allmenntilstand. Mammae: erytem/hevelse/smerter ved palp i ein sektor kl 00-00 høgre/venstre bryst. Lymfegl. i axillen?",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd, 701a, 705k",
+    "Tiltak": "Samtale/info: Dersom ikkje medteken pas: symptomatisk behandling med paracet inntil 1g x4 + hyppig tøming (amming/pumping) 2.kvar time. Dei fleste brystbetennelser går over på det regimet, sjølv med feber/høg CRP. Rekontakt (Alternativt \"vente-og-sjå-resept\" på Diclocil) ved forverring/manglande betring 1 døgn. ",
+    "Vurdering": "Mastitt."
+  },
+  "name": "brystbetennelse - mastitt"
+}

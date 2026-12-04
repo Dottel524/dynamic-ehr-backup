@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av palpasjon (muskler og skjelett, hofte). Kommando: «Sett inn normalfunn Muskler og skjelett Hofte Palpasjon». Også kalt normalfunn palpasjon, normal palpasjon, muskler og skjelett palpasjon, abdomen palpasjon, magepalpasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen palpasjonsømhet over trochanter major eller undersøkt setemuskulatur.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett hofte palpasjon"
+}

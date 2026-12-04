@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med raudt og hoven augelok (sti, hordeolum, augelokkbetennelse) på eit auge. Vurdering og råd om varme omslag, og behandling ved behov. Også kalla hordeolum, augelokkbetennelse, kul i augelokket.",
+  "macros": {
+    "Anamnese": "Raud/hoven augelok auget 00 side. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "F72 Sti på øyelokk",
+    "Funn": "Inflammert kjertel XXXX augelok høgre/venstre side ",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Samtale/info om tilstand/behandlingsmogelegheiter. Rp Kloramf dr/salve i 1-2 veker. Rekontakt ved forverring/manglande betring.   ",
+    "Vurdering": ""
+  },
+  "name": "sti - hordeolum"
+}

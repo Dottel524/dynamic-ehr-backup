@@ -1,0 +1,13 @@
+{
+  "description": "Pasient som ynskjer sjukmelding. Kartlegging av kva arbeidsoppgåver pasienten kan og ikkje kan utføre, tilrettelegging, kor mykje pasienten klarer å jobbe og når pasienten kan gå attende i full jobb. Også kalla ynskje om sjukmelding, vil bli sjukmeldt, SM, arbeidsevnevurdering, sjukmeldingsspørsmål.",
+  "macros": {
+    "Anamnese": "Pas ynskjer SM pga:  \nKva arbeidsoppgaver kan du ikkje utføra no?\nKva arbeidsoppgaver kan du utføra no?\nKorleis kan arbeidsplassen din bli tilrettelagt slik at du kan i større grad arbeida?\nMed dine helseutfordringar, kor mykje klarer du å jobba?\nNår trur du sjølv du kan gå attende i fullt arbeid i din stilling?\nHar du andre sjukdomar eller helseutfordringar som kan påverke deg til å koma attende i arbeid?\nMeiner du det er arbeidsrelaterte årsaker til sjukefråveret ditt?\n\n",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "SM:\nKtr: ",
+    "Vurdering": "Finn/Finn ikkje grunn til SM fullt/gradert. \n\nKan pas prøva seg i arbeid (heilt/delvis) vurdert ut frå den medisinske tilstanden? \nMå det, vurdert ut frå medisinske forhold, takast spesiell hensyn for at pas kan vera i arbeid? \nKan pas vera i arb.retta aktivitet (heilt/delvis) i ventetida på/under behandling/utgreiing?\nEr arb.uførleiken ift noverande arb, eller ift alt arbeid?\nMedisinsk grunngjeving for atr arb.retta aktivitet vil forverra/vera skadeleg for den medisinske tilstanden?"
+  },
+  "name": "spørsmål om sjukmelding (sm) (vk)"
+}

@@ -1,0 +1,7 @@
+{
+  "description": "Plan for egenbehandling ved forværring af KOL: øget pn LABA/LAMA, vurdering i klinik eller recept til start af egenbehandling med steroid og antibiotika og hvornår der skal henvendes. Også kaldet KOL-handleplan, eksacerbation, rescue pack.",
+  "macros": {
+    "Journalnotat": "Behandling ved forværring: XX\n\nØge pn LABA/LAMA (hvis det er på medicinlisten)\nVurdering i klinik el recept til start egenbehandling\nVed åndenød hoste bronkospasme alene Prednisolon 37,5mg 5 dage\nVed hoste purulent opspyt og feber alene Amoxicillin 750mg x 3 i 5 dage\nOverlab af symptomer begge\n\nIndlæggelse /RADS 2016\nVed 2-4 af følgende\nKonfusion,RF > 30, BT < 90/60, +65 år"
+  },
+  "name": "kol – plan for behandling ved forværring"
+}

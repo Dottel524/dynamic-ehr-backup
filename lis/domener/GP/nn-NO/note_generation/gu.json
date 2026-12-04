@@ -1,0 +1,11 @@
+{
+  "description": "Gynekologisk undersøking med inspeksjon, palpasjon av uterus og adnexa og prøvetaking (klamydia, gonore, mykoplasma, cytologi). Også kalla GU, gynekologisk undersøking, underlivsundersøking, gynundersøking, underlivsstatus.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "GU: Inspeksjon ua. Uterus antevertert, uøm, ikkje ruggeøm, fritt mobil. Adnexae: ua. utan palpable oppfyllingar. Tek chlam/gc/mycolasma/cyt.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "gu"
+}

@@ -1,0 +1,13 @@
+{
+  "description": "Bedriftshelsekontroll for tilsette i Vekselbanken med standard blodprøvar tilpassa alder, kjønn og tidlegare sjukdom, og orienterande undersøking av blodtrykk, hjarte og lungar. Også kalla bedriftshelseundersøking, bedriftskontroll, helsekontroll tilsette, arbeidstakarkontroll.",
+  "macros": {
+    "Anamnese": "Bedriftskontroll Vekselbanken. \n",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Bedriftshelsetjenestekontroll",
+    "Funn": "BT \nCor\nPulm",
+    "Kontakttype": "Annet – ",
+    "Tiltak": "Standard blodprøvetaking med tanke på alder, kjønn og tidligere sjukdommer. ",
+    "Vurdering": ""
+  },
+  "name": "bedriftskontroll vekselbanken (pr)"
+}

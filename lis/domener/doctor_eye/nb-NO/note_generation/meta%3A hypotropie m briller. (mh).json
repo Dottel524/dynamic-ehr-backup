@@ -1,0 +1,11 @@
+{
+  "description": "Ortoptisk skjeleundersøkelse (META) ved hypotropie (nedoverskjeling) med briller: visus, cover test, motilitet, konvergens og stereosyn. Også kalt hypotropi, nedoverskjeling, vertikal skjeling, META hypotropie med briller, skjelekontroll med briller.",
+  "macros": {
+    "Anamnese": "Han har nå fått en time i Stavanger hos nevrofysiologisk laboratoria for å teste med nåler i muskler for å se på stoffskifte. Han har også fått  Keratokonus nå. Han har i periode dobbeltsyn, men ikke hele tiden. bruker samme briller siden sist gang. Han føler at han av og til har vondt i høyre øyet og har lyst til å gnir seg litt i øynene.",
+    "Diagnose": "H50.2 Vertikal konkomiterende skjeling\nH18.6 Keratokonus",
+    "Funn": "VOD: XX c.c.: XX\n\nVOS: XX c.c.: XX\n\nCT: N c.c.: hypotropie\n\n      A c.c.: hypotropie\n\nMot: XX\n\nConv.: XX\n\nPCT: N c.c.: XX\n\n       A c.c.: XX\n\nStereo: XX",
+    "Kontakttype": "Konsultasjon",
+    "Takst": "3ad, 400, 410"
+  },
+  "name": "meta: hypotropie m briller. (mh)"
+}

@@ -1,0 +1,12 @@
+{
+  "description": "Operasjonsnotat for PRP (panretinal fotokoagulasjon, laserbehandling av netthinnen) ved diabetes med øyekomplikasjon. Også kalt PRP, panretinal laser, netthinnelaser, laser diabetes, fotokoagulasjon.",
+  "macros": {
+    "Anamnese": "Pasient møter til planlagt laserbehandling av fundus grunnet proliferativ diabetisk retinopati.",
+    "Diagnose": "E11.3 Diabetes mellitus type 2 med øyekomplikasjon",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Prosedyre": "CKC12 Transpupillær laserbehandling av retina",
+    "Tiltak": "Quadraspheric linse etter dilatasjon med cyclo og anaestesi med tetracain. Starter med 100 ms eksponeringsterapi, Energi 150 mW, 300 ms intervall.",
+    "Vurdering": "Ukomplisert PRP laser sesjon. Drypper med Spersadex x 4 i en uke."
+  },
+  "name": "operasjon prp (mgu)"
+}

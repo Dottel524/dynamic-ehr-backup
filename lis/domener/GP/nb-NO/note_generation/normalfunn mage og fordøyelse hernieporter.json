@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av hernieporter (mage og fordøyelse). Kommando: «Sett inn normalfunn Mage og fordøyelse Hernieporter». Også kalt normalfunn hernieporter, normal hernieporter, mage og fordøyelse hernieporter.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen synlig eller palpabel brokk i undersøkte lyskeregioner ved hostestøt.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn mage og fordøyelse hernieporter"
+}

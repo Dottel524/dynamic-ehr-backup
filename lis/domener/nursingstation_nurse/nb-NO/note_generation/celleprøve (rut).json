@@ -1,0 +1,8 @@
+{
+  "description": "Kvinne som kommer for celleprøve fra livmorhalsen. Informasjon om prosedyre, spekulum, prøvetaking og informasjon om svarrutine og videre oppfølging. Også kalt cytologi, livmorhalsprøve, HPV-prøve, masseundersøkelsen.",
+  "macros": {
+    "Aktuelt": "Kommer for å ta celleprøve. Informerer om prosedyre. Setter spekulum, tar celleprøve. Info om svar rutine og evt videre oppfølging.",
+    "Diagnose": "W781 Svangerskapskontroll"
+  },
+  "name": "celleprøve (rut)"
+}

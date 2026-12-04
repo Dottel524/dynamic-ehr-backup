@@ -1,0 +1,11 @@
+{
+  "description": "Skuldersmerter: anamnese, funn, vurdering, tiltak, råd og oppfølging. Også kalt skuldersmerter, vondt i skulderen, impingement, rotatorcuff, skulderplager.",
+  "macros": {
+    "Anamnese": "Skuldersmerter med debut TEKST og varighet 00 timer/dager/uker/måneder. Eventuell skade TEKST. Smerter ved TEKST, nattesmerter ja/nei og funksjonsbegrensning ja/nei.\nTraume ja/nei, feber ja/nei, uttalt kraftsvikt ja/nei, nakkesymptomer ja/nei og utstrålende smerter ja/nei.",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen synlig hevelse eller feilstilling. Aktiv og passiv bevegelighet er fri og smertefri ved undersøkte bevegelser.\nIsometrisk kraft i undersøkte rotatorer er symmetrisk. Smertebue og utførte provokasjonstester utløser ikke kjent smerte. Tester: TEKST.",
+    "Tiltak": "Avtalt aktivitetstilpasning TEKST, øvelser og fysioterapi TEKST og eventuell smertelindring TEKST. Bildediagnostikk vurdert: ja/nei.\nInformert om forventet forløp og belastning tilpasset funksjon og symptomer.\nNy vurdering ved manglende bedring. Rask vurdering ved akutt betydelig kraftsvikt etter skade, feber eller uttalt funksjonstap.",
+    "Vurdering": "Funnene vurderes som TEKST. Relevante differensialdiagnoser og behov for videre utredning: TEKST."
+  },
+  "name": "skuldersmerter"
+}

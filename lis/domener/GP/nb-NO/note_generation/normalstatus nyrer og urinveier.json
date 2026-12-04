@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for nyrer og urinveier (2 undersøkelser). Kommando: «Sett inn normalstatus Nyrer og urinveier». Også kalt normalstatus nyrer og urinveier, status nyrer og urinveier, normalfunn nyrer og urinveier, nyre, urinveier.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Nyrelosjer: Ingen bankeømhet over nyrelosjene bilateralt.\nBlære: Ingen palpabel eller perkusjonsmessig forstørret blære suprapubisk.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus nyrer og urinveier"
+}

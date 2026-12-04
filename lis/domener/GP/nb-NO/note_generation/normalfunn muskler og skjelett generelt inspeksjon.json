@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av inspeksjon (muskler og skjelett, generelt). Kommando: «Sett inn normalfunn Muskler og skjelett Generelt Inspeksjon». Også kalt normalfunn inspeksjon, normal inspeksjon, muskler og skjelett inspeksjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Undersøkt område uten synlig hevelse, feilstilling, rødhet eller muskelatrofi.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett generelt inspeksjon"
+}

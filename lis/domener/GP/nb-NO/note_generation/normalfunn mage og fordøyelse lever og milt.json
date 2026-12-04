@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av lever og milt (mage og fordøyelse). Kommando: «Sett inn normalfunn Mage og fordøyelse Lever og milt». Også kalt normalfunn lever og milt, normal lever og milt, mage og fordøyelse lever og milt.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen palpabel lever- eller miltforstørrelse.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn mage og fordøyelse lever og milt"
+}

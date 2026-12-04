@@ -1,0 +1,11 @@
+{
+  "description": "Registrering av vitale parametrar: blodtrykk, puls, respirasjonsfrekvens, SpO2 og temperatur. Også kalla vitale parametrar, vitalia, BT puls RF SpO2 temperatur, observasjonar, vitale tal.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "BT: 000/00  p: 00 RF: 00 %SpO2:   00 T: 00,0",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "vitalia (bt/p/rf/%spo2/t)"
+}

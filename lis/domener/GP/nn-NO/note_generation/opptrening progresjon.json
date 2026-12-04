@@ -1,0 +1,12 @@
+{
+  "description": "Råd om gradvis aukande opptrening etter skade (leddsans og styrke): må gå normalt før jogging, jogge normalt før normal treningsøkt og gjennomføre normal trening før kampstart. Også kalla gradvis opptrening, rehabilitering etter skade, progresjon trening, tilbake til idrett, kampstart.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Tiltak": "Tilrår gradvis aukande mobilisering (med fokus på leddsans/styrke). Må kunna gå normalt før jogging/løping. Må kunna jogga normalt før normal treningsøkt. Må kunna gjennomføra normal treningsøkt før kampstart. ",
+    "Vurdering": ""
+  },
+  "name": "opptrening progresjon"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Registrering av blodtrykk og puls målt tre gonger. Også kalla tre blodtrykksmålingar, BT tre gongar, gjentekne blodtrykksmålingar, trippel blodtrykk.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "BT: 000/00-000/00-000/00 p: 00-00-00",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "bt og puls 3 ggr"
+}

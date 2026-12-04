@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av hørsel (ører, nese og hals). Kommando: «Sett inn normalfunn Ører, nese og hals Hørsel». Også kalt normalfunn hørsel, normal hørsel, ører, nese og hals hørsel, hørselstest, hviskeprøve.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Oppfatter hvisket tale på 00 meters avstand, undersøkt på hvert øre.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn ører, nese og hals hørsel"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av bakre korsbånd (muskler og skjelett, kne). Kommando: «Sett inn normalfunn Muskler og skjelett Kne Bakre korsbånd». Også kalt normalfunn bakre korsbånd, normal bakre korsbånd, muskler og skjelett bakre korsbånd.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Bakre skuffetest uten økt bakre translasjon sammenlignet med motsatt side.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett kne bakre korsbånd"
+}

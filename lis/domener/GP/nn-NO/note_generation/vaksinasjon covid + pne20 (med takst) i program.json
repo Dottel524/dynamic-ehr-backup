@@ -1,0 +1,14 @@
+{
+  "description": "Vaksinasjon mot covid-19 og pneumokokkar (Prevenar 20) innanfor vaksinasjonsprogrammet, med takst og observasjon i 20 minutt. Også kalla covid og pne20, koronavaksine og pneumokokkvaksine, vaksine i program, covid og pneumokokk.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Takst": "Pvcs, Pvps",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon covid + pne20 (med takst) i program"
+}

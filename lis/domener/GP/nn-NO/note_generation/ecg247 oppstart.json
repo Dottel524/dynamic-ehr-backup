@@ -1,0 +1,14 @@
+{
+  "description": "Oppstart av ECG247 hjarterytmeovervaking i opptil 1–2 veker. Indikasjon som hjartebank, uregelmessig puls eller auka risiko for atrieflimmer (alder, hypertensjon, hjartesvikt, hjerneslag). Også kalla EKG-overvaking, hjarterytmemonitor, rytmeovervaking, EKG 247, ECG 247.",
+  "macros": {
+    "Anamnese": "OPPSTART ECG247 hjerterytmeovervaking i inntil 1-2 veker pga:\n-Auka risiko for atrieflimmer (alder >65 år, hypertensjon, diabetes, tidlegare hjerneslag, hjerte/kar-sjukdom)\n-Auka risiko for hjerneslag (d s)\n-Hjertebank\n-Rask eller lav puls\n-Uregelmessig puls\n\nIkkje til gravide, barn, alvorleg fedme (KMI>40), pacemaker eller implantert hjertestarter (ICD).",
+    "Andre undersøkelser": "",
+    "Diagnose": "K04 Hjertebank\nK78 Atrieflimmer?",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd, 129g, Matr",
+    "Tiltak": "Pas lastar ned og installer ECG247-appen på sin mobiltelefon.\nLegen loggar inn på ECG247.no, inviterer pas via SMS.\nPas føl instruksjonen i appen for å koma i gang med testen.\nPas sjekkar ECG247 appen minst to ggr daglag. Dersom testen har stoppa: start ny test utan å ta av sensoren.\n• pas kan trena/dusja, men ikkje bada/symja med sensoren på.\n• Anbefalt testvarigheit er minimum 3 dagar\nAvtal ktr om 1-2 veker.",
+    "Vurdering": ""
+  },
+  "name": "ecg247 oppstart"
+}

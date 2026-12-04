@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av stemningsleie og affekt (psykisk helse). Kommando: «Sett inn normalfunn Psykisk helse Stemningsleie og affekt». Også kalt normalfunn stemningsleie og affekt, normal stemningsleie og affekt, psykisk helse stemningsleie og affekt.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Stemningsleie fremstår nøytralt. Affekt er adekvat og avstembar.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn psykisk helse stemningsleie og affekt"
+}

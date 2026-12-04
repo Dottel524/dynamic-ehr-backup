@@ -1,0 +1,14 @@
+{
+  "description": "Telefonråd ved øvre luftvegsinfeksjon (ØLI) utan feber eller uttalt sjukdomskjensle: nasespray, høgt hovud om natta, hostesaft, paracet ved feber og observasjon. Også kalla ØLI, forkjøling, øvre luftvegsinfeksjon, snue, hoste og forkjøling, telefonråd.",
+  "macros": {
+    "Anamnese": "Tlf frå pas: ØLI ? dg. Ikkje feber/uttalt slapp.",
+    "Andre undersøkelser": "",
+    "Diagnose": "R74 ØLI",
+    "Funn": "",
+    "Kontakttype": "Telefon – Syk/skade",
+    "Takst": "1bd",
+    "Tiltak": "Symptomatisk behandling (nasespray, hovudet høgt om natta, ev hostesaft, paracet v/feber). Observasjon. Legekontakt dersom uttalt slapp/medteken/anna forverring.",
+    "Vurdering": ""
+  },
+  "name": "øli (telefonråd)"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for muskler og skjelett, korsrygg (5 undersøkelser). Kommando: «Sett inn normalstatus korsrygg». Også kalt normalstatus korsrygg, status korsrygg, normalfunn korsrygg, muskel skjelett korsrygg.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Inspeksjon og palpasjon: Korsryggen uten synlig feilstilling. Ingen palpasjonsømhet over lumbalcolumna eller paravertebral muskulatur.\nBevegelighet: Fleksjon, ekstensjon og sidebøy er fri og smertefri.\nLasègues test: Strakt benløft gir ingen radierende smerter under kneet bilateralt.\nNevrologisk undersøkelse: Kraft, sensibilitet og reflekser i undersøkte deler av underekstremitetene er symmetriske og uten påvisbare utfall.\nHæl- og tågang: Går på hæler og tær uten vansker eller tydelig sidesvakhet.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus muskler og skjelett korsrygg"
+}

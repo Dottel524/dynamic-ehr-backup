@@ -1,0 +1,11 @@
+{
+  "description": "Informasjon til pasient om nye sjukmeldingsreglar med vekt på gradert sjukmelding og tilrettelegging, og oppmoding om å ta samtale med arbeidsgjevar om å vere litt i jobb. Også kalla nye SM-reglar, gradert sjukmelding, sjukmeldingsretningslinjer, reglar for sjukmelding.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Som du sikkert kjenner til er SM-retningslinjene no endra: ein skal i større grad nytta gradert SM ved behov for SM (vera litt i jobb). \nVurder difor nøye om du kan vera litt i jobb. \nTa ein samtale med arb.gjevar om evt tilpasning på jobben slik at du i større grad kan vera litt i jobb. ",
+    "Vurdering": ""
+  },
+  "name": "sm-nye reglar (vk)"
+}

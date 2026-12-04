@@ -1,0 +1,7 @@
+{
+  "description": "3. svangreundersøgelse i uge 32: graviditetsalder, trivsel, jobsituation, blodtype, BT, urinstix, SF-mål, hjertelyd, ødemer og vægt, information om 5 ugers børneundersøgelse og 8 ugers efterfødselsundersøgelse, samt RS- og influenzavaccination. Også kaldet svangerskabskontrol, graviditetskontrol, 32. uge.",
+  "macros": {
+    "Journalnotat": "3. svangreundersøgelse\n\nGA: XX\nHar det godt.\nJobsituation\n\nBlodtype: XX\nBT: XX/XX\nUrinstix: XX\nSF-mål: XX\n+ liv/ + hjertelyd: XX\nØdemer: XX\nVægt: XX\n\nNormal svangreundersøgelse, Info om 5 ugers børneundersøgelse og 8 ugers efterfødselsus.\n\nRS vacc. 3.grav. (8803)\nInfluenza vacc. i sæson"
+  },
+  "name": "svangreundersøgelse 3 uge 32"
+}

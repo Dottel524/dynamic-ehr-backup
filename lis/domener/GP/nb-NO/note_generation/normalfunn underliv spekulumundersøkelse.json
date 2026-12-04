@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av spekulumundersøkelse (underliv). Kommando: «Sett inn normalfunn Underliv Spekulumundersøkelse». Også kalt normalfunn spekulumundersøkelse, normal spekulumundersøkelse, underliv spekulumundersøkelse, gynekologisk undersøkelse, spekulum.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Vaginalslimhinne og cervix uten synlige patologiske forandringer. Sekresjon: TEKST.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn underliv spekulumundersøkelse"
+}

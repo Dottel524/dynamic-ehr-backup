@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av bevegelighet (muskler og skjelett, korsrygg). Kommando: «Sett inn normalfunn Muskler og skjelett Korsrygg Bevegelighet». Også kalt normalfunn bevegelighet, normal bevegelighet, muskler og skjelett bevegelighet.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Fleksjon, ekstensjon og sidebøy er fri og smertefri.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett korsrygg bevegelighet"
+}

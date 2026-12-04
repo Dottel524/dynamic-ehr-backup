@@ -1,0 +1,11 @@
+{
+  "description": "Avslutning av oppfølging etter gjennomført TB-rutineundersøkelse (tuberkuloseforskriften), med røntgen toraks og IGRA-resultat og ingen indikasjon for videre tiltak. Også kalt TBC avsluttet, tuberkulosekontroll.",
+  "macros": {
+    "Aktuelt": "Har gjennomført TB-rutineundersøkelse iht. tuberkuloseforskriften og nasjonalfaglige retningslinjer. RG toraks og IGRA undersøkelsesresultat fra XX foreligger. Ingen indikasjon for videre tiltak.",
+    "Funn": "",
+    "Kontakttype": "Individuell – TBC oppfølging",
+    "Lab": "",
+    "Tiltak": "Avslutter oppfølgning."
+  },
+  "name": "tb oppfølgning avsluttes (maf)"
+}

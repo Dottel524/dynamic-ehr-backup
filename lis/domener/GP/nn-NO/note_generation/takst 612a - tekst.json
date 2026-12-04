@@ -1,0 +1,12 @@
+{
+  "description": "Samtale med pårørande om pasienten sin tilstand, utvikling og prognose (takst 612a). Også kalla pårørandesamtale, samtale med pårørande, 612a, familiesamtale, orientering til pårørande.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "her er det",
+    "Takst": "612a",
+    "Tiltak": "Samtale med pårørande vedk pasienten sin tilstand, utvikling, prognose m.m.",
+    "Vurdering": ""
+  },
+  "name": "takst 612a - tekst"
+}

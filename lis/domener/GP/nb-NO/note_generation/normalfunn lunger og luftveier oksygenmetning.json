@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av oksygenmetning (lunger og luftveier). Kommando: «Sett inn normalfunn Lunger og luftveier Oksygenmetning». Også kalt normalfunn oksygenmetning, normal oksygenmetning, lunger og luftveier oksygenmetning, SpO2, saturasjon, sat.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "SpO₂ 00 % på romluft / med 00 liter oksygen per minutt.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn lunger og luftveier oksygenmetning"
+}

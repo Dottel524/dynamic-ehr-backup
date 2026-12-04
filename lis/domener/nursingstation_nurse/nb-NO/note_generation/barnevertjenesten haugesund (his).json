@@ -1,0 +1,7 @@
+{
+  "description": "Brevmal til barneverntjenesten i Haugesund, for eksempel bekymringsmelding eller henvendelse fra helsestasjon og skolehelsetjeneste. Også kalt barnevern, bekymringsmelding, BV-melding.",
+  "macros": {
+    "Brevmal": "Åpner brevmal (ID: 70b4e62e-1e0a-4fc1-b944-0d4d0c5a67fe)"
+  },
+  "name": "barnevertjenesten haugesund (his)"
+}

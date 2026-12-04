@@ -1,0 +1,11 @@
+{
+  "description": "Svar til pasient om fine blodprøvar med berre minimalt låg folsyre (eit B-vitamin): råd om folsyrerik kost og ny kontroll om 3–6 månader. Også kalla låg folsyre, mild folatmangel, litt låg folat, blodprøvesvar folsyre, kosthaldsråd folsyre.",
+  "macros": {
+    "Anamnese": "Fine blodprøver. \nDet einaste avviket var minimalt for låg folsyre (eit B-vitamin). Dette er noko me faktisk ser hjå dei fleste me sjekker. Her ville eg i første omgang forsøkt med litt kosthaldstiltak i form av foslyrerik kost. Og så kan me evt ta ein ny ktrl ved neste høve om 3-6 mnd. Mat med rikeleg med folsyre er til dømes mørkegrøne grønsaker, grove grønsaker og belgfrukter. \n\nGrønne grønnsaker: Spinat, brokkoli, rosenkål, spisskål og salat.\nKornvarer: Grovt brød, knekkebrød og fullkornsprodukter.\nBelgfrukter: Bønner, kikerter, erter og linser.\nAnnet: Lever og leverpostei, egg og sitrusfrukter",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "mild folsyremangel (mhh)"
+}

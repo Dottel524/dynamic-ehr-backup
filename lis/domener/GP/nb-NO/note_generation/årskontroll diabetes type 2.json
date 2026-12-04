@@ -1,0 +1,12 @@
+{
+  "description": "Årskontroll ved diabetes type 2: anamnese, legemidler, undersøkelse, prøver, veiledning og konklusjon. Også kalt årskontroll diabetes type 2, kontroll diabetes type 2, DM2, diabetes, sukkersyke, DM-kontroll.",
+  "macros": {
+    "Anamnese": "Gå gjennom blodsukkermålinger, eventuelle følinger, hyperglykemisymptomer og sykdomsforløp.\nSpør om synsendring, fotsymptomer, sår, sensibilitet og tegn til hjerte- og karsykdom.",
+    "Andre undersøkelser": "",
+    "Funn": "Blodtrykk, vekt og eventuelt livvidde vurderes. Resultater dokumenteres i ordinære målefelt.\nFotstatus: Hud hel, ingen sår eller feilstillinger. Fotpuls palpabel og beskyttende sensibilitet bevart ved monofilament på undersøkte punkter bilateralt.",
+    "Lab": "Vurder anbefalte diabetes- og risikoprøver, inkludert nyrefunksjon og urin-albumin. Resultater registreres separat.",
+    "Tiltak": "Avklar dato og resultat av siste netthinneundersøkelse og behov for videre øyeoppfølging.\nDrøft kost, fysisk aktivitet, tobakk, fotstell og håndtering av eventuell hypoglykemi.\nAvtal individuelle mål for blodsukker og hjerte- og karrisiko. Vurder pasientens egne mål og behandlingsbyrde.\nSamstem legemidler; vurder bruk, effekt, bivirkninger og eventuell risiko for hypoglykemi.",
+    "Vurdering": "Samlet vurdering: TEKST. Tiltak og ansvar: TEKST. Neste kontroll: TEKST."
+  },
+  "name": "årskontroll diabetes type 2"
+}

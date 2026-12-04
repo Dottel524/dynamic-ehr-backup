@@ -1,0 +1,11 @@
+{
+  "description": "Operasjonsnotat for fjerning av chalazion (hagelkorn i øyelokket). Også kalt chalazion, hagelkorn, kalazion, øyelokksknute, operasjon chalazion.",
+  "macros": {
+    "Anamnese": "Plaget med chalazion. Forsøkt konservativ behandling med Kloramfenikol og varmebehandling.",
+    "Diagnose": "H00.1 Chalazion",
+    "Kontakttype": "Konsultasjon",
+    "Prosedyre": "CBB00 Eksisjon av chalazion",
+    "Tiltak": "Det er indikasjon for og det utføres: XX CBB00: Eksisjon av chalazion. Bedøver med Xylocain med adrenalin. Bruker chalazionklemme, lager vertikalt snitt og tømmer ut med liten skje. Legger på Kloramfenikol salvebandasje.\n\n                                                     Kloramfenikol salve x 3 i 3-5 dager. Ikke avtalt kontroll."
+  },
+  "name": "operasjon chalazion (cni)"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Orienterande nevrologisk undersøking med allmenntilstand, gange, hjernenerver, Romberg, finger-nese-prøve, kne-hæl-prøve, kraft, finmotorikk og sensibilitet. Også kalla nevrologisk status, nevrostatus, nevrologisk undersøking, nevro status, nevrologi.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Orienterande nevrologisk undersøking: God AT. Vaken/klar/orientert. Samarbeider godt. Normal gange. Huksittande/hæl/tågang ua. Hjernenerver ua. Romberg ua. Peikefinger-nasetipp-prøve ua. Ikkje tremor/dysdiadochokinesi. Kne-hælprøve ua. Kraft/finmotorikk u.a Ikkje rigiditet/spastisitet. Sensibilitet ua. Reflekser normale og symmetriske. Laseque neg bilat. ",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "orienterande nevrologisk undersøking"
+}

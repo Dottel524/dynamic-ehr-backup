@@ -1,0 +1,14 @@
+{
+  "description": "Kvinne i overgangsalder med hetetokter, søvnvanskar, humørsvingingar, «bomull i hovudet» og muskel- eller leddplager. Vurdering av kontraindikasjonar og råd om utprøving av hormonbehandling i 3–6 månader. Også kalla overgangsalder, klimakteriet, menopause, hetetokter, hormonbehandling, HRT.",
+  "macros": {
+    "Anamnese": "Overgangsalder?\n-hetetokter:\n-søvnvanskar:\n-emosjonell labil:\n-\"bomull i hovudet\":\n-muskel/ledd-plager:\n-anna:  \n\nIkkje hormonavhengig cancer/blodpropptendens i fam/slekt. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "X11 Klimakterium symptomer/plager",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Samtale/info om tilstand/behandlingsmogelegheiter. Rp for utprøving 3-6 mnd. Rekontakt ved manglande betring. ",
+    "Vurdering": "Klimakterielle plager.\nIkkje kontraindikasjon for HRT. "
+  },
+  "name": "klimakterie plager (vk)"
+}

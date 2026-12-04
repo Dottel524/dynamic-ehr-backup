@@ -1,0 +1,14 @@
+{
+  "description": "Kontroll etter ei serie med fire B12-injeksjonar ved B12-vitaminmangel. Vurdering av subjektiv betring, objektive funn og vidare behandling eller prøvekontroll. Også kalla cobalamin, B12-kontroll, 4 sprøyter.",
+  "macros": {
+    "Anamnese": "Ktr etter 4 inj B12: Subjektivt: Objektivt:",
+    "Andre undersøkelser": "",
+    "Diagnose": "T91 B12-vitaminmangel",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Oppfølging/kontroll",
+    "Takst": "2ad",
+    "Tiltak": "Samtale/info. Tilrår substitusjon livslang, anten Triobe tbl x1 eller B12-inj kvar 3. mnd. (x1/mnd første året v/mogeleg nevrologiske symptom).",
+    "Vurdering": ""
+  },
+  "name": "b12 mangel? kontroll etter 4 inj."
+}

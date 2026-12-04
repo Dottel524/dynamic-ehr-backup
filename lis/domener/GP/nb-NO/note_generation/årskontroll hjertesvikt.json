@@ -1,0 +1,12 @@
+{
+  "description": "Årskontroll ved hjertesvikt: anamnese, legemidler, undersøkelse, prøver, veiledning og konklusjon. Også kalt årskontroll hjertesvikt, kontroll hjertesvikt, hjertesvikt, svikt, væskeoverskudd.",
+  "macros": {
+    "Anamnese": "Kartlegg tungpust, ortopné, ødemer, tretthet, funksjonsnivå og endring i vekt eller symptomer.\nSpør om forverringer, innleggelser, svimmelhet, fall og behov for ekstra diuretika.\nVurder atrieflimmer, nyresykdom, diabetes, anemi og andre relevante samtidige tilstander.",
+    "Andre undersøkelser": "",
+    "Funn": "Uanstrengt respirasjon i hvile. Lunger uten hørbare knatrelyder. Ingen perifere pittingødemer.\nVurder blodtrykk, puls, vekt, væskestatus og behov for EKG. Registrer målinger separat.",
+    "Lab": "Vurder nyrefunksjon og elektrolytter etter behandling og klinisk tilstand; følg opp prøver separat.",
+    "Tiltak": "Drøft fysisk aktivitet, daglig egenobservasjon, vektendring og tiltak ved forverring.\nAvklar spesialistoppfølging, hjertesviktsykepleier og eksisterende behandlingsplan.\nSamstem behandling; vurder toleranse, etterlevelse, bivirkninger og om opptrapping er aktuelt.",
+    "Vurdering": "Symptomer, væskestatus og behandlingstoleranse: TEKST. Videre tiltak og kontroll: TEKST."
+  },
+  "name": "årskontroll hjertesvikt"
+}

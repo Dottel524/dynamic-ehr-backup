@@ -1,0 +1,8 @@
+{
+  "description": "Telefon fra BUP om status på henvisning. Pasienten har rett til helsehjelp og har fått tildelt time. Også kalt barne- og ungdomspsykiatri, svar på henvisning, time hos BUP.",
+  "macros": {
+    "Aktuelt": "Status på henvisning til BUP. Har rett til helsehjelp, og har fått tildelt time.",
+    "Kontakttype": "Telefon fra – Registrering"
+  },
+  "name": "bup svar på henvisning (lhj)"
+}

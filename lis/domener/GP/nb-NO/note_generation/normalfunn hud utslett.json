@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av utslett (hud). Kommando: «Sett inn normalfunn Hud Utslett». Også kalt normalfunn utslett, normal utslett, hud utslett.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen synlig rødhet, utslett eller avskalling i undersøkt område.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn hud utslett"
+}

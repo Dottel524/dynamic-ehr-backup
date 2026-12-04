@@ -1,0 +1,15 @@
+{
+  "description": "Barn som kjem med forelder pga. sengevæting (enuresis, våte netter). Kartlegging av hyppigheit, trivsel, heredietet og tidlegare tiltak, og råd om behandling som alarm og medisin. Også kalla enuresis, nattleg urinlekkasje, tissing i senga.",
+  "macros": {
+    "Anamnese": "Kjem med mor: Sengevæting, no våte netter ca 50%. Elles frisk. God trivsel heime/skule. Fotreldra/søsken hatt same problemet.",
+    "Andre undersøkelser": "",
+    "Diagnose": "P12 Sengevæting/enuresis IKA",
+    "Funn": "God allmenntilstand. Vanleg hald. Aldersadekvat. Cor/Pulm/Abdomen: ua. ",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Labkoder": "NPU14924 U-Strimmeltest",
+    "Takst": "2ad, 2dd, 612b",
+    "Tiltak": "Samtale/info. Info_NEL. Rp Minirin til utprøving 1-2 tbl vesp 3 veker. Ved manglande effekt: For tidleg, avventa, prøva att om 3 mnd. Ved effekt: brukast anten v behov (liggjebesøk etc) eller fast i 3 mnd om gongen (så forsøksvis sep for å sjå om systemet er modna).",
+    "Vurdering": "Genetisk forseinka modning av systemet. Ikkje mistanke om sjukdom."
+  },
+  "name": "enuresis/sengevæting"
+}

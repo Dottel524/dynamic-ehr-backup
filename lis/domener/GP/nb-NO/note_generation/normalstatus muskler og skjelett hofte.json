@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for muskler og skjelett, hofte (6 undersøkelser). Kommando: «Sett inn normalstatus hofte». Også kalt normalstatus hofte, status hofte, normalfunn hofte, muskel skjelett hofte.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Gange og inspeksjon: Normal gange uten synlig halting. Ingen synlig feilstilling i hofte eller bekken.\nBevegelighet: Fleksjon, ekstensjon, abduksjon og innad- og utadrotasjon er fri og smertefri.\nPalpasjon: Ingen palpasjonsømhet over trochanter major eller undersøkt setemuskulatur.\nTrendelenburgs test: Bekkenet holdes stabilt ved ettbensstående på undersøkt side.\nFABER-test utløser ikke kjent smerte.\nFADIR-test utløser ikke kjent smerte.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus muskler og skjelett hofte"
+}

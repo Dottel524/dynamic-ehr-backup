@@ -1,0 +1,15 @@
+{
+  "description": "Kvinne som ynskjer p-pille (hormonell prevensjon) for første gong. Kartlegging av partner, menstruasjon, sjukdom og slekt (blodpropp), blodtrykk og informasjon om bruk. Også kalla prevensjon, p-piller, hormonell prevensjon, første resept.",
+  "macros": {
+    "Anamnese": "Ynskjer p-pille. Fast partner. Menark: 12 år gml. Menses: 7-8dg/28-30dg rm. Ikkje dysmenore. Frisk. Frisk slekt (spes. ikkje brystkreft/blodpropp). Tobakk: -",
+    "Andre undersøkelser": "",
+    "Diagnose": "W11 Prevensjon p-pille",
+    "Funn": "BT: 000/00 p: Cor/pulm/mammae: GU: u.a. Tek chlam/cyt.",
+    "Kontakttype": "Konsultasjon – Prevensjon",
+    "Skjema": "Journalvedlegg for p-piller - første gang",
+    "Takst": "2ad, 2dd, 110",
+    "Tiltak": "Prev.veil. Startar p-pille. Ktr. 3 mnd.",
+    "Vurdering": ""
+  },
+  "name": "p-pille 1. gong"
+}

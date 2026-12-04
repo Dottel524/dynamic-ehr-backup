@@ -1,0 +1,11 @@
+{
+  "description": "Ortostatisk blodtrykksmåling med blodtrykk og puls sittande og ståande etter 0, 1, 2, 3 og 5 minutt, ved svimmelheit eller mistanke om ortostatisk hypotensjon. Også kalla ortostatisk test, ortostatisme, blodtrykksfall ved reising, stå-test, ortostatisk hypotensjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "ORTOSTATISK BLODTRYKKSMÅLING:\nSittande BT: 000/00 p: 00\nStåande etter 0 min BT: 000/00 p: 00\nStåande etter 1 min BT: 000/00 p: 00\nStåande etter 2 min BT: 000/00 p: 00\nStåande etter 3 min BT: 000/00 p: 00\nStåande etter 5 min BT: 000/00 p: 00",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "ortostatisk bt-måling"
+}

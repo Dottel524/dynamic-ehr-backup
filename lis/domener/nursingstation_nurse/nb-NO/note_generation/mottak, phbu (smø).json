@@ -1,0 +1,8 @@
+{
+  "description": "Vurdering i mottaksteamet for psykisk helse barn og unge (PHBU). Tverrfaglig møte om innkomne henvendelser. Også kalt mottaksmøte, PHBU, henvisningsvurdering.",
+  "macros": {
+    "Kontakttype": "Tverrfaglig møte – Registrering",
+    "Notat": "Vurdering i mottaksteamet, psykisk helse barn og unge"
+  },
+  "name": "mottak, phbu (smø)"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av ac-ledd (muskler og skjelett, skulder). Kommando: «Sett inn normalfunn Muskler og skjelett Skulder AC-ledd». Også kalt normalfunn ac-ledd, normal ac-ledd, muskler og skjelett ac-ledd.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen palpasjonsømhet over AC-leddet. Horisontal adduksjon utløser ikke kjent smerte over leddet.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett skulder ac-ledd"
+}

@@ -1,0 +1,7 @@
+{
+  "description": "Første helsekartlegging av flyktning med telefontolk. Informasjon om helsepersonells rolle, taushetsplikt, tilgjengelighet, legevakt, fastlege, skolehelsetjeneste og helsestasjon. Også kalt flyktninghelsetjenesten, helsekartlegging, tolk.",
+  "macros": {
+    "Aktuelt": "Har telefontolk.\n \nGir informasjon om:\n- rolle som helsepersonell i flyktningtjenesten\n- taushetsplikt\n- tilgjengelighet\n- legevakt og nødnummer, fastlegeordninger \n- utlevere: skriftlig informasjon om vårt tilbud\n- skolehelsetjeneste og helsestasjonstilbud: XX\n\nInformasjon om kartlegging og oppfølging ifm. Tbc kontroll\n\nTidlig helsekartlegging: \n- akutte helseplager: ingen\n- kroniske sykdom: ingen\n- faste medisiner: ingen\n- behov for tann- og synsundersøkelse\n- opplysninger: Føler seg bra. Går tur, og er mye fysisk aktiv og ut i frisk luft. Forteller at det hjepler med helse generelt. \n\nGi tilbud om: \n- vaksiner jamfør retningslinjer voksne \n- anbefalte blodprøver / smittevern jamfør retningslinjer\n- prevensjonsveiledning\n\nInformerer om at vi tilbyr undervisning om helsevesenet i Norge, individuelt og i grupper. Skal få innkalling."
+  },
+  "name": "første helsekartlegging flyktning (rut)"
+}

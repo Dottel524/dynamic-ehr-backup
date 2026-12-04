@@ -1,0 +1,11 @@
+{
+  "description": "Årskontroll ved koronarsykdom: anamnese, legemidler, undersøkelse, prøver, veiledning og konklusjon. Også kalt årskontroll koronarsykdom, kontroll koronarsykdom, angina, hjerteinfarkt, hjertekarsykdom, kardio.",
+  "macros": {
+    "Anamnese": "Spør om angina, tungpust, funksjonsnivå, endring i symptomer og eventuell bruk av anfallsmedisin.\nGjennomgå infarkt, PCI, innleggelser og avtaler med spesialist siden sist.",
+    "Andre undersøkelser": "",
+    "Funn": "Regelmessig puls. Normale hjertetoner uten hørbare bilyder; ingen perifere pittingødemer.\nVurder blodtrykk, puls, vekt og behov for EKG ut fra symptomer og behandling.",
+    "Tiltak": "Drøft fysisk aktivitet, røykeslutt, kosthold og eventuell hjerterehabilitering.\nGjennomgå håndtering av brystsmerter og når akutt hjelp skal tilkalles.\nAvklar avtalt spesialistoppfølging og individuell plan for legemidler.\nSamstem behandling; vurder etterlevelse, bivirkninger, blødningstegn og varighet av eventuell platehemming ut fra dokumentert plan.",
+    "Vurdering": "Vurder risikofaktorer, blodtrykkskontroll, lipidbehandling og relevante prøver; registrer målinger separat.\nKlinisk tilstand og funksjon: TEKST. Tiltak, ansvar og neste kontroll: TEKST."
+  },
+  "name": "årskontroll koronarsykdom"
+}

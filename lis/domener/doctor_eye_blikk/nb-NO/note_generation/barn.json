@@ -1,0 +1,11 @@
+{
+  "description": "BK_barn (diagnose: undersøkelse av øyne og syn). Med standardtekst for anamnese, vurdering, funn. Også kalt bk_barn, barneundersøkelse, øyeundersøkelse hos barn.",
+  "macros": {
+    "Anamnese": "Henvist fra helsestasjonen for øyeundersøkelse grunnet dårlig score på synstest. Kommer i følge med mor/far som har/ikke har mistenkt redusert syn på nær eller avstand. Ikke skjeling, dobbeltsyn eller hodepine. Tidligere øyefrisk. Frisk ellers.",
+    "Diagnose": "Z01.0 Undersøkelse av øyne og syn",
+    "Funn": "OU: Blek bulbus, klare medier, god rød refleks. Normal papille og macula, tilliggende netthinne.\nIOP palperes normal.\nNormal motilitet.\nOrtofori.\nCover-uncover: Ingen sikker innstillingsbevegelse.\nLanges stereotest: +++\nVisus uten korreksjon, Leas test: OD: 00 OS: 00.\nAutoref uten cyclo: 00-00.\nAutoref med cyclo: 00-00.\nCycloskia: OD: +00/-00 x 000. OS: +00/-00 x 000.",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse",
+    "Vurdering": "Ingen/Lett langsyn, bra syn og ser ikke behov for briller pt. Avsluttes herfra, tar kontakt hvis behov."
+  },
+  "name": "barn"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for muskler og skjelett, ankel og fot (6 undersøkelser). Kommando: «Sett inn normalstatus ankel og fot». Også kalt normalstatus ankel og fot, status ankel og fot, normalfunn ankel og fot, muskel skjelett ankel og fot.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Inspeksjon og palpasjon: Ingen synlig hevelse, rødhet eller feilstilling. Ingen palpasjonsømhet over undersøkte knokler og bløtdeler.\nBevegelighet: Dorsalfleksjon, plantarfleksjon, inversjon og eversjon er fri og smertefri.\nLigamentstabilitet: Fremre skuffetest i ankel uten økt fremre translasjon sammenlignet med motsatt side.\nAkilles og tåhev: Akilles uten palpabel defekt eller ømhet. Enbens tåhev kan utføres.\nThompsons test: Ved kompresjon av leggmuskulaturen ses plantarfleksjon i foten.\nFot og tær: Fri og smertefri bevegelighet i undersøkte tåledd. Ingen palpasjonsømhet under foten eller over mellomfotsknoklene.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus muskler og skjelett ankel og fot"
+}

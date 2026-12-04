@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for hjerte og kar (8 undersøkelser). Kommando: «Sett inn normalstatus Hjerte og kar». Også kalt normalstatus hjerte og kar, status hjerte og kar, normalfunn hjerte og kar, hjerte, kar, kardiovaskulær.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Blodtrykk: 000/00 mmHg, målt sittende/liggende etter 00 minutters hvile.\nPuls 00/min, regelmessig og av normal fylde.\nHjerteauskultasjon: Regelmessig rytme. Normale hjertetoner, ingen hørbare bilyder.\nPerifer puls: Palpable og symmetriske pulsasjoner i TEKST bilateralt.\nPerifer sirkulasjon: Ekstremitetene varme og velfargede. Kapillær fylningstid 00 sekunder.\nØdemer: Ingen pittingødemer over ankler eller legger.\nHalsvener: Ingen synlig halsvenestuvning i undersøkt stilling.\nEKG: Sinusrytme, frekvens 00/min. Ingen akutte ST-T-forandringer. Øvrige funn: TEKST.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus hjerte og kar"
+}

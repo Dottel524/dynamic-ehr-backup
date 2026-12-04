@@ -1,0 +1,7 @@
+{
+  "description": "Første kontakt med flyktning fra Ukraina i flyktninghelsetjenesten: ankomst Norge, asylmottak, bosetting i Haugesund, samtykke til innhenting av helseinformasjon og kontaktperson i flyktningtjenesten. Også kalt ukrainsk flyktning, bosetting, kartlegging.",
+  "macros": {
+    "Aktuelt": "Flyktning fra Ukraina \nAnkomst Norge: XX\nKommer fra asylmottak: XX\nBosetting Haugesund dato: XX\nBosettes sammen med: XX\nAdresse og mobil:  XX\nHar skrevet under på samtykkeerklæring for innhenting av helseinformasjon. \nVeileder i flyktningtjenesten: XX"
+  },
+  "name": "flyktning (rut)"
+}

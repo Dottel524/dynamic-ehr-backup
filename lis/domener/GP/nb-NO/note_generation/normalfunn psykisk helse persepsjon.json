@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av persepsjon (psykisk helse). Kommando: «Sett inn normalfunn Psykisk helse Persepsjon». Også kalt normalfunn persepsjon, normal persepsjon, psykisk helse persepsjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen opplysninger om hallusinasjoner ved dagens samtale.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn psykisk helse persepsjon"
+}

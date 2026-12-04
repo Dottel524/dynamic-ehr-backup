@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av nyrelosjer (nyrer og urinveier). Kommando: «Sett inn normalfunn Nyrer og urinveier Nyrelosjer». Også kalt normalfunn nyrelosjer, normal nyrelosjer, nyrer og urinveier nyrelosjer, bankeømhet nyre.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen bankeømhet over nyrelosjene bilateralt.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn nyrer og urinveier nyrelosjer"
+}

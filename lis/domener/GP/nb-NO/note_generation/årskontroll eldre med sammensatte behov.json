@@ -1,0 +1,12 @@
+{
+  "description": "Årskontroll ved eldre med sammensatte behov: anamnese, legemidler, undersøkelse, prøver, veiledning og konklusjon. Også kalt årskontroll eldre med sammensatte behov, kontroll eldre med sammensatte behov, geriatri, eldre, sammensatt, skrøpelig.",
+  "macros": {
+    "Anamnese": "Kartlegg daglig funksjon, mobilitet, hjelpebehov og pasientens egne mål.\nSpør om fall, svimmelhet, balanse, syn, hørsel og forhold i hjemmet.\nSpør om hukommelse, søvn, stemningsleie, ensomhet og eventuelt rusmiddelbruk.\nKartlegg appetitt, vektendring, matinntak, tannhelse og svelgevansker.",
+    "Andre undersøkelser": "",
+    "Funn": "Våken og klar, går uten synlig halting og reiser seg fra stol uten hjelp. Tilpass beskrivelsen til faktisk undersøkelse.",
+    "Lab": "Vurder relevante kliniske målinger og prøver ut fra sykdommer og legemidler; dokumenteres separat.",
+    "Tiltak": "Drøft aktivitet, styrke og balanse, ernæring og tiltak for å forebygge fall.\nAvklar behov for pårørende, hjemmetjeneste, hjelpemidler og eventuelt individuell plan.\nSamstem legemidler og vurder indikasjon, nytte, bivirkninger, interaksjoner og praktisk håndtering.",
+    "Vurdering": "Funksjon og prioriterte problemstillinger: TEKST. Avtalte tiltak, ansvar og oppfølging: TEKST."
+  },
+  "name": "årskontroll eldre med sammensatte behov"
+}

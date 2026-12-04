@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av perifer sirkulasjon (hjerte og kar). Kommando: «Sett inn normalfunn Hjerte og kar Perifer sirkulasjon». Også kalt normalfunn perifer sirkulasjon, normal perifer sirkulasjon, hjerte og kar perifer sirkulasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ekstremitetene varme og velfargede. Kapillær fylningstid 00 sekunder.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn hjerte og kar perifer sirkulasjon"
+}

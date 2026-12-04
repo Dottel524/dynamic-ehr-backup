@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av faber-test (muskler og skjelett, hofte). Kommando: «Sett inn normalfunn Muskler og skjelett Hofte FABER-test». Også kalt normalfunn faber-test, normal faber-test, muskler og skjelett faber-test, hofteprøve.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "FABER-test utløser ikke kjent smerte.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett hofte faber-test"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med skade i handledd etter fall på utstrekt hand (handleddsskade, handleddsbrudd, hevelse, smerter). Undersøking, røntgen og behandling med gips eller skinne. Også kalla handleddsbrot, fall på hand, distal radius.",
+  "macros": {
+    "Anamnese": "Fall i dag ved løping/gange, tok seg føre med handa, etter dette smerter/hevelse høgre/venstre handledd, klarer ikkje bruka handa. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "L81 Skade håndledd muskel-skj-syst INA",
+    "Funn": "høgre/venstre handledd: hevelse og smerter ved palpasjon distale radius. Feilstilling? Distal nevrovaskulær status. ",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd, 8",
+    "Tiltak": "Rtg ØH deretter Kir pol VS.",
+    "Vurdering": "Fraktur må utelukkast. "
+  },
+  "name": "skade/brudd handledd"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Tåreveistenose, medfødt barn (diagnose: stenose og insuffisiens i tåreveier). Med standardtekst for anamnese, vurdering, funn, lab. Også kalt tåreveistenose, medfødt barn, tett tåregang, tåreveisstenose, rennende øye, barneundersøkelse, øyeundersøkelse hos barn.",
+  "macros": {
+    "Anamnese": "Henvist for undersøkelse. Kommer med mor/far. Plaget med tåreflod også innendørs fra fødsel venstre/høyre øye. Mye sekret. Generelt stort sett frisk.",
+    "Diagnose": "H04.5 Stenose og insuffisiens i tåreveier",
+    "Funn": "GENERELT: Rettstilte øyne. Nedre tårepunkt som ligger godt an mot bulbi.\nKORNEA: Klar, blank jevnt speilende.\nFORKAMMER: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Frisk rød frisk rød refleks i alle blikkretninger.\nFølger godt med. ",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Lab": "Målt med Plusoptix autorefraktor: o.d. 00, o.s. 00",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCXDP00 Fotografisk opptak av øyets ytre deler",
+    "Takst": "3ad, 3ad, 4e, 4b1, 400, 408a, 404a",
+    "Vurdering": "Ingen manifest strabisme. Finner ingen større brytningsfeil ved undersøkelsen. Medfødt tåreveisstenose venstre/høyre øye. Man forventer spontan åpning hos ca. 90% i det første leveår. Derfor er eventuelt sondering aktuelt når barnet er nærmere 2 år i generell anestesi (ca. 90% suksessrate da for åpning av ductus). Foreldre tar kontakt dersom det fortsatt er symptomer på tett tårekanal når barnet er nærmere 2 år."
+  },
+  "name": "tåreveistenose, medfødt barn"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Råd til pasient med atopisk eksem: unngå såpe og vatn, bruk olje og fuktighetskrem, korte kurar med eksemsalve og vedlikehaldsbehandling. Også kalla eksem, atopisk dermatitt, barneeksem, tørr eksemhud, eksemråd, fuktighetskrem.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Samtale/info atopisk eksem: Unngå såpe/vatn, heller olje (Badeolje RH/NAF), rikeleg/ofte fuktigheitskrem (Locobase/Aderma/Canoderm). Ev eksemsalve (Mildison x2 i ansikt, Elocon x1 kropp) i korte periodar på 1-2 veker. Ev vedlikehaldsbehandling 2 ggr pr veke i nokre veker. Ny kontakt dersom likevel problemer.",
+    "Vurdering": ""
+  },
+  "name": "atopisk eksem, råd"
+}

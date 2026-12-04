@@ -1,0 +1,9 @@
+{
+  "description": "Ortoptisk skjeleundersøkelse (META) ved hyperforie (latent oppoverskjeling) uten briller: visus, cover test, motilitet, konvergens og stereosyn. Også kalt hyperforie, oppoverskjeling, vertikal skjeling, META hyperforie uten briller, skjelekontroll uten briller.",
+  "macros": {
+    "Diagnose": "H50.2 Vertikal konkomiterende skjeling",
+    "Funn": "VOD: XX\n\nVOS: XX\n\nCT: XX N: hyperforie\n\n      A: hyperforie\n\nMot: XX\n\nConv: XX cm inn til nese\n\nPCT: XX N: XX\n\n        A: XX\n\nStereo: Lang XX TNO XX",
+    "Kontakttype": "Konsultasjon – Kontroll"
+  },
+  "name": "meta: hyperforie u briller (mh)"
+}

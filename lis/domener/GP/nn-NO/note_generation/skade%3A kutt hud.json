@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med kuttskade eller stikkskade i hud (sår, laserasjon, kutt i finger eller anna). Vurdering av djupn, sårrens, sying, lim eller strips, og stivkrampevaksine. Også kalla kutt, sår, sying, stikkskade, laserasjon, stivkrampe.",
+  "macros": {
+    "Anamnese": "Kuttskade:",
+    "Andre undersøkelser": "",
+    "Diagnose": "S18 Skade hud kutt/stikk",
+    "Funn": "Kuttskade: Ikkje nerve/seneskade distalt.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd, 2cd, 2cdd, 149a, 100, 10c",
+    "Tiltak": "Vask. Lokalanestesi. 00 sut Supramid x-0. Bandasje. Suturfjerning 00 dg. ev Tape 2 mnd. Legekontakt ved problem.",
+    "Vurdering": ""
+  },
+  "name": "skade: kutt hud"
+}

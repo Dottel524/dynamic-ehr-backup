@@ -1,0 +1,11 @@
+{
+  "description": "Klinisk undersøking av sjukt barn: allmenntilstand, kontakt, nakke- og ryggstivheit, utslett, respirasjon, sirkulasjon og kapillærfylling. Også kalla undersøking sjukt barn, barnestatus, barn klinisk undersøking, status sjukt barn, pediatrisk undersøking.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "God AT. Ikkje slapp/medteken. Vaken, protesterer adekvat og er interessert i omgjevnadane. Ikkje nakke/ryggstiv/utslett. Respirasjon/sirkulasjon ua. utan nasevingespill/jugulære/intercostale inndragningar/stridor/obstruktivitet. Kapillærfyllning < 2 sek. p: 00 Fauces: lett inj utan puss/adenitt. Oto: ua. Pulm: ua. Abdomen: ua.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "barn sjukt us"
+}

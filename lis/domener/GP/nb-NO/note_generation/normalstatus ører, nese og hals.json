@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for ører, nese og hals (8 undersøkelser). Kommando: «Sett inn normalstatus Ører, nese og hals». Også kalt normalstatus ører, nese og hals, status ører, nese og hals, normalfunn ører, nese og hals, ØNH, øre nese hals.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ytre øre og øregang upåfallende, uten rødhet, hevelse eller sekresjon.\nOtoskopi: Trommehinner hele og grålige med normale lysreflekser bilateralt.\nHørsel: Oppfatter hvisket tale på 00 meters avstand, undersøkt på hvert øre.\nNeseslimhinne upåfallende, uten synlig sekresjon eller blødning.\nMunnhule: Slimhinner fuktige og uten synlige lesjoner.\nSvelg og tonsiller: Svelg uten rødhet eller belegg. Tonsiller uten hevelse eller eksudat.\nHals og lymfeknuter: Ingen palpabel patologisk forstørrede lymfeknuter på halsen.\nSkjoldbruskkjertel: Ingen palpabel forstørrelse eller sikre knuter i skjoldbruskkjertelen.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus ører, nese og hals"
+}

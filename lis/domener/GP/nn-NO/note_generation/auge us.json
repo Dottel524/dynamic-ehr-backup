@@ -1,0 +1,11 @@
+{
+  "description": "Orienterande undersøking av auge med normale funn: omgjevnader, konjunktiva, sklera, kornea, iris, pupillar, motilitet og synsfelt. Også kalla augeundersøking, augestatus, auge normalfunn, oftalmologisk undersøking, auge status.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "AUGER: Periorbitale omgjevnader normale. Konjunktiva, sklera, cornea og iris normale. Ikkje lysveg i forkammeret. Pupiller sidelike, runde og normaltstore med symmetrisk reaksjon på lys og nærinnstilling. RR normal. Symmetrisk motilitet i alle retningar utan nystagmus eller diplopi. Visus normalt. Donders synsfeltsundersøking normal. ",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "auge us"
+}

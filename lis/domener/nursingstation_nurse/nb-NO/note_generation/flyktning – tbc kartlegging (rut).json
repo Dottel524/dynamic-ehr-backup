@@ -1,0 +1,8 @@
+{
+  "description": "Kartlegging av flyktning med tanke på tuberkulose (TBC, TB): ankomst Norge, tolkebehov, tidligere TB-kontroll og smitte, symptomer, og bestilling av prøver (IGRA, hepatitt, syfilis, HIV) til mikrobiologisk avdeling. Også kalt flyktninghelsetjenesten, tuberkulosescreening.",
+  "macros": {
+    "Aktuelt": "Flyktning fra XX\nAnkomst Norge, XX\nBosetting Haugesund\nBehov for tolk/språk: XX\nKontaktperson/pårørende/annen informasjon: XX\nGjennomført Tbc kontroll ved ankomst Norge:                XX Resultat: XX\n\nTidligere Tbc smitte: XX\nHar du blitt behandlet for tuberkulose tidligere: XX\nSymptomer på Tbc (langvarig hoste >2-3 uker, feber/nattesvette, vekttap siste 6 mnd uten slankekur, blodig oppspytt, hovne lymfeknuter i hals og/eller lysken, sykdomsfølelse)\nEr det noen i din familie/nære venner, som har hatt TBC: XX  Dersom JA - når: XX\n\nBCG arr: XX\n\nAndre opplysninger viktige ifm. utredning av TBC: XX\nHar du noen sykdommer: XX\nBruker du noe medisiner fast: XX Hvilke: XX\nGravid: XX\nHar du vært innlagt på sykehuset i utlandet siste 12 måneder: XX  \nHar du andre smittsomme sykdommer (HIV, Hepatitt, Syfilis): XX\n\nHar du vært i fengsel eller i flyktningeleir siste 12 måneder: XX",
+    "Tiltak": "Får med seg papirrekvisisjon til: Mikrobiologisk avdeling, Helse Bergen. IGRA. (Sendt) \n                                               Medisinsk mikrobiologi, Helse Bergen. Hepatitt B, Hepatitt C, Syfilis, HIV. (Sendt)"
+  },
+  "name": "flyktning – tbc kartlegging (rut)"
+}

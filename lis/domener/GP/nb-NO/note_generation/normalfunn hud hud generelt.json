@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av hud generelt (hud). Kommando: «Sett inn normalfunn Hud Hud generelt». Også kalt normalfunn hud generelt, normal hud generelt, hud hud generelt.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Huden er hel og upåfallende i undersøkt område.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn hud hud generelt"
+}

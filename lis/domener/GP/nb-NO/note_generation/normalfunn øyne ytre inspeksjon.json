@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av ytre inspeksjon (øyne). Kommando: «Sett inn normalfunn Øyne Ytre inspeksjon». Også kalt normalfunn ytre inspeksjon, normal ytre inspeksjon, øyne ytre inspeksjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Øyelokk og øyevipper uten hevelse, rødhet eller andre synlige forandringer. Ingen påfallende tåreflod.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn øyne ytre inspeksjon"
+}

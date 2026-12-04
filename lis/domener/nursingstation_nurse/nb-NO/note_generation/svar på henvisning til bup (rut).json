@@ -1,0 +1,7 @@
+{
+  "description": "Status på henvisning til BUP. Pasienten har rett til helsehjelp og har fått tildelt time. Også kalt barne- og ungdomspsykiatri, svar på henvisning, time hos BUP.",
+  "macros": {
+    "Aktuelt": "Status på henvisning til BUP. Har rett til helseshjelp, og har fått tildelt time."
+  },
+  "name": "svar på henvisning til bup (rut)"
+}

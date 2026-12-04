@@ -1,0 +1,13 @@
+{
+  "description": "Hordeolum akutt. Med standardtekst for anamnese, vurdering, funn. Også kalt hordeolum akutt, byll i øyelokket, vanlig byll, kul i øyelokket.",
+  "macros": {
+    "Anamnese": "Henvist til undersøkelse som øyeblikkelig hjelp. Rødt øvre/nedre venstre/høyre øyelokk siste 00 dager. Merket liten kul.",
+    "Diagnose": "H00.0 Hordeolum",
+    "Funn": "Od/Os\nGENERELT: Rødt hovet øvre/nedre venstre/høyre øyelokk. \nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS : Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi",
+    "Takst": "3ad, 4b1, 400, 404b*2, 404a",
+    "Vurdering": "Akutt hordeolum øvre/nedre venstre/høyre øyelokk. Anbefales kloramfenikol øyedråper 6-8 ganger daglig og salve om kvelden i en ukes tid. "
+  },
+  "name": "hordeolum akutt"
+}

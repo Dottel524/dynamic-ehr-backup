@@ -1,0 +1,14 @@
+{
+  "description": "Pasient som er bekymra for ein føflekk (pigmentert føflekk, hudforandring, mogeleg melanom). Spørsmål om endring, hudtype og solvanar, og undersøking med dermatoskop. Også kalla melanomvurdering, nevus, pigmentflekk, dermatoskopi, hudkreft.",
+  "macros": {
+    "Anamnese": "Kjem for føflekkvurdering pga føflekk XXXX. Endring: - Hudtype: tåler sol godt utan å bli lett solbrend. Ikkje hudkreft i fam/slekt. Elles frisk.",
+    "Andre undersøkelser": "",
+    "Diagnose": "S82 Føflekk",
+    "Funn": "Hud: Føflekk xxxx ca x cm i dm, upåfallande - også ved dermatoskopi.",
+    "Kontakttype": "Konsultasjon – Engst for sjukdom",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Samtale/info. Ingen tiltak. Solvett. Fjerning ved endring/ynskje.",
+    "Vurdering": ""
+  },
+  "name": "føflekkvurdering"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Undersøking av kne (høgre eller venstre) med inspeksjon, palpasjon, hydrops, stabilitet og meniskeprøve (McMurray). Også kalla knestatus, kneundersøking, knesmerter undersøking, meniskundersøking, kne klinisk.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "høgre/venstre kne: Inspeksjon ua. Ikkje palp.øm. Ikkje hydrops. Stabilt. McMurray neg. ",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "kne us"
+}

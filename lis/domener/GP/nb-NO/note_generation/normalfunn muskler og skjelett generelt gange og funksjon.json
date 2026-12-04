@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av gange og funksjon (muskler og skjelett, generelt). Kommando: «Sett inn normalfunn Muskler og skjelett Generelt Gange og funksjon». Også kalt normalfunn gange og funksjon, normal gange og funksjon, muskler og skjelett gange og funksjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Går uanstrengt uten synlig halting. Utfører TEKST uten vansker.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett generelt gange og funksjon"
+}

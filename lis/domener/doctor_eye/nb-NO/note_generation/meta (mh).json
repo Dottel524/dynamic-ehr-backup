@@ -1,0 +1,8 @@
+{
+  "description": "Kontrollnotat META med anamnese om smelling og dunking i høyre øye og gnidning av venstre øye. Også kalt META, META kontroll, kontrollnotat META.",
+  "macros": {
+    "Anamnese": "Han sier at det av og smeller eller dunker i høyre øyet og han sier at han får vondt i høyre øyet når han tygge. Han gnir seg veldig mye i venstre  øyet. Han klør også i øynene. Han har ikke allergi de vet om. Kan av og til leser feil linje og da begynner han lese rett og så hopper over på neste eller forrige linje. Ingen plager med hodepine eller med dobbeltsyn.",
+    "Kontakttype": "Konsultasjon – Kontroll"
+  },
+  "name": "meta (mh)"
+}

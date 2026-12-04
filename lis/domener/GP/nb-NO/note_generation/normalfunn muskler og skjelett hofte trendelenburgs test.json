@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av trendelenburgs test (muskler og skjelett, hofte). Kommando: «Sett inn normalfunn Muskler og skjelett Hofte Trendelenburgs test». Også kalt normalfunn trendelenburgs test, normal trendelenburgs test, muskler og skjelett trendelenburgs test, ettbensstående.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Bekkenet holdes stabilt ved ettbensstående på undersøkt side.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett hofte trendelenburgs test"
+}

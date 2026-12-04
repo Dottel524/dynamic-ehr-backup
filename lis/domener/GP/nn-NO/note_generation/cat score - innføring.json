@@ -1,0 +1,11 @@
+{
+  "description": "Registrering av CAT-skår (COPD Assessment Test) med poeng 0–5 for hoste, slim, tett bryst, tungpust, aktivitet, tryggleik, søvn og energi, og total skår. Også kalla CAT, CAT-skjema, KOLS-skår, COPD Assessment Test, KOLS symptomskår.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "Pasienten svarte på CAT spørsmål (0-5): \nHoste: 0, Slim: 0, Tett bryst: 0, Dyspne: 0, Begrenset aktivitet: 0, Utrygg: 0, Dårlig søvn: 0, Lite energi: 0. CAT Skår: 00 ",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "cat score - innføring"
+}

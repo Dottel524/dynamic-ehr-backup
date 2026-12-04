@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av sår (hud). Kommando: «Sett inn normalfunn Hud Sår». Også kalt normalfunn sår, normal sår, hud sår.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Undersøkt område uten åpne sår eller tegn til lokal infeksjon.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn hud sår"
+}

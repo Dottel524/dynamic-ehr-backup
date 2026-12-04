@@ -1,0 +1,14 @@
+{
+  "description": "Telefonråd ved naseblødning med kartlegging av start, tidlegare episodar, sjukdom og blodfortynnande medisin, og råd om å sitje oppreist og klemme nasen. Også kalla nesebløding, blør frå nasen, neseblod, epistakse, naseblod.",
+  "macros": {
+    "Anamnese": "Korleis starta blødningen?\nTidlegare blødningsepisodar/behandling?\nAndre sjukdomar?\nMedisinar? Blodtynnande (Marevan/Pradaxa/Xarelto/Eliquis)?",
+    "Andre undersøkelser": "",
+    "Diagnose": "R06 Neseblødning",
+    "Funn": "",
+    "Kontakttype": "Telefon – Syk/skade",
+    "Takst": "1bd",
+    "Tiltak": "Råd ved naseblødning: \n-Sitja opp, halda hovudet lett fremoverbøygd.\n-Klem for den mjuke fremre del av nasa med tommel og peikefinger. Hald grepet i minst 15-20 minuttar. Sit rolig. Slepp forsiktig opp.\n-ev i tillegg avkjøling ved å leggja ein pose med isbitar over naseryggen.\n-Hvis blødningen held fram: Plassér ein stor bomullsdott med avsvellande nasespray (Otrivin el l) eller matolje (for å hindra at den fester seg til slimhinna) i det aktuelle naseboret.\nHvis likevel ikkje stoppar: kontakt lege.",
+    "Vurdering": "Allmenntilstand?"
+  },
+  "name": "naseblødning"
+}

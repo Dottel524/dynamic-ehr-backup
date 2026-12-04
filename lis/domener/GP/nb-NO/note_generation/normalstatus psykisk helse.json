@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for psykisk helse (7 undersøkelser). Kommando: «Sett inn normalstatus Psykisk helse». Også kalt normalstatus psykisk helse, status psykisk helse, normalfunn psykisk helse, psykisk status, psykiatrisk status, mental status.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Kontakt og fremtoning: God kontakt under samtalen. Fremtoning og atferd tilpasset situasjonen.\nStemningsleie og affekt: Stemningsleie fremstår nøytralt. Affekt er adekvat og avstembar.\nTale og tankeforløp: Normal taleflyt. Tankeforløpet fremstår sammenhengende og målrettet.\nTankeinnhold: Ingen opplysninger om vrangforestillinger ved dagens samtale.\nPersepsjon: Ingen opplysninger om hallusinasjoner ved dagens samtale.\nOrientering og kognisjon: Våken og orientert for tid, sted og situasjon. Hukommelse og konsentrasjon fremstår upåfallende i samtalen.\nSelvmordsrisiko: Benekter aktuelle selvmordstanker og planer. Risikovurdering: TEKST; relevante risiko- og beskyttelsesfaktorer: TEKST.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus psykisk helse"
+}

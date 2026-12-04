@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av respirasjonsarbeid (lunger og luftveier). Kommando: «Sett inn normalfunn Lunger og luftveier Respirasjonsarbeid». Også kalt normalfunn respirasjonsarbeid, normal respirasjonsarbeid, lunger og luftveier respirasjonsarbeid.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Uanstrengt respirasjon, uten bruk av aksessorisk respirasjonsmuskulatur.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn lunger og luftveier respirasjonsarbeid"
+}

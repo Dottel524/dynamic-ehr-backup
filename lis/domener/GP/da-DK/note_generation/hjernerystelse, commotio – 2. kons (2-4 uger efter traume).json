@@ -1,0 +1,9 @@
+{
+  "description": "2. konsultation ved hjernerystelse (commotio) 2-4 uger efter traumet: symptomer, objektiv undersøgelse, information og plan. Også kaldet hovedtraume, commotio cerebri.",
+  "macros": {
+    "Anamnese": "Symptomer\nSøvn\nPsykisk\nSubjektiv energiniveau (0-100)\nRivermead PCS questionnaire",
+    "Journalnotat": "2. Konsultation hjernerystelse  2-4 uger efter traume\n\nAntal uger efter traume: XX\nStatus",
+    "Objektivt": "Obj: XX\n\nInfo om energiforvalting, udlever ugeskema.\nRåd om gradueret fysisk motion (pulstræning)\n\nSM plan, evt. Mulighedserklæring, plan for genoptagelse af arbejde på deltid.\nhttps://dcfh.dk/wp-content/uploads/2023/06/Vejledning-til-arbejdsgivere-om hjernerystelse.pdf\nUdlever Rivermead PCS questionnaire\nOvervej henvisning psykolog/neuropsykolog\n\nOpfølgning efter 4 uger."
+  },
+  "name": "hjernerystelse, commotio – 2. kons (2-4 uger efter traume)"
+}

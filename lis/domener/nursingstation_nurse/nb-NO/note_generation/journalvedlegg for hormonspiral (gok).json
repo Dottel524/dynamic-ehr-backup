@@ -1,0 +1,7 @@
+{
+  "description": "Journalvedlegg (skjema) for hormonspiral, brukt ved prevensjonsveiledning og innsetting. Også kalt IUD, Mirena, Kyleena, spiral, hormonell prevensjon.",
+  "macros": {
+    "Skjema": "Journalvedlegg for hormonspiral"
+  },
+  "name": "journalvedlegg for hormonspiral (gok)"
+}

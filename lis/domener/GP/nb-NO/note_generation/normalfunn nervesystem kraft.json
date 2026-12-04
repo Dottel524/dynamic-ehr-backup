@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av kraft (nervesystem). Kommando: «Sett inn normalfunn Nervesystem Kraft». Også kalt normalfunn kraft, normal kraft, nervesystem kraft.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Normal kraft i undersøkte muskelgrupper i over- og underekstremiteter, symmetrisk bilateralt.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn nervesystem kraft"
+}

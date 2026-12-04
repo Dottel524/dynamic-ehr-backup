@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for muskler og skjelett, nakke (4 undersøkelser). Kommando: «Sett inn normalstatus nakke». Også kalt normalstatus nakke, status nakke, normalfunn nakke, muskel skjelett nakke.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Inspeksjon og palpasjon: Nakken uten synlig feilstilling. Ingen palpasjonsømhet over nakkevirvler eller undersøkt muskulatur.\nBevegelighet: Aktiv fleksjon, ekstensjon, sidebøy og rotasjon er fri og smertefri.\nNevrologisk undersøkelse: Kraft, sensibilitet og reflekser i undersøkte deler av overekstremitetene er symmetriske og uten påvisbare utfall.\nSpurlings test utløser ikke radierende smerter ved undersøkelse mot høyre/venstre side.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus muskler og skjelett nakke"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av gange og balanse (nervesystem). Kommando: «Sett inn normalfunn Nervesystem Gange og balanse». Også kalt normalfunn gange og balanse, normal gange og balanse, nervesystem gange og balanse, Romberg, balanseprøve.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Normal gange. Står støtt med samlede ben; Rombergs prøve negativ.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn nervesystem gange og balanse"
+}

@@ -1,0 +1,16 @@
+{
+  "description": "Pasient som blir lagd inn i kommunal ØHD-seng (kommunal akutt døgnplass, KAD) med venflon, standard blodprøvar, behandlingsplan og observasjon med vitale parametrar og TEWS-score. Også kalla KAD, kommunal akutt døgnplass, ØHD-seng, innlegging kommunal døgnplass, øyeblikkeleg hjelp døgnopphald.",
+  "macros": {
+    "Anamnese": "Pas vert innlagt i kommunal ØHD-seng pga: ",
+    "Andre undersøkelser": "EKG: SR med frekvens  Ikkje iskemi/ledningsforstyrrelser.",
+    "Diagnose": "A99 Helseproblem/sykdom ikke spesifisert/lokalisert",
+    "Funn": "Allmenntilstand:\nTørr og varm i huda.\nBT: 000/00  P: 00 rm Temp: 00,0 RF: 00 %SpO2:  00\nPupiller: runde, sidelike, reagerer likt på lys.\nCavum oris: normale slimhinner, ikkje hovne tonsiller/puss.\nCor: normale hjertetonar, regelmessig aksjon, ingen høyrbare bilydar.\nPulm: sonor perkusjonslyd, normale respirasjonslydar, ingen framandlyd.\nAbdomen: mjuk/uøm, ikkje palpabel lever/milt, ikkje bankeøm nyrelosjer\nEkstremiteter: Ikkje ødem. God puls i ATP bilateralt.\nHud: upåfallande\nGrovnevrologisk us: Hjernenerver/kraft/sens/koordinasjon/tempo/Romberg ua. Ikkje nakkestiv/lyssky/kvalm.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Labkoder": "NOR05172 B-Hemoglobin\nNPU14924 U-Strimmeltest\nNPU19748 P-CRP",
+    "Skjema": "Sjekkliste for innleggelse kommunal ØH-seng",
+    "Takst": "701a, 705k, 2ad, 2cd, 707, 10c",
+    "Tiltak": "Innl i  kommunal ØHD-seng.\nLegg in venflon.\nBestiller standard blodprøver (hematologi + elektrolytter) via sjukeheimen .\n\nBEHANDLINGSPLAN: \nOppstart......\nObserverast med vitalia x 00 pr døgn. Ved større endringar i TEWS score skal tilsynslege/legevaktslege kontaktast.\n\n(Sendast på E-link før innlegging (F9, Pleie og omsorg, Medisinske opplysninger, velg mottakar \"Kommunal akutt døgnenhet (KAD) - Voss sjukeheim - Voss kommune\", legg ved oppdatert medisinliste). Legg som vedlegg \"Sjekkliste for innleggelse kommunal ØH-seng\".",
+    "Vurdering": "Pas vert vurdert som avklart med diagnose: \nPas oppfyller kriterier for innlegging i kommunal ØHD-seng i maksimalt 3 dagar."
+  },
+  "name": "mal for innlegging i kommunal øhd-seng (kad)"
+}

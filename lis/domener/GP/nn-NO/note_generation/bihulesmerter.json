@@ -1,0 +1,14 @@
+{
+  "description": "Telefonråd ved bihulesmerter og øvre luftvegsinfeksjon utan feber eller uttalt sjukdomskjensle: nasespray, saltvassskylling og steroid nasespray. Også kalla bihulebetennelse, sinusitt, trykk i panna, tett nase, bihuleplager, ØLI, telefonråd.",
+  "macros": {
+    "Anamnese": "Bihulesmerter ? dg. ØLI, men ikkje feber/uttalt slapp.",
+    "Andre undersøkelser": "",
+    "Diagnose": "R09 Bihule symptomer/plager IKA",
+    "Funn": "",
+    "Kontakttype": "Telefon – Syk/skade",
+    "Takst": "1bd",
+    "Tiltak": "Symptomatisk behandling (Otrivin nasespray el l (3 ggr pr døgn inntil 7-10dg - reseptfritt på apotek), evt også saltvannsskyllingar (utstyr er å få kjøpt på apotek), og steroidnasespray i høg dosering (t d Nasonex 2 spray i begge nasebor morgon og kveld - reseptfritt på apotek). Legekontakt dersom varer > 7 dg, eller feber/uttalt slapp.",
+    "Vurdering": ""
+  },
+  "name": "bihulesmerter"
+}

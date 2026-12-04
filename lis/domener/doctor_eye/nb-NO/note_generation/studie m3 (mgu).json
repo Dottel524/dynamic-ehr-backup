@@ -1,0 +1,12 @@
+{
+  "description": "Studiebesøk M3 i PhD-studie: førstedagskontroll etter bilateral kataraktoperasjon, med visus, AR, tensjon og spaltelampe. Også kalt studie M3, M3, PhD-studie M3, førstedagskontroll studie.",
+  "macros": {
+    "Anamnese": "Pasient møter til planlagt førstedagskontroll etter bilateral kataraktoperasjon. Studiepasient PhD, . Subjektivt ingen smerter eller ubehag men angir lett tåkesyn.",
+    "Andre us": "Schirmer: / mm\n\nTemperatur og luftfuktighet: XX",
+    "Diagnose": "Z96.1 Status med intraokulært linseimplantat",
+    "Funn": "Visus: XX // XX\n\nAR: XX // XX\n\nTensjon (iCare): XX // XX mmHg\n\n\n\nOD: Ingenting å bemerke externa. Blek bulbus. Kornea klar, blank og jevnt skinnende. Veldannet forkammer med lett homogen korpuskulær lysvei. Iris u.a. IOL velplassert i bag.\n\n      Rent i korpusrom. Innsyn til velavgrenset pen papille. Rent i macula. Normale kararkader og tilliggende perifer netthinne.\n\nOS: Ingenting å bemerke externa. Blek bulbus. Kornea klar, blank og jevnt skinnende. Veldannet forkammer med lett homogen korpuskulær lysvei. Iris u.a. IOL velplassert i bag.\n\n      Rent i korpusrom. Innsyn til velavgrenset pen papille. Rent i macula. Normale kararkader og tilliggende perifer netthinne.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Vurdering": "Pen postoperativ status, settes opp til avsluttende kontroll / M4 her om 6 uker."
+  },
+  "name": "studie m3 (mgu)"
+}

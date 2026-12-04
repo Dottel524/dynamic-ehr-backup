@@ -1,0 +1,7 @@
+{
+  "description": "Journalvedlegg (skjema) for p-sprøyte (depot-gestagen), brukt ved prevensjonsveiledning. Også kalt Depo-Provera, sprøyte som prevensjon.",
+  "macros": {
+    "Skjema": "Journalvedlegg for p-sprøyte"
+  },
+  "name": "journalvedlegg for p-sprøyte (gok)"
+}

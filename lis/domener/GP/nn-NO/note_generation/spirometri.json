@@ -1,0 +1,11 @@
+{
+  "description": "Spirometri med PEF, FEV1 og FVC (verdi og prosent av forventa) og FEV1/FVC-forhold. Også kalla lungefunksjonstest, spirometri, lungefunksjon, FEV1, PEF, blåsetest.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "SPIROMETRI: PEF: 00(00%) FEV1: 00(00%) FVC: 00(00%) FEV1/FVC: 00 ",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "spirometri"
+}

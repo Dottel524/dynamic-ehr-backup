@@ -1,0 +1,12 @@
+{
+  "description": "Samtale om B-preparat (vanedannande medisin) og ulempene: avhengigheit, påverka reaksjonsevne, køyring og betjening av maskiner. Også kalla vanedannande medisin, benzodiazepin, sovemedisin, B-preparat, vanedanning.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Tiltak": "Nøye diskusjon kring B-preparat og ulempen med desse: Vanedannande, og kan påverka reaksjonsevna, vis difor varsemd ved bilkjøring (ulovleg å køyra bil <8 timar etter inntak) og betjening av maskiner (eller andre situasjonar som krev auka merksemd) etter inntak. Bør ikkje brukast dagleg/regelmessig. ",
+    "Vurdering": ""
+  },
+  "name": "samtale b-preparat"
+}

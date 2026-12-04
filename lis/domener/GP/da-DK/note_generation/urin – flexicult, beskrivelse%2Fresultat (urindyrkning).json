@@ -1,0 +1,7 @@
+{
+  "description": "Resultat af urindyrkning med Flexicult: bakterie, antal og følsomhed (mecillinam, nitrofurantoin, ampicillin, sulfa, trimethoprim) og plan for behandling. Også kaldet urindyrkning, resistens, urinvejsinfektion.",
+  "macros": {
+    "Journalnotat": "Flexicult.\nBakterie: XX\nAntal: XX\nFølsomhed:\n1. Mecilllinam\n2. Nitro\n3. Ampicillin\n4. Sulfa\n5. Trimetoprim\nPlan behandling med: XX i XX dage.\nRecept lagt på server. Pt informeret pr tlf."
+  },
+  "name": "urin – flexicult, beskrivelse/resultat (urindyrkning)"
+}

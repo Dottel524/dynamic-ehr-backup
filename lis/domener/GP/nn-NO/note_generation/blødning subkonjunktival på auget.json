@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med raudt auge etter subkonjunktival blødning utan smerter, irritasjon, puss eller synstap. Vurdering og beroliging, normalt ufarleg tilstand i auget. Også kalla blodsprengt auge, subkonjunktival blødning, raudt auge.",
+  "macros": {
+    "Anamnese": "00 dg utalt raud på høgre/venstre auget utan irritasjon/puss. Synet uendra.",
+    "Andre undersøkelser": "",
+    "Diagnose": "F75 Subkonjunktival blødning",
+    "Funn": "høgre/venstre auget: Subkonjunktival blødning.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Samtale/info. Ingen tiltak.",
+    "Vurdering": ""
+  },
+  "name": "blødning subkonjunktival på auget"
+}

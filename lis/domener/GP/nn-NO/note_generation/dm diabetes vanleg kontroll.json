@@ -1,0 +1,14 @@
+{
+  "description": "Rutinekontroll av pasient med type 2-diabetes (sukkersjuke). Heimeblodsukker, symptom, blodsukkermål og vurdering av behandling og livsstil. Også kalla DM, DM kontroll, sukkersjuke, DM2, T2D.",
+  "macros": {
+    "Anamnese": "Diabetes ktr. Heime-glc: akseptabelt (f-glc <7(8), etter måltid <10(11)). ",
+    "Andre undersøkelser": "",
+    "Diagnose": "T90 Type II diabetes",
+    "Funn": "BT: 000/00 p: 00 Høyde: 00 cm Vekt: 00 kg BMI: 00 ",
+    "Kontakttype": "Konsultasjon – Rutinekontroll",
+    "Takst": "109b, 709, 2cdd, 2dd, 2cd, 2ad, 708a, 701a",
+    "Tiltak": "Kont med. som no. Ktr om 3 mnd.\nLike viktig er: Motiverande samtale livsstil/kost/mosjon dgl.",
+    "Vurdering": ""
+  },
+  "name": "dm diabetes vanleg kontroll"
+}

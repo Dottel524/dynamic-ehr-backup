@@ -1,0 +1,7 @@
+{
+  "description": "Fjernelse af Nexplanon (p-stav) fra overarmen under sterile forhold med xylocain og adrenalin, evt. sutur og information. Også kaldet fjernelse af p-stav, præventionsimplantat.",
+  "macros": {
+    "Journalnotat": "Under sterile forhold og i dække af xylocain + adrenalin fjernes ukompliceret nexplanon fra ve. overarm.\n2 sutur prolene 4-0.\ninformation om kontakt ved tegn på infektion.\nsuturfjernelse om 1 uge.\nTid til ny nexplanon om 1 md. kondom indtil da."
+  },
+  "name": "nexplanon fjernelse"
+}

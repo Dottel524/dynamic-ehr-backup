@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med gjentekne nesebløding (epistaxis, neseblod) som kjem for etsing av blodkar i nasen. Utførd prosedyre med sølvnitrat eller diatermi. Også kalla neseblod, epistaxis, nasebor, sølvnitrat, kauterisering.",
+  "macros": {
+    "Anamnese": "Kjem for etsing av nasebor pga rec naseblødning.  ",
+    "Andre undersøkelser": "",
+    "Diagnose": "R06 Neseblødning",
+    "Funn": "RA: Inj locus Kieselbachii ",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd, 10c",
+    "Tiltak": "Legg tupfer med xyl/A i nasebor 5 min, deretter etsing av locus Kieselbachii med Sølvnitratpensel. Ved irritasjon kan han smørja med vaselin/Brulidine. ",
+    "Vurdering": ""
+  },
+  "name": "etsing naseblødning"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med hudkløe siste veker, mest på hender, handledd, underarmar og mage, verre om natta (skabb, scabies, midd). Undersøking, behandling av pasient og nærkontaktar. Også kalla scabies, midd, hudkløe.",
+  "macros": {
+    "Anamnese": "Siste vekene hudkløe, mest hender/handledd/underarmar/mage, mest natt/under dyna. Elles frisk. Ingen kjende allergier. \n",
+    "Andre undersøkelser": "",
+    "Diagnose": "S72 Skabb",
+    "Funn": "Hud: Papler handledd/underarmar. Finn skabbgangar/skabbmidd - verifisert under mikroskopet. ",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd, 2cd, 2cdd, 701a, 705i",
+    "Tiltak": "Samtale/info om tilstand/behandlingsmogelegheiter. Pas får Info_NEL om tilstanden/behandlinga: Nix 2 kurar med 1 vekes mellomrom + tiltak ift alle sengeklede/klede som har hatt kroppskontakt. Rekontakt ved forverring/manglande betring (info om at hudkløen kan halda seg fl veker etter effektiv beh).  \n",
+    "Vurdering": ""
+  },
+  "name": "skabb"
+}

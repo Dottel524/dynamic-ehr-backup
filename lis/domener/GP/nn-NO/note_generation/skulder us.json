@@ -1,0 +1,11 @@
+{
+  "description": "Undersøking av skulder (høgre eller venstre) med inspeksjon, aktiv og passiv bevegelegheit og isometrisk testing av abduksjon og utadrotasjon. Også kalla skulderstatus, skulderundersøking, skuldersmerter undersøking, rotatorcuff, skulder klinisk.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "høgre/venstre skulder:  Inspeksjon: u.a. Aktivt: Ikkje smerter ved aktiv abduksjon. Klarer leggja hand på nakke/korsrygg, men med smerter. Passivt: normale bev.utslag (abduksjon/lat.rot). Isometrisk: ingen smerter (abduksjon/lat.rot.). ",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "skulder us"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Telefonråd ved ryggsmerter utan alvorlege teikn (ingen utstråling, nedsett kraft eller endra vannlating eller avføring): symptomatisk behandling og råd. Også kalla vondt i ryggen, korsryggsmerter, lumbago, ryggplager, ryggskot, telefonråd rygg.",
+  "macros": {
+    "Anamnese": "Tlf frå pas: Ryggsmerter heile/øvre/nedre del, VAS(0-10): x, vart sidan x, i betring/forverring, ikkje utstråling til bein (lår/legg/fot), ikkje nedsett kraft/følelse, vannlating/avføring normalt. Ikkje teikn til alvorleg sjukdom elles.",
+    "Andre undersøkelser": "",
+    "Diagnose": "L02 Ryggsmerte INA",
+    "Funn": "",
+    "Kontakttype": "Telefon – Syk/skade",
+    "Takst": "1bd",
+    "Tiltak": "Symptomatisk behandling (paracetamol 1g x inntil 4, ev + ibux 400mg x inntil 4, ev Tramadol i tillegg). Oppfordrar til å vera i vanleg normal aktivitet, gå tur. Rekontakt ved forverring/uhaldbare plager/manglande betring 1 veke.",
+    "Vurdering": ""
+  },
+  "name": "ryggsmerter"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av bevegelighet (muskler og skjelett, håndledd og hånd). Kommando: «Sett inn normalfunn Muskler og skjelett Håndledd og hånd Bevegelighet». Også kalt normalfunn bevegelighet, normal bevegelighet, muskler og skjelett bevegelighet.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Håndledd og fingre har fri og smertefri aktiv bevegelighet.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett håndledd og hånd bevegelighet"
+}

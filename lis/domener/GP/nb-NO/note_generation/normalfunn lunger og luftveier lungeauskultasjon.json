@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av lungeauskultasjon (lunger og luftveier). Kommando: «Sett inn normalfunn Lunger og luftveier Lungeauskultasjon». Også kalt normalfunn lungeauskultasjon, normal lungeauskultasjon, lunger og luftveier lungeauskultasjon, pulm, lungelyd, lungeundersøkelse.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Vesikulær respirasjonslyd bilateralt. Ingen hørbare pipelyder eller knatrelyder.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn lunger og luftveier lungeauskultasjon"
+}

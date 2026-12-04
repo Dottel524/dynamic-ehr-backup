@@ -1,0 +1,7 @@
+{
+  "description": "Vurdering af nævi: ingen malignitetssuspekte nævi, og information om at undersøgelsen er et øjebliksbillede og at forandringer, vækst og sårdannelse bør give henvendelse. Også kaldet modermærke, modermærkekontrol, hudkontrol.",
+  "macros": {
+    "Vurdering": "Vurdering: Ingen malignitetssuspekte nævi\nOplyses at der er tale om et øjebliksbillede og ved forandringer vækst og sårdannelse bør det undersøges igen."
+  },
+  "name": "nævus – øjebliksbillede"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med forkjøling over tid og aukande smerter eller verk i bihulene (sinusitt, bihulebetennelse, tett nase, trykk over panne og kinn). Vurdering av behov for antibiotika og symptomlindring. Også kalla sinusitt, bihuler, tett nase og trykk i panna.",
+  "macros": {
+    "Anamnese": "Forkjøla 1 veke. Etterkvart smerter/verk i bihulene. Ikkje uttalt slapp/medteken/høgfebril.",
+    "Andre undersøkelser": "",
+    "Diagnose": "R75 Bihulebetennelse",
+    "Funn": "God AT. Forkjøla. Bankeøm sini.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Symptomatisk behandling med paracet + vanleg nasespray x3 (i inntil 10dg), ev Rp Rinexin, ev Rp Nasonex. Ev Vente-og-sjå Rp på Apocillin. Legekontakt ved forverring (allmenntilstand/høgfebril/anna).",
+    "Vurdering": "Bihulesmerter skal etter dagens retningslinjer behandlast slik: I 1. omgang symptomatisk behandling med Otrivin nasespray el l (3 ggr pr døgn inntil 7-10dg - reseptfritt på apotek), evt også saltvannsskyllingar (utstyr er å få kjøpt på apotek), og steroidnasespray i høg dosering (t d Nasonex 2 spray i begge nasebor morgon og kveld - reseptfritt på apotek). (Penicillin: startast ved forverring/feber/allmenn sjukdomskjensle/manglande betring ila 1 veke på dette regimet).   "
+  },
+  "name": "bihulebetennelse - sinusitt"
+}

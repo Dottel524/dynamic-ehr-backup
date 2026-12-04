@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med skade i finger etter traume (fingerskade, fingerbrudd, hevelse, smerter, klarer ikkje bruke handa). Undersøking, røntgen og behandling med skinne eller buddytaping. Også kalla fingerbrot, fingerskade, stua finger.",
+  "macros": {
+    "Anamnese": "Skade 00. finger høgre/venstre hand ved traume (00) i dag, etter dette smerter/hoven. Klarer ikkje bruka den. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "L81 Skade finger muskel-skj-syst INA",
+    "Funn": "00. finger høgre/venstre hand: Hoven/palp.øm tilsv XXXX. Ikkje feilstilling. Ikkje distal skade nerver/kar. ",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Dersom Fraktur må utelukkast: Rtg ØH deretter Kir pol VS.\nElles: Symptomatisk behandling med avlasting avhg av smertene. evt tape til nabofinger 2 veker. Informert om evt langvarig forløp også ved forstuvning. Gradvis aukande belasting/bruk. Rekontakt ved forverring/manglande betring.",
+    "Vurdering": ""
+  },
+  "name": "skade/brudd finger"
+}

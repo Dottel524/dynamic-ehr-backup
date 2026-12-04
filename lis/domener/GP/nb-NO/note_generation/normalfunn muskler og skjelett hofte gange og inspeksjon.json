@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av gange og inspeksjon (muskler og skjelett, hofte). Kommando: «Sett inn normalfunn Muskler og skjelett Hofte Gange og inspeksjon». Også kalt normalfunn gange og inspeksjon, normal gange og inspeksjon, muskler og skjelett gange og inspeksjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Normal gange uten synlig halting. Ingen synlig feilstilling i hofte eller bekken.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett hofte gange og inspeksjon"
+}

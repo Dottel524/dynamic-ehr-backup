@@ -1,0 +1,11 @@
+{
+  "description": "Undersøking av nakke med inspeksjon, bevegelegheit, palpasjon, Spurling-test og orienterande nevrologi i armar og bein. Også kalla nakkestatus, nakkeundersøking, nakkesmerter undersøking, cervikal status, Spurling.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "NAKKE: Ingen feilstilling eller hudreaksjoner. God aktiv ROM utan smerter. Ikkje palp.øm over columna. Ikkje palp.øm nakkemuskulatur. Negativt spurling og omvendt spurling. Nevrologi i over/underekstremiteter grovtesta normal kraft/sensibilitet/reflekser. ",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "nakke us"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av konjunktiva og sklera (øyne). Kommando: «Sett inn normalfunn Øyne Konjunktiva og sklera». Også kalt normalfunn konjunktiva og sklera, normal konjunktiva og sklera, øyne konjunktiva og sklera.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Konjunktiva bleke og rolige. Sklera hvite. Ingen sekresjon eller blødning.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn øyne konjunktiva og sklera"
+}

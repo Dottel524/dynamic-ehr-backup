@@ -1,0 +1,13 @@
+{
+  "description": "Vaksinasjon mot pneumokokkar utan takst, med observasjon i 20 minutt. Også kalla pneumokokkvaksine, pneumo, lungebetennelsesvaksine, pneumovaksine, pneumokokkar.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon pneumokokk utan takst"
+}

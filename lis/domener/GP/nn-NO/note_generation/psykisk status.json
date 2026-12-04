@@ -1,0 +1,11 @@
+{
+  "description": "Psykisk status med orientering, kontakt, stemningsleie, oppfatning, oppmerksemd og språk. Også kalla psykiatrisk status, psykisk undersøking, mental status, psykisk tilstand, MSE.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "PSYKISK STATUS: Kjem med: Vaken, klar og orientert for tid, stad og eigen situasjon. God formell og emosjonell kontakt. Normalt stemningsleie. God oppfatning og oppmerksomheit. Klart språk, kontinuerleg tale i normalt tempo. Ikkje teikn til svikt i hukommelse. Samanhangande og logisk tankegang. Samrbeider godt. Upåfallande psykomotorikk. Ingen ufrivillige bevegelser. Ikkje teikn til angst, tvang eller mani. Ikkje teikn til hallusinasjoner/vrangførestellingar. ",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "psykisk status"
+}

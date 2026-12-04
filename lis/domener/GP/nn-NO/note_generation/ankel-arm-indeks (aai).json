@@ -1,0 +1,11 @@
+{
+  "description": "Måling av ankel-arm-indeks (AAI) med Doppler-blodtrykk i overarm og ankel på høgre og venstre side og kontroll av fotpulsar. Også kalla AAI, ankel-brachial-indeks, ABI, Doppler blodtrykk, ankeltrykk, perifer arteriell sirkulasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "DOPPLER-BT: BT ve overarm: \nBT ve ankel: AAI ve: \nBT hø ankel: AAI hø: \nFølbar puls: a.dors.ped. ve:+ hø:+ a.tib.post. ve:+ hø:+",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "ankel-arm-indeks (aai)"
+}

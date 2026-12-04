@@ -1,0 +1,11 @@
+{
+  "description": "Ortoptisk skjeleundersøkelse (META) ved hyperforie (latent oppoverskjeling) uten briller: visus, cover test, motilitet, konvergens og stereosyn. Også kalt hyperforie, oppoverskjeling, vertikal skjeling, META hyperforie uten briller, skjelekontroll uten briller.",
+  "macros": {
+    "Anamnese": "Hun føler at når hun se seg i speilet at hun skjeler mer. Det er venstre øyet som glir opp. Hun holder ofte haken ned når hun må  fokusere. Hun har begynt på vidergåendre skolen på TIP og da kan det av og til være vanskelig å se om det er rett og da må hun ofte lukker et øyet igjen. Hun har ikke plager med øynene ellers.",
+    "Diagnose": "H50.2 Vertikal konkomiterende skjeling",
+    "Funn": "VOD: XX\n\nVOS: XX\n\nCT: XX N: hyperforie\n\n      A: hyperforie\n\nMot: XX\n\nConv: XX cm inn til nese\n\nPCT: XX N: XX\n\n        A: XX\n\nStereo: Lang XX TNO XX",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Takst": "4b1, 400, 410"
+  },
+  "name": "meta: hyperforie uten briller (mh)"
+}

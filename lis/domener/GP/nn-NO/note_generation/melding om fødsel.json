@@ -1,0 +1,11 @@
+{
+  "description": "Melding om fødsel med normalt svangerskap og fødsel, dato, kjønn, fødselsvekt og Apgar. Også kalla fødselsmelding, melding om nyfødd, fødselsregistrering, barn fødd.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "MELDING OM FØDSEL: Normalt svangerskap og fødsel DD.MM.YYYY, jente, fv. xxxxg, Apgar 9/10/10.",
+    "Vurdering": ""
+  },
+  "name": "melding om fødsel"
+}

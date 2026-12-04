@@ -1,0 +1,14 @@
+{
+  "description": "Årleg legemiddelgjennomgang og validering av multidosekort med samstemming av medisinliste og årsresept, og ordinasjonskort sendt til apotek (NMD). Også kalla multidose, multidosekort, validering multidose, årsresept, samstemming medisinliste.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A50 Legemiddelforskrivning/-administrasj",
+    "Funn": "",
+    "Kontakttype": "Annet – Annet",
+    "Takst": "2ld",
+    "Tiltak": "Årleg systematisk legemiddelgjennomgang/validering av MULTIDOSE-kort/samstemming medisinliste/årsrp. Ordinasjonskort sendt NMD.",
+    "Vurdering": ""
+  },
+  "name": "multidose årleg validering"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Kvinne som kjem for skifte av p-stav (prevensjonsstav i overarmen). Fjerning av gamal stav og innsetjing av ny med lokalbedøving. Også kalla Nexplanon, Implanon, prevensjonsstav, bytte av stav.",
+  "macros": {
+    "Anamnese": "Kjem for skifte av p-stav (som er innsett venstre underarm DD.MM.YYYY) pga urm menstruasjon. Elles frisk.",
+    "Andre undersøkelser": "",
+    "Diagnose": "W11 Prevensjon p-stav skifte",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Prevensjon",
+    "Takst": "2ad, 2dd, 2cd, 2cdd, 105, 10c, 149a",
+    "Tiltak": "Samtale/info. Under sterile betingelser og lokalanestesi fjerning av p-stav frå innsida av venstre overarm, og innsetting av Nexplanon 68mg p-stav (lot: NAVN) på same stad. Steristrips + Bandasje. Ukomplisert. Får med seg kort/brosjyre. Informert om at den kan sitta inne i 3 år. Viser korleis ho kan kjenna den, ta kontakt om ho ikkje kjenner den.",
+    "Vurdering": ""
+  },
+  "name": "p-stav skifte"
+}

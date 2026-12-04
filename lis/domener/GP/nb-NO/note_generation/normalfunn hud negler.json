@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av negler (hud). Kommando: «Sett inn normalfunn Hud Negler». Også kalt normalfunn negler, normal negler, hud negler.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Undersøkte negler uten synlige patologiske forandringer.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn hud negler"
+}

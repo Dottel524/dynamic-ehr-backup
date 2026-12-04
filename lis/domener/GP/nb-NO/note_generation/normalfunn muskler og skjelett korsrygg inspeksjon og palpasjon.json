@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av inspeksjon og palpasjon (muskler og skjelett, korsrygg). Kommando: «Sett inn normalfunn Muskler og skjelett Korsrygg Inspeksjon og palpasjon». Også kalt normalfunn inspeksjon og palpasjon, normal inspeksjon og palpasjon, muskler og skjelett inspeksjon og palpasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Korsryggen uten synlig feilstilling. Ingen palpasjonsømhet over lumbalcolumna eller paravertebral muskulatur.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett korsrygg inspeksjon og palpasjon"
+}

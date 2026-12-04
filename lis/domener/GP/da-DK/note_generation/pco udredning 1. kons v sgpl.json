@@ -1,0 +1,8 @@
+{
+  "description": "Første konsultation til udredning for PCOS (PCO) hos sygeplejerske: blødningsskema, androgene symptomer, BT, vægt/BMI, abdominal fedme, hirsutisme og akne og evt. laboratorieprøver. Også kaldet polycystisk ovariesyndrom, uregelmæssig menstruation.",
+  "macros": {
+    "Journalnotat": "Udredning PCOS \n\nAnamnese: XX\nBlødningsskema: Regelmæssighed; Frekvens; Varighed; Volumen\nAndrogene symptomer: Øget hårvækst, Akne, Androgen alopeci \nFertilitet para/grav\nKRAM\nMedicin\nDispositioner: PCOS, T2D, CVD",
+    "Objektivt": "Obj \nBT\nVærdier vægt/BMI \nAbdominal fedme\nHirsutisme, akne, alopeci, acanthosis nigricans\n\nEvt lab: Pakke PCOS + på indikation fasteblodsukker, Hba1c og lipider\nDifferentialdiagnostisk kan overvejes: FSH, LH, østradiol, prolaktin (obs 3 timer efter pt er stået op)\nEvt. vaginal ultralyd (afhængig af patientens alder og symptomer) ved praktiserende gynækolog"
+  },
+  "name": "pco udredning 1. kons v sgpl"
+}

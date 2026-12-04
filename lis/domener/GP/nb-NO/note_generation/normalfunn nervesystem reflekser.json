@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av reflekser (nervesystem). Kommando: «Sett inn normalfunn Nervesystem Reflekser». Også kalt normalfunn reflekser, normal reflekser, nervesystem reflekser, senereflekser.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Senereflekser TEKST symmetriske bilateralt.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn nervesystem reflekser"
+}

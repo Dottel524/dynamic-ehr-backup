@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med påvist osteoporose som kjem for infusjon med Aclasta (zoledronsyre). Spørsmål om biverknader etter førre infusjon, kalsium og vitamin D, hydrering og tannproblem, og gjennomføring av intravenøs infusjon med oppfølging. Også kalla zoledronsyre, bisfosfonat, osteoporosebehandling, benskjørleik.",
+  "macros": {
+    "Anamnese": "Pas. kjem for 00. infusjon med Aclasta pga påvist osteoporose pga TEKST. Der er avtalt behandling i 00 år, deretter etter P1NP.\nBiverknader etter forrige infusjon? Ja/Nei\nTilskot av kalsium og vitamin D? Ja/Nei\nVelhydrert før administrering? Ja/Nei (spesielt gjeld dette eldre (>65 år) og pasientar behandla med diuretika).\nObs tannproblemer? Ja/Nei",
+    "Andre undersøkelser": "",
+    "Diagnose": "L95 Osteoporose",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Oppfølging/kontroll",
+    "Takst": "2ad, 2dd, 100, 10c",
+    "Tiltak": "Pas. drikk 1 glas vatn før infusjonen. Veneflon i høgre/venstre arm. Får Aclasta 5 mg (100 ml) langsamt iv (med infusjonssett) over >15 min. (LOT 000). Komplikasjonsfritt. Pas drikk eit glas vatn etter infusjonen.\nInformert om smertestillande (paracet, Ibux) som førebygging mot muskel/ledd- og hovudverk.",
+    "Vurdering": "Blodprøvar (kreatinin/GFR/kalsium/albumin/D-vitamin) før infusjon er normale. "
+  },
+  "name": "aclasta infusjon"
+}

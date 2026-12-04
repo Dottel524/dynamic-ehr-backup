@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med triggerfinger (springfinger, låsing av finger, senekne) som har vart lenge. Undersøking og steroidinjeksjon i senekanalen. Også kalla springfinger, finger som låser seg, senekne.",
+  "macros": {
+    "Anamnese": "Triggerfinger høgre/venstre finger høgre/venstre hand, har vart lenge. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "L87 Triggerfinger",
+    "Funn": "høgre/venstre hand: Palperer seneknute på fleksorsena ved MCP-leddet. ",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd, 2cd, 2cdd, 149a, 100, 10c",
+    "Tiltak": "Samtale/info om tilstand/behandlingsmogelegheiter. Inj Celeston Chronodose/Xylocain 0,25/0,25ml rundt seneknuten. Rekontakt for ny inj ved forverring/manglande betring. ",
+    "Vurdering": ""
+  },
+  "name": "triggerfinger inj"
+}

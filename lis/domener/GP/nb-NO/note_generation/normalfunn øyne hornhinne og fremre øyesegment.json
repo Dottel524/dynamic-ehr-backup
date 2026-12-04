@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av hornhinne og fremre øyesegment (øyne). Kommando: «Sett inn normalfunn Øyne Hornhinne og fremre øyesegment». Også kalt normalfunn hornhinne og fremre øyesegment, normal hornhinne og fremre øyesegment, øyne hornhinne og fremre øyesegment.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Hornhinner klare uten synlige forandringer eller fremmedlegeme. Fremre øyesegment uten påfallende funn ved tilgjengelig undersøkelse.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn øyne hornhinne og fremre øyesegment"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Undersøking av rygg med gange, kurver, bevegelegheit, bankeømheit, Trendelenburg, Lasègue, reflekser, kraft og sensibilitet. Også kalla ryggstatus, ryggundersøking, ryggsmerter undersøking, lumbal status, Lasègue.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Går/beveger seg normalt. Rygg: normale kurver, god bev (tek i golvet ved frambøy), ikkje bankeøm, Trendelenburg/hæl-tågang/huksittande u.a. Lasegue/hofter/reflekser: u.a. Kraft/sensibilitet grovtesta ua. ",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "rygg us"
+}

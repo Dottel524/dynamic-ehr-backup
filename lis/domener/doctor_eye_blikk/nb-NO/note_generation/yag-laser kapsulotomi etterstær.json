@@ -1,0 +1,14 @@
+{
+  "description": "YAG et øye (diagnose: etterstær). Med standardtekst for anamnese, vurdering, funn. Også kalt yag et øye, laserbehandling, laser etter linseoperasjon.",
+  "macros": {
+    "Anamnese": "Kommer for YAG-laserkapsulotomi venstre/høyre øye.",
+    "Diagnose": "H26.4 Etterstær",
+    "Funn": "Od/Os\nGENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: Pseudofaki. Tett sentral PCO. \nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Lab": "I dråpenanestesi gjøres YAG-laserkapsulotomi Od/Os. Lager korsformet åpning.\n00 mJ x 00  Burst   Total 00. Ukomplisert",
+    "Prosedyre": "CJB10 Laserdiscisjon av sekundær katarakt\nXCW99 Annen øyeundersøkelse",
+    "Takst": "407, 3ad, 400, 10d",
+    "Vurdering": "YAG-laserkapsulotomi venstre/høyre øye. Kontroll om 00 mnd."
+  },
+  "name": "yag-laser kapsulotomi etterstær"
+}

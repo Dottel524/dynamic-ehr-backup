@@ -1,0 +1,14 @@
+{
+  "description": "Kvinne som kjem for fjerning av p-stav (prevensjonsstav i overarmen) pga. urm menstruasjon eller anna. Lokalbedøving og små inngrep med sutur eller strips. Også kalla Nexplanon, Implanon, prevensjonsstav, gestagenstav, fjerne stav.",
+  "macros": {
+    "Anamnese": "Kjem for fjerning av p-stav (som er innsett venstre underarm DD.MM.YYYY) pga urm menstruasjon. Elles frisk.",
+    "Andre undersøkelser": "",
+    "Diagnose": "W11 Prevensjon p-stav fjerning",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Prevensjon",
+    "Takst": "10c, 105, 2ad, 2dd, 149a",
+    "Tiltak": "Samtale/info. Under sterile betingelser og lokalanestesi fjerning av p-stav frå innsida av venstre overarm. Steristrips + Bandasje. Ukomplisert. \nPrev.veil - ho bestemmer seg til:",
+    "Vurdering": ""
+  },
+  "name": "p-stav fjerning"
+}

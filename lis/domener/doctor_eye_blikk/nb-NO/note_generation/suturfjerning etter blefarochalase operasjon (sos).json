@@ -1,0 +1,12 @@
+{
+  "description": "Suturfjerning etter blefarochalase operasjon (diagnose: løs hud på øyelokk). Med standardtekst for anamnese, vurdering. Også kalt suturfjerning etter blefarochalase operasjon, slapphud, overskuddshud øvre øyelokk, øyelokksoperasjon, fjerne sting, stingfjerning.",
+  "macros": {
+    "Anamnese": "Pasienten kommer til suturfjerning etter blefarochalase operasjon begge øvre øyelokk av meg ca XX uke siden.",
+    "Diagnose": "H02.3 Løs hud på øyelokk",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse",
+    "Takst": "10c, 3ad, 400, 100*2, 404a",
+    "Vurdering": "Sårene har grodd pent. Fjerner tape og suturer. Kontroll ved behov med foto."
+  },
+  "name": "suturfjerning etter blefarochalase operasjon (sos)"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av smertebue (muskler og skjelett, skulder). Kommando: «Sett inn normalfunn Muskler og skjelett Skulder Smertebue». Også kalt normalfunn smertebue, normal smertebue, muskler og skjelett smertebue.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen smertebue ved aktiv abduksjon.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett skulder smertebue"
+}

@@ -1,0 +1,15 @@
+{
+  "description": "Herpes zoster ansikt uten affeksjon av øyet (diagnose: herpes zoster uten komplikasjoner). Med standardtekst for anamnese, vurdering, funn, lab. Også kalt herpes zoster ansikt uten affeksjon av øyet, helvetesild, zoster.",
+  "macros": {
+    "Anamnese": "Pasienten er henvist til undersøkelse som øyeblikkelig hjelp. Herpes zoster i pannen høyre side men ikke affeksjon av nesen. Merket litt rødt under høyre øye men fullt visus. Startet med Valtrex tbl 500 mg 2x3 i går. Symptomer fra pannen XX dager. Generelt stort sett frisk.",
+    "Brevmal": "Åpner brevmal: Brevmal 1",
+    "Diagnose": "B02.9 Herpes zoster uten komplikasjoner",
+    "Funn": "GENERELT: kraftig rubor og grupper av små vesikler i pannen. Ikke lesjon på nesetupp (Hutchinsons tegn).\nKORNEA  : Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold. Korpuskler i fremre kammer  gr 0 (<celle).\nIRIS    : Normale tegninger og farge.\nLINSEN  : På plass og normal.\nOFTALMOSKOPI: innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou.\nGAT OD   XX mm Hg OS  XX mm Hg",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Lab": "Tension(PT): XX mmHg\nKorrigert tension(PT): XX mmHg\nKorneal tykkelse: XX um\nAutorefraktor,  O.D: XX, O.S: XX\nVisus o.d: XX, Visus o.s: XX,\nSubjektiv refraksjon: o.d. XX, o.s. XX\nKeratometri o.d; K1 XX K2 XX\nKeratometri o.s; K1 XX K2 XX",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi",
+    "Takst": "3ad, FG01",
+    "Vurdering": "Herpeherpes zoster i pannen uten sikker affeksjon av høyre øye. Ingen lysvei og kornea ua. Gir allikevel Xorox øyesalve. Ikke avtale om kontroll. Pasienten kan rehenvises ved behov."
+  },
+  "name": "herpes zoster ansikt uten affeksjon av øyet (sos)"
+}

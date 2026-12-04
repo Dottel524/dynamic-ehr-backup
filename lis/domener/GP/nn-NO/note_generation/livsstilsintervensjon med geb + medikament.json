@@ -1,0 +1,15 @@
+{
+  "description": "Livsstilskonsultasjon ved overvekt eller fedme med risiko for diabetes og hjarte- og karsjukdom, med vurdering av medikament mot overvekt og vektreduksjon. Samtale om kosthald, aktivitet og mål. Også kalla GEB, vektreduksjon, vektmedisin, Ozempic, Wegovy, fedme-medikament.",
+  "macros": {
+    "Anamnese": "LIVSSTILSKONSULTASJON med GEB:\nRisiko for sjukdom: Diabetes/hjerte-kar-sjukdom/belastingssjukdomar. (ev FINDRISK/NORRISK på Snarveg (F9))\nTidlegare erfaring med livsstilsintervensjon?\nNoverande kosthald:\nHovudutfordring:\nProblem/utfordring? \nMotivasjon for endring? \nBarrierer?\n\nMedikamentell behandling (t d Wegovy) av overvekt må alltid kombinerast med kost/mosjonstiltak - effekten er mykje større då. \nWegovy:\n-finst i 5 forskjellige styrkar, ein brukar ca 1 mnd på kvar styrke, aukar opp til effekt (ev biverknad: kvalme), held fram så lenge du har vektreduksjon/til du har nådd målet ditt, deretter kan du slutta om du vil.\n-1 inj på magen x1/veke.\n-du kan få instruksjon på apoteket, eller hos spl hos oss (ev setta første dosen ilag med spl her på kontoret)\nVektendring? \nBiverknad?",
+    "Andre undersøkelser": "",
+    "Diagnose": "A23 Risiko for sykdom IKA\nT83 Overvekt\nT82 Fedme",
+    "Funn": "BT: 000/00 p: 00 Høyde: 00 cm Vekt: 00 kg BMI: 00 Midjemål: 00 cm",
+    "Kontakttype": "Konsultasjon – Årskontroll",
+    "Lab": "glukose, HBA1c og lipidprofil: XX",
+    "Takst": "2ad, 2dd, 101",
+    "Tiltak": "Motiverande samtale (GEB) livsstil/mosjon/vekt. \nUtfordringar:\nMål:\nPlan for endring:\nWegovy: aukar til neste styrke 00 mg.\nKontroll/vidare oppfølging: Ny konsultasjon her x1/mnd. (Vektendring? Biverknad?)",
+    "Vurdering": "(ev Diabetes: Retningslinjer for  Risikovurdering/diagnostikk på Snarveg (F9))"
+  },
+  "name": "livsstilsintervensjon med geb + medikament"
+}

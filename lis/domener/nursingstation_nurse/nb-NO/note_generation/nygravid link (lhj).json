@@ -1,0 +1,7 @@
+{
+  "description": "Tekst til gravid om digitalt helsekort for gravide på Helsenorge, med lenke og oppfordring om å fylle det ut så snart som mulig. Også kalt helsekort for gravide, ny gravid, nytt helsekort.",
+  "macros": {
+    "Aktuelt": "Du kan bruke digitalt helsekort for gravide. Det er fint at du fyller ut dette snarest mulig\nhttps://www.helsenorge.no/gravid/nytthelsekort/"
+  },
+  "name": "nygravid link (lhj)"
+}

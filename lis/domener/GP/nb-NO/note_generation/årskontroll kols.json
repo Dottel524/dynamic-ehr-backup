@@ -1,0 +1,11 @@
+{
+  "description": "Årskontroll ved kols: anamnese, legemidler, undersøkelse, prøver, veiledning og konklusjon. Også kalt årskontroll kols, kontroll kols, kronisk obstruktiv lungesykdom, lungekontroll.",
+  "macros": {
+    "Anamnese": "Kartlegg tungpust, hoste, slim, fysisk kapasitet og endring i symptomer; vurder bruk av CAT eller mMRC.\nAntall forverringer, antibiotika-/steroidkurer, legevaktkontakter og innleggelser siden sist: TEKST.\nKartlegg blant annet hjerte- og karsykdom, angst og depresjon, osteoporose og ernæringsproblemer.",
+    "Andre undersøkelser": "",
+    "Funn": "Uanstrengt respirasjon i hvile. Ved auskultasjon vesikulær respirasjonslyd uten hørbare pipelyder eller knatrelyder.\nVurder oksygenmetning, vekt, ernæringsstatus og behov for spirometri ut fra situasjonen. Dokumenter resultater separat.",
+    "Tiltak": "Drøft røykeslutt, fysisk aktivitet og eventuelt henvisning til lungerehabilitering.\nGjennomgå aktuelle vaksiner og vurder behov for individuell behandlings- og egenbehandlingsplan.\nAvtal hvordan forverring gjenkjennes og når pasienten skal kontakte helsetjenesten.\nSamstem inhalasjonslegemidler; vurder effekt, bivirkninger, etterlevelse og inhalasjonsteknikk.",
+    "Vurdering": "Symptombelastning og forverringsrisiko: TEKST. Behandlingsendringer: TEKST. Videre oppfølging: TEKST."
+  },
+  "name": "årskontroll kols"
+}

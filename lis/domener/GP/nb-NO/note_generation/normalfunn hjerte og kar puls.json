@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av puls (hjerte og kar). Kommando: «Sett inn normalfunn Hjerte og kar Puls». Også kalt normalfunn puls, normal puls, hjerte og kar puls, pulsmåling, pulstelling.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Puls 00/min, regelmessig og av normal fylde.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn hjerte og kar puls"
+}

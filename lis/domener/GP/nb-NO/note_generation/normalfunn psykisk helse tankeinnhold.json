@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av tankeinnhold (psykisk helse). Kommando: «Sett inn normalfunn Psykisk helse Tankeinnhold». Også kalt normalfunn tankeinnhold, normal tankeinnhold, psykisk helse tankeinnhold.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen opplysninger om vrangforestillinger ved dagens samtale.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn psykisk helse tankeinnhold"
+}

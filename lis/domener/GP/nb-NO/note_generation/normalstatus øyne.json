@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for øyne (10 undersøkelser). Kommando: «Sett inn normalstatus Øyne». Også kalt normalstatus øyne, status øyne, normalfunn øyne, øyeundersøkelse, øyestatus.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Synsskarphet: Visus høyre 00 og venstre 00, målt med/uten korreksjon. Eventuelt nærsyn: TEKST.\nYtre inspeksjon: Øyelokk og øyevipper uten hevelse, rødhet eller andre synlige forandringer. Ingen påfallende tåreflod.\nKonjunktiva og sklera: Konjunktiva bleke og rolige. Sklera hvite. Ingen sekresjon eller blødning.\nPupiller og lysreaksjon: Pupiller like store og runde, med normal direkte og indirekte lysreaksjon bilateralt.\nØyebevegelser og samsyn: Frie og symmetriske øyebevegelser i alle blikkretninger. Ingen synlig skjeling eller oppgitt dobbeltsyn.\nSynsfelt grovt intakte ved konfrontasjon bilateralt.\nHornhinne og fremre øyesegment: Hornhinner klare uten synlige forandringer eller fremmedlegeme. Fremre øyesegment uten påfallende funn ved tilgjengelig undersøkelse.\nRød refleks og oftalmoskopi: Rød refleks til stede bilateralt. Synlige deler av øyebunnen: skarpt avgrensede papiller, upåfallende kar og makula uten synlige patologiske forandringer.\nFargesyn undersøkt med TEKST: 00 av 00 plansjer korrekt identifisert. Resultatet innenfor testens normalområde.\nØyetrykk høyre 00 mmHg og venstre 00 mmHg, målt med TEKST.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus øyne"
+}

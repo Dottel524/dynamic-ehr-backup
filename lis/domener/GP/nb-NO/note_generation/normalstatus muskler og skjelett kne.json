@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for muskler og skjelett, kne (8 undersøkelser). Kommando: «Sett inn normalstatus kne». Også kalt normalstatus kne, status kne, normalfunn kne, muskel skjelett kne.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Inspeksjon og palpasjon: Ingen synlig hevelse, rødhet eller feilstilling. Ingen økt varme eller palpasjonsømhet over undersøkte strukturer.\nBevegelighet: Full og smertefri fleksjon og ekstensjon.\nLeddvæske: Ingen kliniske tegn til leddvæske ved undersøkelse av patella og suprapatellare recess.\nKollateralligamenter: Stabilt ved varus- og valgusstress, uten smerte eller økt sideåpning sammenlignet med motsatt side.\nFremre korsbånd: Lachmans test med fast endepunkt og uten økt fremre translasjon sammenlignet med motsatt side.\nBakre korsbånd: Bakre skuffetest uten økt bakre translasjon sammenlignet med motsatt side.\nMenisk: McMurrays test utløser ikke kjent smerte eller klikk. Ingen ømhet i leddspalten.\nPatellofemoral funksjon: Knebøy utføres uten kjent smerte. Ingen påfallende patellainstabilitet ved undersøkt bevegelse.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus muskler og skjelett kne"
+}

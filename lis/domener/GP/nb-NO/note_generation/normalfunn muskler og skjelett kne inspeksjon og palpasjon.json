@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av inspeksjon og palpasjon (muskler og skjelett, kne). Kommando: «Sett inn normalfunn Muskler og skjelett Kne Inspeksjon og palpasjon». Også kalt normalfunn inspeksjon og palpasjon, normal inspeksjon og palpasjon, muskler og skjelett inspeksjon og palpasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen synlig hevelse, rødhet eller feilstilling. Ingen økt varme eller palpasjonsømhet over undersøkte strukturer.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett kne inspeksjon og palpasjon"
+}

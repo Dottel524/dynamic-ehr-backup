@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av aktiv og passiv bevegelighet (muskler og skjelett, skulder). Kommando: «Sett inn normalfunn Muskler og skjelett Skulder Aktiv og passiv bevegelighet». Også kalt normalfunn aktiv og passiv bevegelighet, normal aktiv og passiv bevegelighet, muskler og skjelett aktiv og passiv bevegelighet.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Aktiv og passiv elevasjon, abduksjon samt innad- og utadrotasjon er fri og smertefri.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett skulder aktiv og passiv bevegelighet"
+}

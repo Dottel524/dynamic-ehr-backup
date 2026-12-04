@@ -1,0 +1,7 @@
+{
+  "description": "Avdelingsleder har lest gjennom og kvalitetssikret bekymringsmeldingen til barnevernet (BV-melding) før den sendes. Også kalt barnevernmelding, internkontroll, ledergjennomgang.",
+  "macros": {
+    "Aktuelt": "Avdelingsleder har gjennomlest og kvalitetssikret meldingen."
+  },
+  "name": "kvalitetssikring av bv-melding (rut)"
+}

@@ -1,0 +1,15 @@
+{
+  "description": "Kontusjon av øyelokk og område omkring øye (diagnose: undersøkelse av øyne og syn; Kontusjon av øyelokk og område omkring øye). Med standardtekst for anamnese, vurdering, funn, lab. Også kalt kontusjon av øyelokk og område omkring øye, slag mot øyet, øyeskade, blåmerke rundt øyet.",
+  "macros": {
+    "Anamnese": "Pasienten er henvist til undersøkelse. Taxisjåfør. Pasienten skal ha blitt slått med knytteneve mot venstre øyeregion XX uke siden under kjøring av taxi. Tilsett på Oslo kommunale legevakt. Tilsett av fast lege som fant periorbitalt hematom. Injeksjon, sanns. subkonjunktivalt. Generelt stort sett frisk.",
+    "Brevmal": "Åpner brevmal: Brevmal 2",
+    "Diagnose": "Z01.0 Undersøkelse av øyne og syn\nS00.1 Kontusjon av øyelokk og område omkring øye",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet. Lett subkonjuntival blødning Foto tatt.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold. Korpuskler i fremre kammer gr 0 (<celle). Ikke hyfema.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nPUPILLER: normale reaksjoner direkte og indirekte på lys og ved nærreaksjon.\nOFTALMOSKOPI: Innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou.\nGAT (trykk): OD 00 mmHg , OS 00 mmHg.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Lab": "Autorefraktor,  O.D: XX, O.S: XX\nAutorefraktor,  O.D: XX, O.S: XX  (nattsyn)\nVisus o.d: XX, Visus o.s: XX, Visus o.u: XX\nSubjektiv refraksjon: o.d.   XX, o.s. XX\nKeratometri o.d; K1 XX K2 XX\nKeratometri o.s; K1 XX K2 XX\nUkorrigert visus:  OU XX",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi",
+    "Takst": "3ad, cov, FG01",
+    "Vurdering": "Litt subkonjuntival blødning igjen sannsynlig traume. Pasienten bør få seg ny brille når han kjører taxi. Kontakter optiker. Ikke avtale om kontroll. Pasienten kan rehenvises ved behov."
+  },
+  "name": "kontusjon av øyelokk og område omkring øye (sos)"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Spirometri med reversibilitetstest: verdiar for PEF, FEV1, FVC og FEV1/FVC før og etter luftvegsutvidande medisin. Også kalla reversibilitetstest, reversibilitetsspirometri, astmatest, spirometri før og etter, luftvegsutvidande test.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "SPIROMETRI REV.US: \nPRE: PEF: 00(00%) FEV1: 00(00%) FVC: 00(00%) FEV1/FVC: 00 \nPOST: PEF: 00(00%) FEV1: 00(00%) FVC: 00(00%) FEV1/FVC: 00",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "spirometri rev.us."
+}

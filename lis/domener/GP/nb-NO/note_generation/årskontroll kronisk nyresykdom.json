@@ -1,0 +1,12 @@
+{
+  "description": "Årskontroll ved kronisk nyresykdom: anamnese, legemidler, undersøkelse, prøver, veiledning og konklusjon. Også kalt årskontroll kronisk nyresykdom, kontroll kronisk nyresykdom, KNS, nyresvikt, nyrefunksjon.",
+  "macros": {
+    "Anamnese": "Kartlegg væskeretensjon, vannlatingsplager, tretthet og andre nye symptomer.\nGjennomgå diabetes, hypertensjon, hjerte- og karsykdom og tidligere nyresykdom.",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen perifere pittingødemer. Klinisk vurdering av væskestatus: TEKST.\nVurder blodtrykk, puls og vekt; måleverdier dokumenteres separat.",
+    "Lab": "Vurder nyrefunksjon, elektrolytter og albumin i urin etter risikoprofil og behandling; resultater dokumenteres separat.",
+    "Tiltak": "Drøft blodtrykkskontroll, røykeslutt, fysisk aktivitet og bruk av reseptfrie legemidler.\nAvtal individuell plan ved akutt sykdom, dehydrering eller kontrastundersøkelse når relevant.\nSamstem legemidler, vurder nyretilpasset dosering og bruk av NSAID eller andre potensielt nyreskadelige midler.",
+    "Vurdering": "Vurder utvikling over tid, stadium og risiko; kontroller prøver ved behov og vurder henvisning ut fra gjeldende kriterier.\nUtvikling og komplikasjonsrisiko: TEKST. Tiltak, kontroll og eventuelt henvisning: TEKST."
+  },
+  "name": "årskontroll kronisk nyresykdom"
+}

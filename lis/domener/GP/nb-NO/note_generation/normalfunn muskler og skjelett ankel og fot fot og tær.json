@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av fot og tær (muskler og skjelett, ankel og fot). Kommando: «Sett inn normalfunn Muskler og skjelett Ankel og fot Fot og tær». Også kalt normalfunn fot og tær, normal fot og tær, muskler og skjelett fot og tær.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Fri og smertefri bevegelighet i undersøkte tåledd. Ingen palpasjonsømhet under foten eller over mellomfotsknoklene.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett ankel og fot fot og tær"
+}

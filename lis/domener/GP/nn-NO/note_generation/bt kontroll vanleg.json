@@ -1,0 +1,14 @@
+{
+  "description": "Rutinekontroll av pasient med hypertensjon (høgt blodtrykk). Spørsmål om biverknader av blodtrykksmedisin, blodtrykksmåling og vurdering av behandling. Også kalla BT-kontroll, BT kontroll, BT, hypertensjon, høgt blodtrykk, HT, blodtrykksmedisin.",
+  "macros": {
+    "Anamnese": "BT-ktr. Har det bra. Ikkje biverknader.",
+    "Andre undersøkelser": "",
+    "Diagnose": "K86 Hypertensjon ukomplisert",
+    "Funn": "BT: 000/00 p: 00 rm Vekt: 00 kg",
+    "Kontakttype": "Konsultasjon – Rutinekontroll",
+    "Takst": "2ad, 2dd, 101",
+    "Tiltak": "Kont med. som no. Ktr. 3 mnd.\nLike viktig er: Motiverande samtale livsstil/kost/mosjon dgl.",
+    "Vurdering": ""
+  },
+  "name": "bt kontroll vanleg"
+}

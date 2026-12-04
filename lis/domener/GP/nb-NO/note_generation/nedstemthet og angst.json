@@ -1,0 +1,11 @@
+{
+  "description": "Nedstemthet og angst: anamnese, funn, vurdering, tiltak, råd og oppfølging. Også kalt nedstemthet og angst, depresjon, angst, psykisk, nedtrykt.",
+  "macros": {
+    "Anamnese": "Nedstemthet og angst i 00 dager/uker/måneder, med søvn TEKST, konsentrasjon TEKST og funksjon TEKST. Aktuelle belastninger og livssituasjon: TEKST.\nTidligere episoder og behandling TEKST. Rusmidler TEKST, legemidler TEKST og mulige somatiske bidrag TEKST.\nSelvmordstanker og eventuelle planer ja/nei. Tidligere handlinger ja/nei. Risiko- og beskyttelsesfaktorer TEKST. Samlet risikovurdering TEKST.",
+    "Andre undersøkelser": "",
+    "Funn": "God kontakt. Talen er sammenhengende og forståelig. Stemningsleie TEKST; affekt TEKST.",
+    "Tiltak": "Avtalt tiltak: TEKST, herunder eventuelle støttesamtaler, selvhjelp, kommunalt tilbud, henvisning eller legemiddelbehandling.\nDrøftet søvn, aktivitet og sosial støtte. Pasientens egne mål og valgte tiltak: TEKST.\nOppfølging avtalt TEKST. Kriseplan ved behov: TEKST. Fremgangsmåte ved akutt fare er gjennomgått der dette er relevant.",
+    "Vurdering": "Alvorlighetsgrad og funksjon vurderes som TEKST. Diagnostisk vurdering og behov for akutt eller spesialisert hjelp: TEKST."
+  },
+  "name": "nedstemthet og angst"
+}

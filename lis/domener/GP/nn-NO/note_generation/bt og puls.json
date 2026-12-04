@@ -1,0 +1,11 @@
+{
+  "description": "Registrering av blodtrykk og puls. Også kalla blodtrykk, BT, puls, BT og puls, blodtrykksmåling.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "BT: 000/00 P: 00",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "bt og puls"
+}

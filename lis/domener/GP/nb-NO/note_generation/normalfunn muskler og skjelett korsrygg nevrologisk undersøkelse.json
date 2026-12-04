@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av nevrologisk undersøkelse (muskler og skjelett, korsrygg). Kommando: «Sett inn normalfunn Muskler og skjelett Korsrygg Nevrologisk undersøkelse». Også kalt normalfunn nevrologisk undersøkelse, normal nevrologisk undersøkelse, muskler og skjelett nevrologisk undersøkelse.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Kraft, sensibilitet og reflekser i undersøkte deler av underekstremitetene er symmetriske og uten påvisbare utfall.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett korsrygg nevrologisk undersøkelse"
+}

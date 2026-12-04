@@ -1,0 +1,11 @@
+{
+  "description": "Feber og luftveissymptomer hos barn: anamnese, funn, vurdering, tiltak, råd og oppfølging. Også kalt feber og luftveissymptomer hos barn, barn feber, feber barn, luftveisinfeksjon barn, febersyk barn.",
+  "macros": {
+    "Anamnese": "Barnet er 00 gammelt og har hatt feber i 00 dager. Temperatur opptil 00. Drikkeinntak normal/redusert, vannlating normal/redusert, aktivitet og kontakt TEKST.\nSamtidig ingen/lett/uttalt hoste, ingen/lett/uttalt pustevansker, ingen/lett/uttalt øresmerter, ingen/lett/uttalt utslett og ingen/lett/uttalt oppkast. Vaksinasjonsstatus TEKST; relevant sykdom og smittekontakt ja/nei.",
+    "Andre undersøkelser": "",
+    "Funn": "Allmenntilstand: Våkent, kontaktbart og reagerer adekvat. Uanstrengt respirasjon. Hudfarge og hydrering normal/redusert. Vitalparametere etter alder: TEKST.\nØNH og lunger: Trommehinner uten sikre inflammasjonstegn. Svelg TEKST. Vesikulær respirasjon uten hørbare pipelyder eller knatrelyder.",
+    "Tiltak": "Anbefaler TEKST. Undersøkelser TEKST. Antibiotikabehandling vurdert: ja/nei; begrunnelse: TEKST.\nForesatte informert om væske, observasjon og smertelindring tilpasset alder og vekt. Forventet forløp gjennomgått.\nNy vurdering ved manglende bedring eller forverring. Foresatte informert om rask kontakt ved redusert kontakt, pustebesvær, tegn til dehydrering eller utslett som ikke blekner ved trykk, og akutt hjelp ved alvorlig påvirkning. Spedbarn under tre måneder med feber vurderes raskt.",
+    "Vurdering": "Samlet vurderes tilstanden som TEKST. Sannsynlig fokus TEKST. Differensialdiagnoser og usikkerhet: TEKST."
+  },
+  "name": "feber og luftveissymptomer hos barn"
+}

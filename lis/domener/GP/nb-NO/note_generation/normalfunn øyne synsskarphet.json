@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av synsskarphet (øyne). Kommando: «Sett inn normalfunn Øyne Synsskarphet». Også kalt normalfunn synsskarphet, normal synsskarphet, øyne synsskarphet, visus, synstest.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Visus høyre 00 og venstre 00, målt med/uten korreksjon. Eventuelt nærsyn: TEKST.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn øyne synsskarphet"
+}

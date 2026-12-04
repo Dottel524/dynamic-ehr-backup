@@ -1,0 +1,8 @@
+{
+  "description": "Ortoptisk skjeleundersøkelse (META) ved orthoforie (normal øyestilling (ortoforia)) uten briller: visus, cover test, motilitet, konvergens og stereosyn. Også kalt ortoforie, normal øyestilling, skjelekontroll, META orthoforie uten briller, skjelekontroll uten briller.",
+  "macros": {
+    "Funn": "VOD: XX\n\nVOD: XX\n\nCT: XX N: orthoforie\n\n      A: orthoforie\n\nMot: XX\n\nConv: XX cm inn til nese\n\nStereo: Lang XX TNO XX",
+    "Kontakttype": "Konsultasjon – Kontroll"
+  },
+  "name": "meta: orthoforie u briller (mh)"
+}

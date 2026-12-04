@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av tale og tankeforløp (psykisk helse). Kommando: «Sett inn normalfunn Psykisk helse Tale og tankeforløp». Også kalt normalfunn tale og tankeforløp, normal tale og tankeforløp, psykisk helse tale og tankeforløp.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Normal taleflyt. Tankeforløpet fremstår sammenhengende og målrettet.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn psykisk helse tale og tankeforløp"
+}

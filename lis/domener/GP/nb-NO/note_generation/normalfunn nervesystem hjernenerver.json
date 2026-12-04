@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av hjernenerver (nervesystem). Kommando: «Sett inn normalfunn Nervesystem Hjernenerver». Også kalt normalfunn hjernenerver, normal hjernenerver, nervesystem hjernenerver, CN, kranialnerver.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Undersøkte hjernenerver TEKST uten påvisbare utfall.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn nervesystem hjernenerver"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Første samtale om røykeslutt (tobakksavvenning, GEB). Røykeanamnese, tidlegare forsøk, kompliserande sjukdom som KOLS, motivasjon og plan med nikotinerstatning eller medisin. Også kalla tobakksavvenning, snusslutt, slutte å røyke, nikotinerstatning, GEB.",
+  "macros": {
+    "Anamnese": "RØYKESLUTT 1. KONSULTASJON (GEB)\nRøykeanamnese: har røykt 00 dagleg sidan 00-alder. \nKompliserande sjukdom: KOLS? Hjerte/kar-sjukdom? \nTidlegare erfaring med å slutta:\nProblem/utfordring? \nMotivasjon for endring? \nBarrierer?",
+    "Andre undersøkelser": "",
+    "Diagnose": "A23 Risiko pga tobakksbruk\nP17 Tobakk misbruk/skadelig bruk\nA99 Rådgivning om røykeslutt",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Risiko for sjukdom",
+    "Takst": "2ad, 2dd, 101",
+    "Tiltak": "Slutta.no appen.\nHjelpemidler (nikotin? medikamenter?)?\nMotiverande samtale (GEB) livsstil/mosjon/vekt.\nPlan for endring:\nKontroll/vidare oppfølging: ",
+    "Vurdering": ""
+  },
+  "name": "røykeslutt 1. konsultasjon (geb)"
+}

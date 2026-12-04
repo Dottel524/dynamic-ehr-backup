@@ -1,0 +1,14 @@
+{
+  "description": "Testmal for vaksinasjon mot covid-19 innanfor vaksinasjonsprogrammet, med takst og observasjon i 20 minutt. Også kalla covid-vaksine test, koronavaksine test, testmal vaksinasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Takst": "Pvc",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon kun covid (med takst) i program - test (vk)"
+}

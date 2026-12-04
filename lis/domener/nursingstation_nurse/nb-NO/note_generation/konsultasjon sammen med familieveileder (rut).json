@@ -1,0 +1,7 @@
+{
+  "description": "Konsultasjon gjennomført sammen med familieveileder etter samtykke fra foreldrene. Tema er oppfølging og vurdering av videre tiltak. Også kalt felles samtale, familieteam, samarbeid.",
+  "macros": {
+    "Aktuelt": "Konsultasjonen ble gjennomført sammen med familieveileder etter foreldrenes samtykke. Tema var oppfølging og vurdering av videre tiltak."
+  },
+  "name": "konsultasjon sammen med familieveileder (rut)"
+}

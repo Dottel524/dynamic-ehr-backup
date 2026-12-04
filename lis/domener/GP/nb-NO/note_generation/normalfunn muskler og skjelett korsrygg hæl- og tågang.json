@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av hæl- og tågang (muskler og skjelett, korsrygg). Kommando: «Sett inn normalfunn Muskler og skjelett Korsrygg Hæl- og tågang». Også kalt normalfunn hæl- og tågang, normal hæl- og tågang, muskler og skjelett hæl- og tågang.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Går på hæler og tær uten vansker eller tydelig sidesvakhet.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett korsrygg hæl- og tågang"
+}

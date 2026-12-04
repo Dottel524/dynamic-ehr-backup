@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med permanent urinkateter som kjem for kateterskifte hjå spesialist. Skifte av kateter (blærekateter, kateterisering) og informasjon om stell. Også kalla KAD, permanent kateter, blærekateter, bytte av kateter.",
+  "macros": {
+    "Anamnese": "Kjem for kateterskift permanent kateter. Ingen plager.",
+    "Andre undersøkelser": "",
+    "Diagnose": "U53 Kateterisering/intub/dilatasjon",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Oppfølging/kontroll",
+    "Takst": "2ad, 2dd, 149a, 105, 10c, 2cd",
+    "Tiltak": "Kateterskift permanent kateter CH 18/10ml. Ukomplisert. Nytt skifte om 3 mnd. Rekontakt v problem. ",
+    "Vurdering": ""
+  },
+  "name": "kateterskift (spesialist)"
+}

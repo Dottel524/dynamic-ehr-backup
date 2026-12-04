@@ -1,0 +1,14 @@
+{
+  "description": "Vaksinasjon med pneumokokkvaksine Prevenar 20 (PNE20) innanfor vaksinasjonsprogrammet, med takst og observasjon i 20 minutt. Også kalla Prevenar 20, pneumokokkvaksine, pne20 i program, lungebetennelsesvaksine.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Takst": "Pvp",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon kun pne20 (med takst) i program"
+}

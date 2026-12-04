@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for muskler og skjelett, albue (4 undersøkelser). Kommando: «Sett inn normalstatus albue». Også kalt normalstatus albue, status albue, normalfunn albue, muskel skjelett albue.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Inspeksjon og palpasjon: Ingen hevelse, rødhet eller palpasjonsømhet over albueleddet, epikondylene eller olecranon.\nBevegelighet: Fleksjon, ekstensjon, pronasjon og supinasjon er fri og smertefri.\nMotstandstester: Ekstensjon og fleksjon av håndleddet mot motstand utløser ikke smerter over epikondylene.\nStabilitet: Albueleddet er stabilt ved forsiktig valgus- og varusstress.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus muskler og skjelett albue"
+}

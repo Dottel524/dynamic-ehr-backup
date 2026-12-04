@@ -1,0 +1,8 @@
+{
+  "description": "Første konsultation om behandling af overvægt med Wegovy: vægt og BMI, tidligere vægttabsforsøg, komorbiditet, kontraindikationer, information om behandling og bivirkninger og plan. Også kaldet semaglutid, vægttab, fedme.",
+  "macros": {
+    "Journalnotat": "Årskontrol overvægt\nTidligere forsøg på livsstilsintervention: Ja/Nej (kostomlægning, motion):\nPatientens mål: XX\n\nKRAM: se resume",
+    "Objektivt": "Obj: XX\nvægt:   XX højde:   XX BMI:  XX blodtryk: XX\nLab: rp.Wegovy opstart\nPt er informeret om hyppigste og alvorlige bivirkninger og samtykker til behandling.\nIkke tidl. akut pancreatit. info om at der er stor risiko for at tage på igen efter seponering.\nPlan konf. med BV.\nopfølgning: XX"
+  },
+  "name": "overvægt (wegovy 1. kons)"
+}

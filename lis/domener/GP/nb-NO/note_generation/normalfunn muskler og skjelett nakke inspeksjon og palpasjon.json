@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av inspeksjon og palpasjon (muskler og skjelett, nakke). Kommando: «Sett inn normalfunn Muskler og skjelett Nakke Inspeksjon og palpasjon». Også kalt normalfunn inspeksjon og palpasjon, normal inspeksjon og palpasjon, muskler og skjelett inspeksjon og palpasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Nakken uten synlig feilstilling. Ingen palpasjonsømhet over nakkevirvler eller undersøkt muskulatur.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett nakke inspeksjon og palpasjon"
+}

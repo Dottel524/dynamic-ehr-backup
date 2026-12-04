@@ -1,0 +1,11 @@
+{
+  "description": "Årskontroll ved astma: anamnese, legemidler, undersøkelse, prøver, veiledning og konklusjon. Også kalt årskontroll astma, kontroll astma, astmakontroll, luftveier, inhalasjon.",
+  "macros": {
+    "Anamnese": "Kartlegg dag- og nattlige symptomer, aktivitetsbegrensning og bruk av anfallsmedisin; vurder ACT.\nRegistrer forverringer, akuttkontakter og behov for systemiske steroider siden sist.\nKartlegg allergener, tobakk, yrkeseksponering og andre utløsende forhold.\nVurder rhinitt, refluks, overvekt og andre forhold som kan påvirke symptomkontroll.",
+    "Andre undersøkelser": "Vurder spirometri eller PEF når det er relevant. Resultater dokumenteres separat.",
+    "Funn": "Uanstrengt respirasjon i hvile. Vesikulær respirasjonslyd uten hørbare pipelyder.",
+    "Tiltak": "Drøft triggerreduksjon, røykeslutt og hvordan inhalasjonsmedisin skal brukes.\nGjennomgå skriftlig egenbehandlingsplan og tiltak ved forverring.\nSamstem inhalasjonsbehandling; vurder etterlevelse, effekt, bivirkninger og inhalasjonsteknikk.",
+    "Vurdering": "Grad av symptomkontroll og forverringsrisiko: TEKST. Plan for behandling og oppfølging: TEKST."
+  },
+  "name": "årskontroll astma"
+}

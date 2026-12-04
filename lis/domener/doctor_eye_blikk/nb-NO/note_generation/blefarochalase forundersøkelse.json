@@ -1,0 +1,13 @@
+{
+  "description": "Blefarochalase forundersøkelse (diagnose: løs hud på øyelokk). Med standardtekst for anamnese, vurdering, funn. Også kalt blefarochalase forundersøkelse, slapphud, overskuddshud øvre øyelokk, øyelokksoperasjon.",
+  "macros": {
+    "Anamnese": "Henvist til undersøkelse grunnet tunge øyelokk som gir plager. Skygger til siden og må bruke pannemuskulatur for å løfte. Har/har ikke symptomer på tørre øyne i form av rusk og sandfølelse. Bruker/bruker ikke blodfortynnende medisin.",
+    "Diagnose": "H02.3 Løs hud på øyelokk",
+    "Funn": "GENERELT: Det er relativt mye løs hud som henger over ciliene og skygger. Også noe øyebrynsptose.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Optomap innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou.\nSynsfeltundersøkelse ad modum Donders: Utfall øvre/superotemporalt/temporalt synsfelt. ",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi\nCXDP00 Fotografisk opptak av øyets ytre deler",
+    "Takst": "3ad, 4b1, 4e, 400, 403a, 404b*2, 404a*2, 405a*2",
+    "Vurdering": "Det foreligger medisinsk indikasjon for blefarochalase-operasjon begge øvre øyelokk. Øyebrynsptose vil begrense effekt noe. Det er gitt informasjon om operasjon og risiko, samt tatt bilde. Pasienten får time til operasjon hos NAVN."
+  },
+  "name": "blefarochalase forundersøkelse"
+}

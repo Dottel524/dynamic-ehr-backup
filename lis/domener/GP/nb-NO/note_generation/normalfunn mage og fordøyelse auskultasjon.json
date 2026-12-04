@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av auskultasjon (mage og fordøyelse). Kommando: «Sett inn normalfunn Mage og fordøyelse Auskultasjon». Også kalt normalfunn auskultasjon, normal auskultasjon, mage og fordøyelse auskultasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Normale tarmlyder ved auskultasjon.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn mage og fordøyelse auskultasjon"
+}

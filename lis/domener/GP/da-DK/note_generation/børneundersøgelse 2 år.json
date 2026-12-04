@@ -1,0 +1,10 @@
+{
+  "description": "Børneundersøgelse ved 2 år: sygdomme siden sidst, kontakt og tillid, psykomotorisk udvikling, objektiv undersøgelse, vurdering og plan. Også kaldet 2-års undersøgelse, børnecheck.",
+  "macros": {
+    "Journalnotat": "Børneundersøgelse 2 år\nIngen væsentlige sygdomme siden sidst.\n\nAlderssvarende kontakt og tillid til omgivelser. Alderssvarende psykomotorik udvikling (kan gå på trapper,stable klodser, sprog , forstår korte beskeder).",
+    "Objektivt": "Obj: God AT.\nØjne: Ingen skelen. Fixerede og koordinerede øjenbevægelser. Normal rød refleks uden tegn til  kataract/retinoblastom.\nOto: ia.\nCO: ia,\nSt p et c: ia\nAbd: ia\nYdre gen: testes i scrotum",
+    "Plan": "plan: Fortsæt med D-vitamin tilskud 10ug til 4 årsalder - herefter 5-10ug dgl oktober til og med april.",
+    "Vurdering": "V: fin trivsel"
+  },
+  "name": "børneundersøgelse 2 år"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Oppfølgingssamtale om røykeslutt (tobakksavvenning, GEB). Røyking sidan sist, utfordringar, motivasjon og vidare støtte og behandling. Også kalla tobakksavvenning, snusslutt, slutte å røyke, nikotinerstatning, GEB.",
+  "macros": {
+    "Anamnese": "RØYKESLUTT KONSULTASJON oppfølging (GEB)\nRøykeanamnese: sidan sist \nProblem/utfordring? \nMotivasjon for endring? \nBarrierer?",
+    "Andre undersøkelser": "",
+    "Diagnose": "A23 Risiko pga tobakksbruk\nP17 Tobakk misbruk/skadelig bruk\nA99 Rådgivning om røykeslutt",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Risiko for sjukdom",
+    "Takst": "2ad, 2dd, 101",
+    "Tiltak": "Slutta.no appen.\nMotiverande samtale (GEB) livsstil/mosjon/vekt. \nPlan for endring:\nKontroll/vidare oppfølging: ",
+    "Vurdering": ""
+  },
+  "name": "røykeslutt konsultasjon oppfølging (geb)"
+}

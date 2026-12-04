@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av ekg (hjerte og kar). Kommando: «Sett inn normalfunn Hjerte og kar EKG». Også kalt normalfunn ekg, normal ekg, hjerte og kar ekg, hjerte-EKG, hjerterytme.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Sinusrytme, frekvens 00/min. Ingen akutte ST-T-forandringer. Øvrige funn: TEKST.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn hjerte og kar ekg"
+}

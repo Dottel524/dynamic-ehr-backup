@@ -1,0 +1,9 @@
+{
+  "description": "Ortoptisk skjeleundersøkelse (META) ved exotropie (utoverskjeling) uten briller: visus, cover test, motilitet, konvergens og stereosyn. Også kalt exotropi, utoverskjeling, skjeling utover, META exotropie uten briller, skjelekontroll uten briller.",
+  "macros": {
+    "Anamnese": "Det er stabilt med skjeling sier fosterfaren. Han skjeler med høyre øyet og på kvelden ser de mer feil hodestilling. Han løfte haken opp når han ser på TV og det føler de har blitt verre. Han klager ikke over øynene eller hodepine. Han snakker fremdeles ikke og han er under utredning for det. (de tror det har med hans start av livet å gjøre?)",
+    "Funn": "VOD: XX\n\nVOS: XX\n\nCT: XX N: exotropie\n\n      A: exotropie\n\nMot: XX\n\nConv.: XX cm inn til nese\n\nPCT: XX N: exo\n\n        A: exo\n\nStereo: TNO XX Lang XX",
+    "Kontakttype": "Konsultasjon – Kontroll"
+  },
+  "name": "meta: exotropie u briller (mh)"
+}

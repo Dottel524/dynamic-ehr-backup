@@ -1,0 +1,7 @@
+{
+  "description": "Åpning av skjemaet «Furst – Molekylærbiologi» for prøvetaking i helsestasjon for ungdom (HFU). Også kalt Fürst, laboratoriebestilling, rekvisisjon.",
+  "macros": {
+    "Skjema": "Furst - Molekylærbiologi (Fürst)"
+  },
+  "name": "hfu furst (rut)"
+}

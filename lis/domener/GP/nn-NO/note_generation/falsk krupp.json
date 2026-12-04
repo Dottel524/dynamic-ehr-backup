@@ -1,0 +1,14 @@
+{
+  "description": "Barn med forkjøling i nokre dagar som siste nettene har vakna med tung pust, inspiratorisk stridor og gøyande hoste (falsk krupp, laryngitt). Vurdering av allmenntilstand og behandling. Også kalla krupp, laryngitt, bjeffehoste, stridor hos barn.",
+  "macros": {
+    "Anamnese": "ØLI 00 dagar, siste nettene vakna med tung pust (inspiratorisk stridor) og gøyande hoste. Allmenntilstanden god på dagtid.  ",
+    "Andre undersøkelser": "",
+    "Diagnose": "R77 Falsk krupp",
+    "Funn": "God allmenntilstand. Ikkje medteken. Gir god kontakt. Tungpusta? Inndragningar jugulum/epigastrium/intercostalt? Oto: ua. Fauces: lett inj utan puss/adenitt. Pulm: ua.",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Råd ved falsk krupp: Ha det kjøleg på soverommet, elevert hovudende. Ved anfall: ta opp, pusta kald luft i ope vindauge. Dersom ille trass 30 min med dette: LV for inhalasjonsmedisiner. \n(ev Betapred tbl 0,5mg <10kg: 8 tbl >10kg: 12 tbl i eingongsdose.  )",
+    "Vurdering": "Falsk krupp.  "
+  },
+  "name": "falsk krupp"
+}

@@ -1,0 +1,9 @@
+{
+  "description": "Børneundersøgelse ved 1 år: sygdomme siden sidst, samspil, kost, psykomotorisk udvikling, objektiv undersøgelse (kranie, øjne, ører, hjerte, lunger, abdomen, hofter), vurdering og vaccination. Også kaldet 1-års undersøgelse, børnecheck.",
+  "macros": {
+    "Journalnotat": "Børneundersøgelse 1 år\n\nIngen væsentlige sygdomme siden sidst. Godt samspil i familien.\n\nFår alsidig kost. Alderssvarende psykomotorisk udvikling (Kravler, leger i siddende stilling, kan gå.) og begyndende sprog/pludrer.",
+    "Objektivt": "Obj.: God AT. Fin kontakt.\nKranie: ia.\nØjne: Ingen skelen. Fixerede og koordinerede øjenbevægelser. Normal rød refleks uden tegn til  kataract/retinoblastom\nOto: ia. Reagerer på lyd.\nØrer: Otoskopi, hørelse: ia.\nCO: XX Tænder: Frembrud og hygiejne.\nSt c: XX ia St. p: ia.\nAbd.: ia.\nYdre gen.: +/+ testis i scrotum. Nat feminine\nMotorik: alderssvarende.",
+    "Vurdering": "Vurdering: fin trivsel\n\nDiTeKiPol III i ve. lår + Hib IÍI + Prevenar III i hø. lår\nInformation om bivirkninger"
+  },
+  "name": "børneundersøgelse 1 år"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Dialog med arbeidsgjevar og pasient om tilrettelegging på arbeidsplassen i samband med vurdering av sjukmelding, med dialogmelding til Nav om innhald og plan. Også kalla dialogmøte, tilrettelegging arbeidsplass, dialogmelding Nav, SM-dialog, arbeidsgjevarsamtale, L5.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Dialog om tilrettelegging på arbeidsplassen med både arbeidsgjevar og pas i samband med vurdering av SM. Dialogmelding om innhald/plan til Nav.",
+    "Vurdering": ""
+  },
+  "name": "sm-dialog om tilrettelegging m arb.gjevar og pas - l5 (vk)"
+}

@@ -1,0 +1,9 @@
+{
+  "description": "BK_ny pas_2. Med standardtekst for anamnese, funn. Også kalt bk_ny pas_2.",
+  "macros": {
+    "Anamnese": "Henvist fra fastlege for øyeundersøkelse grunnet XX.\nØye anamnese: Tidligere øyefrisk. Bruker/bruker-ikke linser.\nGenerell anamnese: Frisk ellers.",
+    "Funn": "Øyets omgivelser: aldersnormale forhold\nOptomap foto + spaltelampe:\nOD: blek bulbus, klar cornea, klart i ca, pen iris, tilnærmet klar linse. Klart i sentrale corpus. Papille med normal farve og ekskavasjon, pent i macula, tilliggende netthinne.\nOS: blek bulbus, klar cornea, klart i ca, pen iris, tilnærmet klar linse. Klart i sentrale corpus. Papille med normal farve og ekskavasjon, pent i macula, tilliggende netthinne.\nSynsfelt ad modum Donders: od: normale yttergrenser os: normale yttergrenser\nIOP (GAT): od:  XX mm Hg. os:  XX mmHg",
+    "Prosedyre": "CGFT00 Ultralyd biomikroskopi av hornhinne\nCXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi"
+  },
+  "name": "bk_ny pas_2 (bk)"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av bevegelighet (muskler og skjelett, brystrygg). Kommando: «Sett inn normalfunn Muskler og skjelett Brystrygg Bevegelighet». Også kalt normalfunn bevegelighet, normal bevegelighet, muskler og skjelett bevegelighet.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Rotasjon og sidebøy i brystryggen er fri og smertefri.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett brystrygg bevegelighet"
+}

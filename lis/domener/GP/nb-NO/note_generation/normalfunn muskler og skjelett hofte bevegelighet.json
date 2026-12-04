@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av bevegelighet (muskler og skjelett, hofte). Kommando: «Sett inn normalfunn Muskler og skjelett Hofte Bevegelighet». Også kalt normalfunn bevegelighet, normal bevegelighet, muskler og skjelett bevegelighet.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Fleksjon, ekstensjon, abduksjon og innad- og utadrotasjon er fri og smertefri.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett hofte bevegelighet"
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Gruppesamtale om helse for elever i 8. klasse i skolehelsetjenesten. Gjennomgang av temaene helse, trivsel, søvn, kosthold, fysisk aktivitet, rusmidler, vold og overgrep, med individuell vekstmåling. Også kalt helsesamtale 8. trinn, gruppe, ungdomsskole.",
+  "macros": {
+    "Aktuelt": "Eleven har deltatt i gruppe på 8. klasse helsesamtale. Gått igjennom temaene helse, trivsel, søvn, kosthold, fysisk aktivitet, rusmidler, vold og overgrep. \nUnder vekstmåling som utføres individuelt opplyses det om at vanskelige tanker kan dukke opp når vi snakker om dette, enten det gjelder en selv eller andre og at eleven er hjertelig velkommen tilbake for å prate mer en annen gang.",
+    "Kontakttype": "Gruppe – 8.klasse Helsesamtale"
+  },
+  "name": "8.klasse helsesamtale gruppe (mbe)"
+}

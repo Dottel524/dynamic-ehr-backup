@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for nervesystem (9 undersøkelser). Kommando: «Sett inn normalstatus Nervesystem». Også kalt normalstatus nervesystem, status nervesystem, normalfunn nervesystem, nevrologi, nevrologisk status.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Bevissthet og orientering: Våken og klar, orientert for tid, sted og situasjon.\nTalen er klar og forståelig uten påvisbar dysartri eller afasi i samtalen.\nHjernenerver: Undersøkte hjernenerver TEKST uten påvisbare utfall.\nKraft: Normal kraft i undersøkte muskelgrupper i over- og underekstremiteter, symmetrisk bilateralt.\nSensibilitet: Berøringssans intakt og symmetrisk i undersøkte områder TEKST.\nReflekser: Senereflekser TEKST symmetriske bilateralt.\nKoordinasjon: Finger-nese- og hæl-kne-prøve utføres uten ataksi.\nGange og balanse: Normal gange. Står støtt med samlede ben; Rombergs prøve negativ.\nPlantarrefleks med fleksjon bilateralt.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus nervesystem"
+}

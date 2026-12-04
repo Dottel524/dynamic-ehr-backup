@@ -1,0 +1,13 @@
+{
+  "description": "Barn henvisning normal status (diagnose: undersøkelse av øyne og syn). Med standardtekst for anamnese, vurdering, funn. Også kalt barn henvisning normal status, henvise, sende henvisning, barneundersøkelse, øyeundersøkelse hos barn.",
+  "macros": {
+    "Anamnese": "Henvist for undersøkelse. Kommer med mor/far. Generelt stort sett frisk.",
+    "Diagnose": "Z01.0 Undersøkelse av øyne og syn",
+    "Funn": "GENERELT: Rettstilte øyne\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Optomap: Innsyn til velavgrensede papiller, normalt karforløp. Pene forhold i makula og ingen sikre forandringer ellers i fundus ou.\nLang stereo test +++, konvergens til nesen. ",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Prosedyre": "CKDP10 Fundusfotografi\nCXX99 Annen øyeundersøkelse",
+    "Takst": "3ad, 4e, 4b1, 400, 408a",
+    "Vurdering": "Normalt visus, samsyn og ingen manifest strabisme. Kontroll ved behov."
+  },
+  "name": "barn henvisning normal status"
+}

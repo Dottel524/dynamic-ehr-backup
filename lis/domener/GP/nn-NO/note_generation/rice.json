@@ -1,0 +1,12 @@
+{
+  "description": "Råd ved akutt skade etter RICE-prinsippet: ro og avlasting, is og kjøling, kompresjon med elastisk bandasje og elevasjon. Også kalla RICE, PRICE, skadebehandling, forstuing, stuka, ankelskade råd, kjøling skade.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Tiltak": "RICE (Ro/kvile/avlasting første 1-2 døgn. Is/kjøl ned skadeområdet i intervall på 15 min og vent minimum 15 min før ny nedkjøling første dag. Kompresjon (elastisk bandasje) av skadeområdet første døgna. Elevasjon (heving) av  den skadde kroppsdelen høgare/på same nivå som hjertet). Etter første 2 døgna er det viktig med gradvis/rask mobilisering til normal bruk. ",
+    "Vurdering": ""
+  },
+  "name": "rice"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Telefonråd ved sår hals utan høg feber eller uttalt sjukdomskjensle: symptomatisk behandling og forklaring om at antibiotika som regel ikkje trengst. Også kalla halsbetennelse, vondt i halsen, tonsillitt, halsvondt, sår i halsen, telefonråd.",
+  "macros": {
+    "Anamnese": "Sår hals i ? dg. Ikkje høgfebril eller uttalt slapp/medteken.",
+    "Andre undersøkelser": "",
+    "Diagnose": "R74 Halsbetennelse akutt INA",
+    "Funn": "",
+    "Kontakttype": "Telefon – Syk/skade",
+    "Takst": "1bd",
+    "Tiltak": "Halsbetennelse skal uansett helst ikkje behandlast med antibiotika/penicillin - kun ved uttale plager: Vanlegvis går den greit over på symptomatisk behandling (rikeleg drikke, paracet v/behov). Legekontakt ved uttalt sår hals (store vanskar med mat/drikke) eller dersom tiltakande slapp/medteken/høgfebril.",
+    "Vurdering": ""
+  },
+  "name": "sår hals"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med øyreverk og eventuell feber eller renning (akutt mellomøyrebetennelse, otitis media, AOM). Vurdering av allmenntilstand, spebarn og små barn og behandling med smertelindring eller antibiotika. Også kalla AOM, mellomøyrebetennelse, otitt, øyreverk, otitis media.",
+  "macros": {
+    "Anamnese": "Øyreverk høgre/venstre s, ev feber/renning. Obs alm.tilstand/spebarn <1 år/barn <2 år med dobbelsidig/øyrebarn (>2 øyrebetennelser siste 6 mnd eller >3 øyrebetennelser siste året)",
+    "Andre undersøkelser": "",
+    "Diagnose": "H71 Mellomørebetennelse akutt",
+    "Funn": "God alm.tilstand. Oto: inj trommehinne høgre/venstre s. Fauces: lett inj utan puss/adenitt.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Symptomatisk beh (nasespray, paracet v/smerter/høg feber) dei første 3 dg.  Ev PC (ev vente-og-sjå rp). Legekontakt ved manglande effekt av ab. ila 2-3 dg eller anna forverring.  \nAntibiotika ved:\n->3 dg utan betring\n-uttalte symptom/nedsett allmenntilstand\n-spebarn <1 år\n-barn <2 år med dobbelsidig øyrebetennelse\n-øyrebarn \n\nKontroll etter 2-3 mnd. Obs hørsel. ",
+    "Vurdering": ""
+  },
+  "name": "øyrebetennelse (aom)"
+}

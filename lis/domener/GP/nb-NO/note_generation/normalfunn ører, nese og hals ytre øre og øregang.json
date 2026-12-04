@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av ytre øre og øregang (ører, nese og hals). Kommando: «Sett inn normalfunn Ører, nese og hals Ytre øre og øregang». Også kalt normalfunn ytre øre og øregang, normal ytre øre og øregang, ører, nese og hals ytre øre og øregang.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ytre øre og øregang upåfallende, uten rødhet, hevelse eller sekresjon.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn ører, nese og hals ytre øre og øregang"
+}

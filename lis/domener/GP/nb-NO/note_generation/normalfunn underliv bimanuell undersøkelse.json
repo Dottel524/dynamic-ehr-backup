@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av bimanuell undersøkelse (underliv). Kommando: «Sett inn normalfunn Underliv Bimanuell undersøkelse». Også kalt normalfunn bimanuell undersøkelse, normal bimanuell undersøkelse, underliv bimanuell undersøkelse.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Uterus og adnexregion uten palpasjonsømhet eller palpabel oppfylning.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn underliv bimanuell undersøkelse"
+}

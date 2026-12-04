@@ -1,0 +1,11 @@
+{
+  "description": "Vannlatingsplager og mulig cystitt: anamnese, funn, vurdering, tiltak, råd og oppfølging. Også kalt vannlatingsplager og mulig cystitt, UVI, urinveisinfeksjon, blærekatarr, cystitt.",
+  "macros": {
+    "Anamnese": "Vannlatingsplager i 00 dager, med ingen/lett/uttalt svie, ingen/lett/uttalt hyppighet, ingen/lett/uttalt vannlatingstrang og ingen/lett/uttalt synlig blod. Tidligere episoder: TEKST.\nFeber ja/nei, flankesmerter ja/nei, graviditet ja/nei, kateter ja/nei, kjent urinveissykdom og immunsvikt ja/nei.\nUtflod eller genital irritasjon ja/nei. Seksuell smitterisiko og andre relevante symptomer: TEKST.",
+    "Andre undersøkelser": "Urinundersøkelse og eventuell dyrkning vurdert: TEKST. Resultater dokumenteres separat.",
+    "Funn": "Upåvirket allmenntilstand. Abdomen myk og uøm. Ingen bankeømhet over nyrelosjene.",
+    "Tiltak": "Avtalt behandling: TEKST. Behandlingsvalg begrunnet i symptomer, pasientgruppe og eventuell prøvetaking.\nInformert om forventet forløp og ny kontakt ved manglende bedring. Rask vurdering ved feber, flankesmerter eller påvirket allmenntilstand.",
+    "Vurdering": "Klinisk vurdering: TEKST. Mulig øvre urinveisinfeksjon og kompliserende forhold vurdert: TEKST."
+  },
+  "name": "vannlatingsplager og mulig cystitt"
+}

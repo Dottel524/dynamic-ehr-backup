@@ -1,0 +1,11 @@
+{
+  "description": "Jobbfokusert samtale med sjukmeldt pasient om arbeidsevne, funksjon og moglegheiter for tilrettelegging i jobb. Oppsummering går til Nav som dialogmelding eller i sjukmeldinga. Også kalla jobbfokusert samtale, arbeidsfokusert samtale, SM-samtale, arbeidsevne, 2SM.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Jobbfokusert samtale. Helserelatert samtale om arbeid og jobbmestring for pas som er SM.  (arbeidsevne, funksjon og tilretteleggingsmuligheiter i jobb). Oppsummering sendast NAV som dialogmelding eller i SM. ",
+    "Vurdering": ""
+  },
+  "name": "sm-jobbfokusert samtale med pas som er sm - 2sm (vk)"
+}

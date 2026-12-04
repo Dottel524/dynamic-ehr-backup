@@ -1,0 +1,11 @@
+{
+  "description": "Magesmerter: anamnese, funn, vurdering, tiltak, råd og oppfølging. Også kalt magesmerter, vondt i magen, abdominalsmerter, buksmerter.",
+  "macros": {
+    "Anamnese": "Magesmerter med debut TEKST, varighet 00 timer/dager/uker/måneder og lokalisasjon TEKST. Intensitet og utvikling TEKST. Sammenheng med måltid eller avføring TEKST.\nFeber ja/nei, oppkast ja/nei, avføringsendring ja/nei, blødning ja/nei, vannlatingssymptomer ja/nei og eventuell graviditetsmulighet ja/nei.\nTidligere bukoperasjon ja/nei, relevante sykdommer TEKST, legemidler TEKST og familieforhold TEKST.",
+    "Andre undersøkelser": "",
+    "Funn": "Upåvirket allmenntilstand. Abdomen myk og uøm uten slippømhet eller palpabel oppfylning.",
+    "Tiltak": "Avtalt plan: TEKST, inkludert eventuell observasjon, supplerende undersøkelse eller henvisning.\nInformert om TEKST, inkludert væske, tilpasset kost og eventuell symptomlindring der dette er forsvarlig.\nAvtalt revurdering TEKST. Rask vurdering ved økende smerter, påvirket allmenntilstand, vedvarende oppkast eller blødning.",
+    "Vurdering": "Samlet vurdering TEKST. Aktuelle differensialdiagnoser og behov for akutt utredning: TEKST."
+  },
+  "name": "magesmerter"
+}

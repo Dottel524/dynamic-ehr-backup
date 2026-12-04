@@ -1,0 +1,15 @@
+{
+  "description": "Kvinne som kjem for innsetjing av spiral (IUD, Mirena, kobberspiral) som prevensjon. Underlivsundersøking, prøvetaking, lokalbedøving og informasjon om oppfølging. Også kalla IUD, innlegging av spiral, Mirena, Kyleena, kobberspiral.",
+  "macros": {
+    "Anamnese": "Kjem for IUD. Underlivsfrisk/frisk.",
+    "Andre undersøkelser": "",
+    "Diagnose": "W12 Prevensjon spiral innsetting",
+    "Funn": "GU: uterus antevertert, sondemål 7cm, u.a.",
+    "Kontakttype": "Konsultasjon – Prevensjon",
+    "Skjema": "Journalvedlegg for hormonspiral",
+    "Takst": "2ad, 2dd, 2cd, 2cdd, 105, 10c, 100",
+    "Tiltak": "Prev.veil. Innlegging Mirena 5 års IUD, ukomplisert. (Lot: NAVN). Evt ktr etter 3 mnd, cyt.prøve etter Lab si tilråding, og kontakt ved behov.",
+    "Vurdering": ""
+  },
+  "name": "iud innsetting spiral"
+}

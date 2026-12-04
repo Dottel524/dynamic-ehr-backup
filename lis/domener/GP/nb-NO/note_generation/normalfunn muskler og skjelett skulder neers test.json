@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av neers test (muskler og skjelett, skulder). Kommando: «Sett inn normalfunn Muskler og skjelett Skulder Neers test». Også kalt normalfunn neers test, normal neers test, muskler og skjelett neers test, impingement test.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Neers test utløser ikke kjent skuldersmerte.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett skulder neers test"
+}

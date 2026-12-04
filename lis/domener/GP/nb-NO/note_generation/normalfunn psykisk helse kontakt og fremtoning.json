@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av kontakt og fremtoning (psykisk helse). Kommando: «Sett inn normalfunn Psykisk helse Kontakt og fremtoning». Også kalt normalfunn kontakt og fremtoning, normal kontakt og fremtoning, psykisk helse kontakt og fremtoning.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "God kontakt under samtalen. Fremtoning og atferd tilpasset situasjonen.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn psykisk helse kontakt og fremtoning"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av hals og lymfeknuter (ører, nese og hals). Kommando: «Sett inn normalfunn Ører, nese og hals Hals og lymfeknuter». Også kalt normalfunn hals og lymfeknuter, normal hals og lymfeknuter, ører, nese og hals hals og lymfeknuter.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen palpabel patologisk forstørrede lymfeknuter på halsen.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn ører, nese og hals hals og lymfeknuter"
+}

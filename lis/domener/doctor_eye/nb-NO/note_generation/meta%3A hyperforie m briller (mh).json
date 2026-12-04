@@ -1,0 +1,9 @@
+{
+  "description": "Ortoptisk skjeleundersøkelse (META) ved hyperforie (latent oppoverskjeling) med briller: visus, cover test, motilitet, konvergens og stereosyn. Også kalt hyperforie, oppoverskjeling, vertikal skjeling, META hyperforie med briller, skjelekontroll med briller.",
+  "macros": {
+    "Diagnose": "H53.2 Dobbeltsyn\nH50.2 Vertikal konkomiterende skjeling",
+    "Funn": "VOD: XX c.c.: XX\n\nVOS: XX c.c.: XX\n\nCT: N c.c.: hyperforie              s.c.: hyperforie\n\n     A c.c.: hyperforie\n\nMot: XX\n\nConv: XX\n\nPCT: N c.c.:           XX s.c.: XX\n\n        A c.c.: XX\n\nStereo: XX",
+    "Kontakttype": "Konsultasjon – Kontroll"
+  },
+  "name": "meta: hyperforie m briller (mh)"
+}

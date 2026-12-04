@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av thompsons test (muskler og skjelett, ankel og fot). Kommando: «Sett inn normalfunn Muskler og skjelett Ankel og fot Thompsons test». Også kalt normalfunn thompsons test, normal thompsons test, muskler og skjelett thompsons test, akillesruptur test.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ved kompresjon av leggmuskulaturen ses plantarfleksjon i foten.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett ankel og fot thompsons test"
+}

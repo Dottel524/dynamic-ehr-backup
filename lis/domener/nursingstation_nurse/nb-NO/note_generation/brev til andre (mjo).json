@@ -1,0 +1,7 @@
+{
+  "description": "Generell brevmal for brev til andre instanser, for eksempel fastlege, skole, barnevern eller andre samarbeidspartnere fra helsestasjonen.",
+  "macros": {
+    "Brevmal": "Åpner brevmal (ID: 70b4e62e-1e0a-4fc1-b944-0d4d0c5a67fe)"
+  },
+  "name": "brev til andre (mjo)"
+}

@@ -1,0 +1,7 @@
+{
+  "description": "Registrering av nyankommet flyktning: hvor personen kommer fra, ankomst Norge, asylmottak, bosetting i Haugesund, samtykke til innhenting av helseinformasjon og veileder i flyktningtjenesten. Også kalt ankomstsamtale, mottak, bosetting.",
+  "macros": {
+    "Aktuelt": "Flyktning fra\nAnkomst Norge\nKommer fra asylmottak\nBosetting Haugesund dato\nBosettes sammen med\nAdresse og mobil\nHar skrevet under på samtykkeerklæring for innhenting av helseinformasjon. \nVeileder i flyktningtjenesten er"
+  },
+  "name": "flyktning ankomst (rut)"
+}

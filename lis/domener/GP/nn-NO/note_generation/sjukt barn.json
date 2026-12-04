@@ -1,0 +1,14 @@
+{
+  "description": "Barn som er sjukt med symptom i nokre dagar. Vurdering av ete og drikke, urinproduksjon, feber, oppkast, allmenntilstand og undersøking, med råd til foreldra. Også kalla barn med feber, sjukt småbarn, barnekonsultasjon.",
+  "macros": {
+    "Anamnese": "Pas. har hatt symptom i form av ... i ... dagar. Et/drikk bra, og har urinproduksjon/våte bleier. Ikkje oppkast eller diare. \nForeldre er bekymra fordi...\nTidlegare stort sett frisk. \nNormalt svangerskap og fødsel. \nIngen faste medisinar eller allergiar. \nHar følgt vanleg vaksinasjonsprogram. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "A99 Helseproblem/sykdom ikke spesifisert/lokalisert",
+    "Funn": "Pas. leikar på venterommet. Normal gange, og beveger likt på alle ekstremitetar. Vaken, gir god kontakt, og er interessert i omgjevnadane. Ikkje irritabel. Ikkje nakkestiv/utslett. Normal fontanelle. Tørr/varm i huda. Ingen cyanose. Fuktige slimhinner, normal hudtonus. Kapillær fylning < 2 sekunder. Normal respirasjon, utan bruk av hjelpemuskulatur eller inndragningar. RF: 00 Puls: 00 Temp.: 00,0 SaO2: 00 Cor: Pulm: Abdomen: Collum: Otoskopi bilat: Cavum oris: Normale, sidelike refleksar.   \n",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Symptomatisk behandling (rikeleg drikke, evt paracet v behov). Observasjon. Informasjon til foreldre: Første natt med feber bør foreldra sjå til barnet to gonger: sjå at barnet søv roleg utan å vera tung i pusten, at det ikkje har petekkier og at det er lett å vekka. Legekontakt ved forverring (allmenntilstand/tungpust/manglande urinproduksjon)/manglande betring ila 3 dg.",
+    "Vurdering": ""
+  },
+  "name": "sjukt barn"
+}

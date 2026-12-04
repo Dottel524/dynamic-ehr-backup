@@ -1,0 +1,11 @@
+{
+  "description": "Tretthet og nedsatt energi: anamnese, funn, vurdering, tiltak, råd og oppfølging. Også kalt tretthet og nedsatt energi, slapphet, fatigue, utmattelse, energiløs.",
+  "macros": {
+    "Anamnese": "Tretthet i 00 dager/uker/måneder, med forløp TEKST og døgnvariasjon TEKST. Søvn TEKST, funksjonsnivå TEKST og arbeidsevne TEKST. Pasientens bekymring TEKST.\nSmerter ja/nei, tungpust ja/nei, feber ja/nei, nattesvette ja/nei, vekttap ja/nei, blødning ja/nei og øvrige symptomer TEKST.\nBelastninger TEKST, psykisk helse TEKST, rusmiddelbruk TEKST og mulige søvnforstyrrelser TEKST.",
+    "Andre undersøkelser": "",
+    "Funn": "Våken og orientert, upåvirket allmenntilstand. Målrettet klinisk undersøkelse: TEKST.",
+    "Tiltak": "Plan for målrettede undersøkelser og eventuelle prøver: TEKST. Resultater dokumenteres separat.\nOppfølging avtalt TEKST. Prøvesvar formidles TEKST. Ny vurdering ved forverring eller nye symptomer.\nLegemiddellisten samstemt. Mulige bivirkninger og endringer i bruk: TEKST.",
+    "Vurdering": "Mulige somatiske, psykiske og sosiale årsaker vurdert. Foreløpig vurdering: TEKST."
+  },
+  "name": "tretthet og nedsatt energi"
+}

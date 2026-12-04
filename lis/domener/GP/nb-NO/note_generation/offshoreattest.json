@@ -1,0 +1,11 @@
+{
+  "description": "Helseundersøkelse og attest: offshoreattest. Grunnlag, normalstatus, prøver og konklusjon (skikket uten begrensninger, varighet eller uskikket). Kommando: «Sett inn offshoreattest». Også kalt offshoreattest, offshore helseattest, helseerklæring offshore, petroleum helseattest, offshorearbeid.",
+  "macros": {
+    "Anamnese": "Helseundersøkelse for offshoreattest. Stilling TEKST, arbeidsoppgaver TEKST, beredskapsfunksjon TEKST.",
+    "Andre undersøkelser": "Urinstiks: −. Audiometri: TEKST. Øvrige undersøkelser og prøver: TEKST.",
+    "Funn": "Anamnese: i.a. BT: 000/00 mmHg. P: 00/min, regelmessig. Visus ukorr. H/V/bin.: 0,0/0,0/0,0; korr.: 0,0/0,0/0,0. Donders: −. Ishihara: normal. Hørsel: normal. Oto: −. Collum: −. Cor: −. Pulm: −. Abd: −. Hud: −. Bevegelsesapparat, nevrologi og psykisk status: i.a. Fysisk funksjon: normal. V: 00 kg. H: 00 cm.",
+    "Tiltak": "",
+    "Vurdering": "Helsekravene for arbeid på innretninger i petroleumsvirksomheten til havs er oppfylt. Helsemessig skikket til offshorearbeid uten begrensninger. Helseerklæring utstedt.\nHelseerklæring gyldig i 2 år, fra DD.MM.YYYY til DD.MM.YYYY.\nHelsekravene for offshorearbeid er ikke oppfylt grunnet TEKST. Erklæring om ikke oppfylte helsekrav utstedt. Informert om retten til å få saken behandlet av Statsforvalteren i Rogaland. Oppfølging: TEKST."
+  },
+  "name": "offshoreattest"
+}

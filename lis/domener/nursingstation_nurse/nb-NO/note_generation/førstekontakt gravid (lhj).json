@@ -1,0 +1,9 @@
+{
+  "description": "Telefonkartlegging ved førstekontakt med gravid: dato for siste menstruasjon, besøk hos lege, blodprøver, henvisning til ultralyd og tidspunkt for første kontroll hos jordmor. Også kalt ny gravid, svangerskapskontroll, jordmor, helsestasjon for gravide.",
+  "macros": {
+    "Aktuelt": "Kartlegging førstekontakt gravid.\n\nDato for siste mens: XX\nHar du vært hos lege: XX\nHar du tatt blodprøver: XX\nEr du henvist til ultralyd: XX\n\nNår hadde/har du time hos fastlege: XX\nHvis du  har vært hos legen er første kontroll hos jordmor par uker etterpå.\n\nAndre opplysninger: XX\n\nFår beskjed om at hun får tilsendt time.\n\nHar du behov for tolk: XX  Hvis ja, hvilket språk: XX",
+    "Diagnose": "W781 Svangerskapskontroll",
+    "Kontakttype": "Telefon fra – Registrering"
+  },
+  "name": "førstekontakt gravid (lhj)"
+}

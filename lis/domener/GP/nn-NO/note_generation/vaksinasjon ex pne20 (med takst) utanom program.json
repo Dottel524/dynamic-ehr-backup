@@ -1,0 +1,14 @@
+{
+  "description": "Vaksinasjon med pneumokokkvaksine Prevenar 20 (PNE20) utanfor vaksinasjonsprogrammet, ex-variant, med takst og observasjon i 20 minutt. Også kalla ex pne20, Prevenar 20, pneumokokkvaksine utanom program, lungebetennelsesvaksine.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Takst": "Vaks ex p",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon ex pne20 (med takst) utanom program"
+}

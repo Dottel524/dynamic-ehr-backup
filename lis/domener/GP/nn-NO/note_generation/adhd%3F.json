@@ -1,0 +1,15 @@
+{
+  "description": "Foreldre, skule, PPT eller pasient ynskjer utgreiing for ADHD (konsentrasjonsvanskar, uro, impulsivitet). Avklaring av føremål med henvising, symptom, funksjon og bekreftande diagnostikk eller behandlingsoppstart. Også kalla ADD, hyperkinetisk forstyrring, konsentrasjonsvanskar, utgreiing barn og vaksne.",
+  "macros": {
+    "Anamnese": "Foreldra/skule/PPT/pas ynskjer utgreiing ift ADHD: Formål med henv? Bekreftande diagnostikk? Oppstart av behandling? Anna? \n\nADHD symptom: Konsentrasjonsvanskar, hyperaktivitet og/eller impulsivitet? Kognitive forstyrrelser?\nDebut, forløp, type, omfang og varigheit av vanskane. \nInnvirkning på funksjon i kvardagen? \n\n-Forhold rundt fødsel/svangerskap\n-Utviklingsmessige milepæler, skolegang, utdanning og arbeid, fritidsaktiviteter, interesser og andre relevante forhold for fungering i kvardagen \n-Annan psykiatrisk lidelse (tilleggslidelse eller differensialdiagnose) som depresjon, autismespekter lidelse, psykisk utviklingshemming, rusmisbruk, omsorgssvikt, psykiske belastninger / traumer, mobbing m.m?\n-Andre somatiske sjukdomar? Tidligare hovudeskade? Kramper? Medisinbruk? Søvnvanskar? Allergier?\n-Lærevanskar/psykiatri m.m. i nær familie?\n\nFølgjande 4 spørsmål er et enkelt alternativ for screening ved mistanke om ADHD hos vaksne: \n1) Plar du vera rastlaus? (For eksempel nervøs, vanskar med å sitta stille, trenar veldig mykje eller er uttalt aktiv)\n2) Plar du handla først og tenkja etterpå? (For eksempel svara før spørsmålet er ferdig stilt, spanderer for mye, eller er utålmodig)\n3) Plar du ha vanskar med å konsentrera deg? (For eksempel bli lett distrahert, avsluttar ikkje påbyrja prosjekt, blir lett lei, er glømsk eller rotete)\nOm svara på spørsmål 1 og/eller 2 og/eller 3 er ja:\n4) Har det alltid vore slik for deg? (Så langt tilbake du kan minnast eller gjennom størstedelen av ditt liv)\nOm svaret på spørsmål 4 er ja, overveg videre utredning\n",
+    "Andre undersøkelser": "",
+    "Diagnose": "P81 ADHD?",
+    "Funn": "Generell somatisk undersøkelse inkludert vekt, blodtrykk, puls og hjerterytme\nEv. undersøkelse av syn og hørsel\nEv. orienterende nevrologisk us.\nev ASRS/Adult ADHD Self-Report Scale - V1.1  (https://legehandboka.no/handboken/skjema-kalkulatorer/skjema/psykiatri/adhd-selvtest)\n",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Lab": "Hb, kreatinin, ALAT, TSH\nEv. andre prøver ved klinisk indikasjon",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "adhd?"
+}

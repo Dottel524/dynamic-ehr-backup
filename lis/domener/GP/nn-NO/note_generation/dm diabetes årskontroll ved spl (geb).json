@@ -1,0 +1,14 @@
+{
+  "description": "Årskontroll ved diabetes gjennomført av sjukepleiar (GEB). Gjennomgang av blodsukker, HbA1c, medikamentbehandling, fotstatus, syn og livsstil, med notat til legen. Også kalla DM årskontroll sjukepleiar, GEB-kontroll, diabetessjukepleiar, DM spl.",
+  "macros": {
+    "Anamnese": "DM ÅRSKONTROLL VED SPL:\n\nDiabetes årsktr. Diabetes s XX, medikamentbeh s XX. Heime-glc: akseptabelt (f-glc <7(8), etter måltid <10(11)). Seinkompl: (hjerte/kar, føter, nyrer, auger) Augelege: 2. kvart år. Fotpleiar: - Medl DNF: ja/nei. \nInfluensavaksine sist:\nPneumokokkvaksine sist: ",
+    "Andre undersøkelser": "EKG: \nNOKLUS-årsskjema utfyllt, oppsummering kopiert til \"Vurdering\".",
+    "Diagnose": "T90 Type II diabetes",
+    "Funn": "BT: 000/00 p: 00 Høyde: 00 cm Vekt: 00 kg BMI: 00 Midjemål: 00 cm Føter: distal puls (a.dorsalis pediis/a.tibialis posterior) normal.\nMonofilamenttest: 00/8",
+    "Kontakttype": "Konsultasjon – Årskontroll",
+    "Lab": "Glukose/HBA1c lokalt + \"Årsprøver\" i Interaktor.",
+    "Tiltak": "Kont med. som no. \nMotiverande samtale (GEB) livsstil/mosjon/vekt.\nKontroll/vidare oppfølging:",
+    "Vurdering": "Mål:\nUtfordringar:\nPlan for endring:"
+  },
+  "name": "dm diabetes årskontroll ved spl (geb)"
+}

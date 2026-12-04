@@ -1,0 +1,14 @@
+{
+  "description": "Mann som er engsteleg for kjønnssjukdom (SOS, seksuelt overførbar sjukdom) etter ubeskytta sex. Kartlegging av symptom, prøvetaking for klamydia, gonoré og andre infeksjonar, og råd. Også kalla SOS, STI, seksuelt overførbar sjukdom, klamydia, gonoré, ubeskytta sex.",
+  "macros": {
+    "Anamnese": "Engst for kjønnssjukdom/SOS. Har hatt ubeskytta sex. Symptomer: ",
+    "Andre undersøkelser": "",
+    "Diagnose": "Y25 Engstelig for kjønnssykdom mann",
+    "Funn": "",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "701a, 2ad, 2dd, 705h",
+    "Tiltak": "Samtale/info - også om at us/behandling ved kjønnssjukdom/mistanke om kjønnssjukdom er gratis. Avventar prøvesvar. Avtalar oppfølging på DDFL/ktr om 1 veke for prøvesvar, ev smitteoppsporing. \nTilrår alltid kondombruk ved risiko for kjønnssjukdomsmitte.",
+    "Vurdering": "Der er ikkje grunnlag for utvida SOS-diagnostikk."
+  },
+  "name": "kjønnssjukdom/sos? (mann)"
+}

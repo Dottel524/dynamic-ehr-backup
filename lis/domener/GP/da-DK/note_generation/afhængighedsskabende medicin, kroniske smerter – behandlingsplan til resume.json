@@ -1,0 +1,7 @@
+{
+  "description": "Behandlingsplan for afhængighedsskabende medicin ved kroniske smerter: diagnose, opstartsår, medicin (tidligere og nuværende), udtrapningsforsøg og receptfornyelse, til resumé. Også kaldet opioider, smertebehandling, vanedannende medicin.",
+  "macros": {
+    "Journalnotat": "Afhængighedsskabende medicin: XX\nDiagnose: XX\nOpstart år: XX\nMedicin (tidligere/nuværende):\nUdtrapningsforsøg: XX\nReceptfornyelse ved spl. hver 3 måned. årskontrol ved læge md/år"
+  },
+  "name": "afhængighedsskabende medicin, kroniske smerter – behandlingsplan til resume"
+}

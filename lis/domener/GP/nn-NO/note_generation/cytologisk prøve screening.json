@@ -1,0 +1,14 @@
+{
+  "description": "Kvinne som kjem for livmorhalsprøve (cellprøve frå livmorhalsen, cytologi, HPV, screening) etter innkallingsbrev frå masseundersøkinga. Underlivsundersøking og prøvetaking. Også kalla celleprøve, cx.cyt, HPV-test, masseundersøking, Pap-test, cervixcytologi.",
+  "macros": {
+    "Anamnese": "Kjem for cx.cyt. Fått innkallingsbrev. Frisk/underlivsfrisk.  ",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Cytologi livmorhals screening",
+    "Funn": "GU: u.a. Tek cyt. ",
+    "Kontakttype": "Konsultasjon – Rutinekontroll",
+    "Takst": "2ad, 2dd, 2cd, 2cdd, 701a, 10b, 100",
+    "Tiltak": "Ny cx.cyt. om 3-5 år etter Lab sine råd (avtalar attendemelding på DDFL dersom tiltak er nødvendig (pas tek kontakt her på DDFL dersom ho ikkje har fått prøvesvar ila 6 veker)). Elles kontakt v behov.",
+    "Vurdering": ""
+  },
+  "name": "cytologisk prøve screening"
+}

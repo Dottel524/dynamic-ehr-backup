@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av fremre korsbånd (muskler og skjelett, kne). Kommando: «Sett inn normalfunn Muskler og skjelett Kne Fremre korsbånd». Også kalt normalfunn fremre korsbånd, normal fremre korsbånd, muskler og skjelett fremre korsbånd.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Lachmans test med fast endepunkt og uten økt fremre translasjon sammenlignet med motsatt side.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett kne fremre korsbånd"
+}

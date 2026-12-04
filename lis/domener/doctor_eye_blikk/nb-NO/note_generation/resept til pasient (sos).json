@@ -1,0 +1,11 @@
+{
+  "description": "Kort journalnotat: Resept til pasient. Også kalt resept til pasient.",
+  "macros": {
+    "Anamnese": "Sender ny resept til pasienten.",
+    "Diagnose": "Z02.9 Uspesifisert undersøkelse for administrative formål",
+    "Kontakttype": "Enkel kontakt – Reseptfornying",
+    "Prosedyre": "OBDB00 Individuell rådgivning i forebyggende hensikt",
+    "Takst": "1i"
+  },
+  "name": "resept til pasient (sos)"
+}

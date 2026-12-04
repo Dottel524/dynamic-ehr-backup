@@ -1,0 +1,14 @@
+{
+  "description": "Kvinne som har oppdaga kul i brystet (brystknute, kul i bryst) utan symptom. Spørsmål om brystkreft i slekta, klinisk brystundersøking og henvising til mammografi eller brystdiagnostikk. Også kalla brystknute, kul i bryst, brystundersøking, mammografi.",
+  "macros": {
+    "Anamnese": "Ho har oppdaga kul i venstre bryst. Ingen symptomer. Elles frisk. Ikkje brystkreft i fam/slekt. 2 barn.",
+    "Andre undersøkelser": "",
+    "Diagnose": "X19 Kul i bryst IKA kvinne",
+    "Funn": "God allmenntilstand. Mammae: druestor kul like lateralt for mamillen kl 2, velavgrensa, fast elastisk konsistens, ikkje adherent til hud/underlag. Brystvevet elles ua. Ikkje gl.svulst.",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2cd, 2cdd, 8, 2ad, 2dd",
+    "Tiltak": "Samtale/info. Henviser Brystdiagnostisk senter HUS for snarleg utgreiing (pakkeforløp).",
+    "Vurdering": ""
+  },
+  "name": "kul i brystet"
+}

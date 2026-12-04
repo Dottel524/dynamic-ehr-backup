@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av blodtrykk (hjerte og kar). Kommando: «Sett inn normalfunn Hjerte og kar Blodtrykk». Også kalt normalfunn blodtrykk, normal blodtrykk, hjerte og kar blodtrykk, BT, blodtrykksmåling.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Blodtrykk: 000/00 mmHg, målt sittende/liggende etter 00 minutters hvile.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn hjerte og kar blodtrykk"
+}

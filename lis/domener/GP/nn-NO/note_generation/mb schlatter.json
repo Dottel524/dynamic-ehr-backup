@@ -1,0 +1,14 @@
+{
+  "description": "Ungdom i vekst med smerter i kneet ved aktivitet (Morbus Osgood-Schlatter, knesmerter, kneskjel, funksjonssmerter). Vurdering, informasjon og råd om belastning og trening. Også kalla Osgood-Schlatter, knesmerter ungdom, smerte under kneskjela.",
+  "macros": {
+    "Anamnese": "Siste  00 mnd smerter høgre/venstre kne: funksjonssmerter, ikkje verk i ro/natteverk. Dette hemmar aktiviteten (gym/aktiv idrett:  ). Elles frisk. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "L15 Knesmerte INA\nL94 Schlatters sykdom",
+    "Funn": "God allmenntilstand. Vanleg hald. høgre/venstre kne: Palp.øm hevelse/oppdriving tilsv tuberositas tibiae. Kneet elles ua: Ikkje hydrops. Stabilt. McMurray neg. ",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Samtale/info om tilstand/behandlingsmogelegheiter: \n•Unngå belastande aktivitetar dersom smertene blir for plagsame\n•Grad av smerter bestemmer aktivitetsnivået. Fullstendig unngåelse av idrettsaktivitetar tilråast vanlegvis ikkje. Tvert imot er det tilrådd å driva med idrett, sjølv om pasienten har smerter\n•Begrens deiaktivitetane som forverrar smerten\n•Ved akutte smerter kan området nedkjølast med kuldepakning, ev NSAIDs gel/tbl. \n\nTilrår gode sko m oppbygning som passar foten, jogge/fotballsko med demping, ev støtdempande hælinnlegg. Oppfordrar til allsidig fys aktivitet. Unngå løping/aktivitet på hardt underlag (asfalt). Om nødvendig gradert aktivitet i perioder med mykje plager (substitusjonstrening med sykling bra då). ",
+    "Vurdering": "Mb Schlatter hos ungdom i vekstfase, som vanlegvis går gradvis over, og blir borte i løpet av 6-18 mnd hos meir enn 90%"
+  },
+  "name": "mb schlatter"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med ruskkjensle i auget etter arbeid som vinkelsliping (rusk i auge, framandlekam, hornhinne, rustring). Undersøking med fluorescein og fjerning av framandlekam. Også kalla rustring, vinkelsliping, hornhinneskade, noko i auget.",
+  "macros": {
+    "Anamnese": "Ruskkjensle høgre/venstre auget etter vinkelsliping for 00 dagar sidan. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "F76 Fremmedlegeme i øye",
+    "Funn": "Os: Ciliær/blandingsinj. Rusk/framandlekam på cornea paracentralt kl 00. Elles ua. ",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd, 100",
+    "Tiltak": "I oxybu.anestesi fjernar ein rusk/framandlekam med bommullspinne. Ved attståande fragment/rustring: henv augelege ØH for fjerning/sliping. ",
+    "Vurdering": ""
+  },
+  "name": "rusk auget framandlekam"
+}

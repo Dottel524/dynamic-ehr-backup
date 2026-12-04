@@ -1,0 +1,8 @@
+{
+  "description": "Henvendelse til lavterskeltilbud for psykisk helse: personalia, mobilnummer, problemstilling og utfyllende informasjon. Også kalt psykisk helse barn og unge, lavterskeltilbud, samtaletilbud.",
+  "macros": {
+    "Aktuelt": "Henvendelse lavterskel psykisk helse\nPersonalia: XX\nMobil nr: XX\nProblemstilling: XX\nUtfyllende informasjon (ved behov) XX",
+    "Kontakttype": "Individuell – Informasjon"
+  },
+  "name": "henvendelse lavterskel psykisk helse (jbf)"
+}

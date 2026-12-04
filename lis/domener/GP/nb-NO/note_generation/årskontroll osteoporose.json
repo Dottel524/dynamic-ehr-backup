@@ -1,0 +1,12 @@
+{
+  "description": "Årskontroll ved osteoporose: anamnese, legemidler, undersøkelse, prøver, veiledning og konklusjon. Også kalt årskontroll osteoporose, kontroll osteoporose, beinskjørhet, benskjørhet, brudd, DEXA.",
+  "macros": {
+    "Anamnese": "Kartlegg nye brudd, fall, ryggsmerter, høydereduksjon og funksjon siden sist.",
+    "Andre undersøkelser": "Vurder behov for bentetthetsmåling eller bildediagnostikk ut fra tidligere funn og klinikk.",
+    "Funn": "Går støtt uten synlig halting. Ingen uttalt ryggdeformitet eller palpasjonsømhet over undersøkt columna.",
+    "Lab": "Vurder relevante prøver etter behandling og klinisk situasjon; dokumenteres separat.",
+    "Tiltak": "Drøft vektbærende aktivitet, styrke og balanse, fallforebygging og tilstrekkelig kalsium og vitamin D.\nAvklar behov for fysioterapi, fallutredning og oppfølging hos spesialist.\nSamstem osteoporosebehandling; vurder inntak, etterlevelse, varighet og bivirkninger.\nAvklar når neste dose eller infusjon skal gis og hvordan overgang ved eventuell seponering skal håndteres.",
+    "Vurdering": "Vurder falltendens, tidligere lavenergibrudd, arvelighet, tobakk og relevante sykdommer.\nBruddrisiko og behandling: TEKST. Tiltak og neste kontroll: TEKST."
+  },
+  "name": "årskontroll osteoporose"
+}

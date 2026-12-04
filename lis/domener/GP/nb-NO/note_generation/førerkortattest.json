@@ -1,0 +1,11 @@
+{
+  "description": "Helseundersøkelse og attest: førerkortattest. Grunnlag, normalstatus, prøver og konklusjon (skikket uten begrensninger, varighet eller uskikket). Kommando: «Sett inn førerkortattest». Også kalt førerkortattest, helseattest førerkort, førerkortundersøkelse, kjøreevne, førerkortgruppe.",
+  "macros": {
+    "Anamnese": "Helseundersøkelse for førerkort. Førerkortgruppe 1/2/3, klasser TEKST, formål TEKST.",
+    "Andre undersøkelser": "Supplerende synsundersøkelse, kognitiv testing og øvrige undersøkelser ved indikasjon: TEKST.",
+    "Funn": "Anamnese: i.a. Ingen opplysninger om anfall, bevissthetstap, uttalt søvnighet eller rusmiddelbruk av betydning for kjøreevnen. Legemidler: TEKST. BT: 000/00 mmHg. P: 00/min, regelmessig. Visus ukorr. H/V/bin.: 0,0/0,0/0,0; korr.: 0,0/0,0/0,0. Synsfelt ved konfrontasjon: normalt. Dobbeltsyn: nei. Cor: −. Nevrologi, kognitiv og psykisk funksjon: upåfallende. Bevegelighet og førlighet: normal. Hørsel: TEKST.",
+    "Tiltak": "",
+    "Vurdering": "Helsekravene for førerkortgruppe 1/2/3, klasser TEKST, er oppfylt uten helsemessige begrensninger. Helseattest utstedt.\nAnbefalt varighet av føreretten: 00 år, til DD.MM.YYYY. Tilpasset alder, førerkortgruppe og helsetilstand. Helseattesten må være nyere enn 3 måneder ved innlevering.\nHelsekravene for førerkortgruppe 1/2/3 er ikke oppfylt grunnet TEKST. Informert om at kjøring ikke er tillatt så lenge helsekravene ikke er oppfylt. Forventet varighet 00 timer/dager/uker/måneder, meldeplikt vurdert ja/nei, eventuell melding sendt ja/nei. Oppfølging: TEKST."
+  },
+  "name": "førerkortattest"
+}

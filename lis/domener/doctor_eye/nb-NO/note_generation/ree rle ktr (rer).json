@@ -1,0 +1,12 @@
+{
+  "description": "Kontroll etter RLE- eller kataraktoperasjon (refraktiv linseutskiftning) med IOP, UVA, AR og spaltelampeundersøkelse. Også kalt RLE kontroll, RLE ktr, kontroll etter RLE, kontroll etter kataraktoperasjon, pseudofakos, REE RLE.",
+  "macros": {
+    "Anamnese": "Helfo / Forsikring\n\nKontroll etter bilateral cataract operasjon: XX\n\nHenvist fra\n\nIndikasjon for TIOL: XX\n\nØyedom: XX\n\nLinsevalg: XX\n\nAkser: XX\n\n\n\nPrivat.\n\nKontroll etter RLE operasjon: XX\n\nIndikasjon for TIOL: XX\n\nØyedom: XX\n\nLinsevalg: XX\n\nAkser: XX\n\n\n\nPreop: XX\n\nSynet oppleves som",
+    "Andre us": "Optomap OD: Vital papille, ren macula, normalt karforløp, tilliggende netthinne\n\nOptomap OS: Vital papille, ren macula, normalt karforløp, tilliggende netthinne",
+    "Diagnose": "Z96.1 Status med intraokulært linseimplantat",
+    "Funn": "IOP: XX mmHg\n\nUVA: XX\n\nAR: XX\n\n\n\nSL OD: C/L rolig, cornea sentralt ødem, normal lett postop reaksjon i forkammer, rund og egal pupille, IOL sentrert og på plass i bag, lett slørete innsyn til fundus.\n\nSL OS: C/L rolig, cornea sentralt ødem, normal lett postop reaksjon i forkammer, rund og egal pupille, IOL sentrert og på plass i bag, lett slørete innsyn til fundus.\n\n\n\nSL OD: C/L rolig, cornea tilnærmet klar, normal lett postop reaksjon i forkammer, rund og egal pupille, IOL sentrert og på plass i bag, klar bakre kapsel, godt innsyn til fundus.\n\nSL OS: C/L rolig, cornea tilnærmet klar, normal lett postop reaksjon i forkammer, rund og egal pupille, IOL sentrert og på plass i bag, klar bakre kapsel, godt innsyn til fundus.\n\n\n\nSL OD: C/L rolig, cornea klar, rolig i forkammer, rund og egal pupille, IOL sentrert og på plass i bag, klar bakre kapsel, godt innsyn til fundus.\n\nSL OS: C/L rolig, cornea klar, rolig i forkammer, rund og egal pupille, IOL sentrert og på plass i bag, klar bakre kapsel, godt innsyn til fundus.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Vurdering": "Pen pseudofakos.\n\nKontroll om"
+  },
+  "name": "ree rle ktr (rer)"
+}

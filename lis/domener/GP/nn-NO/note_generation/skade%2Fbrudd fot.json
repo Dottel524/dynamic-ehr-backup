@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med skade i fot etter hopping, løping eller gange (fotskade, brot i foten, hevelse over fotbladet, klarer ikkje belaste). Undersøking, røntgen og behandling. Også kalla fotbrot, fotskade, vrikking fot.",
+  "macros": {
+    "Anamnese": "Skade høgre/venstre fot i dag ved hopping/løping/gange, etter dette smerter/hevelse på fotbladet, og klarer ikkje belasta.",
+    "Andre undersøkelser": "",
+    "Diagnose": "L81 Skade fot musk-skj-syst INA",
+    "Funn": "høgre/venstre fot: hevelse og smerter ved palpasjon på fotrygg tilsv XXXXX. Ikkje smerter tilsv basis 5. MT og proksimale fibula.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd, 8",
+    "Tiltak": "Rtg ØH deretter Kir pol VS.\nKlinisk ikkje frakturmistanke: RICE - tidleg mobilisering.",
+    "Vurdering": "Fraktur må utelukkast."
+  },
+  "name": "skade/brudd fot"
+}

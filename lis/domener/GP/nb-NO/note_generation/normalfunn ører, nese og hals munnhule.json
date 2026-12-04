@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av munnhule (ører, nese og hals). Kommando: «Sett inn normalfunn Ører, nese og hals Munnhule». Også kalt normalfunn munnhule, normal munnhule, ører, nese og hals munnhule.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Slimhinner fuktige og uten synlige lesjoner.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn ører, nese og hals munnhule"
+}

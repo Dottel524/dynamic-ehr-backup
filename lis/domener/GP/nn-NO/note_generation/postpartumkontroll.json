@@ -1,0 +1,14 @@
+{
+  "description": "Kontroll etter fødsel (postpartum, barselkontroll, etterkontroll). Fødselsforløp, barnets helse, amming, blødning, tilheling, prevensjon og kjenslemessig tilstand. Også kalla barselkontroll, etterkontroll etter fødsel, 6-vekerskontroll.",
+  "macros": {
+    "Anamnese": "Postpartumktr: Normalt svangerskap/fødsel, jente, fv. xxxxg, Apgar 9/10/10.  Barnet friskt. Renselsen over. Ammar. Trivsel.",
+    "Andre undersøkelser": "",
+    "Diagnose": "W78 Svangerskapskontroll",
+    "Funn": "BT: 000/00 p: 00 Vekt: 00 kg GU: u.a.",
+    "Kontakttype": "Konsultasjon – Svangerskapskontroll",
+    "Takst": "100, 2cd, 2cdd, 701a, 10b, 2ad, 2dd, 217b",
+    "Tiltak": "Samtale prev/bekkenbotnsøv. Kontakt v behov.",
+    "Vurdering": ""
+  },
+  "name": "postpartumkontroll"
+}

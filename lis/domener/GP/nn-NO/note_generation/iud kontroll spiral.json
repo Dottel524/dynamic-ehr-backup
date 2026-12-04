@@ -1,0 +1,14 @@
+{
+  "description": "Kontroll av spiral (IUD, Mirena) typisk 3 månader etter innsetjing. Vurdering av blødingsmønster, plager, trådar og plassering. Også kalla IUD-kontroll, spiralkontroll, trådkontroll.",
+  "macros": {
+    "Anamnese": "IUD-ktr 3 mnd etter innsetting Mirena IUD. Alt vel.",
+    "Andre undersøkelser": "",
+    "Diagnose": "W12 Prevensjon spiral kontroll",
+    "Funn": "GU: u.a. IUD-trådane synlege. Elles u.a.",
+    "Kontakttype": "Konsultasjon – Prevensjon",
+    "Takst": "100, 2ad, 2dd, 10b, 110",
+    "Tiltak": "Prev.veil. Ktr årleg, ev eigenktr. og cyt.prøve etter råd frå Lab.",
+    "Vurdering": ""
+  },
+  "name": "iud kontroll spiral"
+}

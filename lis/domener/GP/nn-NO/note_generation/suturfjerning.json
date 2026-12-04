@@ -1,0 +1,14 @@
+{
+  "description": "Pasient som kjem for fjerning av sutur (sting, trådar) etter tidlegare sårsying. Kontroll av tilheling og fjerning av sting. Også kalla sting ut, trådfjerning, fjerne sting, strips.",
+  "macros": {
+    "Anamnese": "Kjem for suturfjening etter TEKST dato DD.MM.YYYY.",
+    "Andre undersøkelser": "",
+    "Diagnose": "S18 Skade hud kutt/stikk",
+    "Funn": "Alt vel. Ikkje infeksjonsteikn.",
+    "Kontakttype": "Konsultasjon – Oppfølging/kontroll",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Suturfjerning. Ev tape i 2 mnd.",
+    "Vurdering": ""
+  },
+  "name": "suturfjerning"
+}

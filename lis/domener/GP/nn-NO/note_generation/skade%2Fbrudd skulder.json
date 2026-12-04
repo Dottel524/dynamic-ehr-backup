@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med skade i skulder etter fall (skulderskade, kragebeinsbrot, skulderluksasjon, smerter og redusert rørsle). Undersøking og røntgen, behandling og oppfølging. Også kalla skulderskade, kragebeinsbrot, skulder ut av ledd.",
+  "macros": {
+    "Anamnese": "Skulderskade høgre/venstre side ved fall i dag ved gange/løping, direkte traume mot skulder/tok seg føre med handa, etter dette smerter i skuldera, klarer ikkje bruka armen.",
+    "Andre undersøkelser": "",
+    "Diagnose": "L81 Skade skulder muskel-skj-syst INA",
+    "Funn": "høgre/venstre skulder: Smerter ved palpasjon over caput humeri. Ikkje sikker feilstilling. Distal nevrovaskulær status N.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd, 8",
+    "Tiltak": "Rtg ØH deretter Kir pol VS.",
+    "Vurdering": "Fraktur må utelukkast."
+  },
+  "name": "skade/brudd skulder"
+}

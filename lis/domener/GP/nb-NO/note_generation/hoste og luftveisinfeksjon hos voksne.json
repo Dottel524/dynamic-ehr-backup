@@ -1,0 +1,11 @@
+{
+  "description": "Hoste og luftveisinfeksjon hos voksne: anamnese, funn, vurdering, tiltak, råd og oppfølging. Også kalt hoste og luftveisinfeksjon hos voksne, forkjølelse, øvre luftveisinfeksjon, ØLI, pneumoni, bronkitt.",
+  "macros": {
+    "Anamnese": "Hoste i 00 dager/uker, med ingen/lett/uttalt feber, ingen/lett/uttalt tungpust og ingen/lett/uttalt brystsmerter. Ekspektorat TEKST. Funksjonsnivå TEKST.\nTidligere lunge-/hjertesykdom ja/nei, immunsvikt ja/nei, røykestatus TEKST, smittekontakt ja/nei og tidligere behandling TEKST.",
+    "Andre undersøkelser": "",
+    "Funn": "Upåvirket allmenntilstand og uanstrengt respirasjon. Vesikulær respirasjonslyd uten hørbare pipelyder eller knatrelyder. Relevante vitalparametere: TEKST.",
+    "Tiltak": "Plan: TEKST. Supplerende undersøkelser TEKST. Antibiotika vurdert: ja/nei; begrunnelse: TEKST.\nInformert om forventet forløp, væske og symptomlindring etter behov. Konkret råd: TEKST.\nNy kontakt ved manglende bedring eller forverring; rask vurdering ved økende tungpust, påvirket allmenntilstand eller brystsmerter.",
+    "Vurdering": "Funnene vurderes som forenlige med TEKST. Pneumoni, obstruktiv lungesykdom og andre aktuelle differensialdiagnoser er vurdert: TEKST."
+  },
+  "name": "hoste og luftveisinfeksjon hos voksne"
+}

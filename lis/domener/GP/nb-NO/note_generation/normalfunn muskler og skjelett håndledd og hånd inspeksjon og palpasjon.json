@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av inspeksjon og palpasjon (muskler og skjelett, håndledd og hånd). Kommando: «Sett inn normalfunn Muskler og skjelett Håndledd og hånd Inspeksjon og palpasjon». Også kalt normalfunn inspeksjon og palpasjon, normal inspeksjon og palpasjon, muskler og skjelett inspeksjon og palpasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen synlig hevelse, rødhet, atrofi eller feilstilling. Ingen palpasjonsømhet i undersøkte ledd og sener.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett håndledd og hånd inspeksjon og palpasjon"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Råd og informasjon til pasient med artrose (slitasje i leddbrusken): formål med behandling, symptomlindring og kva medisinar og kirurgi kan gjere. Også kalla slitasjegikt, leddslitasje, artrose, osteoartritt, gonartrose, koksartrose, råd artrose.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Artrose er ein degenerativ tilstand i leddbrusken. Formålet med behandling er å lindra symptom og hindra forverring av tilstanden. Medisinar er kun symptomlindrande og påverkar ikkje sjukdomsforløpet. Kun eit mindretall treng kirurgi. \nKva du kan gjera sjølv:\n-Vektreduksjon er det viktigaste enkelttiltaket når dette er relevant\n-Mosjon eller trening med sikte på å styrke musklane - ev fysioterapi\n-Driva med aktivitetar som ikkje belastar leddet for mykje (for hofte/kne: sykling, svømming eller lav-intensitets aerobic) \n-Bruka støtdempande fottøy\n-ev støttebandasje eller ortose kan lindra noko av plagene \n-ev bruka stokk eller krykke for å redusera vektbelastninga",
+    "Vurdering": ""
+  },
+  "name": "artrose råd"
+}

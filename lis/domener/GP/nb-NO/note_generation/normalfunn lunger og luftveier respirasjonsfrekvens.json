@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av respirasjonsfrekvens (lunger og luftveier). Kommando: «Sett inn normalfunn Lunger og luftveier Respirasjonsfrekvens». Også kalt normalfunn respirasjonsfrekvens, normal respirasjonsfrekvens, lunger og luftveier respirasjonsfrekvens, RF, pustefrekvens.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Respirasjonsfrekvens 00/min i hvile.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn lunger og luftveier respirasjonsfrekvens"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Pasient som kjem for reisevaksinar og malariaprofylakse før utanlandsreise (turistreiser, forretningsreiser, langvarig opphald). Vurdering av reisemål, vaksinehistorikk og tilrådde vaksinar. Også kalla reisevaksine, malariaprofylakse, vaksine før reise, utanlandsreise.",
+  "macros": {
+    "Anamnese": "Kjem for reisevaksiner/malariaprofylakse: Forretnings- og turistreiser (gruppe 1) eller Langvarig opphold med lokalbefolkningen (gruppe 2) 00 veker? \nNår (datoar): \nKvar (spesifikt land/område/by og evt transittstader): \nKor lenge? (spesifikt for kvar stad): \nType reise: Forretningsreise/Arbeid/Turistreise/Frivillig arbeid/Backpacking/anna.\nBuform: Hotell/enklare forhold (telt?))\nOpphald i byar, eller på landsbygda, i jungelområder?\nTidlegare utfordringar knytt til reiser?\nTidlegare fått vaksiner/reisevaksiner?\nTidlegare reaksjon på vaksiner?\nKjende allergier, spesielt mot medisiner eller vaksiner?\nKroniske sjukdomar?\nFaste medisinar?\nEr du gravid eller planlegg å bli gravid?\n",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Reisevaksinering/immunisering",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Vaksinasjon",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Tilrår:\nVaksiner:\nMyggstikkprofylakse:\nMalariaprofylakse:",
+    "Vurdering": "Konf NEL som tilrår oppdatering av Boostrix polio, og i tillegg:"
+  },
+  "name": "reisevaksinasjon"
+}

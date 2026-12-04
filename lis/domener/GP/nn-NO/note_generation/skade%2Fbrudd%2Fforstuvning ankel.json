@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med supinasjonsskade i ankel (ankelforstuing, ankelbrudd, hevelse på utsida av ankelen, klarer ikkje belaste). Undersøking med Ottawa-reglane, røntgen og behandling. Også kalla vrikka ankel, ankelbrot, supinasjonsskade, Ottawa.",
+  "macros": {
+    "Anamnese": "Supinasjonsskade høgre/venstre ankel i dag ved hopping/løping/gange, etter dette smerter/hevelse på utsida av ankelen, og klarer ikkje belasta. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "L81 Skade ankel musk-skj-syst INA",
+    "Funn": "høgre/venstre ankel: hevelse og smerter ved palpasjon laterale malleol. Ikkje smerter tilsv basis 5. MT og proksimale fibula.  ",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Takst": "2ad, 2dd, 8",
+    "Tiltak": "Rtg ØH deretter Kir pol VS.\nKlinisk ikkje frakturmistanke: RICE + tidleg mobilisering. Ev ny undersøking 3-5 dagar etter skaden? ",
+    "Vurdering": "Fraktur må utelukkast. "
+  },
+  "name": "skade/brudd/forstuvning ankel"
+}

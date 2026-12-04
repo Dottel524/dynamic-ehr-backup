@@ -1,0 +1,7 @@
+{
+  "description": "Lang neurologisk undersøgelse: kranienerver, kraft, tonus, sensorik, dybe senereflekser, koordination og gangfunktion. Også kaldet neurostatus, neurologi lang.",
+  "macros": {
+    "Journalnotat": "Neurologi: Upåfaldende. Kranienerver ia. Nat egal kraft, tonus, sensorik for berøring, dybe senereflekser sv til biceps, radialis, patella, hase, achilles bilat. Nat plantarrespons bilat.\nNat diadokokinese, koordination (FNF, Hæl/knæ/fod, strakt arm test), Gang og balance upåfaldende inkl Romberg, tå/hælgang og linegang ia."
+  },
+  "name": "objektiv undersøgelse – neurologi, lang"
+}

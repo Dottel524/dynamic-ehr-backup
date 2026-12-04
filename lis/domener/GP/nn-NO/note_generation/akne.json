@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med akne i ansikt, på bryst eller rygg sidan pubertetsstart (kviser, pussfylte utslett, hudproblem). Vurdering av alvorsgrad og behandling med lokalbehandling eller medikament. Også kalla kviser, acne vulgaris, hudutslett i ansiktet.",
+  "macros": {
+    "Anamnese": "Akne ansikt/bryst/rygg sidan pubertetsstart. Elles frisk.   ",
+    "Andre undersøkelser": "",
+    "Diagnose": "S96 Akne papulopustuløs",
+    "Funn": "Hud: Akne ansikt/bryst/rygg type TEKST lett/moderat/uttalt.   ",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Samtale/info om tilstand/behandlingsmogelegheiter. Pas får Info_NEL om tilstanden/behandling. Råd om såpe/vatn/frisk luft/sol. Rp. Ktr 1 mnd. ",
+    "Vurdering": ""
+  },
+  "name": "akne"
+}

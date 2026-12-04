@@ -1,0 +1,11 @@
+{
+  "description": "Studiebesøk M2 i PhD-studie, planlagt M2 og kataraktoperasjon, med Schirmer, Anterion og LensStar. Også kalt studie M2, M2, PhD-studie M2, studiebesøk M2.",
+  "macros": {
+    "Anamnese": "Pasienten møter til planlagt M2 og kataraktoperasjon. Studiepasient PhD,",
+    "Andre us": "Temperatur og luftfuktighet: XX",
+    "Funn": "Schirmer: / mm\n\nAnterion tatt.\n\nLensStar tatt.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Vurdering": "Operasjon senere idag. Andredagskontroll her hos u.t."
+  },
+  "name": "studie m2 (mgu)"
+}

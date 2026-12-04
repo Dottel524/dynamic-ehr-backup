@@ -1,0 +1,8 @@
+{
+  "description": "Kvinne som kommer for innsetting av spiral og celleprøve. Informasjon om prosedyre, spekulum, celleprøve, sondering av uterus, innsetting og klipping av tråder, og informasjon om bivirkninger og blødning. Også kalt IUD, hormonspiral, Mirena, kobberspiral.",
+  "macros": {
+    "Aktuelt": "Kommer for innsetting av spiral og celleprøve. Informerer om prosedyre. Setter spekulum, tar celleprøve, sonder uterus til XX cm. \nSetter spiral lot nr: XX\nKlipper tråder til XX cm. \nUkomplisert. Informerer om bivirkninger og blødning. Informert om å ikke bruke tampong eller samleie uten kondom første uken.",
+    "Diagnose": "W781 Svangerskapskontroll"
+  },
+  "name": "spiral (rut)"
+}

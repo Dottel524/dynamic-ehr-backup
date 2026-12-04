@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av prostata (underliv). Kommando: «Sett inn normalfunn Underliv Prostata». Også kalt normalfunn prostata, normal prostata, underliv prostata, rektal prostata, prostataundersøkelse.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Prostata palpatorisk glatt og elastisk, uten sikker knutedannelse eller ømhet. Størrelse: TEKST.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn underliv prostata"
+}

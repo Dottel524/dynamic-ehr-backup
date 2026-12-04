@@ -1,0 +1,13 @@
+{
+  "description": "Blefaritt henvisning. Med standardtekst for anamnese, vurdering, funn. Også kalt blefaritt henvisning, øyelokksbetennelse, betent øyelokkskant, henvise, sende henvisning.",
+  "macros": {
+    "Anamnese": "Henvist til undersøkelse. Rødt og hovent øvre/nedre øyelokk venstre/høyre side siste 00 dager. Startet med lite hordeolum.",
+    "Diagnose": "H01.0 Blefaritt",
+    "Funn": "Od/Os\nGENERELT: Rødt og hovent øyelokk.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Optomap innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi\nCXDP00 Fotografisk opptak av øyets ytre deler",
+    "Takst": "3ad, 4b1, 4e, 400, 404b*2, 404a",
+    "Vurdering": "Blefaritt øvre/nedre venstre/høyre øyelokk. Anbefales kloramfenikol salve x 5 til 00 dager etter symptomfrihet. Grundig rengjøring av øyelokkene er viktig. Det kan for eksempel gjøres ved å legge en varm klut med lunkent vann over øynene med påfølgende forsiktig massasje. Kontroll ved behov eller ved forverring/ manglende bedring."
+  },
+  "name": "blefaritt henvisning"
+}

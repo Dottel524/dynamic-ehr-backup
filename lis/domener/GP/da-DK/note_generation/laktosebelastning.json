@@ -1,0 +1,7 @@
+{
+  "description": "Laktosebelastningstest: forud informeret om udførelse, patientens oplysninger før, intervalmålinger og symptomer og vurdering. Også kaldet laktoseintolerans, mavesmerter efter mælk, laktosetest.",
+  "macros": {
+    "Journalnotat": "Kommer til laktosebelastning. Er forud for undersøgelsen informeret om udførelse af læge.\n\nFør: XX\nPatient adspørges om følgende,der vil udsætte undersøgelsen:\n- Kendt med diabetes: XX (resultat vil da være vanskelig at vurdere)\n- Akut diarre inden for de seneste uger: XX\n- Undgået mejeriprodukter (smør, skæreost. skimmelost undtaget) i 3 døgn: XX\n- Fastet (incl. ingen rygning eller nikotinpræp.) i 8-10 timer: XX\n- Undgået fysisk aktivitet i timerne op til undersøgelsen: XX\n\nUndersøgelsen: XX\nPatienten skal sidde eller ligge under hele undersøgelse.\n\nF-Glucose: XX\n\nPatient indtager 50g laktose opløst i 400ml vand, + yderligere 100ml vand som skal drikkes inden for 5 minutter. (alternativt en liter mælk som skal drikkes på 5 minutter)\n\n15 min Glucose: XX\n30 min Glucose: XX\n45 min Glucose: XX\n60 min Glucose: XX\n120 min glusose: XX\n\nDer observeres for/spørges ind til abdominal symptomer.\n\nHvis der efter kort tid er stigning på 1,4mmol/l i forhold til F-glucose. Kan testen afbrydes.\n\nTolkning:\n- Stigning af P-Glucose på min 1,4mmol/l i forhold til fasteværdi.\n- Mindre/manglende stigning, evt,. i komb. med udviklling af gastrointestinale symptomer (tyder på intollerance)"
+  },
+  "name": "laktosebelastning"
+}

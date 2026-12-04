@@ -1,0 +1,11 @@
+{
+  "description": "Helseundersøkelse og attest: sjømannsattest. Grunnlag, normalstatus, prøver og konklusjon (skikket uten begrensninger, varighet eller uskikket). Kommando: «Sett inn sjømannsattest». Også kalt sjømannsattest, helseattest sjømann, helseerklæring sjøfolk, sjøfartsattest, sjømann helseundersøkelse.",
+  "macros": {
+    "Anamnese": "Helseundersøkelse for sjømannsattest. Stilling TEKST, funksjon TEKST, fartsområde TEKST.",
+    "Andre undersøkelser": "Urinstiks: −. Øvrige prøver: TEKST.",
+    "Funn": "Anamnese: i.a. BT: 000/00 mmHg. P: 00/min, regelmessig. Visus ukorr. H/V/bin.: 0,0/0,0/0,0; korr.: 0,0/0,0/0,0. Donders: −. Ishihara: normal. Hørsel: normal. Oto: −. Collum: −. Cor: −. Pulm: −. Abd: −. Hud: −. Bevegelsesapparat, nevrologi og psykisk status: i.a. Fysisk funksjon: normal. V: 00 kg. H: 00 cm.",
+    "Tiltak": "",
+    "Vurdering": "Helsekravene er oppfylt. Helsemessig skikket til ordinær tjeneste og nødoppgaver uten begrensninger i stilling, tjeneste eller fartsområde. Helseerklæring utstedt.\nHelseerklæring gyldig i 2 år, fra DD.MM.YYYY til DD.MM.YYYY.\nHelsekravene er ikke oppfylt. Helsemessig uskikket til tjeneste om bord grunnet TEKST. Foreløpig/Permanent udyktighetserklæring utstedt. Skriftlig begrunnelse og informasjon om klage og dispensasjon gitt. Oppfølging: TEKST."
+  },
+  "name": "sjømannsattest"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Vaksinasjon mot influensa, pneumokokkar og covid-19 utanfor vaksinasjonsprogrammet, med takst og observasjon i 20 minutt. Også kalla influ pneumo covid utanom program, trippelvaksine, influensavaksine pneumokokkvaksine koronavaksine.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Takst": "Vaksinera, flu, pne, 61c",
+    "Tiltak": "observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon influ + pneumo + covid (med takst) utanom program"
+}

@@ -1,0 +1,15 @@
+{
+  "description": "Pasient som kjem for generell helseattest eller legeerklæring, for eksempel til arbeid, utdanning eller utlandet. Kartlegging av helsetilstand, livsstil (tobakk, alkohol, rus, fysisk aktivitet), undersøking og attest. Også kalla helsesjekk, legeattest, helseerklæring.",
+  "macros": {
+    "Anamnese": "Kjem for helseattest pga. TEKST. Frisk. Fysisk aktiv: dgl Tobakk: - Alkohol: - Rus: -",
+    "Andre undersøkelser": "",
+    "Diagnose": "A97 Attest/undersøkelse helbred INA",
+    "Funn": "BT: 000/00 p: 00 rm Høgd: 00 cm Vekt: 00 kg Visus: ukorr 1,0 od/os/ou. Hørsel: Kviskreprøve 5m u.a. Cor/pulm/ekstremiteter: u.a.",
+    "Kontakttype": "Annet – Attest",
+    "Skjema": "Helbredsattest",
+    "Takst": "Div",
+    "Tiltak": "Attest: Helseattest generell (Vanleg god helse). Samtale livsstil/kost/mosjon dgl.",
+    "Vurdering": ""
+  },
+  "name": "attest / legeerklæring generell helse"
+}

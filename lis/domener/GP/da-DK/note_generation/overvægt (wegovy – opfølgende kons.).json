@@ -1,0 +1,8 @@
+{
+  "description": "Opfølgende konsultation ved behandling af overvægt med Wegovy: dato for opstart, patientens mål, aktuel dosis, startvægt, vægt nu og BMI, bivirkninger, livsstilsændringer (kost, motion) og plan om op- eller nedtitrering eller seponering. Også kaldet semaglutid, vægttab, Ozempic.",
+  "macros": {
+    "Journalnotat": "Dato opstart wegovy:     XX Patientens mål: XX\naktuel dosis\nStart vægt:    XX vægt nu:  XX BMI: XX\n\nBivirkninger: XX\nStatus livsstilsændringer\nKost\nMotion",
+    "Plan": "Plan: op- neditrering / seponering: XX\n\nopfølgning om: XX"
+  },
+  "name": "overvægt (wegovy – opfølgende kons.)"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av motstandstester (muskler og skjelett, albue). Kommando: «Sett inn normalfunn Muskler og skjelett Albue Motstandstester». Også kalt normalfunn motstandstester, normal motstandstester, muskler og skjelett motstandstester.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ekstensjon og fleksjon av håndleddet mot motstand utløser ikke smerter over epikondylene.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett albue motstandstester"
+}

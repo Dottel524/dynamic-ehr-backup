@@ -1,0 +1,9 @@
+{
+  "description": "Reseptfornyelse etter kataraktoperasjon (resept for kataraktoperasjon). Også kalt resept katarakt, resept etter operasjon, dråper etter kataraktoperasjon, reseptfornyelse.",
+  "macros": {
+    "Anamnese": "Resept for kataraktoperasjon.",
+    "Diagnose": "H25.9 Uspesifisert aldersbetinget grå stær",
+    "Kontakttype": "Konsultasjon – Reseptfornying"
+  },
+  "name": "resept katarakt (mgu)"
+}

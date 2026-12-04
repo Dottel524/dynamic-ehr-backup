@@ -1,0 +1,14 @@
+{
+  "description": "Vaksinasjon mot pneumokokkar utanfor vaksinasjonsprogrammet, ex-variant, med takst og observasjon i 20 minutt. Også kalla ex pneumo, pneumokokkvaksine utanom program, lungebetennelsesvaksine, pneumovaksine.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Takst": "pne, Vaks ex p",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon ex pneumo (med takst) utanom program"
+}

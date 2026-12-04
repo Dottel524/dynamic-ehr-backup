@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av medianusprovokasjon (muskler og skjelett, håndledd og hånd). Kommando: «Sett inn normalfunn Muskler og skjelett Håndledd og hånd Medianusprovokasjon». Også kalt normalfunn medianusprovokasjon, normal medianusprovokasjon, muskler og skjelett medianusprovokasjon, Phalen, Tinel, karpaltunnel.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Phalens test og Tinels tegn over karpaltunnelen utløser ikke prikking i medianusforsynte fingre.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett håndledd og hånd medianusprovokasjon"
+}

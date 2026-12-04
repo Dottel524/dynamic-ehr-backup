@@ -1,0 +1,14 @@
+{
+  "description": "Årleg kontroll av pasient med høgt kolesterol på statin. Biverknader, komplikasjonar, syn, høyrsel, fotnatur, medisin og risikofaktorar, med lipidprøvar og årskontrollprøver. Også kalla kolesterol årskontroll, statin årskontroll, lipidar, høgt kolesterol.",
+  "macros": {
+    "Anamnese": "Statin/hyperkolesterolemi årsktr. Har det bra. Biverknad: - Komplikasjon: - \nHovudproblem: \nSyn: N\nHørsel: N\nF.nat: N\nMED:\nTobakk: -\nAlkohol: måtehald\nFysisk:  ",
+    "Andre undersøkelser": "EKG: Normalt. SR 70/min, ikkje VVH.",
+    "Diagnose": "T93 Hyperkolesterolemi",
+    "Funn": "BT: 000/00 p: 00 rm Vekt: 00 kg Ødem: - Cor/pulm: u.a.",
+    "Kontakttype": "Konsultasjon – Årskontroll",
+    "Takst": "2cd, 2cdd, 2ad, 2dd, 701a, 707, 10c",
+    "Tiltak": "Kont med. som no. Årleg årsktr. elles kontakt ved behov.\nLike viktig er: Motiverande samtale livsstil/kost/mosjon dgl. ",
+    "Vurdering": ""
+  },
+  "name": "statin/hyperkolesterolemi årskontroll"
+}

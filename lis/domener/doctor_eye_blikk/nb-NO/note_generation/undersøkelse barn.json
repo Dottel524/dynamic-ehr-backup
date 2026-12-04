@@ -1,0 +1,12 @@
+{
+  "description": "Undersøkelse barn (diagnose: heterofori). Med standardtekst for anamnese, funn. Også kalt undersøkelse barn, barneundersøkelse, øyeundersøkelse hos barn.",
+  "macros": {
+    "Anamnese": "Kommer med mor/far.\nFamilie: XX",
+    "Diagnose": "H50.5 Heterofori",
+    "Funn": "Bleke øyne, covertest viser\nI mydriasis klare medier, god rød refleks i alle retninger.\nIndirekte oftalmoskopi viser pene papiller og makula.\nVisus: XX\nLang: XX\nC-skia: XX",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse",
+    "Takst": "400, 3ad, 4b1, 4e, 408a"
+  },
+  "name": "undersøkelse barn"
+}

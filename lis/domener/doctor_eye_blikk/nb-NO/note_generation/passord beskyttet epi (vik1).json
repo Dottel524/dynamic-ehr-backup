@@ -1,0 +1,7 @@
+{
+  "description": "Kort journalnotat: Passord beskyttet Epi. Også kalt passord beskyttet epi.",
+  "macros": {
+    "Anamnese": "Passordbeskyttet eprikrise sendt til henviser pr e-post."
+  },
+  "name": "passord beskyttet epi (vik1)"
+}

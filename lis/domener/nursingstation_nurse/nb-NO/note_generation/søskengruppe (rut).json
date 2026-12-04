@@ -1,0 +1,8 @@
+{
+  "description": "Deltakelse i gruppe for søsken som pårørende, med flere møter over noen uker. Også kalt søskenkurs, pårørendegruppe, gruppetilbud til barn.",
+  "macros": {
+    "Aktuelt": "Deltatt på søsken som pårørende-gruppe. Gruppa har hatt 4 møter i løpet av 4 uker. \nKursholdere: XX og XX (helsesykepleiere).",
+    "Kontakttype": "Gruppe – Informasjon"
+  },
+  "name": "søskengruppe (rut)"
+}

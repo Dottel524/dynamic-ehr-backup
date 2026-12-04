@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av føflekker (hud). Kommando: «Sett inn normalfunn Hud Føflekker». Også kalt normalfunn føflekker, normal føflekker, hud føflekker, nevus, pigmenterte lesjoner, dermatoskopi.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Undersøkte pigmenterte lesjoner uten åpenbare kliniske faresignaler. Lokalisasjon og eventuelt dermatoskopifunn: TEKST.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn hud føflekker"
+}

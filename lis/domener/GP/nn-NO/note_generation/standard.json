@@ -1,0 +1,7 @@
+{
+  "description": "standard domenet som alltid inkluderes",
+  "macros": {
+    "fallback mal": "**fallback mal start**\nAnamnese:\nFølgjande symptom og plager starta for så og så lenge sidan. Det blir brukt presise tidsangivingar. Det er følgjande utløysande faktorar eller andre relaterte plager. Ingen slike eller slike følgjande symptom. Kapittelet gjev att pasienten sin subjektive oppleving og skildring av symptoma og plagene.\nKan ha linjeskift for betre lesbarheit. Har kanskje prøvd følgjande tiltak eller behandling som hadde ei eller anna påverknad eller effekt. Det er også mogleg at det blir ønskt ei viss behandling eller handtering som også blir dokumentert her. Viss samtalen er lang er kapittelet langt. Viss samtalen er kort er kapittelet ganske kort.\n\nFunn:\nVital sign A: result X, vital sign C: result Y, vital sign D: result Z\nPhysical examination 1: result 1\nPhysical examination 2: result 2\n\nAndre undersøkingar:\n\nVurdering:\nHeilt kort legen si vurdering\n\nTiltak:\n\n(Medikament) forskrive, eventuelt anna tiltak som henvising sendt\nTiltak gjort og råda pasienten til A og B, samt ta kontakt igjen viss føresetnad C inntreffer.\n**fallback mal end**"
+  },
+  "name": "standard"
+}

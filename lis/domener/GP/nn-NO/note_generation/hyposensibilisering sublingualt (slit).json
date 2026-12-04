@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med pollenallergi eller støvmidd-allergi som skal starte sublingual immunterapi (SLIT, hyposensibilisering) med Grazax, Itulazax eller Acarizax. Informasjon om bruk, biverknader og behandlingsvarigheit. Også kalla SLIT, allergivaksine, immunterapi, Grazax, Itulazax, Acarizax, tablettvaksine.",
+  "macros": {
+    "Anamnese": "HYPOSENSIBILISERING SUBLINGUALT/SLIT (SUBLINGUAL IMMUNTERAPI)\nGrazax (mot graspollen): \n• Barn <5 år: Klinisk erfaring manglar.\n• Eldre (=65 år): Klinisk erfaring manglar.\nItulasax (mot bjørkepollen):\n• Barn <5 år: Klinisk erfaring manglar.\n• Eldre =65 år: Begrensa erfaring.\nAcarizax (mot husstøvmidd):\n• Barn <5 år: Klinisk erfaring manglar.\n• Eldre =65 år: Begrensa erfaring.\n\n* Informer pas. om biverknader/fast medikasjon i minst 3 år\n* Bør startast mist 4 mnd før allergisesongen \n* Ved indikasjon for oppstart av SLIT mot fleire allergener er det tilrådd oppstart av medikament nummer to 14 dagar etter den første forutsett at eventuelle biverknader har gitt seg. Då også første dose på legekontoret.",
+    "Andre undersøkelser": "* Ved astma skal det takast spirometri før og 30 minutter etter tablettinntak (ved ubehandla astma skal pas. ikkje starta med SLIT).",
+    "Diagnose": "R97 Høysnue\nA98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "* Den første dosen skal takast på legesenteret og pasienten skal observerast i minst 20 minutt.\n* Tabletten skal takast ut av pakningen med tørre fingrar og plasserast under tunga. Unngå å svelga første minuttet, og unngå å eta/drikka de første 5 minutta. Skyll munnen etter 5 minutt. Pas. kan og velga å spytta ut etter 5 min. (opptaket skjer raskt i munnen)\n*Drikk eit glas iskaldt vatn / eller sug på ein isbit etter 5 min.\n\n*Alvorlig systemisk allergisk reaksjon:  lege kontaktast umiddelbart ved alvorlig systemisk allergisk reaksjon, alvorlig astmaeksaserbasjon, alvorlig faryngealt ødem, svelgvanskar, pustevanskar, stemmeendring, hypotensjon eller følelse av at halsen er tjukk.\n\n* Vi tilrår oppfølgingstime 1-2 mnd etter oppstart for å diskutera etterleving (kostbar behandling), oppklara spørsmål og igjen gjennomgå viktigheita av dagleg inntak i minst 3 år. Deretter årleg kontroll, gjerne etter pollensesong for justering og komplettering av symptomatisk behandling.\n",
+    "Vurdering": ""
+  },
+  "name": "hyposensibilisering sublingualt (slit)"
+}

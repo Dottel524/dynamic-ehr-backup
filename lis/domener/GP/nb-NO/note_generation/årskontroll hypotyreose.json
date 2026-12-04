@@ -1,0 +1,12 @@
+{
+  "description": "Årskontroll ved hypotyreose: anamnese, legemidler, undersøkelse, prøver, veiledning og konklusjon. Også kalt årskontroll hypotyreose, kontroll hypotyreose, stoffskifte, lavt stoffskifte, Levaxin.",
+  "macros": {
+    "Anamnese": "Spør om tretthet, kuldeintoleranse, vektendring, forstoppelse og andre relevante symptomer.\nSpør om hjertebank, uro, søvnproblemer eller andre mulige tegn på overbehandling.\nAvklar graviditet eller graviditetsønske når relevant, annen sykdom og legemiddelendringer.",
+    "Andre undersøkelser": "",
+    "Funn": "Skjoldbruskkjertelen uten palpabel forstørrelse eller sikre knuter. Puls regelmessig.",
+    "Lab": "Vurder stoffskifteprøver ut fra behandling og situasjon; dokumenter resultater separat.",
+    "Tiltak": "Gjennomgå korrekt inntak og forhold som kan påvirke opptak av legemidlet.\nAvtal eventuell dosejustering og tidspunkt for kontroll etter endring.\nGjennomgå levotyroksindose, regelmessighet, inntakstidspunkt og eventuelle interaksjoner.",
+    "Vurdering": "Vurder symptomer i sammenheng med klinikk, prøvesvar og mulige andre årsaker.\nBehandling og klinisk tilstand: TEKST. Videre plan: TEKST."
+  },
+  "name": "årskontroll hypotyreose"
+}

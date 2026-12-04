@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av palpasjon (mage og fordøyelse). Kommando: «Sett inn normalfunn Mage og fordøyelse Palpasjon». Også kalt normalfunn palpasjon, normal palpasjon, mage og fordøyelse palpasjon, abdomen palpasjon, magepalpasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Abdomen myk og uøm, uten palpabel oppfylning eller slippømhet.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn mage og fordøyelse palpasjon"
+}

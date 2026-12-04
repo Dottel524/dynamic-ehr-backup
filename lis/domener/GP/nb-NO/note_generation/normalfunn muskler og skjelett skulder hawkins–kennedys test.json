@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av hawkins–kennedys test (muskler og skjelett, skulder). Kommando: «Sett inn normalfunn Muskler og skjelett Skulder Hawkins–Kennedys test». Også kalt normalfunn hawkins–kennedys test, normal hawkins–kennedys test, muskler og skjelett hawkins–kennedys test, impingement test.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Hawkins–Kennedys test utløser ikke kjent skuldersmerte.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett skulder hawkins–kennedys test"
+}

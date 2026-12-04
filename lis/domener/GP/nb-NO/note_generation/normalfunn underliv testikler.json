@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av testikler (underliv). Kommando: «Sett inn normalfunn Underliv Testikler». Også kalt normalfunn testikler, normal testikler, underliv testikler, testisundersøkelse.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Testikler palpable bilateralt, uten ømhet eller sikker palpabel oppfylning.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn underliv testikler"
+}

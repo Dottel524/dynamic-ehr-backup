@@ -1,0 +1,11 @@
+{
+  "description": "Brystsmerter: anamnese, funn, vurdering, tiltak, råd og oppfølging. Også kalt brystsmerter, thoraxsmerter, angina, brystsmerte, vondt i brystet.",
+  "macros": {
+    "Anamnese": "Brystsmerter med debut TEKST, varighet 00 timer/dager/uker/måneder, lokalisasjon TEKST og karakter TEKST. Utstråling TEKST; utløsende og lindrende forhold TEKST.\nTungpust ja/nei, kaldsvette ja/nei, kvalme ja/nei, synkope ja/nei, palpitasjoner ja/nei og respirasjonsavhengig smerte ja/nei.\nKjent koronarsykdom ja/nei, tromboembolirisiko TEKST, øvrige risikofaktorer TEKST og relevante legemidler TEKST.",
+    "Andre undersøkelser": "EKG vurdert/utført: TEKST. Eventuelle funn: TEKST. Normalt EKG utelukker ikke alene akutt koronarsyndrom.",
+    "Funn": "Allmenntilstand god/redusert. Vitalparametere vurdert TEKST. Hjerte- og lungeauskultasjon: TEKST.",
+    "Tiltak": "Plan og hastegrad: TEKST. Ved mistanke om akutt alvorlig årsak er akutt vurdering organisert og 113 kontaktet etter klinisk situasjon.\nVidere utredning og oppfølging: TEKST. Informert om å søke akutt hjelp ved nye, vedvarende eller økende symptomer.",
+    "Vurdering": "Vurdering: TEKST. Akutt koronarsyndrom og andre alvorlige differensialdiagnoser vurdert: TEKST."
+  },
+  "name": "brystsmerter"
+}

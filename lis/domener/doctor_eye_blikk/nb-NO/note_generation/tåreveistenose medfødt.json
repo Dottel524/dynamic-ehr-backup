@@ -1,0 +1,14 @@
+{
+  "description": "Tåreveistenose medfødt (diagnose: medfødt stenose og striktur i tårekanal). Med standardtekst for anamnese, vurdering, funn, lab. Også kalt tåreveistenose medfødt, tett tåregang, tåreveisstenose, rennende øye.",
+  "macros": {
+    "Anamnese": "Henvist for undersøkelse. Kommer med mor/far. Tåreflod med puss i perioder fra fødsel i venstre/høyre øye. Generelt stort sett frisk.",
+    "Diagnose": "Q10.5 Medfødt stenose og striktur i tårekanal",
+    "Funn": "GENERELT: Rettstilte øyne. Tårepunktene er små men ligger an. Liten tåresjø venstre/høyre øye.\nKORNEA: Klar, blank jevnt speilende.\nFORKAMMER: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: frisk rød frisk rød refleks i alle blikkretninger.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Lab": "Målt med Plusoptix autorefraktor o.d. 00, o.s. 00.",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse",
+    "Takst": "3ad, 4e, 4b1, 400, 408a",
+    "Vurdering": "Ingen manifest strabisme. Finner ingen større brytningsfeil ved undersøkelsen. Man forventer spontan åpning hos ca. 90% i det første leveår. Derfor er eventuelt sondering aktuelt når barnet er nærmere 2 år i generell anestesi (ca. 90% suksessrate da for åpning av tårekanla). Foreldre tar kontakt dersom det ikke fortsatt er symptomer på tett tårekanal når barnet er nærmere 2 år."
+  },
+  "name": "tåreveistenose medfødt"
+}

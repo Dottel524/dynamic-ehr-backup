@@ -1,0 +1,10 @@
+{
+  "description": "Patient med ledsmerter: hvilke led, varighed, morgenstivhed, symmetri, rødme og varme, tidligere iridocyklit, objektiv undersøgelse af hænder (MCP, PIP, DIP), fødder, store led og SI-led, vurdering og plan. Også kaldet gigt, artritis, ledbetændelse.",
+  "macros": {
+    "Anamnese": "Anamnese: XX\nHvilke led: XX\nVarighed: XX\nMorgenstivhed: XX\nSymmetri: XX\nRødme/varme: XX\ntidligere smertefuldt rødt øje (tidl symp på iridocyklit):\nTarmsymptomer (crohn/colit kan give ledsmerter):\nNylige infektioner (reaktivt fx klamydia, tarminfektioner- se reaktiv artrit under fagligt)\n\ndisp. RA; psoriasis, Becterew, myxødem, menopause",
+    "Objektivt": "obj\nHænder:  XX MCP:    XX PIP:    XX DIP: XX\nMellemfod/tæer: XX\nØvrige store led: XX\nSI-led (kompression):\nØvrige led: XX\nHåndflader/fodsåler (pustolosis palmoplantaris):\nHypermobilitet: Beightons score (0-9):\n\nBiokemi: alm rheumaprøver inkl TSH + D-vitamin + transferrin mætninger (+ ferritin)- hvis man mistænker hæmokromatose\nVed mistanke om Sarkoidose: s-ACE\n\nMedicin: fx statiner, bisfosfonater",
+    "Plan": "plan: XX",
+    "Vurdering": "Vurdering: XX"
+  },
+  "name": "ledsmerter"
+}

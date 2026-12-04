@@ -1,0 +1,12 @@
+{
+  "description": "Notatmal (diagnose: diabetes mellitus type 2 med øyekomplikasjoner; Opplysning om øye- og øresykdom i familieanamnesen). Med standardtekst for anamnese, vurdering, funn. Også kalt notatmal, sukkersyke, diabetesretinopati, netthinnekontroll ved diabetes.",
+  "macros": {
+    "Anamnese": "Pasienten kommer til kontroll grunnet DM-II + glaucom hos mor. Selv grense IOP. Ser bra korrigert.\nØye anamnese: Tidligere øyefrisk\nGenerell anamnese: DM-II diagnostisert fra XX, bruker tbl, Hba1c lik XX%. Medikamentelt behandlet hypertensjon.",
+    "Diagnose": "E11.3 Diabetes mellitus type 2 med øyekomplikasjoner\nZ83.5 Opplysning om øye- og øresykdom i familieanamnesen",
+    "Funn": "Øyets omgivelser: aldersnormale forhold\nOptomap foto + spaltelampe:\nOD: blek bulbus, klar cornea, klart i ca, pen iris, lett slør i linsen. Lett degenerativt corpus. Papille med normal farve og ekskavasjon, red spots og harde eksudater nedad parafovealt i macula, ingen NVD eller NVE, ellers ingen red spots, tilliggende netthinne. Får ikke sett helt perifert grunnet øyelokkskygger\nOS: blek bulbus, klar cornea, klart i ca, pen iris, lett slør i linsen. Lett degenerativt corpus. Papille med normal farve og ekskavasjon, oppad temporalt for fovea harde eksudater i circinataform med sentrale red spots, ingen NVD eller NVE, ellers ingen red spots, tilliggende netthinne. Får ikke sett helt perifert grunnet øyelokkskygger\nOctopus autoperimetri: od: ikke manifeste utfall os: ikke manifeste utfall\nIOP (GAT): od: XX mm Hg. os: XX  mmHg . Korr XX ou.",
+    "Prosedyre": "CKDP10 Fundusfotografi\nCXX99 Annen øyeundersøkelse\nCKFX16 Undersøkelse av øyenbunnsstruktur med lysbølgebasert teknikk",
+    "Takst": "3ad, 400, 412*2, 4b1",
+    "Vurdering": "1. Ikke tegn til glaucomutvikling.\n2. Tilkommet diabetes retinopathi med CSME ou, ikke ødem eller visusaffeksjon pt. Viktig med optimaliset\nKontroll om XX år med Optomap + ap ou."
+  },
+  "name": "notatmal (bk)"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Vaksinasjon mot influensa utanfor vaksinasjonsprogrammet, med takst og observasjon i 20 minutt. Også kalla influensavaksine utanom program, influvaksine, sesonginfluensa.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Takst": "Vaksinera, flu",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon kun influensa (med takst) utanom program"
+}

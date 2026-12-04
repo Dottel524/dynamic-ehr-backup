@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av orientering og kognisjon (psykisk helse). Kommando: «Sett inn normalfunn Psykisk helse Orientering og kognisjon». Også kalt normalfunn orientering og kognisjon, normal orientering og kognisjon, psykisk helse orientering og kognisjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Våken og orientert for tid, sted og situasjon. Hukommelse og konsentrasjon fremstår upåfallende i samtalen.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn psykisk helse orientering og kognisjon"
+}

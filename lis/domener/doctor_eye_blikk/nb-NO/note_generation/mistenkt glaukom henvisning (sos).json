@@ -1,0 +1,14 @@
+{
+  "description": "Mistenkt glaukom henvisning (diagnose: status med intraokulært linseimplantat; Etterstær). Med standardtekst for anamnese, lab, vurdering, funn. Også kalt mistenkt glaukom henvisning, grønn stær, forhøyet øyetrykk, glaucom, henvise, sende henvisning.",
+  "macros": {
+    "Anamnese": "Astma. Seretide og Ventolin. Røker XX sig. om dagen. Mor grå og grønn stær og netthinneavløsning. Optiker påvist økende hypermetropi og noe svekket visus. Kataraktoperasjon i begge øyne av øyelege, dr. med. XX. Merket litt redusert syn ou, ikke metamorfopsi.",
+    "Brevmal": "Åpner brevmal: Brevmal 1",
+    "Diagnose": "Z96.1 Status med intraokulært linseimplantat\nH26.4 Etterstær",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet.\nKORNEA  : Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS    : Normale tegninger og farge.\nPUPILLE : Reagerer normalt på lys direkte og indirekte.\nLINSEN  : IOLP ou, min med etterstær XX.\nOFTALMOSKOPI: Godt innsyn til en pene velavgrensede papiller, normalt karforløp, pene forhold i makula og ingen sikre forandringer ellers i fundus ou.\ntrykk  XX mmHg",
+    "Lab": "Autorefraktor,  O.D:   XX, O.S: XX\nAutorefraktor,  O.D: XX, O.S: XX  (nattsyn)\nSubjektiv refraksjon: o.d.   XX, o.s. XX\nVisus med subj. refraksjon: o.d.  XX, o.s.  XX",
+    "Prosedyre": "XCW99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi\nCXDE00 Ultralydundersøkelse av øye",
+    "Takst": "3ad, FG01",
+    "Vurdering": "Minim. med etterstær XX og ikke sentralt. Tørt i makula på OCT. Kontroll om XX år p.g.a. slektsbelastning for glaukom. Får med Amsler kort (ruteark)."
+  },
+  "name": "mistenkt glaukom henvisning (sos)"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av ytre mannlige genitalier (underliv). Kommando: «Sett inn normalfunn Underliv Ytre mannlige genitalier». Også kalt normalfunn ytre mannlige genitalier, normal ytre mannlige genitalier, underliv ytre mannlige genitalier.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Penis og skrotum uten synlige sår, utslett eller hevelse.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn underliv ytre mannlige genitalier"
+}

@@ -1,0 +1,15 @@
+{
+  "description": "Første svangerskapskontroll (første konsultasjon i svangerskapet) med termin, tidlegare svangerskap, tobakk, alkohol, sjukdom, medisin og livsstil, samt prøvetaking og ultralyd. Også kalla første SVK, første gravidkontroll, svangerskapsstart, helsekort for gravide.",
+  "macros": {
+    "Anamnese": "Kjem med mannen: Gravid med s. mens. DD.MM.YYYY dvs veke 00 + 0 (TUL: DD.MM.YYYY): Alt vel. Tidl. grav: Tobakk: - Alkohol: måtehald - Rus: - \nElles frisk. \nMED: ",
+    "Andre undersøkelser": "",
+    "Diagnose": "W78 Svangerskapskontroll",
+    "Funn": "God allmenntilstand. Vanleg hald. BT: 000/00 p: 00 Ødem: 0\nHøyde: 00\nVekt: 00\nBMI: 00",
+    "Kontakttype": "Konsultasjon – Svangerskapskontroll",
+    "Skjema": "Helsekort for gravide",
+    "Takst": "217a, 2ad, 2dd, 701a, 701c, 706h, 2cd, 2cdd",
+    "Tiltak": "Ytterlegare info om graviditet/svangerskap: viser til informasjon på HelseNorge. \nDu er rutinemessig henvist til tidleg-ultralyd (veke 11-13) og rutine-ultralyd (veke 18-20). \nElles vanleg svangerskapsomsorg ved fastlege og kommunejordmor (Knutepunktet tlf 56533040): Kontroll hos fastlegen ved første kontroll + etterkontroll + v behov, elles jordmor. \nInformasjon til paret om tidleg ultralyd: https://www.helsenorge.no/undersokelse-og-behandling/fosterdiagnostikk/\nLykke til!",
+    "Vurdering": ""
+  },
+  "name": "graviditetskontroll, 1. kontroll"
+}

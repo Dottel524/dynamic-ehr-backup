@@ -1,0 +1,11 @@
+{
+  "description": "Kort standardtekst: symptomatisk behandling, observasjon og råd om legekontakt ved forverring eller manglande betring. Også kalla symptomatisk behandling, observasjon, rekontakt, kontakt ved forverring, vente og sjå.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Symptomatisk behandling. Observasjon. Legekontakt ved forverring/manglande betring.",
+    "Vurdering": ""
+  },
+  "name": "symptomatisk beh/observasjon/rekontakt"
+}

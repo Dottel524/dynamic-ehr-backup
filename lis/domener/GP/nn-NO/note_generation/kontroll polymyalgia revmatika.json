@@ -1,0 +1,14 @@
+{
+  "description": "Kontroll av pasient med polymyalgia revmatika (PMR) i behandling med prednisolon. Vurdering av symptom, nedtrapping av dose, kalsium og D-vitamin og blodprøvar. Også kalla PMR, polymyalgia, prednisolonkontroll.",
+  "macros": {
+    "Anamnese": "Ktr POLYMYALGIA REVMATIKA, beh med Prednisolon oppstart DD.MM.YYYY 00 mg x1, red. til 00 mg DD.MM.YYYY (Calcigran forte/Somac i tillegg til Prednisolondosen er <10mg) \nSubjektivt: remisjon\nObjektivt: remisjon",
+    "Andre undersøkelser": "",
+    "Diagnose": "L99 Polymyalgia rheumatica",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Oppfølging/kontroll",
+    "Takst": "2ad, 2dd, 705k, 701a",
+    "Tiltak": "Vidare dosering: \nReduserer Prednisolon til 00 mg fom DD.MM.YYYY.\nNeste kontroll: ",
+    "Vurdering": "Remisjon på Prednisolon.  "
+  },
+  "name": "kontroll polymyalgia revmatika"
+}

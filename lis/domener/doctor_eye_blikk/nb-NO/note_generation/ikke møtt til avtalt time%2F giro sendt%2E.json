@@ -1,0 +1,10 @@
+{
+  "description": "Kort journalnotat: Ikke møtt til avtalt time. Giro sendt. Også kalt ikke møtt til avtalt time. giro sendt.",
+  "macros": {
+    "Anamnese": "Ikke møtt til avtalt time hos øyelege. SMS levert. Giro sendt.",
+    "Diagnose": "Z02.8 Annen spesifisert undersøkelse for administrative formål",
+    "Prosedyre": "OBDB00 Individuell rådgivning i forebyggende hensikt",
+    "Takst": "IMG, FG01"
+  },
+  "name": "ikke møtt til avtalt time/ giro sendt."
+}

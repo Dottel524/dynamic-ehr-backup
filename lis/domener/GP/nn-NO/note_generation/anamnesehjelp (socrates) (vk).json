@@ -1,0 +1,13 @@
+{
+  "description": "Strukturert smerteanamnese etter SOCRATES-modellen (symptom, debut, karakter, utstråling, tilhøyrande symptom, tidsforløp, utløysande og lindrande faktorar, alvorsgrad) som hjelp til å ta opp sjukehistoria ved smerte. Også kalla SOCRATES, smerteanamnese, anamnesemal smerte, smertekartlegging.",
+  "macros": {
+    "Anamnese": "S: Symptom: Lokalisasjon:\nO: Onset: Akutt eller Gradvis ila TEKST. Situasjon: \nC: Character: Pas si beskriving: (Smerte: skarp/brennande eller diffus/trykk/press, konstant eller intermitterande/takvis)\nR: Radiation: Utstråling?\nA: Associated symptoms: Feber, allmenn sjukdomskjensle, kvalme, tungpust, lammelse, B-symptom (uforklarleg vekttap siste 6 mnd, nattesveitte, feberkjensle)\nT: Time: Utvikling over tid? (Infeksjonssjukdom: utvikling siste 1 (-3) døgn) \nE: Excerbating/relieving symptoms: Forverring ved fysisk aktivitet/djup pusting/hoste/matinntak? Lindring ved ro/kroppsstilling/paracet/NSAIDs?\nS: Severity: VAS (1-10): \n\nRaude flagg? Akutt start, sterk smerte, tungpust i ro (problem å snakka i heile setningar), uttalt sjukdomskjensle, svært medteken, lammelse (tale, armar/bein). Over tid: B-symptom (uforklarleg vekttap siste 6 mnd, nattesveitte, feberkjensle)     ",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Kontakttype": "Telefon – Syk/skade",
+    "Takst": "1bk",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "anamnesehjelp (socrates) (vk)"
+}

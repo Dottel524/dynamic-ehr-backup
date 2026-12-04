@@ -1,0 +1,14 @@
+{
+  "description": "Pasient som har oppdaga ei kul (kvise, kul under huda, hevelse, kul i kroppen) utan andre symptom. Undersøking, vurdering og avklaring med bilete eller prøve. Også kalla kul under huda, hevelse, kul i kroppen, kuler.",
+  "macros": {
+    "Anamnese": "Pas har oppdaga kul i TEKST. Symptomer: ingen. Elles frisk.",
+    "Andre undersøkelser": "",
+    "Diagnose": "A08 Kul",
+    "Funn": "God allmenntilstand. Vanleg hald. Kul: ved inspeksjon/palpasjon er der i TEKST ein ca 00 cm i dm kul, velavgrensa, fast elastisk konsistens, ikkje adherent til hud/underlag. Vevet rundt elles ua. Ikkje gl.svulst.",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Samtale/info. Vidare tiltak: Observasjon. Rekontakt ved vekst/ynskje om fjerning. ",
+    "Vurdering": ""
+  },
+  "name": "kul"
+}

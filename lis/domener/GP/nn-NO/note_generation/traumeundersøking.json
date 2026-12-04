@@ -1,0 +1,11 @@
+{
+  "description": "Systematisk traumeundersøking (ABCDE) med vurdering av bevisstheit, luftvegar, pust, sirkulasjon, nevrologi og eksponering. Også kalla traumestatus, ABCDE, primærundersøking traume, traumevurdering, skadeundersøking.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Bevisstlaus/ikkje bevisstlaus? Vaken/klar/orientert? (ACVPU/GCS) \nA: Frie luftvegar? Kjeveløft/hovud bakover. Munnhola. \nB: Pustar normalt? RF: 10-20. Ingen cyanose. (thorax stabil. Sidelike respirasjonslydar ved ausk. SpO2 100%. Trachea midtstilt, ikkje halsvenestase) \nC: Hud tørr og varm. p: 70-110. Kapillærfylling <3 sek. Ingen pågåande synlege blødningar. (BT: 140/90. UL FAST) \nD: ACVPU/GCS, pupiller sidelike og lysreaktive, sensibilitet perifert. (inspeksjon og palpasjon av caput/øyrer). \nE: Hovud/thorax/abdomen. Ikkje smerter ved palpasjon av store rørknoklar, nakke og rygg. (Blodsukker. Temp.) \nStay and play / Load and go?\n\nVitalia: \nBT: 000/00\np: 00\nRF: 00\nTemp: 00,0\nSpO2:  00",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "traumeundersøking"
+}

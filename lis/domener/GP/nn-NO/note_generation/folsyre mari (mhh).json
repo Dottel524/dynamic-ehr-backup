@@ -1,0 +1,11 @@
+{
+  "description": "Svar til pasient om blodprøvar som viser litt låg verdi av folsyre (folat, eit B-vitamin): forklaring om at dette er vanleg, råd om ein 3 månaders kur og folatrik kost, og ny kontroll. Også kalla folatmangel, låg folsyre, folsyremangel svar, blodprøvesvar folsyre.",
+  "macros": {
+    "Anamnese": "Blodprøvane dine viste litt låg verdi av folsyre/folat. Dette er eit B-vitamin. Dette er noko me ser hjå svært mange av dei me tek blodprøver på, så referanseverdiane for kva som er normalt kan nok diskuterast. \nUansett anbefaler eg ein 3 mnd kur for å bygge opp lagera litt og etter dette kan du forsøke å ha litt fokus på matvarer som inneheld folsyre. Eg har skrive resept på tilskot. \nFolsyre (folat) finnes i grønne grønnsaker (spinat, brokkoli, rosenkål), belgvekster (bønner, linser), fullkornsprodukter, lever, egg, sitrusfrukter og mjølk/yoghurt. ",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "folsyre mari (mhh)"
+}

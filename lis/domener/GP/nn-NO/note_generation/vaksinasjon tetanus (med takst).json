@@ -1,0 +1,14 @@
+{
+  "description": "Vaksinasjon mot stivkrampe (tetanus) med takst og observasjon i 20 minutt. Også kalla stivkrampevaksine, tetanusvaksine, tetanusbooster, stivkrampesprøyte.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Takst": "teta, vaksinera",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon tetanus (med takst)"
+}

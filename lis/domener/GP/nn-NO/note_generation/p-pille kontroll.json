@@ -1,0 +1,14 @@
+{
+  "description": "Kontroll av pasient som bruker p-pille (hormonell prevensjon). Alt vel, tobakk, biverknader og blodtrykk, og fornying av resept. Også kalla p-pillekontroll, fornying av p-pille, prevensjonskontroll.",
+  "macros": {
+    "Anamnese": "P-pillektr. Alt vel. Tobakk: -",
+    "Andre undersøkelser": "",
+    "Diagnose": "W11 Prevensjon p-pille kontroll",
+    "Funn": "BT: 000/00 p: 00 Mammae: GU: u.a. Tek chlam/cyt.",
+    "Kontakttype": "Konsultasjon – Prevensjon",
+    "Takst": "2ad, 2dd, 110",
+    "Tiltak": "Samtale. Tilrår 3-årleg ktr dersom fast partner, elles årleg. Elles kontakt v behov.",
+    "Vurdering": ""
+  },
+  "name": "p-pille kontroll"
+}

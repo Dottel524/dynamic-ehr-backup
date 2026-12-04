@@ -1,0 +1,14 @@
+{
+  "description": "Telefonråd om barn med puss på augo i nokre dagar og berre lett raudheit, elles friskt: symptomatisk behandling med skylling med saltvatn og råd om når ein skal kontakte lege. Også kalla konjunktivitt, augebetennelse, klebrige auge, pussete auge, raude auge barn, telefonråd.",
+  "macros": {
+    "Anamnese": "Puss på augene i 00 dagar. Kun lett raudheit. Elles frisk. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "F70 Konjunktivitt akutt INA",
+    "Funn": "",
+    "Kontakttype": "Telefon – Syk/skade",
+    "Takst": "1bd",
+    "Tiltak": "Symptomatisk behandling (dryppa/skylla med kokt avkjølt vatn tilsett 1 ts salt /liter, ev kjøpt saltvatn/tårevæske). Legekontakt ved tiltakande plager/raude auger.",
+    "Vurdering": "(Obs dyrking dei første 1-2 vekene etter fødsel)"
+  },
+  "name": "augebetennelse (konjunktivitt) hos barn"
+}

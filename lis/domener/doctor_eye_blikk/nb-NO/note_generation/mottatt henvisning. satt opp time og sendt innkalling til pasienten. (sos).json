@@ -1,0 +1,8 @@
+{
+  "description": "Kort journalnotat: Mottatt henvisning. Satt opp time og sendt innkalling til pasienten. Også kalt mottatt henvisning. satt opp time og sendt innkalling til pasienten, henvise, sende henvisning.",
+  "macros": {
+    "Anamnese": "Mottatt henvisning. Satt opp time og sendt innkalling til pasienten.",
+    "Diagnose": "Z02.9 Uspesifisert undersøkelse for administrative formål"
+  },
+  "name": "mottatt henvisning. satt opp time og sendt innkalling til pasienten. (sos)"
+}

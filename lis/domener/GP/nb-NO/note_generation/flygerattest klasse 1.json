@@ -1,0 +1,11 @@
+{
+  "description": "Helseundersøkelse og attest: flygerattest klasse 1. Grunnlag, normalstatus, prøver og konklusjon (skikket uten begrensninger, varighet eller uskikket). Kommando: «Sett inn flygerattest klasse én». Også kalt flygerattest klasse 1, flymedisinsk attest, klasse 1 flyger, pilot helseattest, Part-MED.",
+  "macros": {
+    "Anamnese": "Flymedisinsk undersøkelse klasse 1. Førstegangsundersøkelse/Forlengelse/Fornyelse. Alder 00, operasjonstype TEKST.",
+    "Andre undersøkelser": "Urinstiks: −. Hb: 00. EKG: TEKST. Audiometri: TEKST. Øvrige undersøkelser etter aktuelt klasse 1-program: TEKST.",
+    "Funn": "Anamnese: i.a. BT: 000/00 mmHg. P: 00/min, regelmessig. Visus ukorr. H/V/bin.: 0,0/0,0/0,0; korr.: 0,0/0,0/0,0. Donders: −. Ishihara: normal. Hørsel: normal. Oto: −. Collum: −. Cor: −. Pulm: −. Abd: −. Hud: −. Bevegelsesapparat, nevrologi og psykisk status: i.a. Fysisk funksjon: normal. V: 00 kg. H: 00 cm. Nærsyn: normalt. Øyemotorikk: normal.",
+    "Tiltak": "",
+    "Vurdering": "Helsekravene for legeattest klasse 1 etter Part-MED er oppfylt. Vurdert skikket uten medisinske begrensninger. Legeattest klasse 1 utstedt.\nGyldig i 00 måneder, fra DD.MM.YYYY til DD.MM.YYYY. Klasse 1: normalt 12 måneder; 6 måneder fra 60 år eller fra 40 år ved kommersiell passasjertransport med én pilot.\nHelsekravene for klasse 1 er ikke oppfylt grunnet TEKST. Vurdert uskikket. Attest ikke utstedt/forlenget. Videre flymedisinsk vurdering og informasjon om klageadgang: TEKST."
+  },
+  "name": "flygerattest klasse 1"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av perkusjon (mage og fordøyelse). Kommando: «Sett inn normalfunn Mage og fordøyelse Perkusjon». Også kalt normalfunn perkusjon, normal perkusjon, mage og fordøyelse perkusjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Overveiende tympanittisk perkusjonslyd. Ingen sikker perkusjonsømhet.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn mage og fordøyelse perkusjon"
+}

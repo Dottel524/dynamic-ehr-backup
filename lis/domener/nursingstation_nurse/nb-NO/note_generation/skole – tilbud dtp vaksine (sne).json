@@ -1,0 +1,7 @@
+{
+  "description": "Brevmal til skolen med tilbud om DTP-vaksine (difteri, tetanus, kikhoste, polio) til elever. Også kalt skolevaksine, vaksinetilbud, boosterdose.",
+  "macros": {
+    "Brevmal": "Åpner brevmal (ID: fb00238d-3adf-4230-b97d-ba3c4e60faa1)"
+  },
+  "name": "skole – tilbud dtp vaksine (sne)"
+}

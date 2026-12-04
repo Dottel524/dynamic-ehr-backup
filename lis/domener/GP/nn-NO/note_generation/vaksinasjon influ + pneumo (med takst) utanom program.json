@@ -1,0 +1,14 @@
+{
+  "description": "Vaksinasjon mot influensa og pneumokokkar utanfor vaksinasjonsprogrammet, med takst og observasjon i 20 minutt. Også kalla influ og pneumo utanom program, influensavaksine og pneumokokkvaksine, kombinert vaksinasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Takst": "Vaksinera, flu, pne",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon influ + pneumo (med takst) utanom program"
+}

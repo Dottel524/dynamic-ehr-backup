@@ -1,0 +1,7 @@
+{
+  "description": "Helsestasjonskontroll av barn ved 2 år: utvikling og trivsel, syn, hørsel og skjeling, spising og søvn, naturlige funksjoner, klinisk undersøkelse og vekstkurver. Også kalt 2 års kontroll, to-årskontroll, 2-årskonsultasjon, helsestasjon 2 år.",
+  "macros": {
+    "Aktuelt": "2 år gammel XX, kommer i følge med XX.\nXX synes barnet utvikler seg fint og trives godt.\n\nSyn og hørsel: Anamnestisk normalt, ingen skjeling.\nSpising og søvn: XX\nNaturlige funksjoner: regelmessig, som normalt.\nKlinisk undersøkelse: ua\nHofteundersøkelse: sidelik og normal abduksjon. Symmetriske hudfolder. Galezzis negativ.\nKurver: XX."
+  },
+  "name": "2-årskontroll"
+}

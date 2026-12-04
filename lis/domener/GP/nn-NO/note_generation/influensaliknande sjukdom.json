@@ -1,0 +1,14 @@
+{
+  "description": "Telefonråd ved influensaliknande sjukdom utan alvorlege teikn: symptomatisk behandling med paracet, observasjon og råd om når ein skal ta kontakt. Også kalla influensa, influensaliknande, flu, virussjukdom, sjukdomskjensle, feber og hoste telefon.",
+  "macros": {
+    "Anamnese": "Tlf frå pas: Influensaliknande sjukdom i ? dg. Ikkje uttalt slapp/medteken/tungpusta/nakke-ryggstiv/utslett som ikkje kan trykkjast bort.",
+    "Andre undersøkelser": "",
+    "Diagnose": "R80 Influensaliknende sykdom",
+    "Funn": "",
+    "Kontakttype": "Telefon – Syk/skade",
+    "Takst": "1bd",
+    "Tiltak": "Symptomatisk behandling (paracet ved smerter/feber > 39gr). Observasjon (allmenntilstand, barn vekkjast x2/natt). Legekontakt dersom tiltakande slapp/medteken/tungpusta/nakke-ryggstiv/utslett som ikkje kan trykkjast bort.",
+    "Vurdering": ""
+  },
+  "name": "influensaliknande sjukdom"
+}

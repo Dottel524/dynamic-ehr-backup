@@ -1,0 +1,9 @@
+{
+  "description": "Patient med springfinger (triggerfinger): symptomer, objektiv undersøgelse og blokade med steroid. Også kaldet fingerlåsning, senekneb, tendovaginitis, steroidinjektion i fingeren.",
+  "macros": {
+    "Anamnese": "Symptomer",
+    "Journalnotat": "Springfinger",
+    "Objektivt": "Obj\nSpringfinger demonstreres af patient\nØmhed over caput metacarpi og A1 pulley ved palpation.\nEfter afspritning anlægges blokade med steroid og lidokain i vinkel på 45 grader i niveau med den proksimale bøjefure, uden modstand og med sikker afstand til senen.\n\nForbindes med plaster og patienten anbefales at holde hånden i ro resten af dagen.\n\nInfo om mulige bivirkninger med  lokal irritation, misfarvning og let indtrækning af huden.\nInfo om tegn til infektion.\nIgen vmb"
+  },
+  "name": "springfinger blokade"
+}

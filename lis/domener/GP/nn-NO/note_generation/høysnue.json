@@ -1,0 +1,14 @@
+{
+  "description": "Pasient med høysnue (allergisk rhinokonjunktivitt, kløande auge, tett eller rennande nase, nysing) i pollensesongen. Vurdering og trinnvis behandling med allergitablettar, nasespray og augedråpar. Også kalla pollenallergi, allergisk rhinitt, graspollen, bjørkepollen.",
+  "macros": {
+    "Anamnese": "Siste åra høysnue (kløande auger, tett/rennande nase, nysing) i mai/jun/juli. Allergi i fam/slekt. Elles frisk.",
+    "Andre undersøkelser": "",
+    "Diagnose": "R97 Høysnue",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2dd*2, 2ad*2",
+    "Tiltak": "Samtale/info om tilstand/behandlingsmogelegheiter. ERp. Rekontakt ved forverring/manglande betring.\n\nVanleg behandling er: \n1) Allergitbl (alle er likeverdige, vanlegvis 1 tbl dgl (men kan i periodar aukast til 2 (inntil 4)) \n\nDersom det ikkje er nok, legg ein til lokalemidler: \n2) Nasespray av kortisontype fast (Avamys/Nasonex/Dymista/Ryaltris) \nLomudal augedr 1-2 dr x2 dgl fast. \n\nDersom det ikkje er nok legg ein til lokalmidlar ved behov: \n3) Livostin (el l) nasespray/augedr. ved behov ",
+    "Vurdering": "Pollenallergi bjørk/timotei."
+  },
+  "name": "høysnue"
+}

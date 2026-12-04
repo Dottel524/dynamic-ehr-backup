@@ -1,0 +1,14 @@
+{
+  "description": "Telefonråd til vaksen med oppkast og diaré i nokre dagar utan uttalt slappheit eller sterke smerter: væske, Biola, flytande kost og kontaktråd. Også kalla magesjuke, omgangssjuke, oppkast og diare vaksen, gastroenteritt vaksen, mageinfeksjon.",
+  "macros": {
+    "Anamnese": "Oppkast/diare i ? dagar. Ikkje uttalt slapp/medteken eller sterke smerter. Har urinproduksjon. Har ikkje vore på utanlandstur. ",
+    "Andre undersøkelser": "",
+    "Diagnose": "D73 Gastroenteritt antatt infeksiøs",
+    "Funn": "",
+    "Kontakttype": "Telefon – Syk/skade",
+    "Takst": "1bd",
+    "Tiltak": "Symptomatisk behandling: Rikeleg drikke (hyppig/lite om gongen), Biola x3. Ev flytande kost, etterkvart fast føde att. Legekontakt ved tiltakande slappheit/medteken/dårleg allmenntilstand, eller varigheit > 2 veker.\nHandhygiene!\n\n(Us på tarmpatogene mikrober feces er kun aktuelt hos personar i risikoyrker, svært dårleg pas. eller symptomer > 1 veke )\n(Arbeidsliv: Personar som arbeider med mat, i helsevesenet med pasientar som er særlig utsett (premature, immunsupprimerte, intensivpasientar), og i andre yrke der ein kan risikera å smitta mange eller personar som er særleg utsett, bør omplasserast eller bruka eigenmelding/sjukmeldast til 2 døgn etter symptomfridom.)\n(Imodium: Behandling med Loperamidbør bør unngåast i akuttfasen av infeksiøs diare, og bør diskuterast med lege:\n-Skal kun gjevast ved spesielle behov til personar > 12 år med hyppige vandige diarear, for eksempel ved spesielt vanskelege toalettforhold som under reiser.\n-Er kun symptomdempande\n-Skal ikkje brukast ved feber eller blodig avføring\n-Initialt 2 kapslar, deretter 1 kapsel etter kvar avføring, maks 8 i døgnet. Det bør gå 2–3 timar frå første dosering til neste)",
+    "Vurdering": ""
+  },
+  "name": "gastroenteritt hos vaksne"
+}

@@ -1,0 +1,15 @@
+{
+  "description": "Pasient med sår hals i nokre dagar (halsbetennelse, tonsillitt, streptokokkar). Vurdering av allmenntilstand, halsprøve og strepptest, og behandling med eller utan antibiotika. Også kalla sår hals, tonsillitt, streptokokkhalsbetennelse, mandelbetennelse, strep A.",
+  "macros": {
+    "Anamnese": "Sår hals i ? dg. Ikkje uttalt slapp/medteken/høgfebril.",
+    "Andre undersøkelser": "",
+    "Diagnose": "R74 Halsbetennelse akutt INA",
+    "Funn": "God alm.tilstand. Fauces: Inj utan puss/adenitt.",
+    "Kontakttype": "Øyeblikkelig hjelp – Syk/skade",
+    "Labkoder": "NPU18729 Sekr(Pharynx)-Streptokokk hurtigtest\nNPU19748 P-CRP (mg/L)",
+    "Takst": "2ad, 2dd, 705k, 706k, 701a",
+    "Tiltak": "Halsbetennelse skal uansett helst ikkje behandlast med antibiotika/penicillin - kun ved uttalte plager og påvist bakteriell årsak: Vanlegvis går den greit over på symptomatisk behandling (rikeleg drikke, paracet v/behov). Legekontakt ved uttalt sår hals (store vanskar med mat/drikke) eller dersom tiltakande slapp/medteken/høgfebril.",
+    "Vurdering": ""
+  },
+  "name": "halsbetennelse"
+}

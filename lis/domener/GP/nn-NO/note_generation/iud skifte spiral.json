@@ -1,0 +1,14 @@
+{
+  "description": "Kvinne som kjem for skifte av spiral (IUD) etter fleire års bruk. Fjerning av gamal og innsetjing av ny spiral, med underlivsundersøking og prøvetaking. Også kalla IUD-skifte, bytte av spiral.",
+  "macros": {
+    "Anamnese": "Kjem for IUD-skifte. Hatt IUD type xx i x år. Ukomplisert. Frisk/underlivsfrisk.",
+    "Andre undersøkelser": "",
+    "Diagnose": "W12 Prevensjon spiral fjerning/skifte",
+    "Funn": "GU: u.a. IUD trådane synlege.",
+    "Kontakttype": "Konsultasjon – Prevensjon",
+    "Takst": "2cd, 2cdd, 10c, 100, 2ad, 2dd, 105",
+    "Tiltak": "Prev.veil. Fjernar gammal IUD, set inn ny (Lot: NAVN). Ukomplisert. Evt ktr etter 3 mnd, cyt.prøve etter Lab si tilråding, og kontakt ved behov.",
+    "Vurdering": ""
+  },
+  "name": "iud skifte spiral"
+}

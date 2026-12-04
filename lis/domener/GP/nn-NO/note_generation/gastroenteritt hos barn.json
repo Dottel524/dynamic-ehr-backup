@@ -1,0 +1,14 @@
+{
+  "description": "Telefonråd om barn med oppkast og diaré i nokre dagar utan uttalt slappheit eller sterke smerter: væske, Biola, flytande kost og observasjon. Også kalla magesjuke barn, oppkast og diare barn, omgangssjuke barn, gastroenteritt, mageinfeksjon barn.",
+  "macros": {
+    "Anamnese": "Oppkast/diare i ? dagar. Ikkje uttalt slapp/medteken eller sterke smerter. Våte bleier/tissar.",
+    "Andre undersøkelser": "",
+    "Diagnose": "D73 Gastroenteritt antatt infeksiøs",
+    "Funn": "",
+    "Kontakttype": "Telefon – Syk/skade",
+    "Takst": "1bd",
+    "Tiltak": "Symptomatisk behandling. Rikeleg drikke (hyppig/lite om gongen). Biola x3. Ev flytande kost, etterkvart fast føde att. Observasjon (allmenntilstand/urinproduksjon). Legekontakt ved tiltakande slappheit/medteken eller anna forverring, eller varigheit > 2 veker.\nVæske:\n-GEM eller RESORB (apotek) væskeerstatning (kan blandast med sukkerfri saft om saltsmaken er problematisk).\n-Blanding av like deler eplemost og Farris kan brukast (men tilfører altfor lite salt).\n-det viktigaste er å få i drikke (uansett type)\nHandhygiene!\nBarnehage: Barn bør haldast heime ved symptom og i 48 timar etter opphøyr av oppkast og diare. Informer barnehagen slik at dei kan intensivera handvask og renigjering av stellebord og leiker.",
+    "Vurdering": ""
+  },
+  "name": "gastroenteritt hos barn"
+}

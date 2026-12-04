@@ -1,0 +1,7 @@
+{
+  "description": "Forespørsel om utlevering av journal: hvem som ber om den, samtykke, hele eller deler av journalen sendt med brev eller via Altinn, og registrering i ACOS WebSak. Også kalt innsyn i journal, journalkopi, samtykke.",
+  "macros": {
+    "Aktuelt": "Forespørsel om utlevering av journal \nmottatt fra: XX\ndato: XX\nsamtykke foreligger og gitt av (skannes): XX\n\nHele/deler av journal sendes med brev eller via Altinn: XX\n\nForespørselen og samtykket registrert i ACOS WebSak, kommunens saks- og arkivsystem, i henhold til gjeldende rutiner for dokumenthåndtering og personvern - saksnummer: XX"
+  },
+  "name": "utlevering av journal til andre (rut)"
+}

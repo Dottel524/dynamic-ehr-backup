@@ -1,0 +1,12 @@
+{
+  "description": "Årskontroll ved hypertensjon: anamnese, legemidler, undersøkelse, prøver, veiledning og konklusjon. Også kalt årskontroll hypertensjon, kontroll hypertensjon, høyt blodtrykk, BT-kontroll, blodtrykkskontroll.",
+  "macros": {
+    "Anamnese": "Spør om brystsmerter, tungpust, svimmelhet, hodepine og symptomer på hjerte- og karsykdom.\nKartlegg hjemmeblodtrykk, etterlevelse, ortostatiske plager og mulige bivirkninger.",
+    "Andre undersøkelser": "",
+    "Funn": "Puls regelmessig. Hjerteauskultasjon med normale hjertetoner og uten hørbare bilyder.\nMål blodtrykk etter egnet prosedyre; vurder hjemme- eller døgnmåling og ortostatisk måling ved behov. Registrer verdiene separat.",
+    "Lab": "Vurder nyrefunksjon, elektrolytter, urin og lipidstatus etter behandling og individuell risiko; resultater dokumenteres separat.",
+    "Tiltak": "Drøft fysisk aktivitet, kosthold, salt, vekt, tobakk og alkohol ut fra pasientens situasjon.\nAvtal individuelt blodtrykksmål og behov for justering av behandling.\nSamstem blodtrykksbehandling og vurder effekt, toleranse og interaksjoner.",
+    "Vurdering": "Vurder samlet kardiovaskulær risiko, kjent organskade og tilleggssykdommer.\nBlodtrykkskontroll og toleranse: TEKST. Tiltak og kontrolltidspunkt: TEKST."
+  },
+  "name": "årskontroll hypertensjon"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Pasient som har oppdaga kul på halsen (lymfeknute, forstørra lymfeknutar, hevelse på halsen). Spørsmål om B-symptom, tid og vekst, undersøking og vidare utgreiing. Også kalla lymfeknute, halskjertlar, kul i halsen, forstørra lymfeknutar.",
+  "macros": {
+    "Anamnese": "Pas har oppdaga kul på høgre/venstre s av halsen sidan XXXXX. Symptomer: ingen. Ingen vekst. Elles frisk. \nIkkje B-symptom/vekttap.",
+    "Andre undersøkelser": "",
+    "Diagnose": "B02 Lymfadenopati INA",
+    "Funn": "God allmenntilstand. Vanleg hald. Kul: ved inspeksjon/palpasjon er der høgre/venstre s av halsen ein ca 00 cm i dm kul, velavgrensa, fast elastisk konsistens, ikkje adherent til hud/underlag. Vevet rundt elles ua. Ikkje gl.svulst.",
+    "Kontakttype": "Konsultasjon – Engst for sjukdom",
+    "Takst": "2ad, 2dd",
+    "Tiltak": "Samtale/info. Vidare tiltak: Observasjon. Rekontakt ved vekst/sjukdomskjensle.",
+    "Vurdering": "Klinisk som fysiologisk lymfeknute. \nIkkje raude flagg for alvorleg sjukdom. "
+  },
+  "name": "kul på halsen"
+}

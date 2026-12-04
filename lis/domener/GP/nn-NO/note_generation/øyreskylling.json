@@ -1,0 +1,14 @@
+{
+  "description": "Pasient som kjem for øyreskylling pga. ørevoks (cerumen, ørepropp, nedsett høyrsel). Skylling av øyret og kontroll av øyregangen og trommehinna. Også kalla ørevoks, vokspropp, cerumen, voks i øyret, skylle øyret.",
+  "macros": {
+    "Anamnese": "Kjem for øyreskylling.",
+    "Andre undersøkelser": "",
+    "Diagnose": "H81 Ørevoks",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Syk/skade",
+    "Takst": "2ad, 2dd, 100*2, Matc",
+    "Tiltak": "Øyreskyller til reine forhold.",
+    "Vurdering": ""
+  },
+  "name": "øyreskylling"
+}

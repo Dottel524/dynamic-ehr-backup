@@ -1,0 +1,8 @@
+{
+  "description": "Anamnese og objektiv undersøgelse ved knude i brystet: varighed, familiær disposition for brystkræft, tidligere fibroadenom, cyklus og hormonel prævention, papil og hudforandringer, sekretion, aksiller og palpation. Også kaldet knude i brystet, mammatumor, brystundersøgelse.",
+  "macros": {
+    "Journalnotat": "Har bemærket knude i  XX  siden\nIngen fam disp for c. mammae og ingen tidligere fibroadenomer.\nCyklus betinget: Ja/Nej Hormonel prævention: Ja/Nej Rygning (absces): XX",
+    "Objektivt": "Obj\nIngen papilretraktion eller hudindtrækning. Ingen hudforandringer omkring papil. Ingen sekretion fra papil.  Ingen aksillære lymfeknuder.\nHenvises obs formodet benign / malign tumor mamma\nMedicin/co-morbiditet: XX"
+  },
+  "name": "objektiv undersøgelse – mamma, tumor"
+}

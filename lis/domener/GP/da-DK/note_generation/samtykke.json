@@ -1,0 +1,7 @@
+{
+  "description": "Patienten er informeret om hyppigste og alvorlige bivirkninger og samtykker til behandling. Også kaldet informeret samtykke, bivirkningsinformation.",
+  "macros": {
+    "Journalnotat": "Pt er informeret om hyppigste og alvorlige bivirkninger og samtykker til behandling"
+  },
+  "name": "samtykke"
+}

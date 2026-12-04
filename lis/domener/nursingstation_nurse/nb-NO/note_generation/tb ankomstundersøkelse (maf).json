@@ -1,0 +1,11 @@
+{
+  "description": "Rutineundersøkelse for tuberkulose (TBC, TB) ved ankomst til Norge: land, kontaktperson, årsak til undersøkelsen, risikofaktorer, IGRA og papirrekvisisjoner til mikrobiologisk avdeling. Også kalt tuberkulosekontroll, flyktning, innvandrer, smittevern.",
+  "macros": {
+    "Aktuelt": "Rutineundersøkelse for tuberkulose.\n\nFra hvilket land (statsborgerskap): XX\nPårørende/kontaktperson: XX\nArbeidssted/skole/barnehage/annet: XX\nÅrsak til tuberkuloseundersøkelse: XX\nÅrsak til opphold i Norge: XX\nAnkomst Norge (Fra land/måned/år): XX \nForventet opphold/botid i Norge (måned/år): XX",
+    "Brevmal": "Åpner brevmal (ID: 3c36281e-81d5-423f-894b-c39e390a271b)\nÅpner brevmal (ID: 348fd71c-04b2-4219-8aee-9f522bd7b71b)",
+    "Funn": "KJENTE RISIKOFAKTORER FOR UTVIKLING AV TUBERKULØS SYKDOM (IGRA hvis \"ja\"): XX\nFra land med særlig høy forekomst av tuberkulose og alder 0-35 år: XX \nKjent nærkontakt med person med smittsom lungetuberkulose de siste 2 år (evt. type kontakt/grad av eksponering/når/hvor): XX \nTidligere behandlet for tuberkulose: XX \nKjent HIV-positiv: XX \nOrgantransplantert: XX \nKronisk nyresvikt: XX \nMaligne lidelser (kreft): XX \nDiabetes (alle typer): XX \nLangvarig steroidbehandling (>15 mg/dag i >1 måned): XX \nBehandling med sykdomsmodifiserende antirevmatiske legemidler: XX\n \nANNET: XX\nJobbe eller hospitere i helse- og omsorgstjenesten, i lærerstilling i grunnskolen eller i andre stillinger knyttet til barneomsorg: XX\nBCG arr: XX \nGravid (termin): XX\nEgenrapporterte symptomer (hoste >2-3 uker, oppdaget kul på hals/armhuler/lysker, feber/nattesvette, ufrivillig vekttap): XX",
+    "Kontakttype": "Individuell – TBC oppfølging",
+    "Tiltak": "Utgående papirrekvisisjon til Mikrobiologisk avdeling, Helse Bergen. IGRA. (Sendt)\nUtgående papirrekvisisjon til Medisinsk mikrobiologi, Helse Bergen. Rutineundersøkelse for annen smittsom sykdom - hepatitt B, hepatitt C, syfilis, HIV. (Sendt)"
+  },
+  "name": "tb ankomstundersøkelse (maf)"
+}

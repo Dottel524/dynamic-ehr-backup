@@ -1,0 +1,11 @@
+{
+  "description": "Helserelatert samtale om arbeid og jobbmestring for pasient som ikkje blir sjukmeldt: arbeidsevne, funksjon og tilretteleggingsmoglegheiter i jobb. Også kalla jobbmestring, jobbfokusert samtale utan sjukmelding, unngå sjukmelding, arbeidsevne, 2J.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Helserelatert samtale om arbeid og jobbmestring for pas som ikkje blir SM.  (arbeidsevne, funksjon og tilretteleggingsmuligheiter i jobb).  ",
+    "Vurdering": ""
+  },
+  "name": "sm-unngår sm - 2j (vk)"
+}

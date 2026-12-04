@@ -1,0 +1,11 @@
+{
+  "description": "Injeksjon med vitamin B12 (depot 1 ml intramuskulært i sete) med ny injeksjon om 3 månader, berre journaltekst. Også kalla B12-sprøyte, B12-injeksjon, vitamin B12, B12-mangel, B12 depot.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Samtale/info. B12-inj depot 1ml i.m. glutealt 00 side. Ny inj 3 mnd.",
+    "Vurdering": ""
+  },
+  "name": "inj b12, kun tekst"
+}

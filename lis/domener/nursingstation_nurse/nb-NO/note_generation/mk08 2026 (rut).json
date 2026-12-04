@@ -1,0 +1,9 @@
+{
+  "description": "Meningokokkvaksine (Nimenrix, MenACWY) gitt etter informert samtykke, med informasjon om mulige bivirkninger. Også kalt MK08, vaksinering ungdom, meningokokk, skolevaksine.",
+  "macros": {
+    "Aktuelt": "Får meningokokk (Nimenrix) vaksine etter informert samtykke. Informert om mulige bivirkninger.",
+    "Kontakttype": "Individuell – Vaksinasjon",
+    "Vaksine": "MK08, 0,5 ml, batch MR9886"
+  },
+  "name": "mk08 2026 (rut)"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av blære (nyrer og urinveier). Kommando: «Sett inn normalfunn Nyrer og urinveier Blære». Også kalt normalfunn blære, normal blære, nyrer og urinveier blære.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen palpabel eller perkusjonsmessig forstørret blære suprapubisk.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn nyrer og urinveier blære"
+}

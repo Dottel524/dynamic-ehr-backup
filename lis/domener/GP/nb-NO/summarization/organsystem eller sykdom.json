@@ -1,0 +1,8 @@
+{
+  "description": "Et organsystem eller en sykdom ",
+  "macros": {
+    "eksempel": "Kortfattet og presist, med KUN det medisinsk viktigste og aller mest relevante for temaet:\n{\n  \"summary\": \"Øyesykdom\\n- {{F93 GLAUKOM}} diagnostisert mar 1993, behandlet med {{laseroperasjon}} okt 1993\\n- {{F82 NETTHINNELØSNING}} fra sep 2002, operert akutt med {{bevart syn 6/6}}\\n- {{F79 KATARAKT}} i apr 2016, konservativt behandlet\",\n  \"term_references\": [\n    {\"term\": \"F93 GLAUKOM\", \"note_ids\": [1, 5, 8]},\n    {\"term\": \"laseroperasjon\", \"note_ids\": [8]},\n    {\"term\": \"F82 NETTHINNELØSNING\", \"note_ids\": [10]},\n    {\"term\": \"bevart syn 6/6\", \"note_ids\": [10, 11]},\n    {\"term\": \"F79 KATARAKT\", \"note_ids\": [21]}\n  ]\n}",
+    "if none relevant": "hvis ingen relevante opplysninger, skriv \"Ingen informasjon om [temaet] i journalen.\""
+  },
+  "name": "organsystem eller sykdom"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Synsrapport for svaksynte med anamnese, vurdering og anbefalte hjelpemidler (NAV), og åpning av brevmal. Også kalt synsrapport, svaksynt, svaksynthet, hjelpemidler, NAV synsrapport, synsrapport svaksynte.",
+  "macros": {
+    "Anamnese": "Ser dårligere på avst og nær pga AMD. Filterbrillene fra tidligere fungere bra mot lysblending fremdeles men har ett ønske om å kunne se TV'n klarere",
+    "Brevmal": "Åpner brevmal: ",
+    "Diagnose": "H35.3 Degenerasjon av makula og bakre pol",
+    "Takst": "411, Svaksyn",
+    "Vurdering": "Ifocus øyeklinikk\n\navd. Svaksynstoptikk\n\nPostboks 27\n\n5501 HAUGESUND\n\n\n\n\n\n\n\n\n\nNAV Hjelpemiddelsentral Rogaland\n\nPb 260 Forus Vest\n\n4066 STAVANGER                      HAUGESUND, XX\n\n\n\n\n\nHOVEDSYNSPROBLEM:  Fotofobi - se vedlagte legeerklæring Px. er lysømfindtlig og sterkt plaget av motlysblending - vanlige solbriller fungerer ikke tilfredstillende. Han er derfor tilpasset 2 stk. filterbriller for bruk under ulike og varierende lysforhold - ML 511 Pol. 1 avstand mørk/sol/ute og AMD Comfort 3% C1 progressiv lys/overskyet/inne. Filtereffekt og mørkhetsgrad er med godt resultat bestemt etter utprøving av diverse filterglassprøver.\n\n\n\n\n\nDIAGNOSE: XX\n\n\n\nHJELPEMIDLER: Px. er ikke tidligere tilpasset synshjelpemidler\n\n\n\nBRILLEREFRAKSJON:\n\nHØ: XX\n\nVØ: XX\n\nAdd\n\n\n\nOVERSIKT OVER ANBEFALTE / UTLEVERTE HJELPEMIDLER:\n\nNAV-art. nr Beskrivelse\n\n\n\n\n\n\n\nHjelpemidlene er nødvendige og hensiktsmessige for å bedre den alminnelige funksjonsevne.\n\n\n\n\n\n\n\n\n\n\n\n\n\nMed vennlig hilsen\n\n\n\n\n\nXX\n\nSpesialist i øyesykdommer"
+  },
+  "name": "synsrapport svaksynt (tpp)"
+}

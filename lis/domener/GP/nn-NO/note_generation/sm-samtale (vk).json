@@ -1,0 +1,11 @@
+{
+  "description": "Samtale om sjukmelding: plager, funksjonstap, tilpassing på jobb og moglegheit for gradert sjukmelding, med oppfølging mot arbeidsgjevar. Også kalla sjukmeldingssamtale, SM-samtale, gradert sjukmelding, oppfølging sjukmelding.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "SM-samtale (plager/funksjonstap/tilpasning på jobb/ev gradert SM).   \nPas tek samtale med arb.gjevar om evt tilpasning på jobb. \nPas prøver seg i gradert arb.",
+    "Vurdering": ""
+  },
+  "name": "sm-samtale (vk)"
+}

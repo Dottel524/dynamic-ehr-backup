@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av spurlings test (muskler og skjelett, nakke). Kommando: «Sett inn normalfunn Muskler og skjelett Nakke Spurlings test». Også kalt normalfunn spurlings test, normal spurlings test, muskler og skjelett spurlings test, nakkeprøve.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Spurlings test utløser ikke radierende smerter ved undersøkelse mot høyre/venstre side.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn muskler og skjelett nakke spurlings test"
+}

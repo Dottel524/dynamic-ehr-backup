@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av lymfeknuter (hud). Kommando: «Sett inn normalfunn Hud Lymfeknuter». Også kalt normalfunn lymfeknuter, normal lymfeknuter, hud lymfeknuter.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen palpabel patologisk forstørrede lymfeknuter i undersøkte regioner TEKST.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn hud lymfeknuter"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av øyebevegelser og samsyn (øyne). Kommando: «Sett inn normalfunn Øyne Øyebevegelser og samsyn». Også kalt normalfunn øyebevegelser og samsyn, normal øyebevegelser og samsyn, øyne øyebevegelser og samsyn.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Frie og symmetriske øyebevegelser i alle blikkretninger. Ingen synlig skjeling eller oppgitt dobbeltsyn.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn øyne øyebevegelser og samsyn"
+}

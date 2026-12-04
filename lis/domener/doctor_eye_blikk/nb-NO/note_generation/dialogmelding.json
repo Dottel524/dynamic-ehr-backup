@@ -1,0 +1,8 @@
+{
+  "description": "Dialogmelding (diagnose: uspesifisert undersøkelse for administrative formål). Også kalt dialogmelding.",
+  "macros": {
+    "Diagnose": "Z02.9 Uspesifisert undersøkelse for administrative formål",
+    "Takst": "1f"
+  },
+  "name": "dialogmelding"
+}

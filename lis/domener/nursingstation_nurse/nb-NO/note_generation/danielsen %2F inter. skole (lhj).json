@@ -1,0 +1,8 @@
+{
+  "description": "Journal overført til Karmøy kommune for elev ved Danielsen ungdomsskole. Journalen er fortsatt aktiv fordi barnet bor i Haugesund kommune. Også kalt skolebytte, journaloverføring, privatskole, internasjonal skole.",
+  "macros": {
+    "Aktuelt": "Journal overført til Karmøy kommune, elev ved Danielsen ungdomsskole. Journal fortsatt aktiv siden barnet bor i Haugesund kommune.",
+    "Brevmal": "Åpner brevmal (ID: SDOCTEMPLATE:{7AD53174-F56F-487E-8944-2DF185D40041})"
+  },
+  "name": "danielsen / inter. skole (lhj)"
+}

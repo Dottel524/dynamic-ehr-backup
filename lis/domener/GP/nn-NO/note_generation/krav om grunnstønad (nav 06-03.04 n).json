@@ -1,0 +1,12 @@
+{
+  "description": "Utfylling av legeerklæring og krav om grunnstønad til NAV (skjema NAV 06-03.04 N) for pasient med varige ekstrautgifter på grunn av sjukdom, skade eller lyte. Også kalla NAV-skjema, legeerklæring NAV, ekstrautgifter grunnstønad.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Skjema": "Søknad om grunnstønad (NAV 06-03.04 N)",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "krav om grunnstønad (nav 06-03.04 n)"
+}

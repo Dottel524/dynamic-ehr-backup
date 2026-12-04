@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for lunger og luftveier (7 undersøkelser). Kommando: «Sett inn normalstatus Lunger og luftveier». Også kalt normalstatus lunger og luftveier, status lunger og luftveier, normalfunn lunger og luftveier, lunger, pulm, respirasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Respirasjonsfrekvens 00/min i hvile.\nRespirasjonsarbeid: Uanstrengt respirasjon, uten bruk av aksessorisk respirasjonsmuskulatur.\nOksygenmetning: SpO₂ 00 % på romluft / med 00 liter oksygen per minutt.\nInspeksjon av thorax: Thorax beveger seg symmetrisk ved respirasjon.\nLungeauskultasjon: Vesikulær respirasjonslyd bilateralt. Ingen hørbare pipelyder eller knatrelyder.\nPerkusjon: Sonor perkusjonslyd over undersøkte lungefelt bilateralt.\nSpirometri: FEV1 00 L (00 % forventet), FVC 00 L (00 % forventet), FEV1/FVC 00. Tolkning: TEKST, vurdert mot relevante referanseverdier.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus lunger og luftveier"
+}

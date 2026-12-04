@@ -1,0 +1,11 @@
+{
+  "description": "Samlet normalstatus for underliv (6 undersøkelser). Kommando: «Sett inn normalstatus Underliv». Også kalt normalstatus underliv, status underliv, normalfunn underliv, gynekologisk, genitalier, urogenital.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ytre kvinnelige genitalier: Ytre genitalier uten synlige sår, utslett eller andre påfallende forandringer.\nSpekulumundersøkelse: Vaginalslimhinne og cervix uten synlige patologiske forandringer. Sekresjon: TEKST.\nBimanuell undersøkelse: Uterus og adnexregion uten palpasjonsømhet eller palpabel oppfylning.\nYtre mannlige genitalier: Penis og skrotum uten synlige sår, utslett eller hevelse.\nTestikler palpable bilateralt, uten ømhet eller sikker palpabel oppfylning.\nProstata palpatorisk glatt og elastisk, uten sikker knutedannelse eller ømhet. Størrelse: TEKST.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalstatus underliv"
+}

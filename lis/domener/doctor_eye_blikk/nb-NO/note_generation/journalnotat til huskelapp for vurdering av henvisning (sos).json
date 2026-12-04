@@ -1,0 +1,10 @@
+{
+  "description": "Kort journalnotat: Journalnotat til huskelapp for vurdering av henvisning. Også kalt journalnotat til huskelapp for vurdering av henvisning, henvise, sende henvisning.",
+  "macros": {
+    "Anamnese": "Henvisning mottat og vurdert.",
+    "Diagnose": "Z02.8 Kontakt med helsetjenesten for annen spesifisert undersøkelse for administrative formål",
+    "Kontakttype": "Enkel kontakt",
+    "Prosedyre": "OBDB00 Individuell rådgivning i forebyggende hensikt"
+  },
+  "name": "journalnotat til huskelapp for vurdering av henvisning (sos)"
+}

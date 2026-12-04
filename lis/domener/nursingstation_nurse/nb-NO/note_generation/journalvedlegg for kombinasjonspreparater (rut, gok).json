@@ -1,0 +1,7 @@
+{
+  "description": "Journalvedlegg (skjema) for kombinasjonspreparater, altså p-piller, p-ring og p-plaster, brukt ved prevensjonsveiledning. Også kalt kombinasjonspille, hormonell prevensjon.",
+  "macros": {
+    "Skjema": "Journalvedlegg for kombinasjonspreparater"
+  },
+  "name": "journalvedlegg for kombinasjonspreparater (rut, gok)"
+}

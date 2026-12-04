@@ -1,0 +1,12 @@
+{
+  "description": "Samtale med foreldre om pasienten sin tilstand, utvikling og prognose (takst 612b). Også kalla foreldresamtale, samtale med foreldre, 612b, samtale med føresette, orientering til foreldre.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Takst": "612b",
+    "Tiltak": "Samtale med foreldre vedk pasienten sin tilstand, utvikling, prognose mm.",
+    "Vurdering": ""
+  },
+  "name": "takst 612b - tekst"
+}

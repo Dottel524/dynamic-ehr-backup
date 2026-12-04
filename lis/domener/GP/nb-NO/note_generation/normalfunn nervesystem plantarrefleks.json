@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av plantarrefleks (nervesystem). Kommando: «Sett inn normalfunn Nervesystem Plantarrefleks». Også kalt normalfunn plantarrefleks, normal plantarrefleks, nervesystem plantarrefleks.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Plantarrefleks med fleksjon bilateralt.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn nervesystem plantarrefleks"
+}

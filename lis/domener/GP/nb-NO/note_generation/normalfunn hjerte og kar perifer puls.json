@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av perifer puls (hjerte og kar). Kommando: «Sett inn normalfunn Hjerte og kar Perifer puls». Også kalt normalfunn perifer puls, normal perifer puls, hjerte og kar perifer puls, fotpuls, arteriell puls.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Palpable og symmetriske pulsasjoner i TEKST bilateralt.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn hjerte og kar perifer puls"
+}

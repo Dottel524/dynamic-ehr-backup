@@ -1,0 +1,10 @@
+{
+  "description": "Patient med viral øvre luftvejsinfektion (ØLI): objektiv undersøgelse af almentilstand, ører og svælg og behandling med pcm og pn. Også kaldet forkølelse, virusinfektion, snue og hoste.",
+  "macros": {
+    "Anamnese": "S",
+    "Objektivt": "Obj: AT god, oto ia. c.oris: ingen trismus. let rødme af pharynx, ingen tonsilsvulst el. bel. stp ia.",
+    "Plan": "P: pcm.pn.. ivmf.",
+    "Vurdering": "V: viral infektion"
+  },
+  "name": "øli, viral"
+}

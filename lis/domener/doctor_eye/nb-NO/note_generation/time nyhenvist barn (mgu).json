@@ -1,0 +1,9 @@
+{
+  "description": "Førstegangsvurdering av nyhenvist barn med anamnese, visus (Lea), AR (Plusoptix), skiaskopi i cycloplegi, samsyn og cover test. Også kalt nyhenvist barn, ny henvisning barn, førstegangs barn, barn ny pasient.",
+  "macros": {
+    "Anamnese": "Pasient møter til planlagt førstegangsvurdering. Henvist fra\n\nFødt til termin, tidligere frisk og normal utvikling.",
+    "Funn": "Visus ukorrigert (Lea): XX // XX\n\nAR Plusoptix: XX // XX\n\nSkiaskopi i cycloplegi: XX\n\nSamsyn: Ser samtlige figurer på Lang II.\n\nCT: Ortofori på nær og avstand.\n\n\n\nOU: Ingenting å bemerke externa. Bleke bulbi. Kornea klare, blanke og jevnt skinnende. Veldannet forkamre uten tegn til reaksjon. Iris u.a. Egne klare linser.\n\n      Rent i korpusrom. Innsyn til velavgrenset pen papille. Rent i macula. Normale kararkader.",
+    "Kontakttype": "Konsultasjon – Kontroll"
+  },
+  "name": "time nyhenvist barn (mgu)"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Vaksinasjon mot influensa, covid-19 og pneumokokkar (Prevenar 20) innanfor vaksinasjonsprogrammet, med takst og observasjon i 20 minutt. Også kalla influ covid pne20, trippelvaksine, influensavaksine koronavaksine pneumokokkvaksine, vaksine i program.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Takst": "Pvi, Pvcs, Pvps",
+    "Tiltak": "observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon influ + covid + pne20 (med takst) i program"
+}

@@ -1,0 +1,13 @@
+{
+  "description": "Vaksinasjon mot influensa og pneumokokkar utan takst, med observasjon i 20 minutt. Også kalla influensavaksine og pneumokokkvaksine, influ og pneumo, sesongvaksine, lungebetennelsesvaksine, kombinert vaksinasjon.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A98 Vaksine forebyggende INA",
+    "Funn": "",
+    "Kontakttype": "Annet – Vaksinasjon",
+    "Tiltak": "Observasjon 20 minutt.",
+    "Vurdering": ""
+  },
+  "name": "vaksinasjon influ + pneumo utan takst"
+}

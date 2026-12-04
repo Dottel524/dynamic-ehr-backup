@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av nese (ører, nese og hals). Kommando: «Sett inn normalfunn Ører, nese og hals Nese». Også kalt normalfunn nese, normal nese, ører, nese og hals nese.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Neseslimhinne upåfallende, uten synlig sekresjon eller blødning.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn ører, nese og hals nese"
+}

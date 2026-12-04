@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av fargesyn (øyne). Kommando: «Sett inn normalfunn Øyne Fargesyn». Også kalt normalfunn fargesyn, normal fargesyn, øyne fargesyn.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Fargesyn undersøkt med TEKST: 00 av 00 plansjer korrekt identifisert. Resultatet innenfor testens normalområde.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn øyne fargesyn"
+}

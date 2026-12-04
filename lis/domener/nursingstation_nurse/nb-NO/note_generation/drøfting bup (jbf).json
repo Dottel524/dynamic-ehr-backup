@@ -1,0 +1,8 @@
+{
+  "description": "Sak til drøfting i tverrfaglig samarbeidsmøte mellom BUP, PPT, psykisk helse barn og unge og helsestasjon og skolehelsetjeneste. Samtykke fra foreldre og beskrivelse av hva drøftingen gjelder. Også kalt tverrfaglig team, anonym drøfting, samarbeidsmøte.",
+  "macros": {
+    "Aktuelt": "Sak til drøfting i tverrfaglig samarbeidsmøte mellom BUP, PPT, Psykisk helse barn og unge og Helsestasjon og skolehelsetjenesten. \nXXår gammel gutt/jente\nMor /far samtykker til at sak drøftes i tverrfaglig team.\nDrøftingen gjelder: XX\nTidligere henvist BUP/PPT/ Psykisk helse barn og unge: Avsluttet/ avvist\nUtredet for annen somatisk sykdom: XX\nHjemmeforhold: XX\nSkolefunksjon: XX\nSymptomtrykk hjemme: XX\nSymptomtrykk på skole: XX\nInteresser/ styrker/ ressurser: /\nTiltak prøvd ut, og effekt av disse (skole/hjemme): XX \nEvt. andre viktige opplysninger",
+    "Kontakttype": "Brev – Registrering"
+  },
+  "name": "drøfting bup (jbf)"
+}

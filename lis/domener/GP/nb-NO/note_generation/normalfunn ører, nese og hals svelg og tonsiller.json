@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av svelg og tonsiller (ører, nese og hals). Kommando: «Sett inn normalfunn Ører, nese og hals Svelg og tonsiller». Også kalt normalfunn svelg og tonsiller, normal svelg og tonsiller, ører, nese og hals svelg og tonsiller, hals, tonsiller, svelgundersøkelse.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Svelg uten rødhet eller belegg. Tonsiller uten hevelse eller eksudat.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn ører, nese og hals svelg og tonsiller"
+}

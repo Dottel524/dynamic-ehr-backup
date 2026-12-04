@@ -1,0 +1,11 @@
+{
+  "description": "Vurdering av sepsiskriterium med qSOFA og SIRS, mental status og vitale parametrar (blodtrykk, puls, respirasjonsfrekvens, SpO2, temperatur) ved mistanke om alvorleg infeksjon. Også kalla sepsis, qSOFA, SIRS, blodforgifting, sepsisscore.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Vaken/klar eller endra mental status? BT: 000/00  p: 00 RF: 00 %SpO2:  00 T: 00,0",
+    "Tiltak": "",
+    "Vurdering": "Sepsiskriterier oppfyllt:\nqSOFA (Endra mental status/Glasgow coma scale <15, RF =22, systolisk blodtrykk =100 mmHg) >1?\nSIRS (feber >38 grader eller hypotermi <36 grader, puls >90/minutt, RF >20/minutt, LPK >12 eller <4) >1? "
+  },
+  "name": "sepsiskriterier"
+}

@@ -1,0 +1,14 @@
+{
+  "description": "Konsultasjon etter gjennomført 24-timars blodtrykksmåling (ambulatorisk blodtrykk, 24t-BT) hjå pasient med hypertensjon eller mistanke om forhøgt blodtrykk. Gjennomgang av måleresultat, vurdering av blodtrykksnivå og eventuell justering av behandling. Også kalla 24t-BT, ABPM, ambulatorisk BT-måling, langtids blodtrykksmåling.",
+  "macros": {
+    "Anamnese": "Kommer til avlesning av 24t BT-måling. Representativ/Ikke-representativ dag med hensyn til aktivitet og stress. Sovet godt/dårlig. Leggetid-oppvåkningstid: kl. 00-00. ",
+    "Andre undersøkelser": "24t-BT dag: BT 000/00 mmHg (min-maks: sys 000-000/dia 00-00) p: 00 (min-maks: 00-00)\n24t-BT natt: BT 000/00 mmHg (min-maks: sys 000-000/dia 00-00) p: 00 (min-maks: 00-00)\nNattlig systolisk BT-reduksjon: 00%",
+    "Diagnose": "K86 Hypertensjon ukomplisert",
+    "Funn": "",
+    "Kontakttype": "Konsultasjon – Oppfølging/kontroll",
+    "Takst": "2ad, 2dd, 106",
+    "Tiltak": "Kont med./ktr som avtalt.",
+    "Vurdering": "Adekvat/Høyt/Lavt BT. "
+  },
+  "name": "24t-bt konsultasjon"
+}

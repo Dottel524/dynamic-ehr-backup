@@ -1,0 +1,13 @@
+{
+  "description": "Brev til pasient med svar på blodprøvar og siste laboratoriesvar. Også kalla blodprøvesvar til pasient, labsvar brev, svarbrev prøvar, brev prøvesvar.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Diagnose": "A99 Rådgivning/veiledning INA",
+    "Funn": "",
+    "Takst": "1bd",
+    "Tiltak": "Brev til pas om blodprøvesvar. ",
+    "Vurdering": ""
+  },
+  "name": "brev til pas m/siste labsvar"
+}

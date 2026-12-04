@@ -1,0 +1,11 @@
+{
+  "description": "Ortoptisk kontroll ved hypertropi (vertikal skjeling) uten briller, med dobbeltsyn: visus, cover test, motilitet og stereosyn. Også kalt hypertropi, vertikal skjeling, oppoverskjeling, dobbeltsyn, skjelekontroll uten briller.",
+  "macros": {
+    "Anamnese": "Hun har mindre plager med øynene enn sist gang, men hun føler at hun ikke se bra på nært og på avstand. Hun må nærmere data enn andere på jobb og føler hun ikke kan se det på avstand heller. Hun har ikke plager med skjeling og ser ikke dobbelt heller. Hun kan av og til ha litt vondt i hodet.",
+    "Diagnose": "H50.2 Vertikal konkomiterende skjeling\nH53.2 Dobbeltsyn",
+    "Funn": "VOD: XX\n\nVOS: XX\n\nCT: XX N: hypertropie\n\n     A: hypertropie\n\nMot.: XX\n\nConv.: XX\n\nPCT: XX N: XX\n\n       A: XX\n\nStereo",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Takst": "3ad, 400, 410"
+  },
+  "name": "hypertropie uten briller (mh)"
+}

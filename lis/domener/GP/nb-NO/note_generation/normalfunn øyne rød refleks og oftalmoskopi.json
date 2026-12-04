@@ -1,0 +1,11 @@
+{
+  "description": "Normalfunn ved undersøkelse av rød refleks og oftalmoskopi (øyne). Kommando: «Sett inn normalfunn Øyne Rød refleks og oftalmoskopi». Også kalt normalfunn rød refleks og oftalmoskopi, normal rød refleks og oftalmoskopi, øyne rød refleks og oftalmoskopi.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Rød refleks til stede bilateralt. Synlige deler av øyebunnen: skarpt avgrensede papiller, upåfallende kar og makula uten synlige patologiske forandringer.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "normalfunn øyne rød refleks og oftalmoskopi"
+}
