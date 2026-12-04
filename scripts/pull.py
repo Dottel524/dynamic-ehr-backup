@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Henter eksport fra Dynamic EHR (Netlify) og skriver den som filer i dette repoet.
-Kjøres av GitHub Actions hver time. Git-historikken er versjonsloggen: bare endrede filer gir en commit.
+Kjøres av GitHub Actions hver time. Leser først siste ferdige snapshot fra Netlify (laget av bakgrunnsfunksjonen, rask og uten tidsgrense-problemer);
+er den eldre enn 150 minutter eller har feil, hentes eksporten live som reserve (og det vises som advarsel i jobbloggen). Git-historikken er versjonsloggen: bare endrede filer gir en commit.
 
 Miljøvariabler: SITE_URL (https://...netlify.app), BACKUP_TOKEN. Valgfritt: ALLOW_SHRINK=1 (tillat at mange filer forsvinner).
 Avbryter (exit 1) uten å endre noe hvis eksporten har feil, domenelisten er tom, eller antall filer faller kraftig.
@@ -25,6 +26,13 @@ if not SITE or not TOKEN:
 
 
 def get(path):
+    try:
+        return fetch_json(path)
+    except RuntimeError as e:
+        sys.exit("Henting feilet (%s): %s" % (path, e))
+
+
+def fetch_json(path):
     last = None
     for i in range(4):
         try:
@@ -38,7 +46,7 @@ def get(path):
         except Exception as e:  # nettverk, timeout
             last = str(e)
         time.sleep(5 * (i + 1))
-    sys.exit("Henting feilet (%s): %s" % (path, last))
+    raise RuntimeError(last)
 
 
 UNSAFE = set('<>:"/\\|?*%')
@@ -116,15 +124,39 @@ def sync(client, files, subtrees):
     return written, removed
 
 
+MAX_AGE_MIN = 150
+
+
+def get_export(client, dom):
+    """Siste ferdige snapshot hvis den er fersk og feilfri, ellers live-eksport. Returnerer (eksport, kilde)."""
+    why = None
+    try:
+        sn = fetch_json("/api/backup/snapshot?client=%s&latest=1" % client)
+        ts = datetime.datetime.strptime(sn["ts"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=datetime.timezone.utc)
+        age = (datetime.datetime.now(datetime.timezone.utc) - ts).total_seconds() / 60
+        if sn.get("errors"):
+            why = "snapshot har feil"
+        elif age > MAX_AGE_MIN:
+            why = "snapshot er %d min gammel (grense %d)" % (age, MAX_AGE_MIN)
+        elif dom and not sn.get("domains"):
+            why = "snapshot mangler domener"
+        else:
+            return sn, "snapshot (%d min gammel)" % age
+    except RuntimeError as e:
+        why = "fant ingen snapshot (%s)" % str(e)[:120]
+    print("::warning::%s: %s. Henter live-eksport i stedet. Sjekk at backup-snapshot-background kjører i Netlify." % (client, why))
+    return get("/api/backup/export?client=%s%s" % (client, "&domains=1" if dom else "")), "live-eksport"
+
+
 def main():
     plan = [("lis", True), ("main", False)]
     summary = []
     for client, dom in plan:
-        ex = get("/api/backup/export?client=%s%s" % (client, "&domains=1" if dom else ""))
+        ex, kilde = get_export(client, dom)
         files = build(client, ex, dom)
         w, r = sync(client, files, (["domener"] if dom else []) + ["status", "historikk"])
         (ROOT / client / "manifest.json").write_text(files[client + "/manifest.json"], encoding="utf-8", newline="\n")
-        summary.append("%s: %s, %d skrevet, %d fjernet" % (client, json.dumps(ex.get("counts", {}), ensure_ascii=False), w, r))
+        summary.append("%s [%s]: %s, %d skrevet, %d fjernet" % (client, kilde, json.dumps(ex.get("counts", {}), ensure_ascii=False), w, r))
     iso = datetime.date.today().isocalendar()   # ukentlig hjerteslag, så GitHub ikke skrur av planlagte jobber ved inaktivitet
     hb = ROOT / "HEARTBEAT.txt"
     txt = "%d-W%02d\n" % (iso[0], iso[1])

@@ -11,7 +11,7 @@ Timesvis kopi av dataene til Dynamic EHR. Hver commit er et tidspunkt der noe en
 | `*/manifest.json` | antall per del |
 | `HEARTBEAT.txt` | endres ukentlig så GitHub ikke skrur av planlagte jobber |
 
-Det finnes også en snapshot i Netlify (Blobs-lagringen `backup`, timesvis i 2 døgn, deretter daglig i 30 døgn) for rask gjenoppretting.
+Netlify lager en snapshot hver time i en bakgrunnsfunksjon (Blobs-lagringen `backup`, timesvis i 2 døgn, deretter daglig i 30 døgn). GitHub-jobben leser den siste ferdige snapshoten; er den eldre enn 150 minutter eller har feil, hentes eksporten live som reserve og jobben viser en advarsel.
 
 ## Oppsett (én gang)
 GitHub: Settings → Secrets and variables → Actions → New repository secret:
