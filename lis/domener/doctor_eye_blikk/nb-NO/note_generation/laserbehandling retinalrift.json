@@ -1,0 +1,12 @@
+{
+  "description": "BK_laserbeh fundus (diagnose: netthinnerift uten løsning). Med standardtekst for anamnese, vurdering, funn. Også kalt bk_laserbeh fundus, netthinnelaser, laser av netthinnen.",
+  "macros": {
+    "Anamnese": "Henvist fra øyelege for lasersikring av retinal rift høyre/venstre øye.",
+    "Andre undersøkelser": "Det er indikasjon for laserbehandling av retina. Etter informert samtykke gjøres det: CKC12 Transpupillar laserbehandling i retina i øye perifert klokken 00. 450 mym spot, 0,1 s, 00 mW effekt, 00 koagulasjoner rundt rift klokken. Ukomplisert.",
+    "Diagnose": "H33.3 Netthinnerift uten løsning",
+    "Funn": "OD/OS\nGENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og bevegelighet.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSE: På plass, lett slør.\nOFTALMOSKOPI: Godt innsyn til lett degnerativt corpus. Papille med normal farge og ekskavasjon. Pene forhold i makula, tilliggende netthinne perifert klokken 00.\nGAT (trykk): 00 mmHg.",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKC12 Transpupillær laserbehandling av retina",
+    "Vurdering": "Lasersikret rift i høyre/venstre øye. Har fått informasjon om faresignaler og da hurtig rekontakt. Kontroll om 00 dager."
+  },
+  "name": "laserbehandling retinalrift"
+}

@@ -1,13 +1,13 @@
 {
   "description": "1 dags kontroll katarakt (diagnose: status med intraokulært linseimplantat). Med standardtekst for anamnese, vurdering, funn. Også kalt 1 dags kontroll katarakt, grå stær, kataraktoperasjon, linseoperasjon, oppfølging, kontrolltime.",
   "macros": {
-    "Anamnese": "Førstegangskontroll etter katarakt operasjon venstre/høyre øye 00.00. Ingen smerter.",
+    "Anamnese": "Førstegangskontroll etter katarakt operasjon høyre/venstre øye 00. Ingen smerter.",
     "Diagnose": "Z96.1 Status med intraokulært linseimplantat",
-    "Funn": "Od/Os\nGENERELT: Blekt øye.\nKORNEA: Klar, blank jevnt speilende. Tette snitt.\nCAM. ANT: Normal postop. reaksjon.\nPUPILLE: Runde.\nLINSE: Pseudofakos på plass.\nOFTALMOSKOPI: Normal sentral fundus.\nGAT (trykk): 00 mmHg.",
+    "Funn": "OD/OS\nGENERELT: Blekt øye.\nKORNEA: Klar, blank jevnt speilende. Tette snitt.\nCAM. ANT: Normal postop. reaksjon.\nPUPILLE: Runde.\nLINSE: Pseudofakos på plass.\nOFTALMOSKOPI: Normal sentral fundus.\nGAT (trykk): 00 mmHg.",
     "Kontakttype": "Konsultasjon – Kontroll",
     "Prosedyre": "CXX99 Annen øyeundersøkelse",
     "Takst": "3ad, 400, 409",
-    "Vurdering": "Fredelige forhold etter kataraktoperasjon av venstre/høyre øye. Anbefales å dryppe som avtalt med Spersadex og Voltaren øyedråper. Har time til operasjon av det andre øyet."
+    "Vurdering": "Fredelige forhold etter kataraktoperasjon av høyre/venstre øye. Anbefales å dryppe som avtalt med Spersadex og Voltaren øyedråper. Har time til operasjon av det andre øyet."
   },
   "name": "1 dags kontroll katarakt"
 }
