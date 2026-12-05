@@ -1,13 +1,13 @@
 {
   "description": "Tåreveisstenose ervervet (diagnose: stenose og insuffisiens i tåreveier). Med standardtekst for anamnese, vurdering, funn. Også kalt tåreveisstenose ervervet, tett tåregang, tåreveisstenose, rennende øye.",
   "macros": {
-    "Anamnese": "Pasienten er henvist til undersøkelse. Plages med tårerenning utendørs men også noe inne.",
+    "Anamnese": "Henvist til undersøkelse. Plages med tårerenning utendørs men også noe inne.",
     "Diagnose": "H04.5 Stenose og insuffisiens i tåreveier",
-    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet. Åpne nedre tårepunkt som ligger godt an mot bulbi.\nKORNEA  : Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS    : Normale tegninger og farge.\nLINSEN  : På plass og normal.\nOFTALMOSKOPI: innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou.\nGAT OD   XX mm Hg OS  XX mm Hg",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet. Åpne nedre tårepunkt som ligger godt an mot bulbi.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
     "Kontakttype": "Konsultasjon – Kontroll",
     "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi\nCCX10 Sondering av tårekanalikkel eller tårekanal til nesen",
     "Takst": "3ad, 4b1, 4e, 400, 403b, Kontu",
     "Vurdering": "Utblokking av nedre tårepunkt og sondering tåreveier. Glatt gjennomskylling til hals."
   },
-  "name": "tåreveisstenose ervervet (sos)"
+  "name": "tåreveisstenose ervervet"
 }

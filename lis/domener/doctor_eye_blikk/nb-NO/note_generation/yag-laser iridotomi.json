@@ -1,15 +1,15 @@
 {
   "description": "YAG-laser iridotomi OD (diagnose: mistenkt glaukom). Med standardtekst for anamnese, vurdering, funn, andre us, lab. Også kalt yag-laser iridotomi od, grønn stær, forhøyet øyetrykk, glaucom, laserbehandling, laser etter linseoperasjon, laser iridotomi, laserhull i regnbuehinnen.",
   "macros": {
-    "Anamnese": "Henvist til YAG-laser iridotomi venstre/høyre øye. ",
+    "Anamnese": "Henvist til YAG-laser iridotomi høyre/venstre øye. ",
     "Andre us": "Grunne forkammer i Sirius Scheimpflug kamera.",
     "Diagnose": "H40.0 Mistenkt glaukom",
-    "Funn": "Od/Os\nGENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Litt grunne forkammer, bra pigmentert kammervinkel.\nIRIS: Normale tegninger og farge.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
+    "Funn": "OD/OS\nGENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Litt grunne forkammer, bra pigmentert kammervinkel.\nIRIS: Normale tegninger og farge.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
     "Kontakttype": "Konsultasjon – Kontroll",
-    "Lab": "I dråpeanestesi gjøres YAG-laseriridotomi oppad Od/Os.  00 mJ x 00 Burst 00, får en liten åpning. Ukomplisert. ",
+    "Lab": "I dråpeanestesi gjøres YAG-laseriridotomi oppad OD/OS.  00 mJ x 00 Burst 00, får en liten åpning. Ukomplisert. ",
     "Prosedyre": "CXX99 Annen øyeundersøkelse\nCHC05 Laseriridotomi\nCXDP00 Fotografisk opptak av øyets ytre deler",
     "Takst": "3ad, 4b1, 4e, 400, 407, las, 404a*2, 405a*2",
-    "Vurdering": "YAG-laseriridotomi oppad venstre/høyre øye. Liten åpning. Kontroll om 00 mnd. med tomografi fremre segment."
+    "Vurdering": "YAG-laseriridotomi oppad høyre/venstre øye. Liten åpning. Kontroll om 00 mnd. med tomografi fremre segment."
   },
   "name": "yag-laser iridotomi"
 }

@@ -1,0 +1,13 @@
+{
+  "description": "Overfladisk punktat keratitt (diagnose: annen overfladisk keratitt uten konjunktivitt). Med standardtekst for anamnese, vurdering, funn. Også kalt overfladisk punktat keratitt, hornhinnebetennelse, infeksjon i hornhinnen.",
+  "macros": {
+    "Anamnese": "Henvist til undersøkelse grunnet symptomer på tørre øyne i form av rusk og sandfølelse. Litt røde øyne. Fotofobi. Tåreflod.",
+    "Diagnose": "H16.1 Annen overfladisk keratitt uten konjunktivitt",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet.\nKORNEA: Overfladisk punktat keratitt med punktate korneale epiteliale defekter. Småspettet fluorescein opptak. Foto tatt.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi",
+    "Takst": "3ad, 4b1, 4e, 400, 404a*2, 403a",
+    "Vurdering": "Overfladisk punktat keratitt med punktate korneale epiteliale defekter. Anbefales å avstå fra å bruke kontaktlinser. Eventuelt Spersadex med kloramfenikol øyedråper x 4 i  00 uker. Kunstig tårevæske. Kontroll ved behov eller ved forverring/ manglende bedring."
+  },
+  "name": "overfladisk punktat keratitt"
+}

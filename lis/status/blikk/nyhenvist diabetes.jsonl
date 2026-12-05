@@ -1,0 +1,6 @@
+{"comment": "Vurdere å slette denne -- allerede 1 forløp om DM1", "id": "runm70s4fn", "name": "bk_nyhenvist dm-i (bk)", "profile": "blikk", "ts": "2026-12-05T13:53:03Z", "user": "sasah"}
+{"id": "sr5dsft7dc", "name": "bk_nyhenvist dm-i (bk)", "profile": "blikk", "status": "Avklaring", "ts": "2026-12-05T13:53:06Z", "user": "sasah"}
+{"comment": "Vurdere å slette denne -- allerede 1 forløp om DM1. \nVil ikke ha spaltelampe eller Donders som variabler.", "id": "wdy4hevukw", "name": "bk_nyhenvist dm-i (bk)", "profile": "blikk", "target": "runm70s4fn", "ts": "2026-12-05T14:01:42Z", "type": "edit", "user": "sasah"}
+{"from": "bk_nyhenvist dm-i (bk)", "name": "nyhenvist dm1 (slette?)", "profile": "blikk", "ts": "2026-12-05T14:02:00Z", "type": "rename", "user": "sasah"}
+{"comment": "Lagt til diabetes type 2 på dette forløpet -- slettet forløp med DM2 fra BK (helt identiske funn og tiltak).", "id": "z5s54666bq", "name": "nyhenvist dm1 (slette?)", "profile": "blikk", "ts": "2026-12-05T14:05:45Z", "user": "sasah"}
+{"from": "nyhenvist dm1 (slette?)", "name": "nyhenvist diabetes", "profile": "blikk", "ts": "2026-12-05T14:05:58Z", "type": "rename", "user": "sasah"}
