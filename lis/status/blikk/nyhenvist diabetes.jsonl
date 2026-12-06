@@ -4,3 +4,4 @@
 {"from": "bk_nyhenvist dm-i (bk)", "name": "nyhenvist dm1 (slette?)", "profile": "blikk", "ts": "2026-12-05T14:02:00Z", "type": "rename", "user": "sasah"}
 {"comment": "Lagt til diabetes type 2 på dette forløpet -- slettet forløp med DM2 fra BK (helt identiske funn og tiltak).", "id": "z5s54666bq", "name": "nyhenvist dm1 (slette?)", "profile": "blikk", "ts": "2026-12-05T14:05:45Z", "user": "sasah"}
 {"from": "nyhenvist dm1 (slette?)", "name": "nyhenvist diabetes", "profile": "blikk", "ts": "2026-12-05T14:05:58Z", "type": "rename", "user": "sasah"}
+{"comment": "Lagt til diabetes type 2 på dette forløpet -- slettet forløp med DM2 fra BK (helt identiske funn og tiltak). Trenger at DM1/DM2 blir variabler.", "id": "767g86wiuo", "name": "nyhenvist diabetes", "profile": "blikk", "target": "z5s54666bq", "ts": "2026-12-06T11:43:06Z", "type": "edit", "user": "sasah"}

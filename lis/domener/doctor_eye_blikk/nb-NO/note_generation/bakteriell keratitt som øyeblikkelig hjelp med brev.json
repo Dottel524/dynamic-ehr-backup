@@ -6,10 +6,10 @@
     "Diagnose": "H16.1 Annen overfladisk keratitt uten konjunktivitt",
     "Funn": "OD/OS\nGENERELT: Lett injisert øye.\nKORNEA: Klar, blank jevnt speilende. Normal korneasensibilitet. Gråhvitt infiltrat med noe uklare kanter. Epiteldefekt med fluorescein-opptak.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou.",
     "Kontakttype": "Konsultasjon – Kontroll",
-    "Lab": "Autorefraktor,  O.D: XX, O.S: XX\nAutorefraktor,  O.D:   XX, O.S:   XX  (nattsyn)\nVisus o.d: XX, Visus o.s: XX,\nSubjektiv refraksjon: o.d. XX, o.s. XX\nKeratometri o.d; K1 XX K2 XX\nKeratometri o.s; K1 XX K2 XX",
+    "Lab": "Autorefraktor: OD: 00, OS: 00\nAutorefraktor: OD: 00, OS: 00 (nattsyn)\nVisus: OD: 00, OS: 00\nSubjektiv refraksjon: OD: 00, OS: 00\nKeratometri OD: K1 00, K2 00\nKeratometri OS: K1 00, K2 00",
     "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi\nCXDP00 Fotografisk opptak av øyets ytre deler",
     "Takst": "3ad, FG01",
-    "Vurdering": "Bakteriell keratitt venstre/høyre øye p.g.a. kontaktlinsebruk. Kloramfenikol øyedråper x 8-10 og Kloramfenikol salve om kvelden i 00 dager, så Kloramfenikol øyedråper x 4 i 00 dager eller til to dager etter symptomfrihet. Rådes om å ikke bruke kontaktlinser på 00 uker. Kontroll ved behov eller ved forverring/ manglende bedring."
+    "Vurdering": "Bakteriell keratitt høyre/venstre øye p.g.a. kontaktlinsebruk. Kloramfenikol øyedråper x 8-10 og Kloramfenikol salve om kvelden i 00 dager, så Kloramfenikol øyedråper x 4 i 00 dager eller til to dager etter symptomfrihet. Rådes om å ikke bruke kontaktlinser på 00 uker. Kontroll ved behov eller ved forverring/ manglende bedring."
   },
-  "name": "bakteriell keratitt som øyeblikkelig hjelp med lab og brev"
+  "name": "bakteriell keratitt som øyeblikkelig hjelp med brev"
 }

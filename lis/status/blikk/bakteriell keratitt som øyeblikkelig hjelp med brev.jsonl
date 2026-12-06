@@ -1,0 +1,6 @@
+{"id": "suxwnc74s7", "name": "bakteriell keratitt som øyeblikkelig hjelp med lab og brev", "profile": "blikk", "status": "Påbegynt", "ts": "2026-12-02T16:45:10Z", "user": "sasah"}
+{"comment": "Flere ord som ikke skal være variabler under \"lab\".", "id": "zzprz6zsww", "name": "bakteriell keratitt som øyeblikkelig hjelp med lab og brev", "profile": "blikk", "ts": "2026-12-06T11:52:45Z", "user": "sasah"}
+{"id": "28nmse4kzq", "name": "bakteriell keratitt som øyeblikkelig hjelp med lab og brev", "profile": "blikk", "status": "Avklaring", "ts": "2026-12-06T11:52:46Z", "user": "sasah"}
+{"from": "bakteriell keratitt som øyeblikkelig hjelp med lab og brev", "name": "bakteriell keratitt som øyeblikkelig hjelp med brev", "profile": "blikk", "ts": "2026-12-06T11:52:49Z", "type": "rename", "user": "sasah"}
+{"id": "id8oc8b34w", "name": "bakteriell keratitt som øyeblikkelig hjelp med brev", "profile": "blikk", "status": "Ferdig", "ts": "2026-12-06T11:52:51Z", "user": "sasah"}
+{"comment": "Flere ord som ikke skal være variabler under \"lab\". OD/OS må være variabler.", "id": "paj23ydu8h", "name": "bakteriell keratitt som øyeblikkelig hjelp med brev", "profile": "blikk", "target": "zzprz6zsww", "ts": "2026-12-06T11:53:13Z", "type": "edit", "user": "sasah"}
