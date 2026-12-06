@@ -1,0 +1,11 @@
+{
+  "description": "FTMH: konsultation. Også kaldet CUStdFTMHHenv.",
+  "macros": {
+    "Anamnese": "Sløret central syn på\n\nTidl\n\nObj",
+    "Andre undersøkelser": "",
+    "Funn": "Visus \n\nSpl ou: blege reaktionsløse forhold, CA dybt, \nOft + OCT ou: velafgrænsee papiller, FTMH , tilliggende og upåfaldende priferie",
+    "Tiltak": "",
+    "Vurdering": "Vurdering: \nFTMH OD\n rp. henvisning til VR-team, Glostrup"
+  },
+  "name": "custdftmhhenv"
+}

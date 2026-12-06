@@ -1,0 +1,11 @@
+{
+  "description": "Meibomitt: konsultation. Også kaldet meibomitis 2.",
+  "macros": {
+    "Anamnese": "Pt har meibomitis. \"bygkorn\"\n\nForklarer pt., at dette skyldes en kombination af inflammation og ofte en sekundær bakteriel infektion.\nOpstår gr tilstoppede Meibomske kirtler. Denne tilstopning skyldes, at fedtproduktionen fra kirtlerne ikke kan komme ud. Dette kan afhjælpes af varme på området, eks. varm vatrondel.\n\nSættes i beh med Hydrocortison med Terramyc. + Polym.x 4 O på indikation øjenbetændelse\n\nPt oplyses om almindelige bivirkninger som øjenirritation, øjenkløe og hyperæmi( rødme)\n\nPt er indforstået hermed og har givet informeret samtykke til behandlingen.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "meibomitis 2"
+}

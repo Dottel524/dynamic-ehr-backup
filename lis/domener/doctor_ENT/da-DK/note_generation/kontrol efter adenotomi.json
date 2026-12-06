@@ -1,0 +1,11 @@
+{
+  "description": "Adenotomi: kontrol. Også kaldet kontrol efter adenotomi.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nAccepterer, plan, undersøgelse og behandling.\n\nMed mater til kontrol efter adenotomi den \n\nFint forløb. Rigtig god effekt af indgrebet, ikke længere nasalstenose, trækker vejret frit genenm næsen, Kristian har også selv givet udtryk for dette.\nIkke snorken. Ingen øregener.\nBruger ikke medicin",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket og alderssvarende\nOMD+S: dræn i øregangen i cerumen, intakte trh i niveau, luft i mellemørerne\nTymp: A/A\nOAE: pass/pass",
+    "Tiltak": "Plan: kontrol ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "kontrol efter adenotomi"
+}

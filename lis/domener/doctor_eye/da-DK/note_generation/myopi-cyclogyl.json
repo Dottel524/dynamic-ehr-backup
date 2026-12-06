@@ -1,0 +1,11 @@
+{
+  "description": "Myopi: undersøgelse. Også kaldet myopi-cyclogyl.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Refraktion i cyclogyl viser myopi og astigmatisme.\n\nSpl OU i M: Nat\nFundus Foto OU i M: nat",
+    "Tiltak": "Medgives recept på brille.\n\nKontrol 6-8 mdr.",
+    "Vurdering": "Konklusion: Brillekrævende myopi."
+  },
+  "name": "myopi-cyclogyl"
+}

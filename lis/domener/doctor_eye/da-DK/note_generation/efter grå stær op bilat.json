@@ -1,0 +1,11 @@
+{
+  "description": "Phako: kontrol. Også kaldet efter grå stær op bilat.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl OU i M: reaktionsløs pseudofaki, ingen iritis, IOL på plads\n\n90 D OU i M +FF + OCT: nat papiller, kar og centra.",
+    "Tiltak": "Kontrol efter phako",
+    "Vurdering": "Konklusion: Reaktionsløs pseudofaki"
+  },
+  "name": "efter grå stær op bilat"
+}

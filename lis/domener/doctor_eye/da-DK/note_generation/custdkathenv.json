@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: konsultation. Også kaldet CUStdKatHenv.",
+  "macros": {
+    "Anamnese": "Tiltagende sløret syn på \n\nTidl øjne\n\nAktuelle: \n\n\nObj",
+    "Andre undersøkelser": "",
+    "Funn": "Spl ou: blege, reaktionsløse forhold, katarakt\n\noft ou: let sløret indblik, velagrænsede vitale papiller, centrum ukpåfaldende, periferi tilliggende uden rifter, kartræ nat",
+    "Tiltak": "",
+    "Vurdering": "vurdering: \nKatarakt \nGenreret og påvirket visus\n rp. henvises"
+  },
+  "name": "custdkathenv"
+}

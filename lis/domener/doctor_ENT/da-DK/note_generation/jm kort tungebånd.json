@@ -1,0 +1,11 @@
+{
+  "description": "Tungebånd: operation. Også kaldet JM kort tungebånd.",
+  "macros": {
+    "Anamnese": "Vurdering af tungebånd. \nAmmeproblemer. Dårlig trivsel / trives dog. \n\nC.O: \nStramt tungebånd vurderet med TABBY score (0-5). Der foretages ukompliceret frenotomi med god effekt på bevægeligheden efterfølgende. \nRelativt stramt tungebånd vurderet ved TABBY score (6-7). Der foretages ukompliceret frenotomi.\nNormal tungebevægelighed vurderet ved TABBY score (8). Der er ikke fundet indikation for frenotomi.\nForud for indgrebet er forældrende informeret om kortvarigt ubehag for patienten under proceduren, lille risiko for infektion og blødning samt komplicerende arvævsdannelse. Forældrene samtykker til behandlingen.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "jm kort tungebånd"
+}

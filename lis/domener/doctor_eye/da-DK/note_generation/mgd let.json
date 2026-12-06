@@ -1,0 +1,11 @@
+{
+  "description": "MGD: konsultation. Også kaldet mgd let.",
+  "macros": {
+    "Anamnese": "Der dryppes med Combiflu 1,25 mg/ml +3 mg/ml Fluorescein nat/ oxybuprocain hydroclorid",
+    "Andre undersøkelser": "",
+    "Funn": "spl ou: spredte tilstoppede Meibomske kirtler,let hyperæmi, let nedsat Break Up Time (BUT),ingen fluorescein farvning, nat kammerdybde, let cataract",
+    "Tiltak": "Pt informeres om, at pt har MGD, Dysfunktion af de Meibomske kirtler.\nOlien fra de Meibomske kirtler bliver for tyk og kan ikke komme ud af kirteludførselsgangene, der udmunder på øjenlågskanterne .Olien  skal tilføres tårerne,forat man kan have en normal beskyttende tårefunktion.\nTårer uden fedtlag  fordamper for hurtigt,Break Up Time bliver nedsat.                     \nNår tårefilmen spaltes for hurtigt, beskytter tårerne ikke hornhinden ordentligt og der opstår øjentørhed.\n\nPt. oplever en fornemmelse af sand og grus.\n\nBehandlingen er en tåreerstatning indeholdende den rette mængde fedt.\n\nPt sættes i beh med Øjendråber Thealoz Duo x 1-4 dgl \n\nMedgives produktinformation fra Thea.",
+    "Vurdering": ""
+  },
+  "name": "mgd let"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Cerumen: kontrol. Også kaldet jm oprens.",
+  "macros": {
+    "Anamnese": "Kommer mhp oprens. Ingen øreklager.",
+    "Andre undersøkelser": "",
+    "Funn": "OMD+S: oprenses for okkluderende cerumen. Indblik til reaktionsløs trommehinde, LMØ. Nat. øregang.\nTymp: A/A\n\nIgen ved behov",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "jm oprens"
+}

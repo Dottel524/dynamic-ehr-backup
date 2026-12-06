@@ -1,0 +1,11 @@
+{
+  "description": "Kjevespenning: konsultation. Også kaldet Kæbespændinger.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nPropfornemmelse i ørerne gennem 6 mdr, startet spontant. Også nakkespændinger. Har søn på 6 mdr.\nTub x flere som barn, ikke øregener de seneste 30 år. Hørelsen er fin, kan føle sig i osteklokke. Forsøgt otrivin uden effekt.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: intakte trh i niveau, myringosklerose, ingen akutte forandringer, luft i mellemørerne\nTymp: A/A, stor compl sin\nCN+fiber: Septum med rigelige gule skorper fortil bilat, slanke slimhinder i øvrigt.\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, palpatorisk uden susp. Byldeæøm svt dybe tyggemuskulatur og over kæbeled\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: fucidin, udl træningsprogram til kæbespændingerne, evt fys?\nFucidin itl næsen\nHer igen ved behov\n\nAG\n\nFucidin: Sjældent ses kontaktdermatitis",
+    "Vurdering": ""
+  },
+  "name": "kæbespændinger"
+}

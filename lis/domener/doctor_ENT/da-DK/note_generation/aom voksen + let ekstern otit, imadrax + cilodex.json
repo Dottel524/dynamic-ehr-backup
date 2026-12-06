@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet AOM voksen + let ekstern otit, Imadrax + cilodex.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\n\nAkut, møder op i klinikken.\nSmerter og propfornemmlse i primært ve øre gennem 1 uge, nedsat hørelse.\nIkke fået  beh, tidl lignende, blev langvarligt, kom sent i gang med beh, Imadrax havde effekt.\nLet fugt bilat, smalle øregange",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, ikke nakkestiv\nOMD: smal, let irriteret øregang, oprenser for primært cerumen, intakt trh i niveau, luft bag\nOMS: smal, let irriteret øregang, oprenser for cerumen, intakt trh, AOM, halvpurlent væske bag. Mastoid nat\nTymp: A/B",
+    "Tiltak": "Plan: Cilodex + Imadrax.\nKontrol med aud om 1 md, før ved behov/mangl bedring\nAG\n\nCilodex kan give hudkløe.\nBioklavid kan give bivirkninger i form af kvalme, diarré og udslæt",
+    "Vurdering": ""
+  },
+  "name": "aom voksen + let ekstern otit, imadrax + cilodex"
+}

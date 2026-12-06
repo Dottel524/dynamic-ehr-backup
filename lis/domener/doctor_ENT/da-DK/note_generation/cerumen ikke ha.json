@@ -1,0 +1,11 @@
+{
+  "description": "Cerumen: kontrol. Også kaldet cerumen ikke HA.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nTil oprens. Propfornemmelse, ellers går det godt. Har dryppet med olie som aftalt.\nHørelsen ok. ",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMD+S: oprenser for okkluderende cerumen bilat, herefter nat øregang og trh bilat, luft i mellemørerne.\nTymp: A/A",
+    "Tiltak": "Plan: igen til oprens ved behov, formentlig ca 4 mdr forudgået af oliedryp.\nFør ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "cerumen ikke ha"
+}

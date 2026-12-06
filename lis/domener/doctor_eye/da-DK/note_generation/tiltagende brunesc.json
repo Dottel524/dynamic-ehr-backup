@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: kontrol. Også kaldet tiltagende brunesc.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl i M: tiltagende brunescerende cataract OU\nOft i M: let sløret, nat alderssv fundi\nPt oplyses om, at den grå stær er tiltaget\nPt har kun moderate gener\nDrøfter operation for grå stær\nPt ønsker ikke operation endnu",
+    "Tiltak": "Medgives piece om grå stær\nSer tiden an\nKontrol 6-8 mdr",
+    "Vurdering": ""
+  },
+  "name": "tiltagende brunesc"
+}

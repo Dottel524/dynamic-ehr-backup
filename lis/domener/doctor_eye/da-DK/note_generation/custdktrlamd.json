@@ -1,0 +1,11 @@
+{
+  "description": "AMD: kontrol. Også kaldet CUStdKtrlAMD.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl ou: blege reaktionsløse forhold, cornea klare, CA dybe uden reaktion, '\n\noft + OCT ou i my: klart indblik til velafgrænsede vitale papiller. Centrum med tør AMD.  Periferi tilliggende. Kar normale",
+    "Tiltak": "Kontrol af tør AMD ou\n\nTidl okulært\n\nsubj: \n\nobj",
+    "Vurdering": "Vurdering: \nTør AMD\n  rp. kontrol om 1 år"
+  },
+  "name": "custdktrlamd"
+}

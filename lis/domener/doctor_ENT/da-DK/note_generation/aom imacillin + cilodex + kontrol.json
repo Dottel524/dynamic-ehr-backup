@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet AOM imacillin + cilodex + kontrol.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\n\nAkut med mor. Tiltagende elendig søvn de seneste uger, adskillige opvågninger, hiver sig i ørerne, mest ve, irritabel i dagtiden. Usikker på hørelsen. ISger en del ord, nogele forståelige.\nTiltaende smerter de seneste 3-4 dage og nu også flåd sin.\nFlåd af pus + blod fra især ve øre gennem. Spiser og drikker.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende, ikke nakkestiv\nOMD: yderligt placeret dræn i nat trh, øret tørt\nOMS: rigeligt flåd, ikke blod, mastoid nat, oprenser forsigtigt, kan ikke se dræn, men det kan gemme sig i bunden\nTymp: åben/B",
+    "Tiltak": "Plan: cilodex sin+ Imacillin. Langt forløb. kontrol  efter endt beh - retub? Før ved manglende bedring\nAG\n\nCilodex kan give hudkløe.\nImacillin kan give bivirkninger i form af kvalme, diarré og udslæt.",
+    "Vurdering": ""
+  },
+  "name": "aom imacillin + cilodex + kontrol"
+}

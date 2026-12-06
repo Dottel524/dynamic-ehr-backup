@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet AOM sin poder imacillin, cilodex.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nAccepterer, plan, undersøgelse og behandling.\n\nAkut med mater.\nFlåd fra venstre øre siden tub den 14/6, febril ON-OFF, sover uroligt, hiver sig i øret. ",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende, ikke nakkestiv\nOMD: dræn in situ, åbent, tørt\nOMS: rigeligt flåd i øregangen, poder og oprenser så vidt muligt, kan ikke se dræn, men det kan gemme sig i bunden. Mastoid nat",
+    "Tiltak": "Plan:  cilodex sin  + imacillin, instrueres. Gerne saltvand først\nKontrol om 1 md, før ved mangl. bedring.\nAG\n\nCilodex kan give hudkløe.\nImacillin kan give bivirkninger i form af kvalme, diarré og udslæt.",
+    "Vurdering": ""
+  },
+  "name": "aom sin poder imacillin, cilodex"
+}

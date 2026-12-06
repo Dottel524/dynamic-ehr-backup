@@ -1,0 +1,11 @@
+{
+  "description": "Tonsiller: konsultation. Også kaldet jm tonsillektomi henvisning.",
+  "macros": {
+    "Anamnese": "Henvises mhp tonsillektomi\n\nKronisk tonsillitis med rec. akutte tonsillitter, antibiotikakrævende. Generet af mandelpropper, med kronisk irritation i halsen, dårlig ånd og dårlig smag.",
+    "Andre undersøkelser": "",
+    "Funn": "Objektivt:\nGenerel\nOMD+S: indblik til reaktionsløse trommehinder i niveau med kendinge. Reaktionsløs øregang.\nCN: upåfaldende naturlige slimhinder.\nCO: upåfaldende naturlige slimhinder. Kronisk udseende tonsiller med tonsilpropper.\nCollum: ingen struma, ingen adenit eller patologiske udfyldninger\nFiberskopi: upåfaldende naturlige forhold i rhino-, oro- og hypopharynx. Plica vokales slanke og blege, og med naturlig bevægelighed ved fonation.\n\nGod indikation for tonsillektomi. Informeres om indgrebet og ricisi. Pt er motiveret. Henvises til vurdering.",
+    "Tiltak": "",
+    "Vurdering": "vurdering: god AT, upåfaldende stemme, fri ikke hørbar respiration, ingen mundrespiration"
+  },
+  "name": "jm tonsillektomi henvisning"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Anosmi: konsultation. Også kaldet Anosmi efter covid.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nTil kontrol og allergiudredning med snifftest\n\nCovid nov 2021, ingen seq, covid jan 2022 med svær påvirkning af lugte- og smagssans.\nInitialt ingen lugte-/smagsans overhovedet.\nHerefter kom smagssans og lugtesans delvist tilbage - al mad og al lugt er som afføring. Stået på gennem mdr, vægttab, manglende madlyst.\nLugt og smag nu ved at ændre sig - lugter og smager nu som tis.\nEn sjælden gang kan findes en lakrids, der smager rigtigt\nInd i mellem let nasalstenose, ikke bihulegener\nIkke allergi eller astma.\nPropfornemmelse i hø øre siden i går - let forkølet\n\nArbejder i vuggestue som pædagog.\nPåvirkningen meldt som en Arbejdsskade.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: intakte trh. i niveau, luft i mellemørerne\nTYmp: A/A (-80)\nCN+rhinoskopi bilat: septum lidt mod ve, snævre pladsforhold, og let fyldige slimhinder, klart sekret, ingen polypper.\nFiber:Rhinophar uden rumopfyldende processer, men rigeligt klart sekret, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt, let tonsilsvulst, mest sin\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel\n\nSpirometri:\nFEV1 : 110 %\nFEV1 Ratio:  0,83\nGrad: A\n\nPrik: negativ.\nSNIFF: 5/12",
+    "Tiltak": "Plan:\nStarter mometason 2 x 2\nInfo om lugtetræning og medgives linnk til Flavourklinikkens hjemmeside.\nSaltvandsskyl på næsehorn eller sinusrinse, instrueres\n\nPriktest neg",
+    "Vurdering": ""
+  },
+  "name": "anosmi efter covid"
+}

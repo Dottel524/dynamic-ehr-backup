@@ -1,0 +1,11 @@
+{
+  "description": "Hudtumor: operation. Også kaldet LA hudtumor pande atherom.",
+  "macros": {
+    "Anamnese": "d23.3 Neopl ben cutis faciei alia m anden lokalisation \tag/ag\nAccepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nKnudedannelse i panden gennem flere år, vokser langsomt. Generer kosmetisk. Ikke infektion, ikke smerter. Forsøgt at trykke den væk uden held.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nKranium: i panderegionen mod højre ses en afrundet bredbaset huddækket tumor, 1 x 0,8 cm, ikke fikseret, lille udførselsgang på toppen, ligner atherom. Upåfaldende hud\nØnsker fjernelse i LA. Informeret om ardannelse, infektions- og blødningsrisiko. Desuden omrisiko for recidiv. Fuld accept.\n\nEfter ønske fra og aftale med pt gøres i LA ekscision af tumor.\nDet drejer sig klinisk om et atherom, alt med.\nEn enkelt vicrylsutur i subcutis, 3 suturer i cutis, prolene 6.0, herover steristrips.",
+    "Tiltak": "Plan: suturer skal fjernes om 6-7 dage, medgives tid. Infektions - og blødningsvarsel. Præp. til histologisk undersøgelse, svar på ekons.\n\nAG",
+    "Vurdering": ""
+  },
+  "name": "la hudtumor pande atherom"
+}

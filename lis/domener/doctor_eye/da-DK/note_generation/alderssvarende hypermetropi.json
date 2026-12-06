@@ -1,0 +1,11 @@
+{
+  "description": "Hypermetropi: undersøgelse. Også kaldet alderssvarende hypermetropi.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Refraktion i cyclogyl viser helt alderssvarende hypermetropi (langsynethed) og lille astigmatisme (bygningsfejl)\nSpl i M: nat\nOft i M: Fundi fanges i glimt, synes nat",
+    "Tiltak": "Medgives piece \"Mit barns øjne\" fra Øjenforeningen Værn om Synet",
+    "Vurdering": "Konklusion: Alderssvarende hypermetropi\nIngen brilleindikation"
+  },
+  "name": "alderssvarende hypermetropi"
+}

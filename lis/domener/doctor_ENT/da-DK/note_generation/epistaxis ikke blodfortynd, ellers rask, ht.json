@@ -1,0 +1,11 @@
+{
+  "description": "Epistaxis: konsultation. Også kaldet Epistaxis ikke blodfortynd, ellers rask, HT.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nPeriodevis blødning fra ve. næsebor. \nStarter spontant, løber fortil. Også om natten. Ingen smerter\n\nIngen kendt hypertension, ikke AK-behandling, ikke blødningstendens i øvr.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nCN + rhinoskopi bilat, før og efter detum: lille karnøgle på septum sin + let inflammerede slimhinder. Ikke blødningskilder i øvrigt.\nEfter aftale gøres ætsning sin med sølvnitrat, smører med HT\n\nFiberlaryngoskopi: Pharynx + larynx med nat slimhinder, ingen blødningskilder eller susp.",
+    "Tiltak": "Plan:\nMedgivet epistaxisråd.\nHT til næsen 7-10 dage, må gentages ved behov\n\nHT salve indeholder antibiotika og binyrebarkhormon.\nKan give hudkløe, hudirritation samt allergisk reaktion i form af kontakt dermatitis.",
+    "Vurdering": ""
+  },
+  "name": "epistaxis ikke blodfortynd, ellers rask, ht"
+}

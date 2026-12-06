@@ -1,0 +1,11 @@
+{
+  "description": "Myopi: konsultation. Også kaldet myopi, ikke briller.",
+  "macros": {
+    "Anamnese": "Externa, stilling, leje ,motilitet og pupilforhold nat, pupiller runde og egale, reag. nat. for dir/ind belysning.\nNat konvergens",
+    "Andre undersøkelser": "",
+    "Funn": "spl og Fundus Foto OU : nat",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: simpel myopi. Knapt brillekrævende endnu.\n\nGrundig samtale om myopi, nærsynthed.\n\nTilråder at holde pauser, når pt arbejder med nærarbejde, ipad eller iphone.\nVI anbefaler \"tyve-tyve-tyve \". DVS hvert tyvende minut holde 2o sekunders pause, hvor barnet fokuserer på fjerne genstande.\" twenty minutes-twenty seconds-20 feet\" reglen."
+  },
+  "name": "myopi, ikke briller"
+}

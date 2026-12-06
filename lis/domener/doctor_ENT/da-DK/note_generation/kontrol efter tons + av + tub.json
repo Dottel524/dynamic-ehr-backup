@@ -1,0 +1,11 @@
+{
+  "description": "Tonsillotomi dren: kontrol. Også kaldet Kontrol efter tons + AV + tub.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nAccepterer, plan, undersøgelse og behandling.\n\nMed mor til aftalt kontrol efter retub + adenotonsillotomi den 27.4.23.\nGlat forløb efter OP. Godt smertedækket. Ingen blødning.\nVeltilpas.\nSover godt, ikke længere snorken. \nOgså sproglig fremgang, udtalen bedre.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende, nasalrespirerer\nOMD+S: velplacerede dræn i nat trh, ørerne tørre.\nTymp: åben/åben\nOAE: pass/pass\nCN: nat\nCO: velophelede tonsillejer, gode pladsforhold",
+    "Tiltak": "Plan: kontrol 8-9 mdr, før ved behov/et",
+    "Vurdering": ""
+  },
+  "name": "kontrol efter tons + av + tub"
+}

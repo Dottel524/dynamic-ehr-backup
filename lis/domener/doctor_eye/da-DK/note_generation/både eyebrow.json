@@ -1,0 +1,11 @@
+{
+  "description": "Ptose/dermatochalasis: konsultation. Også kaldet både eyebrow.",
+  "macros": {
+    "Anamnese": "Der er både eye brow ptose og dermatochalasis.\nPt oplyses herom.\nPt kan afhjælpes delvist med operation for tunge låg, men ikke fuldkomment, da skal der pandeløft til.\nMen pandeløft er en større operation.\nPt er helt indforstået hermed, og ønsker operation på disse vilkår",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "både eyebrow"
+}

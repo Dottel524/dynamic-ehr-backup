@@ -1,0 +1,11 @@
+{
+  "description": "Hovedpine: undersøgelse. Også kaldet Hovedpine 3.",
+  "macros": {
+    "Anamnese": "Nat visus og tryk\n\nExterna, stilling, leje og motilitet: nat OU\n\nNat pupilreaktion OU.",
+    "Andre undersøkelser": "",
+    "Funn": "Octopus computersynsfelt nat OU.\n\nspl ou: Nat forreste øjenafsnit.\n\n90 D +Fundus Foto + OCT line scan OU: nat papiller uden tegn på ødem, nat karstatus, periferi og centra.",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Normal alderssv øjenstatus inclusiv normalt synsfelt."
+  },
+  "name": "hovedpine 3"
+}

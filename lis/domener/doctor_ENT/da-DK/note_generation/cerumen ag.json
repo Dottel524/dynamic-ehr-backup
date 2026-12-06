@@ -1,0 +1,11 @@
+{
+  "description": "Cerumen: kontrol. Også kaldet cerumen ag.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nTil oprens, HA-bruger, det går godt fraset propfornemmelse.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMD+S: oprenser for okkluderende cerumen, herefter nat øregang og trh bilat, luft i mellemørerne.\nTymp: A/A",
+    "Tiltak": "Plan: igen til oprens ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "cerumen ag"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Blefaritis: konsultation. Også kaldet blepharitis.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl ou: skæl i cilier, en del conjunctival hyperæmi, nedsat BUT, tilstoppede meibomske kirteludførselsgange",
+    "Tiltak": "Pt informeres om at pt har øjenvippebetændelse\nSættes i beh med Hydrocortison m. Terra Poly.\nTilrådes Omega 3 fiskeolietabletter\nKontrol 6 uger",
+    "Vurdering": ""
+  },
+  "name": "blepharitis"
+}

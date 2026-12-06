@@ -1,0 +1,11 @@
+{
+  "description": "Ekstern otit: kontrol. Også kaldet Ekstern otit meche, forhåbentlig sidste gang.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nTil aftalt kontrol og oprens. Det går fortsat bedre. SOvet hele natten, overvejer at reducere smertestillende. Afebril",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, nat facialisfunktion.\nOMD: fjerner mechen, stadig bedre plads i øregangen, minimalt ødem, en del detritus, kan medv til fuld oprens. Intakt trh i niveau, luft bag. Cilodex i bunden. Lægger meche med med HT + Brentacort + Proctosedyl.",
+    "Tiltak": "Plan: Igen i morgen til oprens. Cont Roxi, kan forhåbentlig overgå til depot i morgen",
+    "Vurdering": ""
+  },
+  "name": "ekstern otit meche, forhåbentlig sidste gang"
+}

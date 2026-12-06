@@ -3,7 +3,7 @@
   "macros": {
     "Anamnese": "Henvist til undersøkelse.",
     "Diagnose": "Z01.0 Undersøkelse av øyne og syn",
-    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS : Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS : Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus OU.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
     "Kontakttype": "Konsultasjon – Kontroll",
     "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi",
     "Takst": "3ad, 4b1, 4e, 400, 404b*2, 405a*2",

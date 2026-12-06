@@ -1,0 +1,11 @@
+{
+  "description": "Øre, kløe: konsultation. Også kaldet kløe ører.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nKløe og irritation i begge ører, mest dxt, kommer og går. Ikke flåd, ikke smerter, hørelsen er som vanligt.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp., god AT\nOMD+S: velkal. øregange,  oprenser for cerumen, let inkiceret øregang bilat, smører med Betnovat, trh i niveau, myringosklerose, luft i mellemørerne\nTymp: A/A\nØvr ØNH ia",
+    "Tiltak": "Plan: Locoid på serveren, igen ved behov\nAG\n\nLocoid er et binyrebarkhormon. Forsigtighed anbefales ved kontinuerlig brug i flere uger.",
+    "Vurdering": ""
+  },
+  "name": "kløe ører"
+}

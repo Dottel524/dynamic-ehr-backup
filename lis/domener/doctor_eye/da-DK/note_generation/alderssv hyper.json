@@ -1,0 +1,11 @@
+{
+  "description": "Hypermetropi: undersøgelse. Også kaldet alderssv hyper.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Undersøgelsen i cycloplegi viser alderssv hypermetropi \nspl i M og Oft i M : nat\nDa der ikke er synsgener er der ingen brilleindikation.",
+    "Tiltak": "Kontrol et års tid.",
+    "Vurdering": ""
+  },
+  "name": "alderssv hyper"
+}

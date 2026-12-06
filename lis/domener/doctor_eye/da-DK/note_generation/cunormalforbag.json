@@ -1,0 +1,11 @@
+{
+  "description": "Normalt funn: undersøgelse. Også kaldet CUNormalForBag.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Objektivt: \nESLM: upåfaldende\nSpl: blege konjunktivae, klare cornea, CA dybe og reaktionsløse, iris normale, incip katarakt\nOft + foto i mydriacis: klart indblik, velafgrænsede papiller, upåfaldende kartræ, normale centraue uden ødem, periferi tilliggende uden patologi, huller eller rifter",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "cunormalforbag"
+}

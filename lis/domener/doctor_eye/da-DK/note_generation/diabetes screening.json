@@ -1,0 +1,11 @@
+{
+  "description": "Diabetes: undersøgelse. Også kaldet Diabetes screening.",
+  "macros": {
+    "Anamnese": "Diabetes screening.\n\nFint visus\nNat tryk",
+    "Andre undersøkelser": "",
+    "Funn": "Fundus Foto og OCT : nat papiller, kar og centra. Ingen diabetisk retinopathi",
+    "Tiltak": "Kontrol 2 år.\nKopi af dagens notat til e.l. efter informeret samtykke fra pt.",
+    "Vurdering": "Konklusion: Ingen diabetisk retinopathi"
+  },
+  "name": "diabetes screening"
+}

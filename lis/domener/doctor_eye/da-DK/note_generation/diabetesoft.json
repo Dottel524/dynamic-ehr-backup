@@ -1,0 +1,11 @@
+{
+  "description": "Diabetes: kontrol. Også kaldet diabetesoft.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "FF + OCT OU i M: alderssv fundi, ingen diabetisk retinopathi.",
+    "Tiltak": "Kontrol 2 år\nKopi af dagens notat til e.l.med informeret samtykke fra pt.",
+    "Vurdering": "Konklusion: Fin øjenstatus. Ingen Diabetisk retinopathi"
+  },
+  "name": "diabetesoft"
+}

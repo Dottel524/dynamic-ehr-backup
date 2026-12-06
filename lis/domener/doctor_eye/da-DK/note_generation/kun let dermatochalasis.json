@@ -1,0 +1,11 @@
+{
+  "description": "Dermatochalasis: konsultation. Også kaldet Kun let dermatochalasis.",
+  "macros": {
+    "Anamnese": "Externa: kun let dermatochalasis.Stor afstand, langt over 3 mm, fra øjenlågskant til pupilcentrum. Pæn stor øjenspalte.\n\nForklarer pt, at objektive kriterier til operation i offentligt regi ikke opfyldes. Forklarer også, at der skal være en hudfold af en vis størrelse, så pt. kan lukke øjnene. \n\nDer er derfor ikke indikation for operation, og slet ikke i offentligt regi. Fraråder også operation af kosmetiske grunde gr. risiko for tørgener efter operationen, hvis der opstår selv en lille lukkedefekt.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "kun let dermatochalasis"
+}

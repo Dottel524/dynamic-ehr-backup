@@ -1,0 +1,11 @@
+{
+  "description": "Allergivaksine: behandling. Også kaldet Første Grazax, Acarizax, Itulazax.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nKommer til første:\n\nDer er d.       målt:\nBlodtryk : \nSpirometri :\n\nHar på dagen taget antihistamin.\nDer informeres samt gives 1 tabl.\nSendes velbefindende hjem efter 1/2 time.\n\nUdleveret patientinformation, version 2, nov. 2023\n\nAftaler tid til tlf kons om 1 mdr samt 1 års kontrol\nKontakter os før ved behov.\nAccepterer fuldt.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "første grazax, acarizax, itulazax"
+}

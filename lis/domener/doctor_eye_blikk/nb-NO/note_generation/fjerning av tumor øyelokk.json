@@ -1,7 +1,7 @@
 {
   "description": "Fjerning av tumor øyelokk (diagnose: godartet svulst i hud på øyelokk, inklusive øyevinkel). Med standardtekst for anamnese, vurdering, andre us. Også kalt fjerning av tumor øyelokk, kul på øyelokket, føflekk, svulst på øyelokket.",
   "macros": {
-    "Anamnese": "Kommer for fjerning av tumor øvre/nedre venstre/høyre øyelokk.",
+    "Anamnese": "Kommer for fjerning av tumor øvre/nedre høyre/venstre øyelokk.",
     "Andre us": "",
     "Diagnose": "D23.1 Godartet svulst i hud på øyelokk, inklusive øyevinkel",
     "Kontakttype": "Konsultasjon – Kontroll",

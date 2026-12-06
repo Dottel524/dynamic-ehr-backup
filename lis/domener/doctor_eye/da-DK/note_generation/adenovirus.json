@@ -1,0 +1,11 @@
+{
+  "description": "Adenovirus: konsultation. Også kaldet adenovirus.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl iM: meget kraftig hyperæmi, chemosis, ingen flu, let pus,ingen lysvej",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Kraftig conjunctivitis, primært betinget af adenovirus type 8\nSættes i beh med Spersadex x 8 OU\nForklarer pt, at det ikke behandler virus, men de følgegener, virus påfører\nForklarer, at lidelsen er smitsom, og at håndvask er nødvendigt, tørre i paprhåndklæder, ikke give hånd m.m.\nForklarer, at der er bivirkninger ved Cortisonbeh iform af mulighed for trykforhøjelse, og at trykket altid måles ved kontrol\nDer er risiko for opblussen af andre infektioner, men de kan så behandles.\nPt har givet sit samtykke til, at tage imod behandlingen"
+  },
+  "name": "adenovirus"
+}

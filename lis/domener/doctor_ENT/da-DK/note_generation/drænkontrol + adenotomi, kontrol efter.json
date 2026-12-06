@@ -1,0 +1,11 @@
+{
+  "description": "Dren: kontrol. Også kaldet drænkontrol + adenotomi, kontrol efter.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nAccepterer, plan, undersøgelse og behandling.\n\nMed far til aftalt kontrol efter retub + adenotomi den  \nDet går godt. Sover godt, ikke længere snorken, sproglig fremgang. Ikke flåd, god trivsel. Indtryk af normal hørelse.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende, nasalrespirerer\nOMD+S: velplacerede dræn i nat trh, ørerne tørre.\nTymp: åben/åben\nOAE: pass/pass",
+    "Tiltak": "Plan: kontrol 8-9 mdr, før ved behov",
+    "Vurdering": ""
+  },
+  "name": "drænkontrol + adenotomi, kontrol efter"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Papillom: operation. Også kaldet papillom.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Pt informeres om, at det drejer sig om et papillom,en vorte, betinget af virus\nPapillomet skal fjernes kirurgisk\nPt får ingen medicin.\nPt informeres om indgrebets art og risici.\nDer er en meget lille risiko for blødning.\nDer er altid en risiko for infektion.\nPt har herefter givet informeret samtykke til, at indgrebet kan foretages\nPt får operationstid.\nKloramfenikolsalve til postoperativ behandling lægges på receptserver",
+    "Vurdering": ""
+  },
+  "name": "papillom"
+}

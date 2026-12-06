@@ -1,0 +1,11 @@
+{
+  "description": "Adenoide vegetationer: konsultation. Også kaldet AV starter avamys, kontrol med prik, evt adenotomi.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nFølges af mater. Nasalstenose gennem flere år, tiltagende gener. Mest dxt, skifter, snorker sjældent, ikke søvnapnø. Sover med åben mund.\nNormal lugtesans.\nIngen kendt allergi, ej heller i familien.\nNyser, ikke øjenkløe, meget slim i halsen, snøfter hyppigt, til gene for omgivelserne og pt.\nIkke astmatisk bronkitis som lille\nAldrig øreproblemer\nHørescreenet\nRask",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\n\nOMD+S: intakte trh. i niveau, luft i mellemørerne\nTymp: C1/A\nCN+fiber: septum mod hø, fyldige slimhinder i næsen, klart sekret, stor pude obstruerende AV, phar + lar i øvr nat. En del klart sekret.\n\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, ikke infektion, ikke forstørrede\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: Avamys, instrueres i teknik. Kontrol 2 mdr, evt adenotomi.\nAllergiudredning\n\nAG",
+    "Vurdering": ""
+  },
+  "name": "av starter avamys, kontrol med prik, evt adenotomi"
+}

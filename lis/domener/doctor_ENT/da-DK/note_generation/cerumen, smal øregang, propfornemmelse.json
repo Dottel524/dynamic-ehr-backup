@@ -1,0 +1,11 @@
+{
+  "description": "Cerumen: konsultation. Også kaldet cerumen, smal øregang, propfornemmelse.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\n\nTil oprens, propfornemmelse bilat, synes hørelsen er nedsat, ellers går det godt.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMD+S: smalle øregange, oprenser for okkluderende cerumen, herefter nat øregang og trh bilat, luft i mellemørerne. Prompte effekt på hørelse og propfornemmelse\nTymp: A/A",
+    "Tiltak": "Plan: igen til oprens ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "cerumen, smal øregang, propfornemmelse"
+}

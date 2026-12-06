@@ -1,0 +1,11 @@
+{
+  "description": "Allergisk konjunktivitt: behandling. Også kaldet zaditen.",
+  "macros": {
+    "Anamnese": "Pt sættes i behandling med øjendråber Zaditen .\nDosis: begge øjne dryppes 2 x dgl.\nIndikation: conjunctivitis allergica.\n\nPt er informeret om de mest almindelige bivirkninger som svie og irritation\n\nPt er indforstået med eventuelle bivirkninger og har givet informeret samtykke til behandlingen.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "zaditen"
+}

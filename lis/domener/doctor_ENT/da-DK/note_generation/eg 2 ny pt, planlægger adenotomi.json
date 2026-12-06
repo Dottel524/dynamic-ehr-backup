@@ -1,0 +1,11 @@
+{
+  "description": "Adenotomi: konsultation. Også kaldet EG 2 Ny pt, planlægger adenotomi.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nFølges af forældre\nAltid nasalstenose, mundresp dag og nat. Snorker, ikke søvnapnø. Sover med åben mund.\nSvært ved at spise, smasker, savler\nDårlig udtale.\nTidl ørerask\nIkke børneeksem.\nHørescreenet\nFølger børnevacc.program og vækstkurver",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, konstant mundresp.\n\nOMD+S: nat trh i niveau, luft i mellemørerne\nTymp:  A/A\nOAE: pass/pass\n\nCN+rhinoskopia ant: nat slimhinder i næsen, klart sekret\nFiberlaryngoskopi: Stor pude obstruerende AV, øvr. pharynx + larynx nat\n\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, ikke infektion, ikke forstørrede. Tungen bevæges frit, ikke mistanke om stramt tungebånd",
+    "Tiltak": "Plan: Taler om muligheder, herunder adenotomi, som findes velindiceret.\nForældre er interesseret i dette.\nForældre er informeret om indgrebet mundtligt og skriftligt (version 2 dec. 2020), herunder om fasteregler samt om risiko for blødning, smerrter og recidiv.\nDesuden om kontrolforløb.\nDe accepterer fuldt.\n\nvægt: \nIkke tidl GA\nrask fraset aktuelle\nmedicin: ingen fast",
+    "Vurdering": ""
+  },
+  "name": "eg 2 ny pt, planlægger adenotomi"
+}

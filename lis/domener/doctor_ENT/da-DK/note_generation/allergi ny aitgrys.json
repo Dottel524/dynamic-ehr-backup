@@ -1,0 +1,11 @@
+{
+  "description": "Allergi: konsultation. Også kaldet Allergi ny AitGrys.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nGræsallergi, svære symptomer, voldsom øjenkløe dag og nat, øjenomgivelserne hæver og løber i vand. Har dage, hvor han må sygemeldes fra sit job gr. synsproblemer. \nInd i mellem nys og nasalstenose, kløe og udslæt på benene, når han går i højt græs. Hele kroppen klør. \nIkke mistanke om krydsallergier. \nIkke astma.\nSøskende + mater allergi.\nBeh med antihistaminøjendråber og tabletter, ikke nasalsteroid.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat\nTymp: A/A\nCN+fiber: let fyldige slimhinder i næsen bilat, klart sekret, ingen polypper. Rhinophar uden rumopfyldende processer, men rigeligt klart sekret, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\nCO: normal mundåbning, pæne slimhinder over alt, tonsillektomeret\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel\nLFU: normal\nPrik: pos for græs",
+    "Tiltak": "Plan: Taler om muligheder. Finder god indikation for hyposensibilisering med AitGrys, hvilket pt er interesseret i. \nDesuden desloratadin og mometason 2 x 2\n\nEr informeret om AitGrys, forventet effekt og bivirkniger, herunder at symptomfrihed uden allergimedicin efter endt beh. ikke kan garanteres. Desuden om kontrolforløb. \nFuld accept. Udl skr mat.\n\nFår tid til opstart.\nInfo om forholdsregler\nAG",
+    "Vurdering": ""
+  },
+  "name": "allergi ny aitgrys"
+}

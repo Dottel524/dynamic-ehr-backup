@@ -1,0 +1,11 @@
+{
+  "description": "Halsklump: konsultation. Også kaldet hals klump, muskelspændinger, fys, normal US.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nGennem mdr - år følt, der \"sidder noget\" i halsens højre side, føler, der er en modstand i dybden på larynxniveau. Ikke bemærekt knuder eller lign. Ingen gener på halsens inderside, ikke synkebesvær eller-smerter, ej heller mod ørerne. Ikke vejrtrækningsbesvær.\nIkke stofskiftesyg, ingen kendt allergi.\nIkke vægttab, benægter reflux. Sover ike kun på hø side, roterer. Ikke slim i halsen eller nasalstenose.\nUdtalte nakkespændinger\nIkke spytkirtelrelaterede gener\nRyger ikke\nIngen B-symp elelr almensymp i øvrigt\nHar været hos flere andre læger, også flere ØNH-læger, ikke fundet forklaring",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat\nTymp: A/A\nCN+fiber: nydelige slimhinder i næsen, klart sekret, ingen polypper. Rhinophar uden rumopfyldende processer, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, palpatorisk uden susp. Ømhed svt dybe tyggemuskulatur.\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel. Let øm svt larynsmuskulaturen ellers nat. Ingen udfyldningner\n\nUL hals: gl. thyreoidea cervicalt lejret, homogen, ingen adenomer. Ingen forstørrede lymfeknuder på halsen, gl. submandibularis + paroris normale bilat.\nSvt til det udpegede område findes nat. muskulatur og en benignt uds lymfeknude, 5 mm, længdeoval med hilus og flow.",
+    "Tiltak": "Plan: normal undersøgelse fraset øm tyggemuskulatur. NAkkespændinger - måske er dette forklaringen? Tilrådes fys, evt via egen læge.\nIgen ved forværring/tilkomst af knuder/almensymp/behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "hals klump, muskelspændinger, fys, normal us"
+}

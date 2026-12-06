@@ -1,0 +1,11 @@
+{
+  "description": "Søvnapnø: konsultation. Også kaldet jm søvnapnø.",
+  "macros": {
+    "Anamnese": "Kronisk træthed. \nSnorker, observeret apnøer.\nNocturi x [|]\nkan vågne med snork/lufthunger\nint. morgenhovedpine\ncomorbiditet: hypertension, diabetes, hjerterytmeforstyrrelser, tidligere AMI, tidligere apopleksia cerebri, adipositas",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "jm søvnapnø"
+}

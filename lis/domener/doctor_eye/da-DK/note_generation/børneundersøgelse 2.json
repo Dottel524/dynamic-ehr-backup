@@ -1,0 +1,11 @@
+{
+  "description": "Børneundersøgelse: undersøgelse. Også kaldet børneundersøgelse 2.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "VOD 1,0 sc\nVOS 1.0 sc\n\nExterna, stilling, leje ,motilitet og pupilforhold nat, pupiller runde og egale, reag. nat. for dir/ind belysning.\nNat konvergens\nCover test: Orto\nStereotest: nat\n\nspl ou: nat\nFundus Foto + OCT line scan: nat OU, spec nat papiller uden tegn på ødem.",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Helt  normal, alderssv øjenstatus"
+  },
+  "name": "børneundersøgelse 2"
+}

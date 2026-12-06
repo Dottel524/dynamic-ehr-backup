@@ -1,0 +1,11 @@
+{
+  "description": "Ekstern otit: konsultation. Også kaldet Ekstern otit, let, smører med HT + Brentacort, efterflg HTP.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nPåny propfornemmlse og let irritation i især hø øre, ikke flåd, ikke smerter, hørelsen som vanligt. Udviklet over 1-2 uger, ikke febrilia",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\n\nOMD+S: Velkalibrerede, let inflammerede øragange, minimalt at oprense, thr intakt og i niveau.\nLægger depot med HT + Brentacort\nTymp: A/A",
+    "Tiltak": "Plan: HTP bilat 7 dage , tilbudt kontrol\nAG",
+    "Vurdering": ""
+  },
+  "name": "ekstern otit, let, smører med ht + brentacort, efterflg htp"
+}

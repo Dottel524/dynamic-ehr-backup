@@ -1,0 +1,11 @@
+{
+  "description": "Glaukom: kontrol. Også kaldet konklusion Glaucombeh.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Kontrol og Octopus computersynsfelt",
+    "Vurdering": "KOnklusion: Pænt tensniveau,god compliance\nPt gøres igen opmærksom på, at Grøn stær er en kronisk lidelse, der kan medføre blindhed.\nRisikoen for blindhed mindskes betydeligt, når trykket sænkes.Det er derfor vigtigt, at pt overholder behandlingen, som er daglig øjendrypning\nCt nuv. beh."
+  },
+  "name": "konklusion glaucombeh"
+}

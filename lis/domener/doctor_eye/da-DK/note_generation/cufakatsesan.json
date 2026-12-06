@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: konsultation. Også kaldet CUFAKATSESAN.",
+  "macros": {
+    "Anamnese": "Sløret syn ou\n\nTidl \n\nobj",
+    "Andre undersøkelser": "",
+    "Funn": "spl: let katarakt ou, CA dybe og reaktionsløse, cornea klare\noft: let sløret indblik, vitale papiller, centrum og periferi upåfaldende\n\nOCT ou (pga moderat nedsat visus): normal ou",
+    "Tiltak": "",
+    "Vurdering": "Vurdering: \nGrå stær, ikke så mange gener\nses an\n  rp. kontrol om 6 mdr, v+t+d+OCT ou"
+  },
+  "name": "cufakatsesan"
+}

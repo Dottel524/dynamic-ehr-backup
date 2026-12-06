@@ -1,0 +1,11 @@
+{
+  "description": "Børneanamnese: konsultation. Også kaldet børneanamnese.",
+  "macros": {
+    "Anamnese": "Hovedpine gennem længere tid.\nFødt til termin, nat fødsel, nat udvikling.\nIngen Migræne i familien.\nIngen kendt allergi.\nForældre bruger ikke briller\nIngen klager over nedsat syn",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "børneanamnese"
+}

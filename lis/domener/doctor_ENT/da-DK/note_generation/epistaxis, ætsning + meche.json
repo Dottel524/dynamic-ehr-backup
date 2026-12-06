@@ -1,0 +1,11 @@
+{
+  "description": "Epistaxis: konsultation. Også kaldet Epistaxis, ætsning + meche.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nPeriodevis blødning fra hø. næsebor i flere dage. Starter spontant, også om natten. Løber fortil. \nBlødt x 6 de seneste 2 mdr, været i skadestuen flere gange og haft ballon x 2. \nIngen kendt hypertension, er i AK-behandling, Eliquis, har haft blodprop. \nOmlagt til halv dosis ½ 2 Ikke blødningstendens i øvr.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nCN + rhinoskopi bilat, før og efter detum: lille punktformet arteriole lateralt dxt, ikke blødningskilder i øvrigt.  \nEfter aftale gøres ætsning  med sølvnitrat dxt, lægger løs HTmeche, som fikseres på næsen.\nFiberlaryngoskopi: Pharynx + larynx med nat slimhinder, ingen blødningskilder eller susp.",
+    "Tiltak": "Plan:\nMedgivet epistaxisråd. Ætsning   om tidligst 4 uger.\nFucidin/HT til næsen 7-10 dage, må gentages ved behov\n\nAG",
+    "Vurdering": ""
+  },
+  "name": "epistaxis, ætsning + meche"
+}

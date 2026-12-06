@@ -1,0 +1,11 @@
+{
+  "description": "Diabetes: undersøgelse. Også kaldet diabetes.nat U.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl OU i M:klare corneae, nat kammerdybde, alderssvarende lentes og corpus\n\nFundus Foto + OCT (Optisk Cohærans Tomografi) OU i M: Nat papiller, kar og centra. Ingen diabetisk retinopathi eller maculopathi.",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Meget fin og alderssvarende øjenstatus.Ingen diabetisk retinopathi. Ingen CME ( Cystoid Macula Ødem)"
+  },
+  "name": "diabetes.nat u"
+}

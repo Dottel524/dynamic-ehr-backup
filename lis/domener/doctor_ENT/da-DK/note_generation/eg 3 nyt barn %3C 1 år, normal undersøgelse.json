@@ -1,0 +1,11 @@
+{
+  "description": "Barn normal: undersøgelse. Også kaldet EG 3 Nyt barn < 1 år, normal undersøgelse.",
+  "macros": {
+    "Anamnese": "Følges af mater\nSovet uroligt gennem 5 mdr. Mange opvågninger, vil ammes. Sover godt i barnevognen.\nGlad og tilpas i dagtiden, følger milepæle\nIndtryk af normal hørelse.\nAOM-tilfælde: nej\nHørescreenet ved fødslen.\nFølger vækstkurver og børnevacc.program.\nIngen med hørenedsættelse i familien.\nAndre sygdomme: rask",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, god AT, alderssvarende\nOMD+S: nat trh i niveau, luft bag\nTymp: A/A\nOAE: pass/pass\nCN, CO: nat",
+    "Tiltak": "Plan: normal undersøgelse, igen ved behov",
+    "Vurdering": ""
+  },
+  "name": "eg 3 nyt barn < 1 år, normal undersøgelse"
+}

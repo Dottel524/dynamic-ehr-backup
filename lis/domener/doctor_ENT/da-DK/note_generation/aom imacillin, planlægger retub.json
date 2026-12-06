@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet AOM Imacillin, planlægger retub.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nMed mater.\nEfter nogle gode dage nu igen smertepåv, hiver i ve øre, sover elendigt, skriger, smertepåv. Været højfebril 39,8. Spiser og drikker, men slet ikke som vanligt. Tydeligt påvirket. Træt og slap.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: ikke akut påv, men lidt bleg og træt, god kontakt. Ikke nakkestiv\n\nOMD: dræn in situ, tørt\nOMS: ingen dræn, AOM, mastoid nat\nTymp: åben/B",
+    "Tiltak": "Plan:\nTaler om muligheder. Der er indikation for re-tubulation sin + otomik dxt, skift dxt hvis behov. Dræn fra juni 26\n\nMater er informeret om indgrebet mundtligt og skriftligt\n(version 3 januar 2023), herunder om fasteregler samt om risiko for blødning, flåd og blivende trommehindeperforation. Desuden om kontrolforløb.\nHun accepterer fuldt.\nDesuden Imacillin\n\nvægt: \nhjertelungerask\nIngen fast medicin\nTidl GA her uden problemer",
+    "Vurdering": ""
+  },
+  "name": "aom imacillin, planlægger retub"
+}

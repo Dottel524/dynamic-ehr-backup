@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: undersøgelse. Også kaldet let cat.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl i M OU: let cataract,nat kammmerdybde, alderssv corpus\n90 D OU i M + FF + OCT: pænt indblik til nat alderssv papiller, kar og centra\n\nSer tiden an, hvad angår grå stær",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "let cat"
+}

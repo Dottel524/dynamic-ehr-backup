@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet AOM cilodex.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nAccepterer, plan, undersøgelse og behandling.\n\nAkut med mater.\nFlåd fra begge ører gennem et par dage, sover uroligt, hiver sig i ørerne, ikke tilpas. Afebril",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende\nOMD: velplaceret dræn, fugt, mastoid nat\nOMS: rigeligt flåd i øregnagn, oprenser så vidt muligt, kan ikke se dræn, men det kan gemme sig i bunden. MAstoid nat\nTymp:",
+    "Tiltak": "Plan: cilodex bilat, instrueres, kontrol 1 mdr, før ved behov\nAG\n\nCilodex kan give hudkløe.",
+    "Vurdering": ""
+  },
+  "name": "aom cilodex"
+}

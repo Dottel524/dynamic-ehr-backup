@@ -1,0 +1,11 @@
+{
+  "description": "Trangvinkel: behandling. Også kaldet snæver vinkel.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Pt informeres om, at der er latent snæver vinkel glaukom, dvs at trykket kan stige ved pupiludvidelse.\nDen forebyggende behandling er YAG iridotomi på begge øjne, dvs dannelse af en overtrykskanal ved hjælp af laser.\nIndgrebet foretages i dråbebedøvelse og man behandler altid kun et øje ad gangen.\nEfterbeh. er øjendråber maxidex x4  i det laserbeh. øje i 4 dage\nRecept lægges på server.",
+    "Vurdering": ""
+  },
+  "name": "snæver vinkel"
+}

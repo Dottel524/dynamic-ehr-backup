@@ -1,0 +1,11 @@
+{
+  "description": "Adenotonsillotomi: konsultation. Også kaldet Adenotonsillotomi henv.",
+  "macros": {
+    "Anamnese": "Patienten er identificert med fulde navn og CPR nummer.\n\nFølges af mater. Sover uroligt, mange opvågninger, besværet vejrtrækning, altid lyd på den natlige vejrtrækning, apnøer. Stået på gennem i hvert fald 10 mdr. Træt om morgenen og i løbet af dagen, mangler overskud. Ændret adfærd. Astmatisk bronkitis.\nUdtaleproblemer, fin sprogforståelse. Spiser helst bløde fødeemner. Mundresp. konstant. Dårlig ånde, ikke tonsillitis.\nIndtryk af fin hørelse.\nTidl tub. x 3, senest maj 2020, ikke værether i klinikken siden da. Klager ind i mellem over ørerne\nHørescreenet ved fødslen.\nFølger vækstkurver og børnevacc.program.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, god AT, alderssvarende, mundresp. konstant. Dårlig udtale\nOMD+S: dræn i øregangen, SOM\nTymp: B/B\nOAE: pass/pass\nCN: let forkølet, afstår fra fiber\nCO: svær tonsilhypertrofi, når næsten hinanden i midtlinjen, ingen akutte forandringer",
+    "Tiltak": "Plan:taler om muligheder, finder indikation for adenotonsillotomi + tub, beder om vurdering i Aalborg mhp dette, i håb om at få det hele klaret i én GA.\nKontakter os, hvis lang ventetid, da kan vi overveje tub + adenotomi her, senere tons.\nFuld accept",
+    "Vurdering": ""
+  },
+  "name": "adenotonsillotomi henv"
+}

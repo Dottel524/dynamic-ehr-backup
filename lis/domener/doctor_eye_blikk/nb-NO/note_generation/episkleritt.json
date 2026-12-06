@@ -1,11 +1,11 @@
 {
   "description": "Episkleritt. Med standardtekst for anamnese, vurdering, funn, lab. Også kalt episkleritt, betennelse i det hvite i øyet, overfladisk øyebetennelse.",
   "macros": {
-    "Anamnese": "Henvist til undersøkelse som øyeblikkelig hjelp. Beskriver symptomer på episkleritt i venstre/høyre øye med injisert, palpasjonsøm sklera i superior/inferior/nasal/temporal sektor.",
+    "Anamnese": "Henvist til undersøkelse som øyeblikkelig hjelp. Beskriver symptomer på episkleritt i høyre/venstre  øye med injisert, palpasjonsøm sklera i superior/inferior/nasal/temporal sektor.",
     "Diagnose": "H15.1 Episkleritt",
-    "Funn": "Od/Os\nGENERELT: Sektoriell rødfiolett misfarging av episklera superiort/inferiort/nasalt/temporalt med palpasjonsømhet. Avbleking etter dråper med adrenalin.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS : Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou.",
+    "Funn": "OD/OS\nGENERELT: Sektoriell rødfiolett misfarging av episklera superiort/inferiort/nasalt/temporalt med palpasjonsømhet. Avbleking etter dråper med adrenalin.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS : Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus OU.",
     "Kontakttype": "Konsultasjon – Kontroll",
-    "Lab": "Tension (PT): 00 mmHg.\nKorrigert tension (PT): 00 mmHg.\nKorneal tykkelse: 00 um.\nAutorefraktor: OD: -/+ 0,0, OS: -/+ 0,0.\nSubjektiv refraksjon: OD: -/+ 0,0, OS: -/+ 0,0.\nVisus OD: 0,0, OS 0,0.\nKeratometri OD: K1 00,00 K2 00,00. \nKeratometri OS: K1 00,00 K2 00,00. ",
+    "Lab": "Tension (PT): 00 mmHg.\nKorrigert tension (PT): 00 mmHg.\nKorneal tykkelse: 00 um.\nAutorefraktor: OD: 00, OS: 00\nVisus: OD: 00, OS: 00\nSubjektiv refraksjon: OD: 00, OS: 00\nKeratometri OD: K1 00, K2 00\nKeratometri OS: K1 00, K2 00",
     "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi",
     "Takst": "3ad, FG01",
     "Vurdering": "Episkleritt superior/inferior/nasal/temporal venstre/høyre øye. Anbefales Spersadex x 4 i 7 dager. Ingen avtalt kontroll, kan rehenvises ved behov."

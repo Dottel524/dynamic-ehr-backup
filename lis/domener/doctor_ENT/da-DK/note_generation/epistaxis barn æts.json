@@ -1,0 +1,11 @@
+{
+  "description": "Epistaxis: konsultation. Også kaldet Epistaxis barn æts.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nAtter blødning fra ve. næsebor on-off, også en smule fra højre men mindre.\nLøber fortil.\nBløder også om natten.\nKan stoppe blødningen - for det meste hurtigt.\nPiller ikke næse\nIkke allergi i familien. Ingen allergimistanke\nIkke blødningstendens i øvr.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nCN + rhinoskopi bilat, før og efter detum, lille karnøgle fortil på septum bilat, mest   \n\nEfter aftale gøres ætses med sølvnitrat svt \nSmører med HT",
+    "Tiltak": "Plan:\nMedgivet epistaxisråd.\nHT til næsen 7-10 dage, må gentages ved behov\nEvt ætsning   om tidligst 4 uger",
+    "Vurdering": ""
+  },
+  "name": "epistaxis barn æts"
+}

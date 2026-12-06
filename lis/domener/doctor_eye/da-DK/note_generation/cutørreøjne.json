@@ -1,0 +1,11 @@
+{
+  "description": "Tørre øjne: konsultation. Også kaldet CUTørreØjne.",
+  "macros": {
+    "Anamnese": "Brændende, svindende",
+    "Andre undersøkelser": "",
+    "Funn": "spl ou: let hyperæmsike bulbi, cornea klar med let tørhed, CA dybt og reaktionsløst, alderssvarende lens",
+    "Tiltak": "",
+    "Vurdering": "Vurdering: \nTørhed\n  rp. viskøse dråber + øjenlågsmassage"
+  },
+  "name": "cutørreøjne"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet AOM + ekstern otit voksen cilodex + bioklavid, kontrol med a.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\n\nAkut fra egen læge.\nSmerter i hø øre genenm 2-3 uger, initialt propfornememlse, forsøgte at oprense med vatpind, forværring herefter. Også natlige smerter initialt.\nLet flåd initialt + let blødning. Fået relevant cilodex hos egen læge, ikke stor effekt.\nStadig propfornemmelse, nedsat hørelse dxt, smerter.\nEllers veltilpas. Afebril.\n\nTidl ørerask fraset cerumen.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, ikke nakkestiv\nOMD: velkal., men inflammeret øregang, en del detritus. Inflammeret trh, med halvpurlent væske bag. Mastoid nat. Poder. Drypper med cilodex\nTymp:B",
+    "Tiltak": "Plan: Cilodex dxt + bioklavid.\nKontrol med aud om 1 md, før ved behov/mangl bedring. Ved forværring i julen kontakt til egen læge/vagtlæge, evt anden ørelæge i hht Min Læge\nAG\n\nCilodex kan give hudkløe.\nBioklavid kan give bivirkninger i form af kvalme, diarré og udslæt",
+    "Vurdering": ""
+  },
+  "name": "aom + ekstern otit voksen cilodex + bioklavid, kontrol med a"
+}

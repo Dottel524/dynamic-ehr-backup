@@ -1,0 +1,11 @@
+{
+  "description": "Diabetisk retinopati: undersøgelse. Også kaldet mild non proliferativ.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "90 D ou + FF + OCT OU: alderssv papiller og kar. Beg. mild, nonproliferativ retinopathi OU i form af små og mellemstore hæm indenfor karbuerne og omkring karbuerne.",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Begyndende mild nonproliferativ retinopathi OU.\n\nTilråder nøje kontrol af BS og BT\n\nKopi af dagens notat til e.l."
+  },
+  "name": "mild non proliferativ"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Okulær hypertension: konsultation. Også kaldet Okulær hypertension.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl i M OU: god kammerdybde, minimal cataract \nOft i M + Volk High Mag Lens : klart indblik, nat papiller, kar og centra",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Pænt tensniveau\nCt tens nedsættende behandling"
+  },
+  "name": "okulær hypertension"
+}

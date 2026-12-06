@@ -1,0 +1,11 @@
+{
+  "description": "Presbyopi: konsultation. Også kaldet CUStdPresby.",
+  "macros": {
+    "Anamnese": "Ny pt. \n\nTidl: \n\nAktuelle: \nGodt syn på lang afstand, det sløret intermitterende tæt på",
+    "Andre undersøkelser": "",
+    "Funn": "obj: \nspl ou: blege reaktionsløse forhold, CA dybe og reaktionsløse, lens nat\noft sine my: klart indlbik, velafgrænsede vitale papiller, centrum nat",
+    "Tiltak": "",
+    "Vurdering": "Vurdering: \nPresbyopi. Godt visus. Normal øjenundersøgelse. \nBeroliges. Rådgives om brillebrug mm. \nEr informeret om at øjets indre ikke er undersøgt. Dette kræver dilateret undersgøelse. Det skønnes ikke nødvendigt. \nIgen ved behov"
+  },
+  "name": "custdpresby"
+}

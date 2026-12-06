@@ -1,0 +1,11 @@
+{
+  "description": "Iridotomi: operation. Også kaldet Iridotomi.",
+  "macros": {
+    "Anamnese": "I dråbeanæstesi Oxybuprocain 0.4 % foretages YAG iridotomi OD\n  skud,  mJ\nGennemgående iridotomi, pænt flow\nDer dryppes med maxidex",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Kontrol og YAG IR OS i morgen",
+    "Vurdering": ""
+  },
+  "name": "iridotomi"
+}

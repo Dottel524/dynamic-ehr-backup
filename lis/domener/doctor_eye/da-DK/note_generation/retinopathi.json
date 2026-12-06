@@ -1,0 +1,11 @@
+{
+  "description": "Retinopati: konsultation. Også kaldet Retinopathi.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "90 D OU i M + Fundus Foto + OCT: alderssv papiller og kar. beg. nonproliferativ retinopathi OU inden for og uden for karbuerne. Ingen CME.",
+    "Tiltak": "Kontrol 6 mdr.\nKopi af dagens notat med informeret samtykke til e.l.",
+    "Vurdering": "Konklusion: begyndende mild nonproliferativ retinopathi OU.Ingen CME.\n\nPt oplyses herom."
+  },
+  "name": "retinopathi"
+}

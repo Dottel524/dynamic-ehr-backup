@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: kontrol. Også kaldet Blandingscataract.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl i M OU : blandingscataract, lidt mere udtalt O\nOft i M+ FF: nat alderssv fundi",
+    "Tiltak": "Kontrol",
+    "Vurdering": "Konklusion: VOU nedsat gr. cataract. Pæne fundi.\nSer tiden an."
+  },
+  "name": "blandingscataract"
+}

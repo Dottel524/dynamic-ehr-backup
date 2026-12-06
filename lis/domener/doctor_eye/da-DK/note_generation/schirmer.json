@@ -1,0 +1,11 @@
+{
+  "description": "Tørre øjne: undersøgelse. Også kaldet Schirmer.",
+  "macros": {
+    "Anamnese": "Der sættes Schirmer strimmel OU\nMeget nedsat -Knastør\nDerefter farves med fluorescein Strip og Rose Bengal Strip",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "schirmer"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Ekstern otit: konsultation. Også kaldet Ekstern otit, let, HT + dryppe med cilodex.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nSmerter, propfornemmelse og fugt i ve øre, også smerter foran øret, trækker ned over kinden. Hørelsen normal. Afebil. Startet efter badeferie for 10 dage siden.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket.\nOMD: ingen infektionstegn, oprenser for okkluderende cerumen, nat øregang og trh, luft i mellemøret\nOMS: velkal. øregang, rød og irriteret, oprenser for cerumen og en smule detritus.\nYdre øre nat. Mastoid nat, kind nat. Ikke abscesmistanke.\nIntakt trh.\nSmører med HT",
+    "Tiltak": "Plan: Cilodex sin, kontrol, før ved mangl bedring\nAG\n\nCilodex kan give hudkløe.",
+    "Vurdering": ""
+  },
+  "name": "ekstern otit, let, ht + dryppe med cilodex"
+}

@@ -1,13 +1,13 @@
 {
   "description": "Fjerning av vorte etc (diagnose: godartet svulst i hud på øyelokk, inklusive øyevinkel). Med standardtekst for vurdering, andre us. Også kalt fjerning av vorte etc, kvise, kul på huden ved øyet.",
   "macros": {
-    "Anamnese": "Kommer til fjerning av tumor på venstre/høyre øyelokk.",
+    "Anamnese": "Kommer til fjerning av tumor på høyre/venstre øyelokk.",
     "Andre us": "",
     "Diagnose": "D23.1 Godartet svulst i hud på øyelokk, inklusive øyevinkel",
     "Kontakttype": "Konsultasjon – Kontroll",
     "Prosedyre": "CBB30 Ekstirpasjon av lesjon i øyelokk\nZXA05 Venstre side",
     "Takst": "100, 10c",
-    "Vurdering": "I lokalanestesi utføres ekstirpasjon av tumor øyelokk venstre/høyre øye. Ukomplisert."
+    "Vurdering": "I lokalanestesi utføres ekstirpasjon av tumor øyelokk høyre/venstre øye. Ukomplisert."
   },
   "name": "fjerning av vorte"
 }

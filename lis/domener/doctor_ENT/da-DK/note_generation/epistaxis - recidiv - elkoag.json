@@ -1,0 +1,11 @@
+{
+  "description": "Epistaxis: konsultation. Også kaldet epistaxis - recidiv - elkoag.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nAtter blødning fra ve. næsebor. Måske efter næsepudsning. Løber fortil.\nIkke blødningstendens i øvr.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nCN + rhinoskopi bilat, før og efter detum: lille punktformet arteriole lateralt sin,bløder ved berøring. Septum nat, ikke blødningskilder i øvrigt.\nEfter aftale gøres elkoagulation svt karret på forkanten af concha sin sin.\nSmører med HT\n\nFiberlaryngoskopi: Pharynx + larynx med nat slimhinder, ingen blødningskilder eller susp.",
+    "Tiltak": "Plan:\nMedgivet epistaxisråd. Evt saltvandsdryp, ikke næsepuds.\nHT til næsen 7-10 dage, må gentages ved behov",
+    "Vurdering": ""
+  },
+  "name": "epistaxis - recidiv - elkoag"
+}

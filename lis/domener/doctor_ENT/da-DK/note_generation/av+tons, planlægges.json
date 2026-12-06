@@ -1,0 +1,11 @@
+{
+  "description": "Adenotonsillær hypertrofi: konsultation. Også kaldet AV+tons, planlægges.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nMed forældre. Snorker igen, altid nasalstenose, klaegr over snot i næsen. NS brugt i perioder, ikke stor effekt.\nSPiser ekstremt langsomt og selektivt, vil ikke længere have f.eks gulerødder, som han elelrs før har elsket.\nBagud sprogligt, udtaleprobl, går hos logopæd, som logopæd mistænker tonsilhypertr + AV er årsagen.\nIkke tonsillitanamnese\nIkke øregener",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: ikke akut påv, men konstant mundresp.\nOMD+S: nat\nTymp: A/A\nOAE: kører ikke\nCO: svær tonsilhypertrofi, hø når over midtlinjen, ve kun let hypertrofisk, reaktionsløse\nFiber: afstår\nCN, ikke synlige karnøgler",
+    "Tiltak": "Plan: taler om muligheder, herunder adenotonsillotomi, som findes velindiceret.\nDesuden aftales fiberskopi OBS dil. kar i næsen, ætsning ved fund, størst mistanke sin.\n\nForældrene er interesseret i dette.\nForældrene er informeret om indgrebet mundtligt og skriftligt (version 1 jan. 2023), herunder om anæstesi, fasteregler, præ- og postoperativ smerterbehandling, postoperative kostråd, samt om risiko for blødning, infektion, smerter, velopalatin insufficiens og recidiv. Risiko for behov for regelret tonsillektomi på et senere tidspunkt.\nSygemelding en uge.\nDesuden om kontrolforløb.\nDe accepterer fuldt.\n\nHjerte-lungerask.\nTidl. GA udne problemer\nVægt: 17 kg\n\nrp. Bonyl/Ibumetin efter skema\nrp. Panodil efter skema",
+    "Vurdering": ""
+  },
+  "name": "av+tons, planlægges"
+}

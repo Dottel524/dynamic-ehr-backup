@@ -1,0 +1,11 @@
+{
+  "description": "Blefaritis: konsultation. Også kaldet blefaritis + beh.",
+  "macros": {
+    "Anamnese": "Der dryppes med Combiflu 1,25 mg/ml +3 mg/ml Fluorescein nat/ oxybuprocain hydroclorid \nEr informeret om hyppigste bivirkninger herunder nedsat følsomhed i øjet, hvorfor der bør afstås fra øjengnidning den næste 1/2 time. Ingen allergier for øjendråber.",
+    "Andre undersøkelser": "",
+    "Funn": "spl ou:skæl i cilier,tør hud på øjenlåg, nedsat BUT( break up time), let hyperæmi, intet pus eller flu, nat kammerdybde, alderssv. lentes\n\nPt har blepharitis , øjenvippebetændelse.\nDet informeres pt om.\n\nTilrådes at rense øjenvipper morgen og aften med en særlig \"vipperens\" Blephagel vaskegelé eller Blephaclean renseservietter\n\nTilrådes blephaderm creme til øjenlåg.",
+    "Tiltak": "Medgives information \n\nBUT (Break UP Time ) er nedsat.\nDet betyder, at tårefilmen spaltes for hurtigt, og at der er øjentørhed.\nTårerne beskytter ikke hornhinden ordentligt.\nDette forklares pt.\n\nPt sættes i beh med Øjendråber Thealoz Duo 2-4 x dgl.\nMedgives informationsark.",
+    "Vurdering": ""
+  },
+  "name": "blefaritis + beh"
+}

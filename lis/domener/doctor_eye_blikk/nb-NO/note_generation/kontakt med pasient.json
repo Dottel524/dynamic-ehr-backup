@@ -1,7 +1,7 @@
 {
   "description": "BK_kontakt med pasient (diagnose: uspesifisert undersøkelse for administrative formål). Med standardtekst for anamnese. Også kalt bk_kontakt med pasient.",
   "macros": {
-    "Anamnese": "Fra resepsjonen: TEKST\nSvar: TEKST",
+    "Anamnese": "Fra resepsjonen: TEKST.\nSvar: TEKST.",
     "Diagnose": "Z02.9 Uspesifisert undersøkelse for administrative formål",
     "Prosedyre": "OBDB00 Individuell rådgivning i forebyggende hensikt",
     "Takst": "1bd"

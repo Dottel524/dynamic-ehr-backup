@@ -1,0 +1,11 @@
+{
+  "description": "Diabetes: kontrol. Også kaldet DM Status/Screening.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Kontrol gr Diabetes type 2 i henhold til Retningslinjer\n\nPt. identificeres ved navn og CPR.\n\nPt. har herefter modtaget information om undersøgelsens art. Pt har givet informeret samtykke hertil og til den kommende undersøgelsesplan samt til at kopi af dagens notat sendes til e.l. \n\nNy briller siden sidst :\n\nØjenallergi:\n\nHbA1c:\n\nBT:\n\nSynsgener:",
+    "Vurdering": ""
+  },
+  "name": "dm status/screening"
+}

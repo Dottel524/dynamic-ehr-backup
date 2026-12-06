@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: kontrol. Også kaldet konklusion cataract.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Medgives piece om grå stær fra Værn om synet\nKontrol 6-8 mdr.",
+    "Vurdering": "Konklusion: Beg. cataract\nOplyses herom.\nI første omgang skal udviklingen heraf blot følges med jævne intervaller.\nMan henviser først til operation ved gener."
+  },
+  "name": "konklusion cataract"
+}

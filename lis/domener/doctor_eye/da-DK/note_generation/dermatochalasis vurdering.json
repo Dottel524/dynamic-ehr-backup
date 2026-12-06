@@ -1,0 +1,11 @@
+{
+  "description": "Dermatochalasis: konsultation. Også kaldet dermatochalasis vurdering.",
+  "macros": {
+    "Anamnese": "Kommer til vurdering af dermatochalasis",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: Udtalt synsgenerende dermatochalasis.\nCilier er dækket af palp.\nGener fra løftet pandehud.\n\nOpfylder krav til operation i offentligt regí\n\nFår bilateral operationstid",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "dermatochalasis vurdering"
+}

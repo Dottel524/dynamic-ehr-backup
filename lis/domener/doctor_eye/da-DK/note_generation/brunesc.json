@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt/diabetes: kontrol. Også kaldet brunesc.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl i M: Moderat Brunescerende Cataract OU\nOft i M + FF (fundusfoto):Nat alderssvarende papiller og kar. Normale Centra.\nIngen diabetesforandringer\nSer tiden an, hvad angår cataract",
+    "Tiltak": "Kontrol et år incl.diabeteskontrol\nKopi af dagens notat til e.l.",
+    "Vurdering": ""
+  },
+  "name": "brunesc"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Halsinfeksjon: kontrol. Også kaldet Kontrol efter fluconazol.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nTil kontrol efter fluconazol. Bedring.\nDer resterer lette gener, formentlig gr let reflux, får ikke PPI aktuelt, men har fået tidl\nSpiser og drikker frit, ikke vejrtr.besvær\nStemmen nat\n\nIngen smerter i hals eller mod ørerne.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat.\n\nCN + rhinoskopi bilat: Nat slimhinder i næsen\n\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer\nOrophar nat. , ingen svampeinfektion, ikke susp.\nHypopharynx nat. Recesserne frie, nat stemmebånd uden tumores, normal bevægelighed.\nSynlige del af subglottiske rum frit\n\nCO: normal mundåbning, pæne slimhinder over alt, ikke svampeinf.",
+    "Tiltak": "Plan:\nKontrol ved behov. Har tid hos egen læge, evt snak om PPI",
+    "Vurdering": ""
+  },
+  "name": "kontrol efter fluconazol"
+}

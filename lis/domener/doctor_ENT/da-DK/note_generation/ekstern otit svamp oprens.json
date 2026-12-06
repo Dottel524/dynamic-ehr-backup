@@ -1,0 +1,11 @@
+{
+  "description": "Ekstern otit svamp: kontrol. Også kaldet Ekstern otit svamp oprens.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nTil aftalt kontrol og oprens.\nDet går stadig bedre, ikke smerter, propfornemmelse dxt siden i aftes.\nAfebril. Let uro sin",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMD: velkalibreret øregang, en del at oprense. Intakt trh i niveau, let granulerende. Lægger depot med HT + Brentacort + Canesten\n\nOMS: oprenser for cerumen, trh med perf fortil, velkendt",
+    "Tiltak": "Plan: Igen 3 dage til oprens.",
+    "Vurdering": ""
+  },
+  "name": "ekstern otit svamp oprens"
+}

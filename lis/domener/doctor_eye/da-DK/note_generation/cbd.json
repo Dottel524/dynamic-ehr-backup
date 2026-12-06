@@ -1,0 +1,11 @@
+{
+  "description": "Normalt funn: undersøgelse. Også kaldet CBD.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Spl.ou: Bulbi blege.Corneae klare.Forreste afsnit nat.Fornix inf.: nat.\nOft.+FF ou.(MY): Papiller normale : Kar og maculae nat.Ingen extravasater. Periferi nat.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "cbd"
+}

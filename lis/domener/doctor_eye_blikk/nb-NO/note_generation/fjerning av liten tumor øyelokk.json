@@ -1,13 +1,13 @@
 {
   "description": "Fjerning av liten tumor øyelokk (diagnose: godartet svulst i hud på øyelokk, inklusive øyevinkel). Med standardtekst for anamnese, vurdering, andre us. Også kalt fjerning av liten tumor øyelokk, kul på øyelokket, føflekk, svulst på øyelokket.",
   "macros": {
-    "Anamnese": "Kommer for fjerning av liten tumor øvre/nedre  venstre/høyre øyelokk.",
+    "Anamnese": "Kommer for fjerning av liten tumor øvre/nedre  høyre/venstre øyelokk.",
     "Andre us": "",
     "Diagnose": "D23.1 Godartet svulst i hud på øyelokk, inklusive øyevinkel",
     "Kontakttype": "Konsultasjon – Kontroll",
     "Prosedyre": "XCW99 Annen øyeundersøkelse\nCBB30 Ekstirpasjon av lesjon i øyelokk\nZXA05 Venstre side",
     "Takst": "3ad, 400, 404a, 406b, 149a, 10d",
-    "Vurdering": "I lokalanestesi utføres ekstirpasjon av tumor øyelokk venstre/høyre øye. Kauteriserer sårsengen. Ukomplisert."
+    "Vurdering": "I lokalanestesi utføres ekstirpasjon av tumor øyelokk høyre/venstre øye. Kauteriserer sårsengen. Ukomplisert."
   },
   "name": "fjerning av liten tumor øyelokk"
 }

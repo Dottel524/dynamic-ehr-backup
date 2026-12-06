@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: kontrol. Også kaldet KontrolPhakoOU.",
+  "macros": {
+    "Anamnese": "møder til kontrol efter phako\nSubj: . Synet bedre. ",
+    "Andre undersøkelser": "",
+    "Funn": "Spl o: bulbus bleg, cornea klar, CA dybt og reaktionsløst, IOL in situ",
+    "Tiltak": "Plan:\nVelplaceret IOL. Rolige postoperative forhold.",
+    "Vurdering": ""
+  },
+  "name": "kontrolphakoou"
+}

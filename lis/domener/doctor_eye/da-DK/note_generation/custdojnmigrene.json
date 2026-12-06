@@ -1,0 +1,11 @@
+{
+  "description": "Øjenmigræne: konsultation. Også kaldet CUStdOjnMigrene.",
+  "macros": {
+    "Anamnese": "Kommer pga. zig-zag fornemmelse i synsfeltet. Flytter sig. Varer minutter og efterfølgende hovepine.  Har haft det gennem lang tid, men anfald kommer tilgaende hyppigt. \n\nTidligere øvrigt\n\nTidligere øjne: \nHar haft øjenmigrene gennem lang tid. ",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: \nEksterna normal\nNormal lejring\nMotilitet normal\nlejring normal\nCover-test: normal\nCover-uncover test: normal\nØjenmotilitet: normal\nSynsfelt får hånd: normale ydergrænser ou\nFarvemætning: ser ens rød farve på begge øjne\n\nPupiller: egale, symmetriske, normal reaktion for direkte om indirekte lys, ingen RAPD\n\nSpl: blege reaktionsløse forhold, CA dybe, iris nat, incip kat\nOft + OCT i my: velafgrænsede papiller med normal neurobremme. Ingen papilødem. Centrum påfaldende. Normal kartræ. Upåfaldende periferi.",
+    "Tiltak": "",
+    "Vurdering": "Vurdering: \nØjenmigrene. Ingen tegn til okulær sygdom. \nBeroliges."
+  },
+  "name": "custdojnmigrene"
+}

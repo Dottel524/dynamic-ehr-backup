@@ -1,0 +1,11 @@
+{
+  "description": "Hæshet: konsultation. Også kaldet Hæshed - efter ØLI, pulmicort.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nInfluenza 7 uger siden, hoste efterflg 5 uger, initialt afoni i 3 dage, siden hæs, oplever bedring, men stememn er stadig ru. Ikke smerter.\n\nAllergi for græs, bynke og husstøvmider. Massive gener i teenageårene, nu mildere. Bruger Nasonex 1 x 1, dosisøger ved behov. Desloratadin 10 mg, øjendr. Ikke astma.\nSjældent reflux. Ikke stofskiftesyg.\nVeltilpas i øvrigt. Ikkeryger.\nHar ikke kunnet gennemføre stemmehvile - skal jo tale med ptt.\nTre ugers ferie fra på fredag, her kan stemmen aflastes.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft bag\n\nCN+rhinoskopia ant.: fyldige slimhinder i næsen bilat, en del klart sekret, ingen polypper.\nFiberskopi: Rhinophar uden rumopfyldende processer, men rigeligt klart sekret, orophar nat, hypophar med let irriterede slimhinder dffust, recesserne frie. Pæne, glatte stemmebånd med normal bevægelighed. Ingen tumores.\n\nCO: normal mundåbning, pæne slimhinder over alt, t\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: Foreslår cresc Mometason 2 x 2, cont desloratadin 10 mg dagl, kontrol ved behov. Må starte pulmicort hvis ikke bedring i løbet af 2 uger, da kontrol.\nAG\n\nInhalationssteroid:\nPt. er oplyst om, at indholdsstoffet er binyrebarkhormon og at der ikke er de bivirkninger, som gælder for systemisk behandling, d.v.s. risiko for bl.a. måneansigt, knogleskørhed, tynd hud og mavesår.",
+    "Vurdering": ""
+  },
+  "name": "hæshed - efter øli, pulmicort"
+}

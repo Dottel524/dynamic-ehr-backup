@@ -1,0 +1,11 @@
+{
+  "description": "Dræn: kontrol. Også kaldet Drænkontrol - retub + adenotomi planlægges.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nAccepterer, plan, undersøgelse og behandling.\n\nMed mater til aftalt kontrol. \nDet går ikke bedre, tværtimod\n\nRåber højt, langt bagud sprogligt, meget få forståelige ord. Dagplejemor har påtalt dette x flere\nTo ældre søskende tub x mange\nKonstant forkølet denne vinter. Mundresp. Savler",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende, konstank mundrespirerende, savler, let forkølet\nOMD+S: SOM\nTymp: B/B\nOAE: ref/ref\nCN: forkølet\nCO: alderssvarende tonsilhypertrofi, intet akut",
+    "Tiltak": "Plan: taler om muligheder, herunder retub samt palp. AV med fjernelse ved pos. fund. Mater er interesseret i dette. \nMater er informeret om indgrebet mundtligt og skriftligt (version 1, januar  2023), herunder om fasteregler samt om risiko for blødning, flåd og blivende trommehindeperforation. \nRecidivrisiko i fht AV. Desuden om kontrolforløb.\nHun accepterer fuldt.\n\nVægt: 15 kg\nTidl GA uden problemer\nRask fraset aktuelle\nMedicin: ingen",
+    "Vurdering": ""
+  },
+  "name": "drænkontrol - retub + adenotomi planlægges"
+}

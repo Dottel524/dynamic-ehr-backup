@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet AOM sin.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\n\nAkut med far. Flåd af pus + blod fra især ve øre genenm 2-3 dage, afebril. Sover elendigt, irritabel i dagetiden, men spiser og drikker.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende, ikke nakkestiv\nOMD: velplaceret dræn i nat trh, øret tørt\nOMS: rigeligt flåd, ikke blod, mastoid nat, oprenser, kan ikke se dræn, men det kan gemme sig i bunden\nTymp: åben/uspec\nOAE: pass/pass",
+    "Tiltak": "Plan: cetraxal (cilodex i restordre), kontrol om 1 md, før ved manglende bedring\nAG\n\nCetraxal:\nMulige bivirkninger i form af øresmerter og ørekløe.",
+    "Vurdering": ""
+  },
+  "name": "aom sin"
+}

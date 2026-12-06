@@ -1,0 +1,11 @@
+{
+  "description": "Konkaer: behandling. Også kaldet el-konkotomi planlægges.",
+  "macros": {
+    "Anamnese": "Pt ønsker el-konkotomi, aftaler tid. Informeret om indgreb og forventet effekt, risiko for smerter, infektion, blødning og manglende eller kortvarig effekt. Fuld accept.\nIngen kontraindikationer.\nSkr. info. udl.\nAG",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "el-konkotomi planlægges"
+}

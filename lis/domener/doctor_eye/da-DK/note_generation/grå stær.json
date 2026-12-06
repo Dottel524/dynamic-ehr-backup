@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: konsultation. Også kaldet grå stær.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Pt informeres om, at han hun har grå stær\nFår udleveret piece om grå stær\nSynet kan bedres til 1.0 med briller\nOpfylder synskrav til kørekort også uden briller, men briller tilrådes alligevel.\nI første omgang Observatio, der er ikke indikation for operation endnu.\nKontrol",
+    "Vurdering": ""
+  },
+  "name": "grå stær"
+}

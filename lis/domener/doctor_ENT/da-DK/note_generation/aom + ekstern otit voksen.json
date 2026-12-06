@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet AOM + ekstern otit voksen.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\n\nAkut\nFlåd fra ve øre genenm 3-4 dage, propfornemmelse, nedsat hørelse, smerter.\nVagtlæge kontaktet, ikke fået beh.\n\nTidl ørerask fraset propfornemmelse i ørerne ved flyvning - varer dage.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, ikke nakkestiv\nOMD: nat øregang, intakt trh i niveau, luft bag\nOMS: velkal., men inflammeret øregang, detritus. Inflammeret trh, men halfbpurlent væske bag. Mastoid nat\nTymp: A/B",
+    "Tiltak": "Plan: Cilodex sin + bioklavid.\nKontrol med aud om 1 md, før ved behov/mangl bedring\nAG\n\nCilodex kan give hudkløe.\nBioklavid kan give bivirkninger i form af kvalme, diarré og udslæt\n\nCilodex, 3+1 mg/ml, 1 x 5 ml, 4 dråber 2 gange daglig i venstre øre, 7 dages behandling/\nBioclavid, 500 mg + 125 mg, 1 x 30 stk. (blister), 1 tablet 3 gange daglig/mod infektion",
+    "Vurdering": ""
+  },
+  "name": "aom + ekstern otit voksen"
+}

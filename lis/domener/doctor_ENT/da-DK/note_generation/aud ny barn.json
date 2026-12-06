@@ -1,0 +1,11 @@
+{
+  "description": "Hørsel: undersøgelse. Også kaldet aud ny barn.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nKommer til us af hørelsen.\n\nTidl ørerask.\nIngen høremæssige problemer i skolen",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMD+S: oprenser for en smule cerumen, nat øregange og trh i niveau, luft i mellemørerne\nTymp.:A/A\nAud: Normal hørelse.\nCN: nat\nCO: nat\nCollum: nat",
+    "Tiltak": "Plan: normal hørelse, igen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "aud ny barn"
+}

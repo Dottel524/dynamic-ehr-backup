@@ -1,0 +1,11 @@
+{
+  "description": "Dræn: kontrol. Også kaldet Drænktr 1. efter tub.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nMed   til ktr. efter tubulation den:\nDet går godt. Glat forløb, god effekt af indgrebet. Søvnen bedre, ikke flåd, veltilpas.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj.: helt upåvirket\nOMD: velplaceret, åbentstående dræn, luft i mellemøret\nOMS: velplaceret åbentstående dræn, luft i mellemøret\nTymp: åben/åben\nOAE.: Pass/pass.",
+    "Tiltak": "Plan: Ktr om 8 - 9 mdr. Før ved behov\nAccepterer beh.",
+    "Vurdering": ""
+  },
+  "name": "drænktr 1. efter tub"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Børn: undersøgelse. Også kaldet CUBarnStd.",
+  "macros": {
+    "Anamnese": "Ny pt. ",
+    "Andre undersøkelser": "",
+    "Funn": "obj: \nParalelle øjenakser i PP\nnormal motilitet\ncover test: ingen tropoi\nalternerende covertest: ingen fori\nmotilitet: normal\n\nPupiller: runde egale, ingen RAPD\n\nSpl: blege bulbi, CA dybe og reaktionsløse, cornea klare\noft sine my: klart indblik, velafgrænsede papiller vitale, centrum upåfaldende",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "cubarnstd"
+}

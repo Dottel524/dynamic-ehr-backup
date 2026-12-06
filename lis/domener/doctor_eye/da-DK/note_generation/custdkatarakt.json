@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: konsultation. Også kaldet CUStdKatarakt.",
+  "macros": {
+    "Anamnese": "tiltagende sløret syn på begge øjne\n\nTidl okulært\n\nsubj: gradvist aftagende syn, blædning\n\nobj",
+    "Andre undersøkelser": "",
+    "Funn": "spl ou: blege reaktionsløse forhold, cornea klare, CA dybe uden reaktion, 2+ nukleær katarakt ou\n\noft + OCT ou i my: klart indblik til velafgrænsede vitale papiller. Centrum upåfalende.  Periferi tilliggende. Kar normale",
+    "Tiltak": "",
+    "Vurdering": "Vurdering: \nSymptomgivende katrakt\n rp. henvisning"
+  },
+  "name": "custdkatarakt"
+}

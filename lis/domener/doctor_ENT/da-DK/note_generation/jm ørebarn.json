@@ -1,0 +1,11 @@
+{
+  "description": "Ørebarn: konsultation. Også kaldet JM ørebarn.",
+  "macros": {
+    "Anamnese": "Kommer mhp vurdering af ørerne og hørelsen. \nSover uroligt, recidiverende AOM / flåd, tager sig til ørerne, pylret, vil ikke ligge fladt i sengen. \nHørelsen oplever forældrene som nedsat / normal. ",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: \nGenerelt\nOMD: Indblik til reaktionsløs trommehinde.\nOMS: Indblik til reaktionsløs trommehinde.\nTymp A / A B / B\nOAE: pass/pass refer/refer",
+    "Tiltak": "Plan: Igen ved behov / Fornyet kontrol om 1 måned.",
+    "Vurdering": "vurdering: god AT, opmærksom, ikke akut medtaget"
+  },
+  "name": "jm ørebarn"
+}

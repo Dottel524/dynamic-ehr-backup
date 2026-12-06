@@ -1,0 +1,11 @@
+{
+  "description": "Konjunktivit: konsultation. Også kaldet CUStdUspecKonj.",
+  "macros": {
+    "Anamnese": "Ny pt. \n\nTidl okulært rask\n\nGennem 2-3 uger, haft røde irriterede øjne. \nDet er ved at blive bedre. ",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: \nESML: ia\nspl: ingen blepharit, konjunktival hyperæmi ou, cornea klare uden infiltrater, CA dybe og reaktionsløse\nOft sine my ou: klart indblik, velafgrænsede papiller",
+    "Tiltak": "",
+    "Vurdering": "Vurdering: \nLidt uspecifkke gener, der synes i bedring. \nForsøger kort kur med\n  rp. dexamcol x 3 i 7-10 dage\n\nIgen PN"
+  },
+  "name": "custduspeckonj"
+}

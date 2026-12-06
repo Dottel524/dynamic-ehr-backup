@@ -1,0 +1,11 @@
+{
+  "description": "Anisometropi: undersøgelse. Også kaldet anisometropi i cyclogyl.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Refraktion i cyclogyl viser anisometropi\nspl i M OU nat\nFundus Foto OU: nat",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: anisometropi og let amblyopi.\nDer er indikation for brille."
+  },
+  "name": "anisometropi i cyclogyl"
+}

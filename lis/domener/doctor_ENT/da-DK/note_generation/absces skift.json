@@ -1,0 +1,11 @@
+{
+  "description": "Absces: kontrol. Også kaldet absces skift.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nTil aftalt kontrol og abscesskift.\n\nDet går godt. Beskedne smerter, afebril. Plastret genenmsevet i nat, forstærket.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, varm og tør\n\nOMD: fjernes forbinding og aquacel, kaviteten åben, skylles, let purulent fortsat. Ildelugtende. Reaktionsløse omgivelser. Lægger aquacel, tør forbinding.",
+    "Tiltak": "Plan: Cont dicillin, skift mandag, vagtlæge ved forværring i weekenden\nAG",
+    "Vurdering": ""
+  },
+  "name": "absces skift"
+}

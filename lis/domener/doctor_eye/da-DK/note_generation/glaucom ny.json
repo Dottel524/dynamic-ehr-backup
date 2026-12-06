@@ -1,0 +1,11 @@
+{
+  "description": "Glaukom: konsultation. Også kaldet glaucom ny.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": "Konklusion:\nGlaucoma simplex O-\nDer er indikation for behandling. Ingen kontraindikationer for prostaglandinanaloger.\nDiskuterer behandling, bivirkninger, risici samt konsekvenser af at undlade \nbehandling.\nPt. accepterer at vi begynder beh. med\nRp. oculogutt.Latanoprost x 1 OU\nRP. tenskontrol 2 uger\nI henhold til Sundhedsstyrelsen retningslinier er pt. informeret om at\nSygdommen indebærer en risiko for udvikling af kikkertsyn og varig synsskade.\nJeg har understreget, at førstnævnte er yderst sjælden, når behandling og opfølgende kontroller overholdes.Behandlingen er medicinsk og eventuel laserbehandling eller operation.\nBehandlingen er livslang, effekten skal følges af øjenlæge med som minimum måling af trykket i øjet og synsfeltsundersøgelse.\nHer på klinikken vil pt yderligere blive fulgt med undersøgelse af synsnerve Foto af nethinde og OCT (optisk Cohærans Tomografi)"
+  },
+  "name": "glaucom ny"
+}

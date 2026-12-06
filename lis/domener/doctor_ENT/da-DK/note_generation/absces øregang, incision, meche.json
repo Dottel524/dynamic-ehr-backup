@@ -1,0 +1,11 @@
+{
+  "description": "Absces: konsultation. Også kaldet Absces øregang, incision, meche.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nSet for en uge siden med ekstern otit sin.\nNu tiltagende smerter i ve øre, fornemmes opadtil i øregangen. Har forlænget cilodex og roxi, nu beh i 10 dage. Knapt sovet i nat. Hørelsen er fin.\nI gang med at køre Erik ind i vuggestuen, det går fint.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, nat facialisfunktion\nOMS: velkal øregang, i loft/bagvæg to små fluktuerende hævelser,  3-4 mm i diameter.\nEfter aftale med pt lægges LA og abscesserne incideres, udhenter pus. Skyller med saltvand, drypper med cilodex og lægger meche med HT og Proctosedyl. For små til aquacel.",
+    "Tiltak": "Plan: igen 2-3 dage, før ved behov",
+    "Vurdering": ""
+  },
+  "name": "absces øregang, incision, meche"
+}

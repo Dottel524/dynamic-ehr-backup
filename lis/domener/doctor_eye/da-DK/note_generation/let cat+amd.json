@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt/AMD: undersøgelse. Også kaldet let cat+AMD.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl i M: let cataract\nOft i M+ High Mag Lens + FF: klart indblik til alderssv. papiller og kar, \nTør AMD i form af drusen",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: let cataract (grå stær), og let AMD (alderspletter på nethinden)\nTilråder at se tiden an, hvad angår operation for grå stær."
+  },
+  "name": "let cat+amd"
+}

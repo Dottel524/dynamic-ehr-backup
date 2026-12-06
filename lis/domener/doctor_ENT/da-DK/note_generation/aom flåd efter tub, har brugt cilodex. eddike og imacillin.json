@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet AOM flåd efter tub, har brugt cilodex. Eddike og imacillin.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\n\nAkut med \nFlydt uafbrudt siden tub for en uge siden. Ked af det, forkølet.\nDryppet med cilodex som aftalt.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende, ikke nakkestiv, ked af det.\n\nOMD+S: flåd i øregangen, poder og oprenser forsigtigt emd vatpind, skimter dræn i bunden, mastoid nat\nTymp: uspec/åben",
+    "Tiltak": "Plan: cilodex endnu et par dage, herefter overgang til eddikeskyl.\nImacillin. Har kontroltid. Før ved manglende bedring\nAG",
+    "Vurdering": ""
+  },
+  "name": "aom flåd efter tub, har brugt cilodex. eddike og imacillin"
+}

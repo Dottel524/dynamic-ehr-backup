@@ -1,0 +1,11 @@
+{
+  "description": "Epistaxis: konsultation. Også kaldet jm epistaxis.",
+  "macros": {
+    "Anamnese": "Rec blødning epistaxis on-off, [|].\nPiller ikke næse, ingen sinonasale klager.\nIkke allergi i familien. Ingen allergimistanke",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nCN+rhinoskopi: karflebektasi bilat, værst [] hvor der er en lille skorpe af gammelt blod. Fjernes og det begynder straks at bløde. Hæmostase med detum og kompression\n\nKaustik sin\nSmører med HT",
+    "Tiltak": "Plan:\nMedgivet epistaxisråd.\nVaseline til næsen 7-10 dage, må gentages ved behov\nigen ved behov",
+    "Vurdering": ""
+  },
+  "name": "jm epistaxis"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: undersøgelse. Også kaldet let cataract ,ingen DM.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl i M: let cataract\nOft i M+ Fundus Foto +OCT  : pænt indblik, nat papiller, kar og centra, ingen diabetisk retinopathi",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Pæn øjenstatus, let cataract uden betydning for synet, ingen diabetisk retinopathi eller maculopathi"
+  },
+  "name": "let cataract ,ingen dm"
+}

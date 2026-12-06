@@ -1,0 +1,11 @@
+{
+  "description": "Efterstær: konsultation. Også kaldet CUFAEfterstær.",
+  "macros": {
+    "Anamnese": "Tidligere phako ou\nny langsomt tiltagende sløring",
+    "Andre undersøkelser": "",
+    "Funn": "obj: \nVisus\nTens\nspl ou: let efterstær især od, IOL in situ\noft ou: let sløret indblik,",
+    "Tiltak": "Plan: \nhenvises til YAG membranektomi",
+    "Vurdering": ""
+  },
+  "name": "cufaefterstær"
+}

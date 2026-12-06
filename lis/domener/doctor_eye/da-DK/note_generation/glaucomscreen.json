@@ -1,0 +1,11 @@
+{
+  "description": "Glaukom: undersøgelse. Også kaldet glaucomscreen.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Octopus computersynsfelt: nat OU\n\nNat tryk\n\nspl ou: nat kammerdybde, klare brydende medier\n\n90 D OU i M + FF + OCT ( Optisk Cohærans Tomografi) af Nervi Optici og af Maculae : nat",
+    "Tiltak": "Kontrol screening et år.",
+    "Vurdering": "Konklusion: Ingen tegn på glaukom."
+  },
+  "name": "glaucomscreen"
+}

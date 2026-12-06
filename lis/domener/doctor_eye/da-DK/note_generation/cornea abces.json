@@ -1,0 +1,11 @@
+{
+  "description": "Cornea abces: konsultation. Også kaldet cornea abces.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl O : kraftig hyperæmi, opadtil på cornea ses et flufarvbart circulært infiltrat. Let stromal reaktion. Ingen lysvej, intet pus",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Cornea abces O\n\nSættes i beh med Oftaquix O  8 x dgl i 2 dage, derefter x 6/indikation øjenbetændelse\nsamt Kloramfenikol \"DAK\", 1 %, 1 x 5 ml, 1 stribe 6 gange daglig i højre øje/mod øjenbetændelse\n\nPause kontaktlinser"
+  },
+  "name": "cornea abces"
+}

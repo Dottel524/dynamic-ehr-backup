@@ -1,0 +1,11 @@
+{
+  "description": "Kronisk sinuitt: konsultation. Også kaldet Kronisk sinuit AG.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nAdskillige akutte sinuitter genenm mange år\n...\nBrugt Otrivin\nIkke kendt allergi. Normal lugtesans. \nRyger ikke\nEllers rask. Ingen alarmsymp. ",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nCN+fiber før og efter detum: særdeles fyldige slimhinder i næsen bilat, ikke polypper, ikke susp, rigeligt klart sekret. Rhinophar unden rumopfyldende processer, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægeligehed\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, palpatorisk uden susp.\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: Starter mometason, tid til kontorl med allergiudredning. Evt CT\nAG\n\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistaxis.",
+    "Vurdering": ""
+  },
+  "name": "kronisk sinuit ag"
+}

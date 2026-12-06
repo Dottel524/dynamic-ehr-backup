@@ -1,0 +1,11 @@
+{
+  "description": "Fremmedlegeme: operation. Også kaldet fremmedlegene i øregang kurv HA cilodex.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\n\nKurv fra HA i øregangen sin gennem 2 dage, lette smerter. Usikker på, om der også sidder en på hø side",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMD: nat øregang og trh, luft bag, ingen frememdlegemer\nOMS: velkal. øregang, fjerner med øretang kurv i øregangen, uproblematisk, irriteret øregang, normal trh i niveau, luft bag\nTymp: A/A",
+    "Tiltak": "Plan: cilodex sin, igen ved behov\nAG\n\nCilodex kan give hudkløe.",
+    "Vurdering": ""
+  },
+  "name": "fremmedlegene i øregang kurv ha cilodex"
+}

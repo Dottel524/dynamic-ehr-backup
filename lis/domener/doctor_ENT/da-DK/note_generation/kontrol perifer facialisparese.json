@@ -1,0 +1,11 @@
+{
+  "description": "Facialisparese: kontrol. Også kaldet Kontrol perifer facialisparese.",
+  "macros": {
+    "Anamnese": "Til aftalt kontrol af højresidig perifer facialisparese med debut den\nMR skanning af cerebrum + n.facialis uden patologi, måske let øget opladning svt KN 8 dxt. \nIkke hovedpine, svimmelhed eller neur. symp. i øvrigt, synes ansigtismimikken er normaliseret. Øjet lukkes fuldt og pt spiser og drikker uden problemer. Helt veltilpas. ",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: alment upåvirket, varm og tør, fri resp.\nCN+fiber: let  fyldige slimhinder i næsen, klart sekret, i øvr nat slimhinder i pharynx og larynx, stemmelæberne bevæges normalt.\nCO: normale slimhinder, tungen bevæges frit, symmetrisk ganesejlsløft\n\nOtoneu:\nGang og stand ia.\nKranienerve 2-6 + 9-12: i.a.\nKN 8: ikke nystagmus, hørelsen angives normal.\nKN 7: Normal og symmetrisk ansigtsmimik, også mod modstand. Ingen pareser.",
+    "Tiltak": "",
+    "Vurdering": "Konklusion:\nFuld restitution efter perifer facialisparese, vi har ikke fundet udløsende årsag, tolkes som Bells parese. \nIgen ved behov\nAG"
+  },
+  "name": "kontrol perifer facialisparese"
+}

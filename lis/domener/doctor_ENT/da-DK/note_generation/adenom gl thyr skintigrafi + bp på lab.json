@@ -1,0 +1,11 @@
+{
+  "description": "Thyreoidea: konsultation. Også kaldet adenom gl thyr skintigrafi + BP på lab.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nHenv fra egen læge\nRømmetrang og slim i halsen genenm mange måneder. Ikke synkebesvær eller-smerter, ej heller mod ørerne. Ikke vejrtrækningsbesvær.  Værst om morgenen, bedre over middag.\nIrritation i halsens midtlinje over jugulum + lidt kranielt herfor.\nIkke stofskiftesyg, ingen kendt allergi.\nMild KOL. MAter stor struma, fik radiojod.\nAlment helt veltilpas. Ikke reflux, ej heller i forb. med graviditet.\nTidl ryger",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp. Klinisk euthyreoid\nOMD+S: nat\nCN+fiber: nydelige slimhinder i næsen, klart sekret, ingen polypper. Rhinophar uden rumopfyldende processer, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\nCO: normal mundåbning, pæne slimhinder over alt, ikke susp.\nCollum: ingen forstørrede lymfeknuder, gl. thyr netop palpabel\n\nUL: Let forstørret thyr med let multinmodøst præg, den største proces er lat i hø thyr lap. velafgrænset, iso/lethypoekkoisk, delvis halo. 1,3 x 1,2 x 2,0 cm\nTIRADS 3",
+    "Tiltak": "Plan:  thyrtal på lab, skintigrafi, svar på ekons. Talt om udfald.\nEvt forsøge PPI",
+    "Vurdering": ""
+  },
+  "name": "adenom gl thyr skintigrafi + bp på lab"
+}

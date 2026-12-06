@@ -1,0 +1,11 @@
+{
+  "description": "Subkonjunktival blødning: konsultation. Også kaldet subconj hæm.",
+  "macros": {
+    "Anamnese": "Der dryppes med Combiflu 1,25 mg/ml +3 mg/ml Fluorescein nat/ oxybuprocain hydroclorid\nEr informeret om hyppigste bivirkninger herunder nedsat følsomhed i øjet, hvorfor der bør afstås fra øjengnidning den næste 1/2 time. Ingen allergier for øjendråber.",
+    "Andre undersøkelser": "",
+    "Funn": "spl O :Subconjunctival hæmoragi, iøvrigt nat forreste øjenafsnit\nspl O : nat",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Fredelig subconjunctival hæm.\nDette forklares\nIngen behandling.\nForsvinder i løbet af 1-3 uger"
+  },
+  "name": "subconj hæm"
+}

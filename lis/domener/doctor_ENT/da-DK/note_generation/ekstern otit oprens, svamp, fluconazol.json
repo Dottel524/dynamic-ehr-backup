@@ -1,0 +1,11 @@
+{
+  "description": "Ekstern otit svamp: konsultation. Også kaldet Ekstern otit oprens, svamp, fluconazol.",
+  "macros": {
+    "Anamnese": "Påny flåd og irritation i ve. Dårligere hørelse, propfornemmlse, ikke febrilia. \nSeneste podning viste Aspergillus Fumigatus\nPt skal på ferie om 2 dage",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMS: velkal. øregang, rigeligt detritus, oprenser, stor lindring. FOrtsat perf. \nSmører med Canesten, Brentacort og HT",
+    "Tiltak": "Plan: Pt skal på ferie og kan ikke komme til oprens. Vi starter fluconazol, og pt kommer, når hun er hjemme igen om 10 dage. \nAG",
+    "Vurdering": ""
+  },
+  "name": "ekstern otit oprens, svamp, fluconazol"
+}

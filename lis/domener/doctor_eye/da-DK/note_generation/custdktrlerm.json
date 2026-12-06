@@ -1,0 +1,11 @@
+{
+  "description": "ERM: kontrol. Også kaldet CUStdKtrlERM.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "obj: \nspl: blege reaktionsløse forhold, \noft + OCt: ERM\n\n\nvurdering",
+    "Tiltak": "Kontrol ERM\n\nSubj: \nFortsat ingen gener. ",
+    "Vurdering": ""
+  },
+  "name": "custdktrlerm"
+}

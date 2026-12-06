@@ -1,0 +1,11 @@
+{
+  "description": "Iritis: kontrol. Også kaldet iritis diagnose.",
+  "macros": {
+    "Anamnese": "Der dryppes med Combiflu 1,25 mg/ml +3 mg/ml Fluorescein nat/ oxybuprocain hydroclorid \nEr informeret om hyppigste bivirkninger herunder nedsat følsomhed i øjet, hvorfor der bør afstås fra øjengnidning den næste 1/2 time. Ingen allergier for øjendråber.",
+    "Andre undersøkelser": "",
+    "Funn": "spl O  : kraftig hyperæmi, intet pus, ingen flu, dilaterede iriskar, miosis, kraftig lysvej.",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Unilateral non-granulomatøs anterior uveit OD\n\nSættes i beh med Maxidex x 8 O , cyclogyl x 2 O samt ultracortenolsalve til natten O"
+  },
+  "name": "iritis diagnose"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Globus: konsultation. Også kaldet Globulus + let aryødem + pulmicort + nasalsteroid.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nKlumpfornemmelse i halsen gennem  6 mdr, startet snigende. Føler, hun skal synke forbi en klump. Kan såise alle fødeemner, men flest gener ved grove fødevarer. \nIkke synkebesvær eller-smerter, ej heller mod ørerne. Ikke vejrtrækningsbesvær. \nIkke stofskiftesyg, ingen kendt allergi. \nIkke vægttab, ikke reflux. Stemmen uændret\nNasalstenose, snorker, tør i mund og svælg om morgenen. Mundresp om natten.\nRyger ikke.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: intakte trh. i niveau, luft i mellemørerne\nTymp: A/A\nCN + rhinoskopi bilat: Nydelige slimhinder i næsen bilat, klart sekret, ingen polypper.\nFiberskopi: Rhinophar uden rumopfyldende processer, orophar. med fyldig tungebasis, symmetrisk, dækket af nat slimhinder. \nHypophar med symmetrisk let ødematøse aryregioner, ikke susp. Recesserne frie. Ingen belægninger. Pæne, glatte stemmebånd med normal bevægelighed.\n\nCO: normal mundåbning, pæne slimhinder over alt, tonsillektomeret (som barn)\nCollum: ingen forstørrede lymfeknuder, gl. thyr ikke palpabel. Uøm, ovgså over jugulum.",
+    "Tiltak": "Plan:\nForsøger pulmicort 6 uger + mometason 8 uger, kontrol efter 2 mdr. Beh må fortsættes, hvis god effekt/recidiv efter sep. \n\nAG",
+    "Vurdering": ""
+  },
+  "name": "globulus + let aryødem + pulmicort + nasalsteroid"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Halsirritasjon: konsultation. Også kaldet Halsirritation.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nIrritation i halsen gennem 3-4 uger. Primært på larynxniveau. Ikke synkebesvær eller-smerter, ej heller mod ørerne. Ikke vejrtrækningsbesvær. Stemmen uændret god\n\nIkke vægttab, ikke reflux. Ikke nasalstenose, snorker ikke, ikke tør i mund og svælg om morgenen.\nEn del nakkespændinger. Forsøgt fys, laver øvelser. Også massør pn.\nYoga\nIkke reflux, ikke slim i halsen\nRyger ikke\nArbejder kontor/computere\n\nI fht tinnitus går det godt, uændrede gener, men abstraherer fint.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\n\nOMD+S: velkalibrerede øregange, intakte trh. i niveau, luft i mellemørerne\nTymp: A/A\nCN + rhinoskopi bilat: Nydelige slimhinder i næsen bilat, klart sekret, ingen polypper.\n\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer, oro + hypopharynx med glatte slimhinder, ikke infektion, ikke susp. Ganske let diffus irritation\nPæne, glatte stemmebånd med normal bevægelighed. Synlige del af subglottiske rum frit\n\nCO: normal mundåbning, pæne slimhinder over alt, ingen susp\n\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel. Let muskulær ømhed omkring larynx, men diskret. Intet patologisk at palpere.",
+    "Tiltak": "Plan: Ingen tegn på alvorlig sygdom, pt er lettet over dette. Mest sanssynligt muskulært.  Kan forsøge om massøren kan løsne spændingerne ved ønske. Her igen ved behov/forværring.",
+    "Vurdering": ""
+  },
+  "name": "halsirritation"
+}

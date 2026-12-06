@@ -1,0 +1,11 @@
+{
+  "description": "Retinopati: undersøgelse. Også kaldet simplex retino.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Oft iM+FF: pænt indblik til nat papiller og kar.\nCentra nat.\nBeg. simplexretinopathi i midtperiferi",
+    "Tiltak": "Pt informeres nøje herom og om at BS skal reguleres nøje\nGår til e.l\nKontrol 6 mdr\nKopi af dagens notat til e.l.",
+    "Vurdering": "Konklusion: Let simplexretinopathi"
+  },
+  "name": "simplex retino"
+}

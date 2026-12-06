@@ -1,0 +1,11 @@
+{
+  "description": "Cerumen: konsultation. Også kaldet cerumen, HTPdr, igen til oprens.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\n\nNy pt.\nTil oprens, propfornemmelse bilat gennem uger, tidl lign, renset hos ørelæge og egen læge. ",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMD: oprenser for meget stor mængde cerumen, let infektion, der resterer cerumen på trh, kan ikke medv. til fuld oprens. Øregangen er velkalibreret\nOMS: udtamp. med cerumen, oprenser, nat øregang og trh, luft bag\nTymp: B/A",
+    "Tiltak": "Plan: HTP til hø øre, herefter igen til oprens\nAG\n\nHTP dråber indeholder antibiotika og binyrebarkhormon.\nKan give hudkløe, hudirritation samt allergisk reaktion i form af kontakt dermatitis.",
+    "Vurdering": ""
+  },
+  "name": "cerumen, htpdr, igen til oprens"
+}

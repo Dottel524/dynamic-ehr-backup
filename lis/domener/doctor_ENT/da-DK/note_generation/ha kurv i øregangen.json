@@ -1,0 +1,11 @@
+{
+  "description": "Høreapparat: operation. Også kaldet HA kurv i øregangen.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\n\nMøder op i klinikken. Har kurv fra HA i øregangen, skadestuen har forsøgt at fjerne den uden held. ",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMD: velkal. reaktionsløs øregang, fjerner med øretang kurv i øregangen, uproblematisk, ikke infektion, normal trh i niveau, luft bag\nOMS: nat øregang og trh, luft bag.",
+    "Tiltak": "Plan: igen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "ha kurv i øregangen"
+}

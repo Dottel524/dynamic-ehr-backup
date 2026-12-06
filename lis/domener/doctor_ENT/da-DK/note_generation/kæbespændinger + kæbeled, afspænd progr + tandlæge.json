@@ -1,0 +1,11 @@
+{
+  "description": "Kjevespenning: konsultation. Også kaldet Kæbespændinger + kæbeled, afspænd progr + tandlæge.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nSmerter ved ve kæbeled on off, denne gang gennem et par mdr. Tidl set med lign.\nHaft sinuit sin i foråret. Tandlægen har taget rtg, der er opklaring omkring en rod i ve overmund, pt ønsker ikke behandling. Mener selv problemerne skyldes kæbeleddet. Tandl har mistanke om slidgigt og har tilbudt bideskinne, det ønsker pt ikke.\nIngen øregener.\nIkke nasalstenose elelr sekretion.\nIngen smerter /trykken over bihulerne\nCPAPbruges uden problemer - næsemaske",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: intakte trh i niveau, luft i mellemørerne\nTymp: A/A\n\nCN+rhinoskopi bilat: Nat slimhinder i næsen, god plads bilat, ingen polypper. Fiberskopi: Rhinophar nat uden rumopfyld. proceser. Nat slimhinder i pharynx og larynx. Ingen tumores, ingen infektionstegn Nat stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt, ikke bankeøm svt kindkænderne i ve overmund, ikke infektionstegn, ganske øm over tyggemuskulatur sin samt over ve kæbeled. SKurren ved opgab.\n\nCollum: ingen forstørrede lymfeknuder",
+    "Tiltak": "Plan: Normal US fraset ømhed svt dybe tyggemuskulatur sin + ve kæbeled.\nMedgives afspændingsprogram, tilbage til tandl, evt med fys.\nVelkommen tilbage her ved behov",
+    "Vurdering": ""
+  },
+  "name": "kæbespændinger + kæbeled, afspænd progr + tandlæge"
+}

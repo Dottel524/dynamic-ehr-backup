@@ -1,0 +1,11 @@
+{
+  "description": "Kjeve, allergi: konsultation. Også kaldet kæbespændinger/bid børn.",
+  "macros": {
+    "Anamnese": "04.01.23\tk10.0 Disordines evolutionis maxillae et mandibulae \tag/ag\nRhinitis allergica uden specifikation\nPatienten er identificeret med fulde navn og CPR nummer.\n\nIntermitterende smerter i ørerne genenm 3-4 mdr, kommer og går. Få dage uden gener, medbringer dagbog for november 22.\nDesuden gennem mdr rømmen/harken, ubevidst.\nTub x 1 som lille.\nNormal hørelse\nMater havde børneeksem\nFar multiallergi, nasalstenose + eksem\n\nStartet Avamys, som har hjulpet lidt, men slet ikke nok.\nRømmer sig uændret.\nFølges hos tandlæge, skævt bid.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: intakte trh i niveau, ingen akutte forandringer, luft i mellemørerne\nTymp: A/A\nOAE: pass/pass, fuldt udslag bilat\nCN: slanke slimhinder bilat\n\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller ikke forstørrede. Byldeæøm svt dybe tyggemuskulatur og en sule over kæbeled\n\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: Cont avamys, forsøger aerius i 1 måned på mistanke om allergi. Kommer til priktest.\nØresmerterne skyldes med stor sandsynligned kæbespændinger, vil tale med tandlægen om dette\n\nAG\n\nAerius:\nKan medføre træthed og mundtørhed.\nLille risiko for diare for børn under 2 år.\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistaxis.",
+    "Vurdering": ""
+  },
+  "name": "kæbespændinger/bid børn"
+}

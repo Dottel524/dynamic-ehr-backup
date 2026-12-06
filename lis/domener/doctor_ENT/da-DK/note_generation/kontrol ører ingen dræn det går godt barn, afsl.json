@@ -1,0 +1,11 @@
+{
+  "description": "Dren barn: kontrol. Også kaldet Kontrol ører ingen dræn det går godt barn, afsl.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nAccepterer, plan, undersøgelse og behandling.\n\nMed mater til aftalt kontrol. \nDet går godt. Sover godt, fin hørelse, sproget i god udvikling, god balance. Veltilpas",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende\nOMD+S: intakte trh. i niveau, luft i mellemørerne\nTymp: A/A\nOAE: pass/pass, fuldt udslag bilat",
+    "Tiltak": "Plan: kontrol ved behov",
+    "Vurdering": ""
+  },
+  "name": "kontrol ører ingen dræn det går godt barn, afsl"
+}

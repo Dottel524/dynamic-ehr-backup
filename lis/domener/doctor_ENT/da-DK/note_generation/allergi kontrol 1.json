@@ -1,0 +1,11 @@
+{
+  "description": "Allergi: kontrol. Også kaldet Allergi kontrol 1.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nTil kontrol og allergiudredning.\nGod effekt af nasalsteroid, bedre luft i næsen, stadig rigeligt slim i halsen, generende. Symp året rundt. \nIkke kendt astma, ej heller som barn",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nCN+rhinoskopi bilat: gode pladsforhold, kun let fyldige slimhinder, klart sekret, ingen polypper. \n\nFiberskopi: Rhinophar uden rumopfyldende processer, men rigeligt klart sekret, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel\n\n\nPrik:\nSpirometri:",
+    "Tiltak": "Plan: Informeres om allergier og strategi/håndtering. \nCont mometason 2 x 2. Desloratadin + montelukast. \nNasal lavage, instrueres\nFEV1 i underkanten her, ingen gener. Tilråder kontrol hos egen læge, astma? Tilbudt kontrol om \nAG\n\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistaxis.",
+    "Vurdering": ""
+  },
+  "name": "allergi kontrol 1"
+}

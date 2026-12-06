@@ -1,0 +1,11 @@
+{
+  "description": "Allergi: konsultation. Også kaldet Allergi børn ny.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nMistanke om allergi.\nNasalstenose, øjenkløe og løbenæse i sommerperioden. Mistænker pollenallergi.\nIngen gener aktuelt\n\nIkke kendt astma, ikke astmatisk bronkitis.\nIkke børneeksem\nAllergi i familien - \nIkke fået allergimedicin\nIngen øregener. \nHørescreenet ved fødslen.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat\nTymp: A/A\nOAE: pass/pass\nCN: nat slimhinder, god plads.\n\nCO: normal mundåbning, pæne slimhinder over alt, alderssvarende tonsilhypertrofi\n\nEfter ønske gøres priktest, får US for birk og græs, herefter kan pt ikke koop. yderligere - NEGATIV",
+    "Tiltak": "Plan: Allergimistanke trods neg test. Starter Aerius og Mometason forud for pollensæsonen, tilbudt kontrol.\nAG\n\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistaxis.\nAerius:\nKan medføre træthed og mundtørhed.\nLille risiko for diare for børn under 2 år.",
+    "Vurdering": ""
+  },
+  "name": "allergi børn ny"
+}

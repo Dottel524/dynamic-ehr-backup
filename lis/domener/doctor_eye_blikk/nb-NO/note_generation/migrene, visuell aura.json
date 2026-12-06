@@ -1,0 +1,15 @@
+{
+  "description": "Migrene, visuell aura (diagnose: undersøkelse av øyne og syn; Migrene med aura). Med standardtekst for anamnese, vurdering, funn, lab. Også kalt migrene, visuell aura, migrene med aura, synsforstyrrelser, flimmer for øynene.",
+  "macros": {
+    "Anamnese": "Henvist til undersøkelse grunnet flere episoder med binoulære synsforstyrrelser. Symptomer forenlig med visuell aura med typisk start med sentralt skotom i begge øynes synsfelt (lys flekk eller mørkt skotom) som ekspanderer inn i en sigd eller C-formet gjenstand, med sikksakklinjer (med eller uten farger). Vokser langsomt i størrelse. Lyse flekker eller blink. Varighet ca 00 til 00 minutter (00-00 min vanligst). Tidligere hatt det samme ca 00 år tilbake. Noe flytere i tillegg. Tidligere sykdommer: TEKST.",
+    "Brevmal": "Åpner brevmal: Brevmal 1",
+    "Diagnose": "Z01.0 Undersøkelse av øyne og syn\nG43.1 Migrene med aura",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og bevegelighet.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSE: På plass og normal.\nOFTALMOSKOPI: Godt innsyn til pene, velavgrensede papiller, normalt karforløp. Pene forhold i makula og ingen sikre forandringer ellers i fundus OU.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Lab": "Autorefraktor, OD 00, OS 00.\nAutorefraktor, OD 00, OS 00 (nattsyn).\nVisus: OD 00, OS 00.\nSubjektiv refraksjon: OD 00, OS 00.\nKeratometri OD: K1 00, K2 00.\nKeratometri OS: K1 00, K2 00.",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi",
+    "Takst": "3ad, FG01",
+    "Vurdering": "Normal øyestatus for alderen. Binokulære symptomer forenlig med migrene aura (viser video som pasienten gjenkjenner). Ikke avtale om kontroll, kan rehenvises ved behov."
+  },
+  "name": "migrene, visuell aura"
+}

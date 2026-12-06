@@ -1,0 +1,11 @@
+{
+  "description": "Hæshet: konsultation. Også kaldet Hæshed, ikke tumor, mistænker reflux. PPI + kontrol.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nHenv fra egen læge i pakkeforløb\nInfluenzalign symp. primo april. Hostede i 2 mdr. Siden persisterende hæshed. Tiltager i løbet af dagen. Let slim i halsen, men beskedent. Ofte smerter/irritation  i ve side af svælget, ingen udstråling til ører.\nSover på ve side gr dårlig hø skulder.\nIkke bemærket hævelse på halsen. Ikke vægttab. Ikke synkebesvær, men engang i mellem opleves nedsat passage bag sternum. Er skoperet.\n\nAllergi for pollen. Bruger fast nasonex 2 x 1-2, god effekt.\nCPAP - fungeres når nasonex bruges.\nReflux, verificeret ved gastroskopi. Ikke ulcus. Bruger Omeprazol 20 mg pn, ikke dagl.\nRøget i ungdommen, ikke de seneste mange år",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen hyperfunktionel, fri resp.\nOMD+S: nat trh i niveau, luft bag. HA-bruger\nTymp: A/A\n\nCN+rhinoskopi ant. Let fyldige slimhinder i næsen bilat, septum lidt mod ve + stor spina sin. Klart sekret, ingen polypper.\n\nFiberskopi: Rhinophar uden rumopfyldende processer, men klart sekret, orophar nat, hypophar med let irriterede slimhinder diffust, recesserne frie. Pæne, glatte stemmebånd med normal bevægelighed. Ingen tumores. Frit subglottisk.\n\nCO: normal mundåbning, pæne slimhinder over alt, ikke susp. Små intramurale tonsiller, palpatorisk uden susp.\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel, uøm",
+    "Tiltak": "Plan: Let irritation diffust i hypophar., mistænker reflux.\nAftaler cresc. Omeprazol 40 mg x 1 aften i 4 uger, herefter kontrol. Gerne let eleveret hovedgærde.\nIkke fundet tegn på tumor\nGerne Nasonex 2 x 2\nAG",
+    "Vurdering": ""
+  },
+  "name": "hæshed, ikke tumor, mistænker reflux. ppi + kontrol"
+}

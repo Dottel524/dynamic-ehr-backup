@@ -1,0 +1,11 @@
+{
+  "description": "Glaukom: undersøgelse. Også kaldet Glaukom screening. ren screen.",
+  "macros": {
+    "Anamnese": "Kommer til Glaukom screening.\nFam. disp. til Glaukom.",
+    "Andre undersøkelser": "",
+    "Funn": "Octopus computersynsfelt normalt ou.\nnat tryk\nFF + OCT OU i M ( Optisk Cohærans Tomografi) af Nervi Optici og af Maculae : nat, nat NFL, nat GCL.",
+    "Tiltak": "Kontrol et år.",
+    "Vurdering": "Konklusion: Ingen tegn på glaukom."
+  },
+  "name": "glaukom screening. ren screen"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Ekstern otit: konsultation. Også kaldet Ekstern oiti ny HTmeche, cilodex, selv fjerne, kontrol.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nAkut fra egen læge\nSmerter i ve øre gennem 2 dage, startet spontant, Trykker efterhånden i ydre øre og ned mod kæben også. Let fugt fra ve øre. Hørelsen OK.\nPanodil + Ipren. Hørelsen er som vanligt. \nTidl ørerask. ",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, men med smerter\nOMD: nat\nOMS: let ødematøs øregang helt lat + en smule detritus, oprenser, ikke absces. SMertefuldt. Øregangen med diffus rødme. Trh er inntakt og i niv, luft bag. \nMastoid nat. \nDrypper cilodex i bunden, herover meche med HT",
+    "Tiltak": "Plan: Fjerner selv mechen om 1½ - 2 dage og starter herefter cilodex. \nKommer til kontrol og oprens mandag. \nVagtlæge ved behov i weekenden.\nAG",
+    "Vurdering": ""
+  },
+  "name": "ekstern oiti ny htmeche, cilodex, selv fjerne, kontrol"
+}

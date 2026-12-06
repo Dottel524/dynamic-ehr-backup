@@ -1,0 +1,11 @@
+{
+  "description": "Hypermetropi: undersøgelse. Også kaldet hypermetropi målt i cyclo.",
+  "macros": {
+    "Anamnese": "Undersøges i cycloplegi (accomodationslammelse)\nUndersøgelsen viser hypermetropi og astigmatisme (langsynethed og bygningsfejl)\nse refraktionskema, mål i cyclogyl",
+    "Andre undersøkelser": "",
+    "Funn": "spl ou i M: nat forreste øjenafsnit\nOft i M: nat fundi",
+    "Tiltak": "Medgives brillerecept\nKOntrol   uger",
+    "Vurdering": "KOnklusion: Brillekrævende hypermetropi c astigmatisme\nForældre forklares udførligt herom  og at barnet i første omgang skal have briller.\nDet kan blive nødvendigt med klap behandling også , hvis der er tale om et dovent øje .\nAmblyopi (dovent øje)\nforklares grundigt.\nSynsfunktion forklares, og forældre medgives piece om Barnets syn\nForældre synes at have forstået den grundige information"
+  },
+  "name": "hypermetropi målt i cyclo"
+}

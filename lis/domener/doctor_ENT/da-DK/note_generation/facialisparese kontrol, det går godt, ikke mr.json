@@ -1,0 +1,11 @@
+{
+  "description": "Facialisparese: kontrol. Også kaldet Facialisparese kontrol, det går godt, ikke MR.",
+  "macros": {
+    "Anamnese": "Til aftalt kontrol af   sidig perifer facialisparese med debut den \n\nDet går rigtig godt. Siden sidst aftagende symp. de følgende 3 uger, siden helt symptomfri.\n\nIkke hovedpine, svimmelhed eller neur. symp. i øvrigt,  ansigtismimikken er normaliseret. Øjet lukkes fuldt og pt spiser og drikker uden problemer. Maden smager normalt.\nHar trænet ansigtsmimikken ihærdigt.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: alment upåvirket, varm og tør, fri resp.\nCO: normale slimhinder, tungen bevæges frit, symmetrisk ganesejlsløft\n\nOtoneu:\nGang og stand ia.\nKranienerve 3-6 + 9-12: i.a. 1 og 2 angives normale\nKN 8: ikke nystagmus, hørelsen angives normal.\nKN 7: Normal og symmetrisk ansigtsmimik, også mod modstand. Ingen pareser.",
+    "Tiltak": "",
+    "Vurdering": "Konklusion:\nFuld restitution efter perifer facialisparese dxt.\nVi har ikke fundet udløsende årsag, tolkes som Bells parese.\nIgen ved behov"
+  },
+  "name": "facialisparese kontrol, det går godt, ikke mr"
+}

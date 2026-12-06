@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: kontrol. Også kaldet CUStdPostPhakoOu.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: \n\nspl: velplacerede IOL, cornea klare, tilladelig reaktion\nOFT + OCT ou: klart indblik, velafgrænsede vitale papiller, centrum\nupåfaldende kar og periferi.",
+    "Tiltak": "Kontrol efter phako ou\nUkompliceret\n\nTidligere \n\nSubj: Synet bedre",
+    "Vurdering": "Vurdering: \nRolige forhold efter katarakt-operation på begge øjne"
+  },
+  "name": "custdpostphakoou"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Hørsel barn: undersøgelse. Også kaldet Hørelse - skolebarn fra SP.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nKommer med mater til us af hørelsen. \nHar fået målt nedsat hørelse hos Sundhedsplejerske.\nForældrene synes hørelsen er fin og der er ingen øreklager i øvrigt.\nHørescreenet ved fødslen\nSproget flot.\nGår i 0. klasse. \nForældrene er øreraske. ",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMD+S:  nat øregange og trh i niveau, luft i mellemørerne\nTymp.:A/A\nAUD: normal undersøgelse.\nOAE:pass/pass\n\nCN, CO, collum: nat",
+    "Tiltak": "Plan: normal hørelse, vi ser an, igen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "hørelse - skolebarn fra sp"
+}

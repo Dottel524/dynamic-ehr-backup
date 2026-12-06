@@ -1,0 +1,11 @@
+{
+  "description": "Reflux/dårlig ånde: konsultation. Også kaldet Dårlig ånde reflux.",
+  "macros": {
+    "Anamnese": "k21.9 Reflux gastro-oesophagealis u oesophagitis \tag/ag\nAccepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nMed far. Dårlig ånde gennem flere år. Familien mærker det mere end Clara.\nReflux. Let halsirritaton. Ikke smerter eller rømmen\nIkke tonsillitanamnese, sjældent generet i halsen.\nFar har reflux og er skoperet.\n\nIkke synkebesvær eller-smerter, ej heller mod ørerne. Ikke vejrtrækningsbesvær.\nIkke stofskiftesyg, ingen kendt allergi.\nIkke bihulegener\nIngen øregener, tidl tub x flere\nRyger ikke\nEr på efterskole",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: intakte trh i niveau, let sklerose, luft bag\nTymp: A/A\nCN+rhinoskopi bilat: Let devierende septum mod hø, men nydelige slimhinder i næsen, rigeligt klart sekret, ingen polypper.\n\nFiberskopi:  Rhinophar uden rumopfyldende processer, en del klart sekret, orophar nat, hypophar med diffust diskret slimhindeirritation, mest svt aryreg, ikke susp.\nPæne, glatte stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt, ikke susp. Tonsiller nat, ingen propper\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: mistænker reflux, starter galieve og kontakter egen læge mhp opfølgning. Gastroskopi?\nRåd ifht kost og eleveret hovedgærde\nKontrol ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "dårlig ånde reflux"
+}

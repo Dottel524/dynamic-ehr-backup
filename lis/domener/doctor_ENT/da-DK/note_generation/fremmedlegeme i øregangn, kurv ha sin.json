@@ -1,0 +1,11 @@
+{
+  "description": "Fremmedlegeme: operation. Også kaldet fremmedlegeme i øregangn, kurv HA sin.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\n\nHar kurv fra HA i øregangen, siddet en uges tid, forsøgt fjernet uden held",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMD: nat øregang og trh, ingen fremmedlegemer\nOMS: velkal. reaktionsløs øregang, fjerner med øretang kurv i øregangen, uproblematisk, ikke infektion, normal trh i niveau, luft bag",
+    "Tiltak": "Plan: igen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "fremmedlegeme i øregangn, kurv ha sin"
+}

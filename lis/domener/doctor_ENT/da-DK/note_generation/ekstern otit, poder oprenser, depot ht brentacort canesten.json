@@ -1,0 +1,11 @@
+{
+  "description": "Ekstern otitt: konsultation. Også kaldet ekstern otit, poder oprenser, depot HT brentacort canesten.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nPåny propfornemmlse og fugt i begge ører, udviklet over uger, ikke febrilia, beskedne smerter.  Hørelsen også forringet.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\n\nOMD+S: tørt svt øregangsåbning og cav. concha, let irriteret, men velkalibreret øregang, rigeligt hvidligt detritus, poder dxt og oprenser bilat. Ikke abscesmistanke. Intakt, granulerende trh. Lægger meche med HT + Brentacort + Canesten\nTymp: B/B",
+    "Tiltak": "Plan: Igen om 2-3 dage til oprens, før ved forværring. OBS tymp\nAG",
+    "Vurdering": ""
+  },
+  "name": "ekstern otit, poder oprenser, depot ht brentacort canesten"
+}

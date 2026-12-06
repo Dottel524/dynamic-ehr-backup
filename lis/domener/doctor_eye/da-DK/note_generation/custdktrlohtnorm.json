@@ -1,0 +1,11 @@
+{
+  "description": "Okulær hypertension: kontrol. Også kaldet CUStdKtrlOHTNorm.",
+  "macros": {
+    "Anamnese": "Aktuelle: ",
+    "Andre undersøkelser": "",
+    "Funn": "obj: \nspl: blege reaktionsløse forhold, CA dybe, \nfundoskopi + pOCT: velafgrænsede, vitale papiller med normal neurobremme og RNFL tykkelse\n\nAutoperimetri ou: valid, ingen glaukomatøse forandringer",
+    "Tiltak": "Kontrol af okulær hypertension\n\nØvrigt: \n\nAktuel behandling",
+    "Vurdering": "Vurdering: \nFølges for OHT. Tilfredsstillende tension. \nIngen glaukomatøse forandringer."
+  },
+  "name": "custdktrlohtnorm"
+}

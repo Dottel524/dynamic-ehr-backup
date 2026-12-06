@@ -1,0 +1,11 @@
+{
+  "description": "Ekstern otit: konsultation. Også kaldet Ekstern otit efter vatpind + meche.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nSmerter i ve høre gennem 4 dage forudgået af brug af vatpinde+ let blødning sin. Hørelsen er som vanligt. \nAfebril og veltilpas.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMD: nat\nOMS: ødematøs øregang + detritus, oprenser, ikke absces. Intakt trh i niveau. Lægger meche med HT + Brentacort + proctosedyl",
+    "Tiltak": "Plan: Igen 2 dage til oprens. OBS tymp",
+    "Vurdering": ""
+  },
+  "name": "ekstern otit efter vatpind + meche"
+}

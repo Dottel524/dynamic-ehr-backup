@@ -1,0 +1,11 @@
+{
+  "description": "Kjevespenning: konsultation. Også kaldet Kæbespændinger, træning, dybe tyggemusk, evt tandl, evt fys.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nIrritation og ubehag omkring larynx i flere mdr, on-off. Generer mest, når hun tænker på det, kan godt abstrahere, når hun har fokus andetsteds.\nOgså begyndt at skære tænder. Nakkespændinger.\nIngen øregener. Hørelsen er fin.\nIkke nasalstenose\nIkke allergi\nIkke reflux\nStofskifterask - der er taget nye blodp, endnu ikke svar. Ikke stofskiftesygdom i fam.\nStemmen uændret god.\nRask i øvrigt",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: intakte trh i niveau, luft i mellemørerne\nTymp: A/A\n\nObj: upåvirket\nOMD+S: velkalibrerede øregange, intakte trh. i niveau, luft i mellemørerne, fjerner hår på ve side\nTymp: A/A\nRhinne: +/+\nWeber: th.\nAUD: normal\n\nCN+rhinoskopi bilat: Nat slimhinder i næsen, septum en anelse mod hø, men god plads bilat, ingen polypper. rhinophar nat uden rumopfyld. proceser.\n\nFiber: Nat slimhinder i pharynx og larynx. Ingen tumores, ingen infektionstegn eller tegn på reflux. Nat stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, palpatorisk uden susp. Kløgning, men vurderes øm svt dybe tyggemuskulaturkæbeled\n\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel.\n\nUL hals: gl. thyreoidea cervicalt lejret, homogen, ingen adenomer. Ingen forstørrede lymfeknuder på halsen, gl. submandibularis + parotis normale bilat.",
+    "Tiltak": "Plan: Normal US fraset ømhed svt dybe tyggemuskulatur. Medgives afspændingsprogram, taler med tandl om evt bideskinne, evt med fys.\nVelkommen tilbage her ved behov",
+    "Vurdering": ""
+  },
+  "name": "kæbespændinger, træning, dybe tyggemusk, evt tandl, evt fys"
+}

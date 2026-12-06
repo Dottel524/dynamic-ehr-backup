@@ -1,0 +1,11 @@
+{
+  "description": "Allergi: kontrol. Også kaldet allergi kontrol, mome, deslo montelukast.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nTil kontrol og allergiudredning.\nGod effekt af medicin, ikke helt i mål, let nasalstenose. Forværring efter sep forud for priktest. Flest symp efterår-vinter, ikke i pollensæsonen.\n\nIkke kendt astma, men har for 25 år siden i en periode fået astmamedicin.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nCN+fiber: gode pladsforhold, kun let fyldige slimhinder, klart sekret, ingen polypper. Rhinophar uden rumopfyldende processer, men rigeligt klart sekret, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel\n\nSpirometri:\nFEV1 : 77 %\nFEV1 Ratio: 0,72\nGrade: B\n\nPrik pos for birk, græs og husstøvmider x 2",
+    "Tiltak": "Plan: Cont mometason, øger til 2 x 2 - apoteket har sagt 2 x 1. Cont desloratadin, må tage to tabl ved behov - morgen og aften. Montelukast. Taler med egen læge og LFU - i underkanten her. Nævnt acarizax. Har ikke særlige symp i pollensæsonen\nTilbudt kontrol\nAG\n\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistaxis.\nDesloratadin:\nAntihistamin, som er et af de 2 mindst sederende antihistaminer.\nDer er således ingen restriktioner i forhold til f.eks. bilkørsel.\nMontelukast: Pt. er informeret om den lille risiko for bivirkninger i form af mavepine el. hovedpine.\nEventuelle bivirkninger vil optræde dag 1 el. 2 efter start på behandling.",
+    "Vurdering": ""
+  },
+  "name": "allergi kontrol, mome, deslo montelukast"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Ekstern otit: konsultation. Også kaldet Ekstern otit - irritation i øregangene.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nPåny smerter, propfornemmelse og fugt i ørerne, fået cilodex med god effekt, der resterer let propfornemmelse og kløe\nHørelsen som vanligt\nAfebil.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\n\nOMD+S: tørre ydre ører. Smalle øregange opfyldt af cerumen, oprenses, øm, ikke absces, ikke infektion aktuelt. Øregangen er tør og irriteret.\nMastoid nat bilat",
+    "Tiltak": "Plan: glycerin til ørerne, fed creme til ydre øre bilat. Locoid pn\nAftaler tid til oprens 14 dage før Høreklinikken - så vi har tid til at få styr på evt infektion. Før ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "ekstern otit - irritation i øregangene"
+}

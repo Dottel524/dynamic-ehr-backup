@@ -1,0 +1,11 @@
+{
+  "description": "Ekstern otit svamp: kontrol. Også kaldet Ekstern otit kontrol svamp, canesten + brenta.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nSet for en uge siden med svampeinfektion sin. Bedring, fortsat let irritatin. HA bruges. Vinterbader, ophørt med hovedspring. ",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMD: nat\nOMS: velkal. øregang, rigeligt detritus, svampehyfer. Oprenser\nLægger depto med Canesten og Brentacort.",
+    "Tiltak": "Plan: Oprens om 3 dage, før ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "ekstern otit kontrol svamp, canesten + brenta"
+}

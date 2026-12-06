@@ -1,0 +1,11 @@
+{
+  "description": "Klamydia: konsultation. Også kaldet clamydia.",
+  "macros": {
+    "Anamnese": "Podning fra øjet har påvist clamydia.\n\nPts beh skal derfor ændres til\n\nØjendråber Azyter 1 dråbe i hvert øje 2 x dgl i 3 dage.\n\nPt skal desuden henvende sig til e.l til genital podning og systemisk behandling. PTs evt partner skal også behandles.\n\nKopi af dagens notat til e.l. efter samtale med pt og informeret samtykke.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "clamydia"
+}

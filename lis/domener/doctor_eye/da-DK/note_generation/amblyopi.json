@@ -1,0 +1,11 @@
+{
+  "description": "Amblyopi: konsultation. Også kaldet amblyopi.",
+  "macros": {
+    "Anamnese": "Forklares om anisometropi(forskellig styrke på de to øjne)\nHypermetropi (langsynethed) og astigmatisme (bygningsfejl)\nVed forskellig styrke er der risiko for, at det ene øje overtager synsfunktionen, og at det andet øje bliver dovent (amblyopt)\nI første omgang skal barnet have briller.\nVed næste kontrol stillingtagen til evt klapbehandling.(plaster for raske øje)",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Medgives brillerecept\nKontrol 6 uger",
+    "Vurdering": ""
+  },
+  "name": "amblyopi"
+}

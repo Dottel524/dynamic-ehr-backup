@@ -1,0 +1,11 @@
+{
+  "description": "AMD: konsultation. Også kaldet AMD-Lutein.",
+  "macros": {
+    "Anamnese": "PT har beg. AMD (Aldersrelateret Macula Degeneration )",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Informeres om Lutein og Zeaxanthin og disse stoffers betydning for synspigmentet.\nTilråder kost rig på disse stoffer.\nPt har druser, størrelsen bestemmer graden af sygdommen.\nEndnu er druserne små-mellemstore, og man anbefaler derfor ikke Mega dosis vitaminer endnu gr bivirkninger.\nMedgives Piecer fra Værn om Synet om AMD og om vitaminer og AMD",
+    "Vurdering": ""
+  },
+  "name": "amd-lutein"
+}

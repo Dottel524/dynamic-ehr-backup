@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: kontrol. Også kaldet Kontrol efter AOM, alt godt, afsl.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\n\nKontrol med mor efter AOM\nDet går godt, ingen gener fra ørerne. Veltilpas, fin hørelse.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende, dygtig\nOMD+S: velkalibrerede øregange, intakte trh. i niveau, luft i mellemørerne\nTymp: A/A\nOAE: pass/pass",
+    "Tiltak": "Plan: Normal undersøgelse, ingen gener. Igen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "kontrol efter aom, alt godt, afsl"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Allergi: konsultation. Også kaldet Allergi AG.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nMistanke om allergi. Helårssymp, nasalstenose, løbenæse i perioder.\nSlim i halsen.\nSnorker, tør i mund og svælg om morgenen. \nKløe i øjnene. \nIkke kendt astma \nLugtesans ok. \nBihuler ok\nHavde børneeksem\nAllergi i fam.\nPhadiatop neg\nForsøgt nasalsteroid uden effekt",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat\nTymp: A/A\nCN+rhinoskopi bilat: septum mod , meget fyldige slimhinder i næsen bilat, klart sekret, ingen polypper. \n\nFiberskopi: Rhinophar uden rumopfyldende processer, men rigeligt klart sekret, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, palpatorisk uden susp.\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: Starter Mometason, kontrol med allergiudredning, evt desloratadiin, evt montelukast? \nAG\n\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistaxis.",
+    "Vurdering": ""
+  },
+  "name": "allergi ag"
+}

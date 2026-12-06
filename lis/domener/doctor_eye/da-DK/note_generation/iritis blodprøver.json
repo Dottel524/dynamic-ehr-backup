@@ -1,0 +1,11 @@
+{
+  "description": "Uveitt: kontrol. Også kaldet iritis blodprøver.",
+  "macros": {
+    "Anamnese": "Unilateral non-granulomatøs anterior uveit. Udredning skønnes indiceret, grundet recidiverende tilfælde.\n\nRp. Uveit basispakke inkl. ACE\nRp. Rtg. thorax\n\nDisponerende faktorer\nHos mere end halvdelen af patienterne kan der ikke identificeres nogen grundsygdom\nBechterews sygdom\nReiters syndrom\nRheumatoid artritis\nSarcoidose\nInflammatorisk tarmsygdom (Crohns sygdom og colitis ulcerosa)\nCollagensygdomme\nLymes sygdom\nSjældnere Kawasaki syndrom, Behcets syndrom, dissemineret sclerose, Wegeners granulomatose, tuberkulose, toxoplasmose, histoplasmose, syfilis m.fl.\n\nBlodprøver\nMed henblik på underliggende reumatisk sygdom\nHb, SR, CRP, HLA-B27 kan være aktuelle\nVed langvarige og recidiverende tilfælde - vurder, om der skal iværksættes en mere omfattende reumatologisk udredning\nVurder behovet for at kontrollere antistoftiteren for toxoplasmose og borreli\nICPC-2",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "iritis blodprøver"
+}

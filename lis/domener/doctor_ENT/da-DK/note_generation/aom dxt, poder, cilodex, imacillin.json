@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet AOM dxt, poder, cilodex, imacillin.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nAccepterer, plan, undersøgelse og behandling.\n\nAkut med mater.\nFlåd fra højre øre siden i går, febril i går, sover uroligt, hiver sig i øret.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende\nOMD: rigeligt flåd i øregangen, poder og oprenser så vidt muligt, kan ikke se dræn, men det kan gemme sig i bunden. Mastoid nat\nOMS: dræn in situ, åbent, tørt\nTymp: åben/uspec",
+    "Tiltak": "Plan: cilodex dxt + imacillin, instrueres.\nKontrol om 1 md, før ved mangl. bedring.\nAG\n\nCilodex kan give hudkløe.\nImacillin kan give bivirkninger i form af kvalme, diarré og udslæt.",
+    "Vurdering": ""
+  },
+  "name": "aom dxt, poder, cilodex, imacillin"
+}

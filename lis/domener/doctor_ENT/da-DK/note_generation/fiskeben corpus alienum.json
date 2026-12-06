@@ -1,0 +1,11 @@
+{
+  "description": "Fremmedlegeme: konsultation. Også kaldet fiskeben corpus alienum.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nI aftes spist rødspættefilet, ben har sat sig fast i hø side af halsen lidt bag tonsillen, føles som nålestik ved forsøg på fødeindtag, det går fint med at drikke.\nIngen vejrtrækningsproblemer",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp., god AT\n\nCN + rhinoskopi bilat: Nydelige slimhinder i næsen bilat, klart sekret, ingen polypper.\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer, svt sidestrengen dxt opadtil ses gnaske rigtigt et fiskeben stikkende ½-1 cm ud fra slimhinden, vinkelret.\n\nI øvr ses oro + hypopharynx med glatte slimhinder, ikke infektion, ikke susp.\nPæne, glatte stemmebånd med normal bevægelighed. Synlige del af subglottiske rum frit\n\nCO: xylocainspray, normal mundåbning, pæne slimhinder over alt, ved tungeprotrusion kombineret med kompression bagtil nlykkes det at lokalisere fiskebenet  og fjerne det med krum pean. Reaktionsløst, ingen blødning.",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "fiskeben corpus alienum"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Facialisparese: kontrol. Også kaldet Facialisparese kontrol HB gr 3, valaciclovir.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nTil aftalt kontrol af højresidig perifer facialisparese, mistænker Ramsey Hunt\nDet går bedre, ansigtsmusklerne kan bevæges mere end tidl. Øjet kan lukkes fuldt.\n\nIngen spise/synkeproblemer. Smagssansen er normaliseret. Hørelsen som vanligt.\n\nBeskriver perioder med smerter mod panden/ud over kinden og ned over mandiblen. Kortvarige. Har kunnet pille små ømme skorper af i hovedbunden et par gange\nIntet neurologisk i øvrigt.\n\nIkke øresmerter\nIkke hovedpine, svimmelhed eller neur. symp. i øvrigt\nHelt veltilpas i øvrigt.\nHar trænet ansigtsmimikken ihærdigt.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: alment upåvirket, varm og tør, fri resp.\nOMD: der er nu sårskorpe svt til vesiklen på ydre øre, og desuden to øvrige småskorper i cav. concha. Intet på ørets bagside, i øregangen eller trh. Luft i mellemøret. Der er ingen vesikler.\nIngen elementer i hovedbunden aktuelt.\n\nCN: nat\nCO: normale slimhinder, tungen bevæges frit, symmetrisk ganesejlsløft\nCN + rhinoskopi bilat: Nydelige slimhinder i næsen bilat, klart sekret, ingen polypper. Ingen sår/vesikler\n\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer, oro + hypopharynx med glatte slimhinder, ikke infektion, ikke susp.\nPæne, glatte stemmebånd med normal bevægelighed. Synlige del af subglottiske rum frit. Ingen sår/vesikler\n\nOtoneu:\nGang og stand ia.\nKranienerve 3-6 + 9-12: i.a. 1 og 2 angives normale\nKN 8: ikke nystagmus, hørelsen angives normal.\nKN 7: Facialisparese dxt HB grad 3.",
+    "Tiltak": "",
+    "Vurdering": "Konklusion:\nFortsat bedring, men ikke i mål. Færdiggør Dicillin + Valaciclovir.\nKontrol om 1-2 mdr. Hvis stadig symp MR\nFortsat mimiske øvelser. Kontakter læge ved forværring/nytilkomne symp."
+  },
+  "name": "facialisparese kontrol hb gr 3, valaciclovir"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Nævus: kontrol. Også kaldet CUStdKtrlNaevus.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl ou: blege reaktionsløse forhold, cornea klare, CA dybe uden reaktion, let katarakt\noft + OCT ou i my: klart indblik til velafgrænsede vitale papiller. Centrum upåfaldende. Periferi tilliggende. Kar normale\nNaevus",
+    "Tiltak": "Kontrol af Naevus\n\nTidl okulært\n\nsubj: \n\nobj",
+    "Vurdering": "Vurdering: \nUændret naevus\n  rp. kontrol om 1-1,5 år"
+  },
+  "name": "custdktrlnaevus"
+}

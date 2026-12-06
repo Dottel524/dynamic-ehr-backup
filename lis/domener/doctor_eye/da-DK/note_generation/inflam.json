@@ -1,0 +1,11 @@
+{
+  "description": "Konjunktivitis: konsultation. Også kaldet inflam.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl ou: let chemosis, en del hyperæmi, ingen Lissaminfarvning, \nenkelte tilstoppede Meibomske kirteludførselsgange på margo palp, \nlet skum på margo palp",
+    "Tiltak": "",
+    "Vurdering": "Konklusion:kronisk conjunctivitis gr dysfunktion af Meibomske kirtler + alder\nSættes i beh med Spersadexx 3 OU i 8 dage, derefter dim 1 dr. pr dag ad 0\nDerefter tilrådes Artelac 1-4 x dgl"
+  },
+  "name": "inflam"
+}

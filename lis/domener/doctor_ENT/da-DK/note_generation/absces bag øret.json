@@ -1,0 +1,11 @@
+{
+  "description": "Absces: konsultation. Også kaldet Absces bag øret.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nGennem 5-6 dage udviklet knudedannelse bag lobulus på ve øre. Øm. Har kunnet udpresse en smule væske. Afebril og veltilpas. Ikke tidl lignende.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, varm og tør\n\nOMS:  Moden, fluktuerende absces bag lobulus, 1 1,2 cm, overfladisk\nEfter aftale med og ønske fra pt gøres i LA incicion svt punktum max., der udtømmes rigeligt pus. Poder. Kaviteten gennemgås og skylles med saltvand. Aquacel + tør forbinding",
+    "Tiltak": "Plan: Ingen mandag til skift. Medgives nyt plaster.\nDicillin på serveren, hentes ved forværring/almensymp.",
+    "Vurdering": ""
+  },
+  "name": "absces bag øret"
+}

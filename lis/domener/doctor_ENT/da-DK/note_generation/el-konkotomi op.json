@@ -1,0 +1,11 @@
+{
+  "description": "Konkotomi: operation. Også kaldet El-konkotomi OP.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nTil aftalt kontrol. \nVi har aftalt elkonkotomi bilat. Fastholder operationsønske. Ingen kontraindikationer.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\n\nCN + rhinoskopi bilat: Ikke infektionstegn, ikke susp. Meget fyldige conchae inferiores. Ellers slanke slimhinder i næsen.\nDetumescerer grundigt, eklatant effekt på nasalstenosen. Lægger LA svt concha inf bilat, hvorved slimhinden løftes. Med radiofrekvensteknik koaguleres tre kanaler på concha inferiors mediale side bilat. Smører med HT.\n\nFiberskopi: nat forhold svt pharynx + larynx, ingen infektionstegn.",
+    "Tiltak": "Plan: \nMå fra i overmorgen skylle med saltvand, instrueres.\nHT i 1 uge. Genoptager nasalsteroid herefter. \nKontrol 6-8 uger, før ved behov\nBlødnings- og infektionsvarsel.\n\nAG",
+    "Vurdering": ""
+  },
+  "name": "el-konkotomi op"
+}

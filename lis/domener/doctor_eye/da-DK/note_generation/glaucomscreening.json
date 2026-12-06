@@ -1,0 +1,11 @@
+{
+  "description": "Glaukom: undersøgelse. Også kaldet glaucomscreening.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "spl OU i M: nat forreste øjenafsnit\nNat tryk\nOctopus computersynsfelt nat OU\nOctopus af N. Optici: nat NFL ( nervefiberlag)\nOctopus af maculae: nat\nOft i M +FF: nat",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Ingen tegn på Glaucom"
+  },
+  "name": "glaucomscreening"
+}

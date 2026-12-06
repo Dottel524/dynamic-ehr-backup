@@ -1,0 +1,11 @@
+{
+  "description": "Herpes keratitis: konsultation. Også kaldet herpes keratitis.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Herpes keratitis O\n\nSættes i beh med :\n\ntabl. Aciclovir 400 mg 3 x dg i 5 dage\n\nsamt øjensalve Xorox 5 dgl i  øje i 5 dage"
+  },
+  "name": "herpes keratitis"
+}

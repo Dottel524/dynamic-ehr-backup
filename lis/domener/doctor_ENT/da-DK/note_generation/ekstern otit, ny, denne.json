@@ -1,0 +1,11 @@
+{
+  "description": "Ekstern otit: konsultation. Også kaldet Ekstern otit, ny, denne.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nSmerter, propfornemmelse og fugt i ve øre, også smerter foran øret, trækker ned over kinden. Hørelsen nedsat. Afebil.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, dårligt hørende\n\nOMD: ingen infektionstegn, oprenser for cerumen, nat øregang og trh, luft i mellemøret\nOMS: ødematøs øregang, især lateralt, detritus. Diskret ødem af ydre øre også. Mastoid nat, kind nat. Ikke abscesmistanke. Intakt trh. Drypper med cilodex, herover meche med HT + Brentacort + Proctosedyl.",
+    "Tiltak": "Plan: Igen i morgen til oprens, før ved forværring\nAG",
+    "Vurdering": ""
+  },
+  "name": "ekstern otit, ny, denne"
+}

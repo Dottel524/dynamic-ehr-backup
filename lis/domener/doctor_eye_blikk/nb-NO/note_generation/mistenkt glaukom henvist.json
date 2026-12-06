@@ -1,0 +1,13 @@
+{
+  "description": "Mistenkt glaukom henvist (diagnose: mistenkt glaukom; Nærsynthet). Med standardtekst for anamnese, lab, vurdering, funn. Også kalt mistenkt glaukom henvist, grønn stær, forhøyet øyetrykk, glaucom.",
+  "macros": {
+    "Anamnese": "Kontroll grunnet slektsbelastning for glaukom. Mor/far glaukom 00 år gammel. Frisk, ingen migrene. Nærsynt 00. Bruker kontaktlinser.",
+    "Diagnose": "H40.0 Mistenkt glaukom\nH52.1 Nærsynthet",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet. Noe nedslag på endotelet nedad OU.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge. Litt retroilluminasjon TEKST.\nPUPILLE: Reagerer normalt på lys direkte og indirekte.\nLINSEN: IOLP OU, min med etterstær OD/OS.\nOFTALMOSKOPI: Godt innsyn til en pene velavgrensede papiller, normalt karforløp, pene forhold i makula og ingen sikre forandringer ellers i fundus OU.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.\nPachymetri (CCT): 000 um.",
+    "Lab": "Autorefraktor: OD: 00, OS: 00\nAutorefraktor: OD: 00, OS: 00 (nattsyn)\nVisus: OD: 00, OS: 00\nSubjektiv refraksjon: OD: 00, OS: 00",
+    "Prosedyre": "XCW99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi\nCXDE00 Ultralydundersøkelse av øye",
+    "Takst": "3ad, FG01",
+    "Vurdering": "Pigmentdispersjon, men ingen funn som gir mistanke om glaukom. Godt sidelik trykk og normal RNFL OU. Informeres om å være oppmerksom på eventuelle symptomer som tåkesyn eller smerter, særlig i forbindelse med fysisk aktivitet. Anbefaler årlig kontroll."
+  },
+  "name": "mistenkt glaukom henvist"
+}

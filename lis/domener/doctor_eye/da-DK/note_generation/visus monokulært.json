@@ -1,0 +1,11 @@
+{
+  "description": "Hodepine: undersøgelse. Også kaldet visus monokulært.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "VOD 1.0 sc forværring plus glas.\nVOS 1.0 sc forværring plus glas.\nVOU binokulært 1.33 cc\nExterna , stilling, leje og motilitet: nat\nNat, egale pupilforhold.\nCover test: ingen skelen.\n\nspl ou: nat. klare medier.\n90 D OU + FF + OCT line scan: nat",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Normal alderssv øjenstatus.\nIngen okulær forklaring på pt.s hovedpine.\nIngen brille indikation"
+  },
+  "name": "visus monokulært"
+}

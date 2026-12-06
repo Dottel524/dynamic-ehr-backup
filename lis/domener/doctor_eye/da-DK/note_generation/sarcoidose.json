@@ -1,0 +1,11 @@
+{
+  "description": "Sarkoidose: undersøgelse. Også kaldet Sarcoidose.",
+  "macros": {
+    "Anamnese": "Fint visus OU\nnat tryk",
+    "Andre undersøkelser": "",
+    "Funn": "spl i M OU: nat kammerdybde, ingen cataract, ingen conjunctivale granulomer, igen lysvej.\nFundus Foto + OCT OU: nat papiller, kar og centra. Ingen på periphlebitis, ingen retinale granulomer.",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Normal, alderssv. øjenstatus.\nIngen tegn på oculær påvirkning af Sarkoidose"
+  },
+  "name": "sarcoidose"
+}

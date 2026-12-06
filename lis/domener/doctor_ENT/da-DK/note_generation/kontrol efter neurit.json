@@ -1,0 +1,11 @@
+{
+  "description": "Neuritis vestibularis: kontrol. Også kaldet kontrol efter neurit.",
+  "macros": {
+    "Anamnese": "h81.2 Neuritis vestibularis \tag/ag\nPatienten er identificeret med fulde navn og CPR nummer.\n\nTIl aftalt kontrol. Eklatant effet af Prednisolon. HAr det væsentlig bedre. Kan have kortvarig svimmelhed ved hurtig hoveddrejning i liggende stillling. Ingen ledsagesymp. Bliver fortsat bedre. Ingen smerter i ører eller hoved, hørelsen er fin.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: alment upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft i mellemørerne\nTymp: A/A\nCN, CO, COllum: nat\nOtoneu:\nGang og stand ia. Romberg neg, ingen dysdiadokokinese. FNF ia. Ikke skewdeviation.\nKranienerve 3-7 + 9-12: i.a. 1 og 2 angives uændret\nKN 8:  Ingen SNBBB, ej heller blikretningsnystagmus. Impulstest neg, headshake neg\nVestibulærus: normaliseret",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: Væsentlig bedring, forventelig restsvimmelhed. Pt er fysisk aktiv, ror kajak uden problemer. I fuld gang  med rehab.\nKontakter os ved behov\nAG"
+  },
+  "name": "kontrol efter neurit"
+}

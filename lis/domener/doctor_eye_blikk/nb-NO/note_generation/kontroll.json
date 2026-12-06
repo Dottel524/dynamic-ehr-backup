@@ -1,0 +1,11 @@
+{
+  "description": "Kontroll. Med standardtekst for funn, andre us, lab. Også kalt kontroll, oppfølging, kontrolltime.",
+  "macros": {
+    "Anamnese": "Kontrolltime.",
+    "Andre us": "",
+    "Funn": "GAT (trykk): OD 00 mmHg, OS 00 mmHg.\nSynsfelt: 00.",
+    "Lab": "Pachymetri (CCT): 000 um.",
+    "Takst": "400, 3ad, 4b1, 404b*2, 4e"
+  },
+  "name": "kontroll"
+}

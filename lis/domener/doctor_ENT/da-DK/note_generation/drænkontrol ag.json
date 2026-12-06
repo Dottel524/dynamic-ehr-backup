@@ -1,0 +1,11 @@
+{
+  "description": "Dræn: kontrol. Også kaldet Drænkontrol AG.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nAccepterer, plan, undersøgelse og behandling.\n\nMed  til aftalt kontrol. \nDet går godt. Sover  ,  flåd, veltilpas i dagtiden, god trivsel. \nSproget i fin fremgang, indtryk af normal hørelse.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende\nOMD: velplaceret dræn i nat trh, øret tørt\nOMS: velplaceret dræn i nat trh, øret tørt\nTymp: åben/åben\nOAE: pass/pass",
+    "Tiltak": "Plan: kontrol 8-9 mdr, før ved behov",
+    "Vurdering": ""
+  },
+  "name": "drænkontrol ag"
+}

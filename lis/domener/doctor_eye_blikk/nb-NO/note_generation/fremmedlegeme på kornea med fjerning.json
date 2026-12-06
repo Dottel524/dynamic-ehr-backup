@@ -1,9 +1,9 @@
 {
   "description": "Fremmedlegeme på kornea med fjerning (diagnose: fremmedlegeme i hornhinne). Med standardtekst for anamnese, vurdering, funn. Også kalt fremmedlegeme på kornea med fjerning, noe i øyet, støv i øyet.",
   "macros": {
-    "Anamnese": "Henvist til undersøkelse som øyeblikkelig hjelp grunnet mulig fremmedlegeme i venstre/høyre øye.",
+    "Anamnese": "Henvist til undersøkelse som øyeblikkelig hjelp grunnet mulig fremmedlegeme i høyre/venstre øye.",
     "Diagnose": "T15.0 Fremmedlegeme i hornhinne",
-    "Funn": "Od/Os\nGENERELT: Injisert øye.\nKORNEA: Klar, blank jevnt speilende. Ser fremmedlegeme i kornea. Ikke tegn på perforasjon. Foto tatt.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Optomap innsyn til velavgrensede papiller, normalt karforløp, pene forhold i makula og ingen sikre forandringer ellers i fundus ou.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
+    "Funn": "OD/OS\nGENERELT: Injisert øye.\nKORNEA: Klar, blank jevnt speilende. Ser fremmedlegeme i kornea. Ikke tegn på perforasjon. Foto tatt.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Optomap innsyn til velavgrensede papiller, normalt karforløp, pene forhold i makula og ingen sikre forandringer ellers i fundus OU.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
     "Kontakttype": "Konsultasjon – Kontroll",
     "Prosedyre": "CXX99 Annen øyeundersøkelse\nCXDP00 Fotografisk opptak av øyets ytre deler",
     "Takst": "400, 4e, 3ad, 4b1, 100, 10c, 404a",

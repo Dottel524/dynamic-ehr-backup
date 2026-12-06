@@ -1,0 +1,11 @@
+{
+  "description": "Anosmi: kontrol. Også kaldet Anosmi kontrol, henv CT, info om lugtetræning mv.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nKommer til kontrol incl sniff. Fast dymista\nDet går bedre, har ikke snot mere. Ikke længere nasalstenose.\nLugtesansen er stadig nedsat, smagssansen synes hun er ok.\nAllergi for  \nBruger ikke antihist.\nIngen medicinbivirkninger.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\n\nCN + rhinoskopi bilat: Septum mod ve fortil og mod hø bagtil, nu slanke slimhinder i næsen bilat, klart sekret, ingen polypper, ingen infektionstegn\n\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer, orophar nat, tungebasis ikke forstørret, symmetrisk, hypophar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed. Gode pladsforhold. Synlige del af subglottiske rum frit\n\nCO: normal mundåbning, pæne slimhinder over alt\n\nSniff:",
+    "Tiltak": "Plan:\nTaler om muligheder.\nNS\nNasal lavage, instrueres.\nInfo om lugtetræning og medgives link til Flavourklinikkens instruktionsvideoer\nCT bihuler\nHerefter henv til Flavour",
+    "Vurdering": ""
+  },
+  "name": "anosmi kontrol, henv ct, info om lugtetræning mv"
+}

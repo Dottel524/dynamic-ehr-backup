@@ -1,0 +1,11 @@
+{
+  "description": "Konkaer: kontrol. Også kaldet el-konkotomi, kontrol efter OP.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nTil kontrol efter el-konkotomi den \nRigtig god effekt af indgrebet. Effekt efter ca 4 uger. Nu meget sjældent nasalstenose, næsen fungerer godt både dag og nat. Lugtesans som vanligt. \nBruger ikke nasalsteroid, saltvandsskyller sjældent. Ikke haft infektion, men småskorper initialt. ",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nCN+rhinospopi bilat:  nydelig opheling og slanke slimhinder svt concha inf bilat, gode pladsforhold. Ingen skorper. \n\nFiberskopi: Pharynx og larynx med nat slimhinder, nat bevægelighed af stemmelæber, ingen susp.",
+    "Tiltak": "Plan: saltvandsskyl pn, må genoptage mometason 2 x 2 hvis behov.\nHer igen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "el-konkotomi, kontrol efter op"
+}

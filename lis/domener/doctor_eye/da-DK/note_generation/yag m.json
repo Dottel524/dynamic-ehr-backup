@@ -1,0 +1,11 @@
+{
+  "description": "YAG: operation. Også kaldet YAG M.",
+  "macros": {
+    "Anamnese": "I dråbe anæstesi Oxybucain-hydrochlorid 4 %  foretages YAG Membranotomi O  \n    mJ,    skud\n\nPatienten er informeret om sløret syn grundet pupildilaterende dråber samt om den forventede effekt af dagens behandling.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Kontrol 1-4 dage",
+    "Vurdering": ""
+  },
+  "name": "yag m"
+}

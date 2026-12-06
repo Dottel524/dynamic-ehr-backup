@@ -1,0 +1,11 @@
+{
+  "description": "Nasalstenose: konsultation. Også kaldet jm nasalstenose / søvnapnø.",
+  "macros": {
+    "Anamnese": "Nasalstenose bilat, mest sin, værst om natten, snorker, apnøer, morgenhvp, lidt træthed. Dgl sekret, int. trykken over bihulerne og nysen, god lugtesans. Sympt. stået på et par år. INgen sæsonvariation.",
+    "Andre undersøkelser": "",
+    "Funn": "Objektivt:\nGenerel\nFiberskopi: spredt sekret i rhinofarynx, fyldig tungerod, øvrige pharynx ia. Plica vokales slanke og blege, og med naturlig bevægelighed ved fonation.\n\nrp mometason 2x2\nrp t3\nrp ktrl med allergitest (og svar på T3)",
+    "Tiltak": "",
+    "Vurdering": "vurdering: god AT, upåfaldende stemme, fri ikke hørbar respiration\nCN+rhinoskopi: septum midtstillet / septumdeviation dxt sin, bilat conchahypertrofi, ødematøse slh, spredt sekret, ingen polypose.\nCO: upåfaldende naturlige slimhinder og tonsiller. Mallampati 3-4.\nCollum: ingen struma, ingen adenit eller patologiske udfyldninger"
+  },
+  "name": "jm nasalstenose / søvnapnø"
+}

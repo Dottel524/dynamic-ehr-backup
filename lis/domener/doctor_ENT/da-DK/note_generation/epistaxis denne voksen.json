@@ -1,0 +1,11 @@
+{
+  "description": "Epistaxis: konsultation. Også kaldet Epistaxis denne voksen.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nPeriodevis blødning fra ve. næsebor. Starter spontant. Svært st stoppe. \nLøber for det meste fortil. Også om natten.\nEr i AK-behandling, været pauseret kortvarigt\nIkke blødningstendens i øvr.\nAllergi:\nBT:",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nCN + rhinoskopi bilat, før og efter detum: flere små punktformede arterioler svt septum sin. Småskorper. Ikke blødningskilder i øvrigt.\nEfter aftale gøres ætsning sin med sølvnitrat, smører med HT\nFiberlaryngoskopi: Pharynx + larynx med nat slimhinder, ingen blødningskilder eller susp.",
+    "Tiltak": "Plan:\nMedgivet epistaxisråd.\nHT til næsen 7-10 dage, må gentages ved behov\nGerne vaseline efterflg\nÆtsning på   side om tidligst 4 uger",
+    "Vurdering": ""
+  },
+  "name": "epistaxis denne voksen"
+}

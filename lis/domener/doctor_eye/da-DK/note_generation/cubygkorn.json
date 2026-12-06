@@ -1,0 +1,11 @@
+{
+  "description": "Bygkorn: konsultation. Også kaldet CUBygkorn.",
+  "macros": {
+    "Anamnese": "Let rødme og hævelse på",
+    "Andre undersøkelser": "",
+    "Funn": "spl: blege bulbi, CA dybe og reaktionsløse, incip kat, lille bygkorn på",
+    "Tiltak": "Plan: \nHTP salve x 3\ncilietoilette og varmekompresser\nNy tid pN",
+    "Vurdering": ""
+  },
+  "name": "cubygkorn"
+}

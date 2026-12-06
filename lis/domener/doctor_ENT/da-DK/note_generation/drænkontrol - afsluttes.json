@@ -1,0 +1,11 @@
+{
+  "description": "Dren: kontrol. Også kaldet drænkontrol - afsluttes.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nAccepterer, plan, undersøgelse og behandling.\n\nMed mater til aftalt kontrol.\nDet går godt. Sover godt, veltilpas i dagtiden, god trivsel.\nSprogligt går det godt, mange nye ord. Indtryk af normal hørelse.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende\nOMD+S: intakte trh. i niveau, luft i mellemørerne. Dræn i øregangen bilat\nTymp: A/A\nOAE: pass/pass",
+    "Tiltak": "Plan: kontrol ved behov",
+    "Vurdering": ""
+  },
+  "name": "drænkontrol - afsluttes"
+}

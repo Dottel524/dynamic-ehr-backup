@@ -1,0 +1,11 @@
+{
+  "description": "Konjunktivitis: konsultation. Også kaldet Røde øjne.",
+  "macros": {
+    "Anamnese": "Der dryppes med Combiflu 1,25 mg/ml +3 mg/ml Fluorescein nat/ oxybuprocain hydroclorid \nEr informeret om hyppigste bivirkninger herunder nedsat følsomhed i øjet, hvorfor der bør afstås fra øjengnidning den næste 1/2 time. Ingen allergier for øjendråber.",
+    "Andre undersøkelser": "",
+    "Funn": "spl ou: meget kraftig  hyperæmi,let nedsat BUT, ingen pus, flu eller lysvej.\nNat kammerdybde, alderssv linser.\n\nPalp sup vendes: meget kraftig hyperæmi, enkelte follikler.",
+    "Tiltak": "Informeres om sjældne bivirkninger som cornea erosion \nsamt trykforhøjelse.\n\nPt er indforstået hermed og har givet informeret samtykke til behandlingen",
+    "Vurdering": "Konklusion: Inflammation.\n\nSættes i beh med Dexamcol  x 4 OU i 8 dage.\nIndikation: Inflammation og infektion\nDesuden Kloramfenikolsalve til natten\nIndikation infektion"
+  },
+  "name": "røde øjne"
+}

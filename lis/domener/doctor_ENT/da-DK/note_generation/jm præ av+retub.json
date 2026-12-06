@@ -1,0 +1,11 @@
+{
+  "description": "Adenotomi/rør: operation. Også kaldet jm præ AV+retub.",
+  "macros": {
+    "Anamnese": "Indikation for adenotomi + retub bilat. \nForældrene er informeret om indgrebet mundtligt og skriftligt (version 3, januar 2023), herunder om fasteregler samt om risiko for blødning, infektion, smerter, velopalatin insufficiens samt recidiv. Desuden i fht tubulation lille blødning, flåd og blivende trommehindeperforation. \nDesuden om kontrolforløb.\nDe accepterer fuldt.\n\n\nvægt: \ntidl GA uden problemer\nrask fraset aktuelle\nmedicin: nasalsteroid",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "jm præ av+retub"
+}

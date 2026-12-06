@@ -1,0 +1,11 @@
+{
+  "description": "Børn: undersøgelse. Også kaldet Børneundersøgelse.",
+  "macros": {
+    "Anamnese": "Kvik lille pige-dreng",
+    "Andre undersøkelser": "",
+    "Funn": "VOD 3:4,5 sc\nVOS 3:4,5 sc\n\nExterna, stilling, lej, motilitet og pupilforhold: nat\nNat konvergens\nCover test: Ingen indstilling ved Cover test.\n\nspl ou: Nat",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "børneundersøgelse"
+}
