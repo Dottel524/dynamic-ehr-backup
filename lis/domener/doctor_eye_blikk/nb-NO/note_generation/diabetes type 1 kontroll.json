@@ -3,7 +3,7 @@
   "macros": {
     "Anamnese": "Henvist til kontroll grunnet diabetes type I fra 00. HbA1c 00%.",
     "Diagnose": "E10.9 Diabetes mellitus type 1 uten komplikasjoner",
-    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet.\nKORNEA: Klar, blank jevnt speilende. Åpne kammervinkel  i spaltelampe.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge. Ingen rubeose.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Godt innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus ou. Ingen tegn til diabetesretinopati.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet.\nKORNEA: Klar, blank jevnt speilende. Åpne kammervinkel i spaltelampe.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge. Ingen rubeose.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Godt innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus OU. Ingen tegn til diabetesretinopati.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
     "Prosedyre": "CKDP10 Fundusfotografi",
     "Takst": "400, 3ad, 4b1, 404b*2, 412*2, 409*2",
     "Vurdering": "Ingen tegn på diabetes retinopati. Kontroll om 00 år."

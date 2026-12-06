@@ -1,0 +1,15 @@
+{
+  "description": "Kontusjon av øyelokk og område omkring øye (diagnose: undersøkelse av øyne og syn; Kontusjon av øyelokk og område omkring øye). Med standardtekst for anamnese, vurdering, funn, lab. Også kalt kontusjon av øyelokk og område omkring øye, slag mot øyet, øyeskade, blåmerke rundt øyet.",
+  "macros": {
+    "Anamnese": "Henvist til undersøkelse etter stump traume mot øyeregionen. Oppgir å ha blitt slått mot øyet DATO. Ble initialt undersøkt ved TEKST, hvor det ble påvist periorbitalt hematom og eventuell subkonjunktival blødning. Fra tidligere stort sett frisk/TEKST.",
+    "Brevmal": "Åpner brevmal: Brevmal 2",
+    "Diagnose": "Z01.0 Undersøkelse av øyne og syn\nS00.1 Kontusjon av øyelokk og område omkring øye",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet. Lett subkonjuntival blødning. Foto tatt.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold. Korpuskler i fremre kammer gr 0 (<celle). Ikke hyfema.\nIRIS: Normale tegninger og farge.\nLINSE: På plass og normal.\nPUPILLER: Normale reaksjoner direkte og indirekte på lys, og ved nærreaksjon.\nOFTALMOSKOPI: Godt innsyn til pene, velavgrensede papiller, normalt karforløp. Pene forhold i makula og ingen sikre forandringer ellers i fundus OU.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.\n",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Lab": "Autorefraktor: OD: 00, OS: 00\nAutorefraktor: OD: 00, OS: 00 (nattsyn)\nVisus: OD: 00, OS: 00\nSubjektiv refraksjon: OD: 00, OS: 00\nKeratometri OD: K1 00, K2 00\nKeratometri OS: K1 00, K2 00\nUkorrigert visus: OU 00",
+    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi",
+    "Takst": "3ad, cov, FG01",
+    "Vurdering": "Lett subkonjunktival blødning, sannsynligvis traumatisk betinget. Ingen planlagt kontroll, kan rehenvises ved behov."
+  },
+  "name": "kontusjon av øyelokk og område omkring øye"
+}
