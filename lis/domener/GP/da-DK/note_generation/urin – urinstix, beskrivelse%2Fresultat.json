@@ -1,7 +1,11 @@
 {
   "description": "Resultat af urinstix: ketoner, glukose, protein, erytrocytter, nitrit, leukocytter og pH, samt om prøven er sendt til dyrkning (D+R/borsyre) eller lagt i Flexicult. Også kaldet urinprøve, stix, urinundersøgelse.",
   "macros": {
-    "Journalnotat": "Urinstix\nKet: XX\nGlu: XX\nPro: XX\nEry: XX\nNit: XX\nLeu: XX\npH: XX\n\nSendt til D+R/Borsyre\nLagt i Flexicult"
+    "Anamnese": "Urinstix\nKet: TEKST\nGlu: TEKST\nPro: TEKST\nEry: TEKST\nNit: TEKST\nLeu: TEKST\npH: TEKST\n\nSendt til D+R/Borsyre\nLagt i Flexicult",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "urin – urinstix, beskrivelse/resultat"
 }

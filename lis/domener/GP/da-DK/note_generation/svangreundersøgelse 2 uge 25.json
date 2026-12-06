@@ -1,7 +1,11 @@
 {
   "description": "2. svangreundersøgelse i uge 25: graviditetsalder, trivsel, jobsituation, blodtype, BT, urinstix, SF-mål, hjertelyd, ødemer og vægt. Også kaldet svangerskabskontrol, graviditetskontrol, 25. uge.",
   "macros": {
-    "Journalnotat": "2. svangreundersøgelse\n\nGA: XX\nHar det godt.\nJobsituation\n\nBlodtype: XX\nBT: XX/XX\nUrinstix: XX\nSF-mål: XX\n+ liv/ + hjertelyd: XX\nØdemer: XX\nVægt: XX\n\nNormal svangreundersøgelse.\n\nKighostevaccine ved 2. grav. (8803)\nInfluenza i sæson\nInfo om RS vacc ved 3. grav."
+    "Anamnese": "2. svangreundersøgelse\n\nGA: 00+0\nHar det godt.\nJobsituation\n\nBlodtype: TEKST\nBT: 000/00\nUrinstix: TEKST\nSF-mål: 00\n+ liv/ + hjertelyd: TEKST\nØdemer: TEKST\nVægt: 00\n\nNormal svangreundersøgelse.\n\nKighostevaccine ved 2. grav. (8803)\nInfluenza i sæson\nInfo om RS vacc ved 3. grav.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "svangreundersøgelse 2 uge 25"
 }

@@ -1,7 +1,11 @@
 {
   "description": "Objektiv psykisk undersøgelse: fremtoning, kontakt, stemningsleje, affektforvaltning, psykomotorik, angst, uro og tankeindhold. Også kaldet psyk obj, psykisk status.",
   "macros": {
-    "Objektivt": "Obj psyk\nVKO. Fremstår venlig og imødekommende. Nat stemningsleje og affektforvaltning. Nat psykomotorik, ingen angst/uro og nat adfærd i samtalesituation. Ingen produktive psykotiske symptomer i form af hallucinationer eller vrangforestillinger. Samlet logisk tankegang med nat sprogbrug uden tegn til tankeforstyrrelser.\nEmotionel og formel kontakt god.\nIndsigt: XX Kognitiv funktion: Ja/Nej, Hukommelse/demens: Ja/Nej, Ebrieret/stofpåvirket: XX\nPsykotisk: XX\nIngen øget suicidalfare"
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Obj psyk\nVKO. Fremstår venlig og imødekommende. Nat stemningsleje og affektforvaltning. Nat psykomotorik, ingen angst/uro og nat adfærd i samtalesituation. Ingen produktive psykotiske symptomer i form af hallucinationer eller vrangforestillinger. Samlet logisk tankegang med nat sprogbrug uden tegn til tankeforstyrrelser.\nEmotionel og formel kontakt god.\nIndsigt: TEKST Kognitiv funktion: Ja/Nej, Hukommelse/demens: Ja/Nej, Ebrieret/stofpåvirket: TEKST\nPsykotisk: TEKST\nIngen øget suicidalfare",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "objektiv undersøgelse – psykisk objektivt"
 }

@@ -1,9 +1,11 @@
 {
   "description": "Henvisning af par til fertilitetsbehandling med fokus på kvinden: anamnese, cyklus, objektiv undersøgelse, undersøgelser og henvisningsplan. Også kaldet barnløshed, ufrivillig barnløshed, fertilitetsklinik, ægløsning.",
   "macros": {
-    "Journalnotat": "Infertilitet - henvisning til fertilitetsbehandling (kvinde)\n\nUhonoreret gravidtitetsønske gn.: XX\nMenstruationscyklus: regelmæssig/uregelmæssig, dage\nPara: XX\nGrav: XX\nTidl underlivsinfektioner/relevant sygdom\nPartners cpr.nr. (hvis der er en partner):",
-    "Objektivt": "Obj: upåv. AT, normal i kontakten. ET middel (BMI hvis under/over middel)\nSmear foretaget indenfor 3 år, normale celler.",
-    "Plan": "Plan: XX\nRp Vaginal CT/GK\nRp bp pakke (infertilitet)  Obs tages dag 3-5.\nHIV/HEP (<2 år gl.). TPO ved TSH > 2.5.\nHar fulgt børnevaccinationer. Rubella titer. Hvis pt. Ikke har fået MFR.\nHenv gyn mhp HSU (Hysterosalpingo-ultralyd) forud for henv til hospitalsregi.\nFMK ajourføres\n\nVed normal sædkvalitet kan henvises direkte til fertilitetsklinik (refhost: gyn)\nHvis partner har svært nedsat sædkvalitet, bør parret henv. til hospitalsregi med mulighed for ICSI"
+    "Anamnese": "Infertilitet - henvisning til fertilitetsbehandling (kvinde)\n\nUhonoreret gravidtitetsønske gn.: TEKST\nMenstruationscyklus: regelmæssig/uregelmæssig, dage\nPara: TEKST\nGrav: TEKST\nTidl underlivsinfektioner/relevant sygdom\nPartners cpr.nr. (hvis der er en partner):",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåv. AT, normal i kontakten. ET middel (BMI hvis under/over middel)\nSmear foretaget indenfor 3 år, normale celler.",
+    "Tiltak": "Plan: TEKST\nRp Vaginal CT/GK\nRp bp pakke (infertilitet)  Obs tages dag 3-5.\nHIV/HEP (<2 år gl.). TPO ved TSH > 2.5.\nHar fulgt børnevaccinationer. Rubella titer. Hvis pt. Ikke har fået MFR.\nHenv gyn mhp HSU (Hysterosalpingo-ultralyd) forud for henv til hospitalsregi.\nFMK ajourføres\n\nVed normal sædkvalitet kan henvises direkte til fertilitetsklinik (refhost: gyn)\nHvis partner har svært nedsat sædkvalitet, bør parret henv. til hospitalsregi med mulighed for ICSI",
+    "Vurdering": ""
   },
   "name": "infertilitet – henvisning til fertilitetsbehandling (kvinde)"
 }

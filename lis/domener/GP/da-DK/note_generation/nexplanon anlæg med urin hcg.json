@@ -1,7 +1,11 @@
 {
   "description": "Anlæggelse af Nexplanon (p-stav) efter urin-hCG: information og samtykke, lokalbedøvelse med xylocain og adrenalin i ikke-dominante overarm, information om hæmatom og infektion. Også kaldet p-stav, prævention, implantat, Implanon.",
   "macros": {
-    "Journalnotat": "Informeret om og ønsker nexplanon. lægges ukompliceret i ikke dominante overarm efter LA med xylocain+adrenalin\ninfo om hæmatom/infektion. kontakt hertil i tilfælde heraf.\n\nUrin Hcg\nNexplanon LOT: XX skiftes om 3 år\nPt er informeret om hyppigste og alvorlige bivirkninger og samtykker til behandling"
+    "Anamnese": "Informeret om og ønsker nexplanon. lægges ukompliceret i ikke dominante overarm efter LA med xylocain+adrenalin\ninfo om hæmatom/infektion. kontakt hertil i tilfælde heraf.\n\nUrin Hcg\nNexplanon LOT: TEKST skiftes om 3 år\nPt er informeret om hyppigste og alvorlige bivirkninger og samtykker til behandling",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "nexplanon anlæg med urin hcg"
 }

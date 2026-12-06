@@ -1,7 +1,11 @@
 {
   "description": "Anden konsultation ved behandling af overvægt med Wegovy: opfølgning på opstart, bivirkninger, vægt, kost og motion og plan for titrering. Også kaldet semaglutid, vægttab, overvægtsbehandling.",
   "macros": {
-    "Journalnotat": "Opfølgning overvægt, opstart wegovy.\nPrøvesvar: XX\nEr i målgruppe: Ja/Nej\nInjektionsteknik gennemgås, Wegovy - titreringstabel gennemgås,  Informeres om opbevaring. Recept udskrives\n\nPt. ses til fremmøde 3-5 gange indtil maksdosis til vejning, motiverende samtale,  samt receptfornyelse. herefter kontrol med 6-12 mdr interval."
+    "Anamnese": "Opfølgning overvægt, opstart wegovy.\nPrøvesvar: TEKST\nEr i målgruppe: Ja/Nej\nInjektionsteknik gennemgås, Wegovy - titreringstabel gennemgås,  Informeres om opbevaring. Recept udskrives\n\nPt. ses til fremmøde 3-5 gange indtil maksdosis til vejning, motiverende samtale,  samt receptfornyelse. herefter kontrol med 6-12 mdr interval.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "overvægt (wegovy 2. kons)"
 }

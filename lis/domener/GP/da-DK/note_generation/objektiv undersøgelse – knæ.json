@@ -1,7 +1,11 @@
 {
   "description": "Objektiv undersøgelse af knæ: stabilitet, fleksion og ekstension, retropatellar skurren, bageste skuffe, ømhed og menisktests. Også kaldet knæskade, knæsmerter, KS, menisk, korsbånd.",
   "macros": {
-    "Journalnotat": "XX knæ stabilt. Fri fleksion til bløddelsstop og fri ekstension. Ingen retropatellar skurren og ingen anslag af patella. Ingen baker cyste. Ingen smerter ved palpation af ledspalter eller sv til kollaterale ligamenter. Ingen sideløshed. Lachmann Thesallys test neg."
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "TEKST knæ stabilt. Fri fleksion til bløddelsstop og fri ekstension. Ingen retropatellar skurren og ingen anslag af patella. Ingen baker cyste. Ingen smerter ved palpation af ledspalter eller sv til kollaterale ligamenter. Ingen sideløshed. Lachmann Thesallys test neg.",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "objektiv undersøgelse – knæ"
 }

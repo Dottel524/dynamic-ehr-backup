@@ -1,7 +1,11 @@
 {
   "description": "Sygebesøg ved palliation i patientens eget hjem: sygehistorie, behandling, ønske om dødssted, funktionsniveau, hjælpemidler, bolig, netværk, økonomi, religion, smerter, kvalme, tarmfunktion og terminaltilskud. Også kaldet palliativ indsats, terminal pleje, hjemmebesøg.",
   "macros": {
-    "Journalnotat": "Sygebesøg palliation\n\nSygehistorie: XX\n\nBehandling: XX\n\nHvor vil pt gerne dø henne: XX\n\nAktuel problemstilling: XX\n\nFunktionsniveau: XX\n\nHjælpemidler: XX\n\nBoligsituation: XX\n\nNetværk: XX\n\nØkonomisk situation: XX\n\nReligion\n\nSmerter: XX\n\nKvalme: XX\n\nTarmfunktion: XX\n\nTerminaltilskud ansøgt: ja"
+    "Anamnese": "Sygebesøg palliation\n\nSygehistorie: TEKST\n",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Behandling: TEKST\n\nHvor vil pt gerne dø henne: TEKST\n\nAktuel problemstilling: TEKST\n\nFunktionsniveau: TEKST\n\nHjælpemidler: TEKST\n\nBoligsituation: TEKST\n\nNetværk: TEKST\n\nØkonomisk situation: TEKST\n\nReligion\n\nSmerter: TEKST\n\nKvalme: TEKST\n\nTarmfunktion: TEKST\n\nTerminaltilskud ansøgt: ja",
+    "Vurdering": ""
   },
   "name": "palliativt besøg eget hjem"
 }

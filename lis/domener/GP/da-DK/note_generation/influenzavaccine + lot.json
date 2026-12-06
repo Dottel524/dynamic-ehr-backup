@@ -1,7 +1,11 @@
 {
   "description": "Influenzavaccination (VaxigripTetra) givet intramuskulært uden feber eller kontraindikationer, med information om bivirkninger, samt LOT-nummer. Også kaldet influenzavaccine, flu-vaccine, vaccination.",
   "macros": {
-    "Journalnotat": "Kommer til Influenzavaccine VaxigripTetra givet i.m. Ingen febrilia el. kontraindikationer.\nPt er informeret om hyppigste og alvorlige bivirkninger og samtykker til behandling\nLOT: V4A25"
+    "Anamnese": "Kommer til Influenzavaccine VaxigripTetra givet i.m. Ingen febrilia el. kontraindikationer.\nPt er informeret om hyppigste og alvorlige bivirkninger og samtykker til behandling\nLOT: V4A25",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "influenzavaccine + lot"
 }

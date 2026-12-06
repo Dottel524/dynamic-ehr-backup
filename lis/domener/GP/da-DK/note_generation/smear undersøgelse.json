@@ -1,7 +1,11 @@
 {
   "description": "Rutinesmear: ingen gyn-gener, ikke tidligere celleforandringer, gynækologisk undersøgelse, smear taget og svar. Også kaldet celleprøve, livmoderhalskræftscreening, cervixcytologi, HPV.",
   "macros": {
-    "Journalnotat": "Smear\nKommer til rutinesmear.\nIngen gyn gener. Ikke tidligere celleforandringer\n\nGU: VVP nat. Eksploration ia. Smear tages.\n\nSvar på mail, informeret om at kontakte klinikken for svar såfremt hun ikke har hørt fra os om 14 dage"
+    "Anamnese": "Smear\nKommer til rutinesmear.\nIngen gyn gener. Ikke tidligere celleforandringer\n\nGU: VVP nat. Eksploration ia. Smear tages.\n\nSvar på mail, informeret om at kontakte klinikken for svar såfremt hun ikke har hørt fra os om 14 dage",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "smear undersøgelse"
 }

@@ -1,8 +1,11 @@
 {
   "description": "Abort (Abpro): sidste menstruation, graviditetsalder, sociale forhold, information om procedure og komplikationer ved medicinsk og kirurgisk abort, objektiv undersøgelse med urin-hCG og klamydiapodning, blanket til svangerskabsafbrydelse og ydelseskoder. Også kaldet svangerskabsafbrydelse, provokeret abort.",
   "macros": {
-    "Journalnotat": "SM 1 dag\nGA\nSoc: XX\n\nPt informeres om procedure samt hyppigste komplikationer ved medicinsk og\nkirurgisk abort i form af blødning, infektion, perforation, retineret væv samt ongoing pregnancy, accepterer.\nInformeres om muligheden for støttesamtaler ved egen læge eller evt. Mødrehjælpen.",
-    "Objektivt": "Objektiv undersøgelse\nUrin -HCG\nGU VVP nat. Uterus skønnes forstørret til\nChlamydiapodning gjort\n\nUdlevering af informationsmateriale.\nPatientønske: kirurgisk: Ja/Nej medicinsk: Ja/Nej i tvivl: XX\n\nHenvises til\nBlanket \"anmodning om svangerskabsafbrydelse\" udfyldt og medgivet patienten\n\nPlan for fremtidig prævention: XX\nOpfølgning efter abort",
+    "Anamnese": "SM 1 dag\nGA\nSoc: TEKST\n\nPt informeres om procedure samt hyppigste komplikationer ved medicinsk og\nkirurgisk abort i form af blødning, infektion, perforation, retineret væv samt ongoing pregnancy, accepterer.\nInformeres om muligheden for støttesamtaler ved egen læge eller evt. Mødrehjælpen.",
+    "Andre undersøkelser": "",
+    "Funn": "Objektiv undersøgelse\nUrin -HCG\nGU VVP nat. Uterus skønnes forstørret til\nChlamydiapodning gjort\n\nUdlevering af informationsmateriale.\nPatientønske: kirurgisk: Ja/Nej medicinsk: Ja/Nej i tvivl: TEKST\n\nHenvises til\nBlanket \"anmodning om svangerskabsafbrydelse\" udfyldt og medgivet patienten\n\nPlan for fremtidig prævention: TEKST\nOpfølgning efter abort",
+    "Tiltak": "",
+    "Vurdering": "",
     "Ydelse": "Ydelser\n0101+2143+2133+2175 + evt abortstøttesamtale ved anden konsultation"
   },
   "name": "abort – abpro"

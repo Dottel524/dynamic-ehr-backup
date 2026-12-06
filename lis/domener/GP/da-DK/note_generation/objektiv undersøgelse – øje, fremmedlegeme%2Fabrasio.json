@@ -1,8 +1,11 @@
 {
   "description": "Anamnese og objektiv undersøgelse ved fremmedlegeme eller abrasio i øjet: stivkrampevaccination, arbejdsskade, conjunctivale forandringer, øjenlåg vendt, pupiller og fluorescein. Også kaldet noget i øjet, hornhindeskade, rust i øjet.",
   "macros": {
-    "Anamnese": "Anamnese\n\nEr patienten dækket af sin stivkrampevaccine: XX\nArbejdsskade: XX",
-    "Objektivt": "Objektiv undersøgelse: XX\nConjunktivale forandringer: Ja/Nej Fremmedlegemer: XX\nØjenlåg vendt: XX\nPupiller egale med nat reaktion for lys. Frie øjenbevægelser H konfiguration.\nVisus: XX\nFarves med flourescein: XX\n\nVed mindre abrasio kan der gives 1 dr. kloramfenikol og anlægges øjenklap og gives recept på Kloramfenikol x 4 i 3-5 dage.\nSmertevarsel\nVed større abrasio involverende cornea kontrol ved øjenlæge"
+    "Anamnese": "Anamnese\n\nEr patienten dækket af sin stivkrampevaccine: TEKST\nArbejdsskade: TEKST",
+    "Andre undersøkelser": "",
+    "Funn": "Objektiv undersøgelse: TEKST\nConjunktivale forandringer: Ja/Nej Fremmedlegemer: TEKST\nØjenlåg vendt: TEKST\nPupiller egale med nat reaktion for lys. Frie øjenbevægelser H konfiguration.\nVisus: TEKST\nFarves med flourescein: TEKST\n\nVed mindre abrasio kan der gives 1 dr. kloramfenikol og anlægges øjenklap og gives recept på Kloramfenikol x 4 i 3-5 dage.\nSmertevarsel\nVed større abrasio involverende cornea kontrol ved øjenlæge",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "objektiv undersøgelse – øje, fremmedlegeme/abrasio"
 }

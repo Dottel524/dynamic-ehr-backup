@@ -1,7 +1,11 @@
 {
   "description": "Allergikonsultation: symptomer og tidspunkt, varighed, familiær disposition, husdyr, astma, tidligere allergimedicin og planlagte undersøgelser. Også kaldet allergi, høfeber, fødevareallergi, priktest, allergiudredning.",
   "macros": {
-    "Journalnotat": "Allergikonsultation\n\nSymptomer, hvilke og hvornår: XX\nVarighed: XX\nFamiliære dispositioner/husdyr: XX\nAstma/lfu: XX\nHar du prøvet allergimedicin/effekt: XX\n\nevt lab (særligt hvis der skal hyposensibiliseres)\n\nInfo om astma-allergi.dk og pollental- app\n\nKrydsreaktioner, kan henvise til: XX\nhttps://www.astma-allergi.dk/viden-om/allergi/fodevareallergi/hvad-skal-du-undga/frugt-gront-og-krydderier/\n\nInstruks for medicinsk behandling af luftvejsallergi ligger under \"fagligt\"."
+    "Anamnese": "Allergikonsultation\n\nSymptomer, hvilke og hvornår: TEKST\nVarighed: TEKST\nFamiliære dispositioner/husdyr: TEKST\nAstma/lfu: TEKST\nHar du prøvet allergimedicin/effekt: TEKST\n\nevt lab (særligt hvis der skal hyposensibiliseres)\n\nInfo om astma-allergi.dk og pollental- app\n\nKrydsreaktioner, kan henvise til: TEKST\nhttps://www.astma-allergi.dk/viden-om/allergi/fodevareallergi/hvad-skal-du-undga/frugt-gront-og-krydderier/\n\nInstruks for medicinsk behandling af luftvejsallergi ligger under \"fagligt\".",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "allergiudredning"
 }

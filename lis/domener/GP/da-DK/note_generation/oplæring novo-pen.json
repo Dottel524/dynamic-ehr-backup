@@ -1,7 +1,11 @@
 {
   "description": "Patient kommer til oplæring i injektion med Novopen (insulin eller anden injektionsbehandling): præparat, pen og nåle, instruktion og første injektion. Også kaldet insulinpen, injektionsoplæring, diabetes, GLP-1.",
   "macros": {
-    "Journalnotat": "Patient kommer til oplæring i injektion med Novopen. Præparat: XX\nPatient medbringer pen og nåle til første injektion.\n\nInstrueres i pen, klargøring og teknik ved injektion, herunder hvor der kan injiceres og bortskaffelse af nål/pen.\nKlargører og injicerer i første omgang med demo-pen i \"stikpude\", efterfølgende klargører pts egen pen og første injektion gives i maveskind under observation.\nInstrueres i hyppighed, evt. optitrering og sikres at pt føler sig klar til næste injektion hjemme.\nSikrer at pt ved hvor de kan finde oplysninger om injektionsteknik. Udleverer evt pjece.\nOpfølgende tid gives ved behov."
+    "Anamnese": "Patient kommer til oplæring i injektion med Novopen. Præparat: TEKST\nPatient medbringer pen og nåle til første injektion.\n\nInstrueres i pen, klargøring og teknik ved injektion, herunder hvor der kan injiceres og bortskaffelse af nål/pen.\nKlargører og injicerer i første omgang med demo-pen i \"stikpude\", efterfølgende klargører pts egen pen og første injektion gives i maveskind under observation.\nInstrueres i hyppighed, evt. optitrering og sikres at pt føler sig klar til næste injektion hjemme.\nSikrer at pt ved hvor de kan finde oplysninger om injektionsteknik. Udleverer evt pjece.\nOpfølgende tid gives ved behov.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "oplæring novo-pen"
 }

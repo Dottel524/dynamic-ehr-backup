@@ -1,8 +1,11 @@
 {
   "description": "Udredning ved mistanke om reaktiv artritis: anamnese, strep A, afføringsprøver (campylobakter, yersinia, salmonella, shigella), urin Chlamydia/gonore og paraklinik (hgb, crp). Også kaldet postinfektiøs ledbetændelse, ledsmerter efter infektion.",
   "macros": {
-    "Anamnese": "Anamnese: XX\n\nstrep A\nAfføringsprøver: (campylobakter, yersenia, salmonella, shigella)\nurin Chlamydia/gonore\n\nparaklinisk: hgb, crp, leuc + diff, urat,kreatinin, ALAT, basisk fosfat.  (crp kan være trecifret)\n\nTag ikke HLAB27 (sjældent indiceret)\n\nForløb: spontan bedring efter 3-12 mdr\nbetydelig recidiv risiko (50%)\n15-30 % får kronisk artritis eller sacroilitis\n\nBehandl: XX\nNSAID, lindrende ledtømning, steroidinjektioner, MTX\n\nViral artritis: XX\nParvovirus (hyppig)\nHAV,HBV, HCV\nRubella / parotitis\nborrelia\nEBV\nHIV\nAdenovirus og coxsackie\nCMV og HSV er sjældne årsager",
-    "Journalnotat": "Oftest 20-40 årige"
+    "Anamnese": "Oftest 20-40 årige\nAnamnese: TEKST\n\nstrep A\nAfføringsprøver: (campylobakter, yersenia, salmonella, shigella)\nurin Chlamydia/gonore\n\nparaklinisk: hgb, crp, leuc + diff, urat,kreatinin, ALAT, basisk fosfat.  (crp kan være trecifret)\n\nTag ikke HLAB27 (sjældent indiceret)\n\nForløb: spontan bedring efter 3-12 mdr\nbetydelig recidiv risiko (50%)\n15-30 % får kronisk artritis eller sacroilitis\n\nBehandl: TEKST\nNSAID, lindrende ledtømning, steroidinjektioner, MTX\n\nViral artritis: TEKST\nParvovirus (hyppig)\nHAV,HBV, HCV\nRubella / parotitis\nborrelia\nEBV\nHIV\nAdenovirus og coxsackie\nCMV og HSV er sjældne årsager",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "reaktiv artritis"
 }

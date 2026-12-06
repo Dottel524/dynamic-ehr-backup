@@ -1,7 +1,11 @@
 {
   "description": "Psykisk anamnese: udfordring, disposition og symptomer på OCD, ADHD, spiseforstyrrelse, depression, angst og selvskade. Også kaldet psykiatrisk udredning, psyke, mental sundhed.",
   "macros": {
-    "Journalnotat": "Udfordring: XX\n\ndisp: XX\n\nOCD symptomer: XX\nADHD symptomer: XX\nspiseforstyrrelsessymptomer: XX\ndepressive symptomer: XX\nangstsymptomer: XX\nselvskade: XX\n\nTobak: XX\nalkohol: XX\nstoffer: XX"
+    "Anamnese": "Udfordring: TEKST\n\ndisp: TEKST\n\nOCD symptomer: TEKST\nADHD symptomer: TEKST\nspiseforstyrrelsessymptomer: TEKST\ndepressive symptomer: TEKST\nangstsymptomer: TEKST\nselvskade: TEKST\n\nTobak: TEKST\nalkohol: TEKST\nstoffer: TEKST",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "psykisk – anamnese (ocd/adhd/spiseforstyrrelse/depression/angst/selvskade)"
 }

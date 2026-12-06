@@ -1,7 +1,11 @@
 {
   "description": "Receptfornyelse af afhængighedsskabende medicin ved sygeplejerske: indikation og behandlingsplan fra resumé, årskontrol, VAS, compliance og aftaler. Også kaldet vanedannende medicin, opioider, sovemedicin, receptfornyelse.",
   "macros": {
-    "Journalnotat": "Indikation og behandlingsplan fremgår af resume.\nDato for næste årskontrol ved læge fremgår af resume.\nVAS 1-10: XX\nPt overholder dosering og er ikke motiveret for udtrapning.\n\nRecept XX fornyes XX stk.\nNæste opfølgning:: XX"
+    "Anamnese": "Indikation og behandlingsplan fremgår af resume.\nDato for næste årskontrol ved læge fremgår af resume.\nVAS 1-10: TEKST\nPt overholder dosering og er ikke motiveret for udtrapning.\n\nRecept TEKST fornyes 00 stk.\nNæste opfølgning:: TEKST",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "receptfornyelse – afhængighedsskabende medicin ved sygeplejerske"
 }

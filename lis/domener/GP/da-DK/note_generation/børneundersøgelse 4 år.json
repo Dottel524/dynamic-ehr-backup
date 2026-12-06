@@ -1,9 +1,10 @@
 {
   "description": "Børneundersøgelse ved 4 år: sygdomme siden sidst, samspil i familien, psykomotorisk udvikling, objektiv undersøgelse (øjne, ører, mund, columna, abdomen, genitalia, fødder), vurdering og plan. Også kaldet 4-års undersøgelse, børnecheck.",
   "macros": {
-    "Journalnotat": "Børneundersøgelse 4 år\n\nIngen væsentlige sygdomme siden sidst. Godt samspil i familien. Alderssvarende psykomotorisk udvikling (god balance, gang og finmotorik,  sætningsdannelse, kender vanlige farver, renlig).",
-    "Objektivt": "Obj: God AT.\nØjne: Ingen skelen. Fixerede og koordinerede øjenbevægelser. Normal rød refleks uden tegn til  kataract/retinoblastom\nVisus på snellens børnetavle.\nOto: ia\nCO: ia,\nSt p et c: ia\nAbd: ia\nYdre gen.: testes i scrotum",
-    "Plan": "plan: D-vitamin: 5-10ug dgl oktober til og med april.",
+    "Anamnese": "Børneundersøgelse 4 år\n\nIngen væsentlige sygdomme siden sidst. Godt samspil i familien. Alderssvarende psykomotorisk udvikling (god balance, gang og finmotorik,  sætningsdannelse, kender vanlige farver, renlig).",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: God AT.\nØjne: Ingen skelen. Fixerede og koordinerede øjenbevægelser. Normal rød refleks uden tegn til  kataract/retinoblastom\nVisus på snellens børnetavle.\nOto: ia\nCO: ia,\nSt p et c: ia\nAbd: ia\nYdre gen.: testes i scrotum",
+    "Tiltak": "plan: D-vitamin: 5-10ug dgl oktober til og med april.",
     "Vurdering": "V: fin trivsel\n\nIkke allergi overfor æg (kontraindikation for MFR).\nMFR II\nInformation om bivirkninger"
   },
   "name": "børneundersøgelse 4 år"

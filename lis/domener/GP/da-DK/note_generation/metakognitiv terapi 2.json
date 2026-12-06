@@ -1,9 +1,11 @@
 {
   "description": "Metakognitiv terapi, samtale 2: aktuelt siden sidst, introduktion til afkoblet opmærksomhed, associationsøvelse, kuglepenøvelse, rudeøvelse og plan. Også kaldet MCT, metakognitiv samtale 2.",
   "macros": {
-    "Anamnese": "Aktuelt/ siden sidst: XX\n\nIntro afkoblet opmærksomhed.\nAssociationsøvelse: XX\nKuglepenøvelse: XX\nRudeøvelse: XX",
-    "Journalnotat": "Metakognitiv Terapi Samtale 2",
-    "Plan": "Konklusion/ plan: XX"
+    "Anamnese": "Metakognitiv Terapi Samtale 2\nAktuelt/ siden sidst: TEKST\n\nIntro afkoblet opmærksomhed.\nAssociationsøvelse: TEKST\nKuglepenøvelse: TEKST\nRudeøvelse: TEKST",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Konklusion/ plan: TEKST",
+    "Vurdering": ""
   },
   "name": "metakognitiv terapi 2"
 }

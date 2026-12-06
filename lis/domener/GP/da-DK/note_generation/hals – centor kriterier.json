@@ -1,7 +1,11 @@
 {
   "description": "Vurdering af ondt i halsen efter Centor-kriterier (feber, belægninger, ømme halsglandler, fravær af hoste) og beslutning om strep A-test og behandling. Også kaldet halsbetændelse, tonsillit, Centor-score.",
   "macros": {
-    "Journalnotat": "•Feber over 38,5° C (1 point)\n•Rødmen af tonsiller og belægninger (1 point)\n•Angulær lymfadenit (1 point)\n•Ikke hoste (1 point)\n•Alder under 3 år (-1 point), 3-14 år (1 point), 15-44 år (0 point) over 45 år (-1 point)"
+    "Anamnese": "•Feber over 38,5° C (1 point)\n•Rødmen af tonsiller og belægninger (1 point)\n•Angulær lymfadenit (1 point)\n•Ikke hoste (1 point)\n•Alder under 3 år (-1 point), 3-14 år (1 point), 15-44 år (0 point) over 45 år (-1 point)",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "hals – centor kriterier"
 }

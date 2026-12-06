@@ -1,8 +1,11 @@
 {
   "description": "Anamnese og objektiv undersøgelse ved lændesmerter: udstrålende smerter, nedsat kraft, føleforstyrrelser, gangfunktion, bevægelighed, bankeømhed og neurologi. Også kaldet lumbago, rygsmerter, hekseskud, lændeområdet.",
   "macros": {
-    "Journalnotat": "Ingen udstrålende smerter, nedsat kraft eller føleforstyrrelser\nIngen feber",
-    "Objektivt": "Obj: XX\nGår upåvirket.\nColumna normal/fri bevægelighed v alle plan\nIngen bankeømhed over processus spinosi lumbalt.\nNormal kraft, sensibilitet og reflekser på UE bilat.\nLaseque negativ bilat"
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ingen udstrålende smerter, nedsat kraft eller føleforstyrrelser\nIngen feber\nObj: TEKST\nGår upåvirket.\nColumna normal/fri bevægelighed v alle plan\nIngen bankeømhed over processus spinosi lumbalt.\nNormal kraft, sensibilitet og reflekser på UE bilat.\nLaseque negativ bilat",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "objektiv undersøgelse – ryg, lændesmerter"
 }

@@ -1,8 +1,11 @@
 {
   "description": "Halvårlig kontrol af patient med ADHD/ADD i medicinsk behandling: effekt af medicin, compliance, bivirkninger (søvn, appetit, tics), tobak, alkohol, FMK-afstemning og receptfornyelse. Også kaldet ADHD-kontrol, centralstimulerende medicin, medicinkontrol.",
   "macros": {
-    "Journalnotat": "½ års kontrol - ADHD/ADD\n\nEffekt af medicin: god\nComliance: god\nBivirkninger: nej (fx søvn, appetit, tics)\n\nTobak/snus/hårde stoffer: nej\nalkohol: under SST anbefalinger",
-    "Objektivt": "obj\nBT/Vægt: se paraklinik\n\nFMK afstemmes.\nRecept fornyes til 2x3 mdr (fremdateret efter 3 mdr)"
+    "Anamnese": "½ års kontrol - ADHD/ADD\n\nEffekt af medicin: god\nComliance: god\nBivirkninger: nej (fx søvn, appetit, tics)\n\nTobak/snus/hårde stoffer: nej\nalkohol: under SST anbefalinger",
+    "Andre undersøkelser": "",
+    "Funn": "obj\nBT/Vægt: se paraklinik\n\nFMK afstemmes.\nRecept fornyes til 2x3 mdr (fremdateret efter 3 mdr)",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "adhd/add – ½ års kontrol"
 }

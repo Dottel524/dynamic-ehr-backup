@@ -1,7 +1,11 @@
 {
   "description": "Blokade i skulder: sterilt, tre gange afspritning og no-touch teknik, injektion af Depomedrol og xylocain, information om bivirkninger og opfølgning. Også kaldet skulderblokade, steroidinjektion, subacromial injektion.",
   "macros": {
-    "Journalnotat": "Efter tre gange afspritning og steril no-touch teknik injiceres\nder 0,5-1 ml Depomedrol 40 mg/ml og 4 ml xylocain 10 mg/ml i hø skulder fra bagre adgang.\n\nPatienten er  informeret om forventet effekt og bivirkningsrisiko, herunder\nflushing,varmefornemmelse,rødme i ansigt,søvnbesvær, pigmenttab på\ninjektionssted,fordybning i huden på injektionssted, infektioner.\n\nKan starte på lette øvelser om 2-3 dage"
+    "Anamnese": "Efter tre gange afspritning og steril no-touch teknik injiceres\nder 0,5-1 ml Depomedrol 40 mg/ml og 4 ml xylocain 10 mg/ml i hø skulder fra bagre adgang.\n\nPatienten er  informeret om forventet effekt og bivirkningsrisiko, herunder\nflushing,varmefornemmelse,rødme i ansigt,søvnbesvær, pigmenttab på\ninjektionssted,fordybning i huden på injektionssted, infektioner.\n\nKan starte på lette øvelser om 2-3 dage",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "blokade skulder"
 }

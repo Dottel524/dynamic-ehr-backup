@@ -1,7 +1,11 @@
 {
   "description": "Anlæggelse af spiral (hormon- eller kobberspiral): urin-hCG, CT-test, sterilt og ukompliceret oplæg i kavitet (cm), blødning, information om bivirkninger og kontrol. Også kaldet IUD, hormonspiral, Kyleena, Mirena, kobberspiral.",
   "macros": {
-    "Journalnotat": "Kommer til oplægning af XX\nUrin Hcg\nCT test - svar på mail\nAnlægges ukompliceret med steril teknik i XX cm dyb kavitet.\nBlødning: XX\n\nInfo om kontakt ved feber fortsat blødning og vedvarende smerter uden effekt af panodil og ipren og at der kan forekomme pletblødning den første uges tid efter oplægning af spiralen. I denne periode frarådes samleje, brug af tampon samt karbad og badning i svømmehal\nInden oplægning informeret om bivirkninger, risiko for infektion blødning og meget lille risiko for perforation. Frarådes brug af menstruationskop\nKommer om 3 mdr til kontrol"
+    "Anamnese": "Kommer til oplægning af TEKST\nUrin Hcg\nCT test - svar på mail\nAnlægges ukompliceret med steril teknik i 00 cm dyb kavitet.\nBlødning: TEKST\n\nInfo om kontakt ved feber fortsat blødning og vedvarende smerter uden effekt af panodil og ipren og at der kan forekomme pletblødning den første uges tid efter oplægning af spiralen. I denne periode frarådes samleje, brug af tampon samt karbad og badning i svømmehal\nInden oplægning informeret om bivirkninger, risiko for infektion blødning og meget lille risiko for perforation. Frarådes brug af menstruationskop\nKommer om 3 mdr til kontrol",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "spiral – anlæggelse"
 }

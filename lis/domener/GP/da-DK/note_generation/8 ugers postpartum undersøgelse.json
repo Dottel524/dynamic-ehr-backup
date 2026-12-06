@@ -1,8 +1,11 @@
 {
   "description": "8 ugers efterfødselsundersøgelse (postpartum): fødselsforløb, mor-barn-forhold, amning, inkontinens, depression, prævention, objektiv undersøgelse (AT, BT, evt. Hb og HbA1c). Også kaldet efterfødselsundersøgelse, barselskontrol, postpartum.",
   "macros": {
-    "Journalnotat": "Postpartum undersøgelse.\n\nFødselsforløb: ukompliceret.\nMor-barn forhold godt. Amning veletableret.\nIngen inkontinens. Ingen depression. Ingen stofskifte symptomer post partum\nSamliv/prævention",
-    "Objektivt": "Obj: AT god.\nBT: XX  Hb: ved symptomer og stor blødning under fødsel\nHba1c ved gestationel diabetes\n\nGU: VVP ia. Uterus velkontraheret. Knibefunktion god.\n\nRåd om knibeøvelser.\nPlan prævention: XX"
+    "Anamnese": "Postpartum undersøgelse.\n\nFødselsforløb: ukompliceret.\nMor-barn forhold godt. Amning veletableret.\nIngen inkontinens. Ingen depression. Ingen stofskifte symptomer post partum\nSamliv/prævention",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: AT god.\nBT: TEKST  Hb: ved symptomer og stor blødning under fødsel\nHba1c ved gestationel diabetes\n\nGU: VVP ia. Uterus velkontraheret. Knibefunktion god.\n\nRåd om knibeøvelser.\nPlan prævention: TEKST",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "8 ugers postpartum undersøgelse"
 }

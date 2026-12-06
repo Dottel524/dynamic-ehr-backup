@@ -1,13 +1,11 @@
 {
   "description": "Ortostatisk blodtryksmåling: 5 minutters hvile liggende, BT og puls liggende og efter at patienten har rejst sig (umiddelbart og efter 1 og 3 minutter). Også kaldet ortostatisk hypotension, svimmelhed ved at rejse sig, BT liggende-stående.",
   "macros": {
-    "Anamnese": "Symptomer: XX\nBT: XX/XX",
-    "Anamnese (2)": "Symptomer: XX\nBT: XX/XX",
-    "Anamnese (3)": "Symptomer: XX\nBT: XX/XX\nP: XX\n\nFortsætter så længe BT falder (kan være > 10 min) - afsluttes hvis pt bliver dårlig.",
-    "Journalnotat": "Ortostatisk blodtryksmåling: XX\nUr til tidstagning\n5 minutters hvile i liggende stilling.\nBT i liggende - rejser\nBT: XX/XX",
-    "Plan": "P:\n\n1. BT umiddelbart efter pt har rejst sig: XX",
-    "Plan (2)": "P:\n\n2. BT - 3 min senere",
-    "Plan (3)": "P:\n\n3. BT - 3 min efter 2. BT."
+    "Anamnese": "Ortostatisk blodtryksmåling: TEKST\nUr til tidstagning\n5 minutters hvile i liggende stilling.\nBT i liggende - rejser\nBT: 000/00\nSymptomer: TEKST\nBT: 000/00\nSymptomer: TEKST\nBT: 000/00\nSymptomer: TEKST\nBT: 000/00\nP: TEKST\n\nFortsætter så længe BT falder (kan være > 10 min) - afsluttes hvis pt bliver dårlig.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "P:\n\n1. BT umiddelbart efter pt har rejst sig: TEKST\nP:\n\n2. BT - 3 min senere\nP:\n\n3. BT - 3 min efter 2. BT.",
+    "Vurdering": ""
   },
   "name": "blodtryk – ortostatisk måling"
 }

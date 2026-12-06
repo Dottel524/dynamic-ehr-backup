@@ -1,7 +1,11 @@
 {
   "description": "Information til patient om Kyleena spiral: tre effekter (prævention, mindre blødning, mindre menstruationssmerter), bivirkninger, tegn på infektion og opfølgning. Også kaldet hormonspiral, IUD, spiral, prævention.",
   "macros": {
-    "Journalnotat": "Pt er informeret om at Kyleena spiral har tre effekter: prævention, reducerer blødningsmængde, og menstruationssmerter.\nPt er informeret om at der er en tilvænningsperiode på 3-6 måneder.\nI denne periode kan patienten opleve perioder med små brunlige udflåd, uro i underlivet.\nEfter et års brug vil ca 20% opleve blødningsfrihed og de fleste patienter mindre blødning."
+    "Anamnese": "Pt er informeret om at Kyleena spiral har tre effekter: prævention, reducerer blødningsmængde, og menstruationssmerter.\nPt er informeret om at der er en tilvænningsperiode på 3-6 måneder.\nI denne periode kan patienten opleve perioder med små brunlige udflåd, uro i underlivet.\nEfter et års brug vil ca 20% opleve blødningsfrihed og de fleste patienter mindre blødning.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "spiral – information om kyleena"
 }

@@ -1,8 +1,11 @@
 {
   "description": "Barn med feber: varighed, spiser og drikker, våde bleer, vaccinationsprogram, objektiv undersøgelse (TP, RF, puls, almentilstand, hud, ører, svælg, lunger) og information til forældre. Også kaldet feber hos børn, febrilia, sygt barn.",
   "macros": {
-    "Journalnotat": "Febrile børn\n\nFeber siden . Spiser og drikker. Våde bleer. Opmærksom. Kan afledes.\nFulgt vaccinationsprogram.",
-    "Objektivt": "Obj.: XX\nVærdier TP RF Puls\nAlment helt upåvirket. Fin kontakt. Fri resp uden indtrækninger. Pæne farver.\nVarm og tør. Normohyd med nat kapillær respons centralt. Ej NRS. Hud ingen\nudslæt.\nOto: XX\nCO: ingen øget rødme, tonsilsvulst eller belægninger.\nCollum: ingen adenit. Stet c.+ p. : ia.\nAbd.: Blødt og uømt. Frie nyreloger.\nKonklusion\nPlan"
+    "Anamnese": "Febrile børn\n\nFeber siden . Spiser og drikker. Våde bleer. Opmærksom. Kan afledes.\nFulgt vaccinationsprogram.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj.: TEKST\nVærdier TP RF Puls\nAlment helt upåvirket. Fin kontakt. Fri resp uden indtrækninger. Pæne farver.\nVarm og tør. Normohyd med nat kapillær respons centralt. Ej NRS. Hud ingen\nudslæt.\nOto: TEKST\nCO: ingen øget rødme, tonsilsvulst eller belægninger.\nCollum: ingen adenit. Stet c.+ p. : ia.\nAbd.: Blødt og uømt. Frie nyreloger.\nKonklusion\nPlan",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "febrile børn"
 }

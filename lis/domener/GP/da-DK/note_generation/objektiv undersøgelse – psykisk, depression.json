@@ -1,7 +1,11 @@
 {
   "description": "Objektiv psykisk undersøgelse ved depression: fremtoning, mimik, psykomotorik, stemningsleje, reaktivitet, tankeindhold og suicidalrisiko. Også kaldet depressionsundersøgelse, psyk objektivt, stemningsleje.",
   "macros": {
-    "Journalnotat": "Venlig imødekommende, nat mimik/psykomotorik og medsving i samtalen.\nNat stemningsleje. Ikke globalt nedtrykt.\nNaturlig reaktivitet og variabelt stemningsleje - kan glæde sig og har gode dage\nNat tankegang uden tankeforstyrrelser eller øvrige produktive psykotiske symptomer.\nSuicidalrisiko ikke øget"
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Venlig imødekommende, nat mimik/psykomotorik og medsving i samtalen.\nNat stemningsleje. Ikke globalt nedtrykt.\nNaturlig reaktivitet og variabelt stemningsleje - kan glæde sig og har gode dage\nNat tankegang uden tankeforstyrrelser eller øvrige produktive psykotiske symptomer.\nSuicidalrisiko ikke øget",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "objektiv undersøgelse – psykisk, depression"
 }

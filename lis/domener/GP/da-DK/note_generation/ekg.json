@@ -1,7 +1,11 @@
 {
   "description": "EKG: sinusrytme og frekvens, ingen belastning, iskæmi eller blok. Også kaldet hjertekardiogram, rytmeanalyse, elektrokardiogram.",
   "macros": {
-    "Journalnotat": "EKG med SR frekvens XX\nIngen belastning/iskæmi eller blok"
+    "Anamnese": "EKG med SR frekvens TEKST\nIngen belastning/iskæmi eller blok",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "ekg"
 }

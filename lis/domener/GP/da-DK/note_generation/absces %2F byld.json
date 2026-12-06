@@ -1,9 +1,11 @@
 {
   "description": "Patient med absces (byld): hvor og hvor længe, afebril, første gang, ingen disposition, undersøgelse, incision og information. Også kaldet bylder, bakteriel infektion i huden, furunkel.",
   "macros": {
-    "Journalnotat": "Abscess i XX  siden",
-    "Objektivt": "Obj afebril.\n1.gang. ingen disp.",
-    "Objektivt (2)": "Obj: AT god.\nStørrelse fluktuation\n\nLokalbedøvelse m xylokain + adrenalin. Absces incideres, tømmes for pus. podning ttil d+r. Kavitet gennemgåes med skarpske og septa nedbrydes. Skylles til klart skyllevand med NaCl og kavitet udtamponeres med meche.\n\nSmertestillende Rp. ibumetin 400mg x 3 + pcm 1 g x 3-4\nMeche fjernes imorgen. dgl. skyl med bruser x 2 + sæbe + klorhexidin. igen ved tegn på recidiv."
+    "Anamnese": "Abscess i TEKST  siden",
+    "Andre undersøkelser": "",
+    "Funn": "Obj afebril.\n1.gang. ingen disp.\nObj: AT god.\nStørrelse fluktuation\n\nLokalbedøvelse m xylokain + adrenalin. Absces incideres, tømmes for pus. podning ttil d+r. Kavitet gennemgåes med skarpske og septa nedbrydes. Skylles til klart skyllevand med NaCl og kavitet udtamponeres med meche.\n\nSmertestillende Rp. ibumetin 400mg x 3 + pcm 1 g x 3-4\nMeche fjernes imorgen. dgl. skyl med bruser x 2 + sæbe + klorhexidin. igen ved tegn på recidiv.",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "absces / byld"
 }

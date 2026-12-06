@@ -1,8 +1,11 @@
 {
   "description": "Initial spirometri ved mistanke om KOL: teknik, FVC og FEV1 (forventet/LLN, % af forventet), FEV1/FVC og plan med reversibilitetstest. Også kaldet lungefunktion, spirometri, KOL-diagnostik.",
   "macros": {
-    "Journalnotat": "Initialspirometri: XX\nTeknik ved spirometri: XX\nFVC: XX (forventet: XX /LLN: XX) XX % af forventet\nFEV1: XX (forventet: XX /LLN: XX) XX % af forventet\nFEV1/FVC i %:\n\nInitialspirometri: mistanke om Kol hvis FEV1: < 80% eller FEV1/FVS: < 75%",
-    "Plan": "Plan:\n- På mistanke om KOL: ny tid til spirometri med reversabilitetstest snarest, ved pneumoni dog vente 6-8 uger"
+    "Anamnese": "Initialspirometri: TEKST\nTeknik ved spirometri: TEKST\nFVC: 0,0 (forventet: 0,0 /LLN: TEKST) 00 % af forventet\nFEV1: 0,0 (forventet: 0,0 /LLN: TEKST) 00 % af forventet\nFEV1/FVC i %:\n\nInitialspirometri: mistanke om Kol hvis FEV1: < 80% eller FEV1/FVS: < 75%",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Plan:\n- På mistanke om KOL: ny tid til spirometri med reversabilitetstest snarest, ved pneumoni dog vente 6-8 uger",
+    "Vurdering": ""
   },
   "name": "kol – initial spirometri"
 }

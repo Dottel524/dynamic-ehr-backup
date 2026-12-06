@@ -1,8 +1,11 @@
 {
   "description": "Henvisning af par til fertilitetsbehandling med fokus på manden: anamnese og baggrund, undersøgelser og henvisningsplan. Også kaldet barnløshed, ufrivillig barnløshed, sædundersøgelse, fertilitetsklinik.",
   "macros": {
-    "Journalnotat": "Infertilitet - henvisning til fertilitetsbehandling (mand)\nUhonoreret gravidtitetsønske gn.: XX\nBarn/graviditet med tidligere partner: XX\nRelevante kroniske sygdomme: XX\nPartners cpr.nr.",
-    "Plan": "Plan: XX\nRp infertilitetspakke (mand) BP+ sædprøve lægges på hotel.\nHIV/HEP (<2 år gl.)\nUdlevering af info vedr udførelse af sædprøve (e-kons kopieret ind fra fagligt).\nRp urin CT/GK\nFMK ajourføres\n\nVed svært nedsat sædkvalitet, bør parret henv. til hospitalsregi med mulighed for IVF eller ICSI. Ellers kan henvises til fertilitetsbehandling ved fertilitetsklinik (refhost: gyn)."
+    "Anamnese": "Infertilitet - henvisning til fertilitetsbehandling (mand)\nUhonoreret gravidtitetsønske gn.: TEKST\nBarn/graviditet med tidligere partner: TEKST\nRelevante kroniske sygdomme: TEKST\nPartners cpr.nr.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Plan: TEKST\nRp infertilitetspakke (mand) BP+ sædprøve lægges på hotel.\nHIV/HEP (<2 år gl.)\nUdlevering af info vedr udførelse af sædprøve (e-kons kopieret ind fra fagligt).\nRp urin CT/GK\nFMK ajourføres\n\nVed svært nedsat sædkvalitet, bør parret henv. til hospitalsregi med mulighed for IVF eller ICSI. Ellers kan henvises til fertilitetsbehandling ved fertilitetsklinik (refhost: gyn).",
+    "Vurdering": ""
   },
   "name": "infertilitet – henvisning til fertilitetsbehandling (mand)"
 }

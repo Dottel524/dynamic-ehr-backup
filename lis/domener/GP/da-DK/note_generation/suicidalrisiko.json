@@ -1,7 +1,11 @@
 {
   "description": "Vurdering af suicidalrisiko: patienten huser selvmordstanker, men tager afstand fra at handle på dem, og aftale om at søge hjælp ved presserende tanker. Også kaldet selvmordstanker, selvmordsrisiko, psykisk krise.",
   "macros": {
-    "Journalnotat": "Huser selvmordstanker men tager på troværdigvis afstand fra at handle på disse.\nVed presserende selvmordstanker aftales at pt henvender sig til os i klinikken, nærmeste pårørende eller psykiatrisk modtagelse.\nVurderes ej svært depressiv og uden øget suicidal risiko."
+    "Anamnese": "Huser selvmordstanker men tager på troværdigvis afstand fra at handle på disse.\nVed presserende selvmordstanker aftales at pt henvender sig til os i klinikken, nærmeste pårørende eller psykiatrisk modtagelse.\nVurderes ej svært depressiv og uden øget suicidal risiko.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "suicidalrisiko"
 }

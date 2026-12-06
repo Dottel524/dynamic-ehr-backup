@@ -1,7 +1,11 @@
 {
   "description": "Resultat af lungefunktionsundersøgelse: FVC, FEV1 og FEV1/FVC før og efter reversibilitetstest med stigning i procent. Også kaldet spirometri, lungefunktionsmåling, reversibilitet.",
   "macros": {
-    "Journalnotat": "FVC: XX ( XX - XX ) %\nFEV1: XX ( XX - XX ) %\nFEV1/FVC: XX\nPost\nFVC: XX ( XX - XX ) % - stigning på XX %\nFEV1: XX ( XX - XX ) % - stigning på XX %\nFEV1/FVC: XX\n\nEvt tidligere LUFU: XX"
+    "Anamnese": "FVC: 0,0 ( 00 - 00 ) %\nFEV1: 0,0 ( 00 - 00 ) %\nFEV1/FVC: 0,0\nPost\nFVC: 0,0 ( 00 - 00 ) % - stigning på 00 %\nFEV1: 0,0 ( 00 - 00 ) % - stigning på 00 %\nFEV1/FVC: 0,0\n\nEvt tidligere LUFU: TEKST",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "lungefunktion"
 }

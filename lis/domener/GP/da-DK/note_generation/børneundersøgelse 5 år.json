@@ -1,8 +1,10 @@
 {
   "description": "Børneundersøgelse ved 5 år: sygdomme siden sidst, samspil, psykomotorisk udvikling, objektiv undersøgelse (øjne, visus, ører, mund og tænder, columna, thorax, abdomen, genitalia, fødder), vurdering og vaccination. Også kaldet 5-års undersøgelse, børnecheck.",
   "macros": {
-    "Journalnotat": "Børneundersøgelse 5 år\n\nIngen væsentlige sygdomme siden sidst. Godt samspil med omgivelser.\nAldersvarende psykomotorisk udvikling (renlig, sætningsdannelse, fri gang og god finmotorik).",
-    "Objektivt": "Obj: God AT.\nØjne: ia, ingen skelen\nVisus på snellens børnetavle.\nOto: ia\nCO: ia, tandstatus god.\nColumna: normale krumninger, ikke skoliose\nSt c et p: ia\nAbd.: ia\nYdre gen.: testes i scrotum\nFødder: ingen platfodhed.\nAldersvarende motorik.",
+    "Anamnese": "Børneundersøgelse 5 år\n\nIngen væsentlige sygdomme siden sidst. Godt samspil med omgivelser.\nAldersvarende psykomotorisk udvikling (renlig, sætningsdannelse, fri gang og god finmotorik).",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: God AT.\nØjne: ia, ingen skelen\nVisus på snellens børnetavle.\nOto: ia\nCO: ia, tandstatus god.\nColumna: normale krumninger, ikke skoliose\nSt c et p: ia\nAbd.: ia\nYdre gen.: testes i scrotum\nFødder: ingen platfodhed.\nAldersvarende motorik.",
+    "Tiltak": "",
     "Vurdering": "V: fin trivsel\n\nVaccination. Info vedr biv."
   },
   "name": "børneundersøgelse 5 år"

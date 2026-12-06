@@ -1,7 +1,11 @@
 {
   "description": "Kort neurologisk undersøgelse: Romberg, finger-næse-forsøg, kranienerver og liniegang. Også kaldet neurologi kort, neurostatus.",
   "macros": {
-    "Journalnotat": "Neurologisk und. Romberg neg, normal fnf, intakte kranienerver, normal liniegang"
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Neurologisk und. Romberg neg, normal fnf, intakte kranienerver, normal liniegang",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "objektiv undersøgelse – neurologisk undersøgelse, kort"
 }

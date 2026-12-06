@@ -1,7 +1,11 @@
 {
   "description": "Objektiv undersøgelse ved obs discusprolaps: columna, bevægelighed, bankeømhed, Lasegue og neurologi i underekstremiteterne. Også kaldet iskias, lændesmerter, rygsmerter, diskusprolaps.",
   "macros": {
-    "Journalnotat": "Columna: fri bev. ingen bankeømhed af proc. spinosi. Neg lasegue. UE bilat normal, egal kraft, sensibilitet og reflekser."
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Columna: fri bev. ingen bankeømhed af proc. spinosi. Neg lasegue. UE bilat normal, egal kraft, sensibilitet og reflekser.",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "objektiv undersøgelse – ryg, obs discusprolaps"
 }

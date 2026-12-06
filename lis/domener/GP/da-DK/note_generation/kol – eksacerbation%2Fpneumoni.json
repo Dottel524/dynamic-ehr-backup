@@ -1,8 +1,11 @@
 {
   "description": "Patient med kendt KOL og forværring eller mistanke om pneumoni: sidste FEV1, MRC og saturation, øgede symptomer (hoste, åndenød, sekretion), purulent sputum, objektiv undersøgelse (st.pulm., rhonchi, krepitation, saturation) og plan. Også kaldet KOL-opblussen, lungebetændelse.",
   "macros": {
-    "Journalnotat": "Kendt KOL. \nSidste FEV1%: XX MRC: XX og saturation: XX\nNuværende: XX\nØget symptomer hoste åndenød sekretion\nØget purulent sputum\nObs comorbiditet: Astma, Kardielt, DM, cancer pulm overvej billeddiagnostik.",
-    "Objektivt": "Obj \nSt c  ia\nst.p: ia (eller rhonchi / krepitation / forlænget ekspiration\nUE: XX\nMRC: XX\nSaturation (obs hvis under 90 hos KOL. Habituelle SAT): XX RF obs over 20: XX Puls: XX\nCRP\nVed eksacerbation: XX\nRp prednisolon 37,5mg x 1 i 5 dage \nVed pneumoni: XX\nRp Amoxicillin 750mg x 3 i 5 dage \n\nPlan opfølgning evt. med CRP 4-7-10 dage. Udredning KOL/astma, Henvisning til rehabilitering: XX"
+    "Anamnese": "Kendt KOL. \nSidste FEV1%: 00 MRC: TEKST og saturation: 00\nNuværende: TEKST\nØget symptomer hoste åndenød sekretion\nØget purulent sputum\nObs comorbiditet: Astma, Kardielt, DM, cancer pulm overvej billeddiagnostik.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj \nSt c  ia\nst.p: ia (eller rhonchi / krepitation / forlænget ekspiration\nUE: TEKST\nMRC: TEKST\nSaturation (obs hvis under 90 hos KOL. Habituelle SAT): 00 RF obs over 20: 00 Puls: 00\nCRP\nVed eksacerbation: TEKST\nRp prednisolon 37,5mg x 1 i 5 dage \nVed pneumoni: TEKST\nRp Amoxicillin 750mg x 3 i 5 dage \n\nPlan opfølgning evt. med CRP 4-7-10 dage. Udredning KOL/astma, Henvisning til rehabilitering: TEKST",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "kol – eksacerbation/pneumoni"
 }

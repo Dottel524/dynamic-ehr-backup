@@ -1,8 +1,10 @@
 {
   "description": "Børneundersøgelse ved 5 måneder: sygdomme siden sidst, psykomotorisk udvikling, objektiv undersøgelse (kranie, øjne, ører, hjerte, lunger, abdomen, hofter), vurdering og vaccination. Også kaldet 5-måneders undersøgelse, børnecheck.",
   "macros": {
-    "Journalnotat": "Børneundersøgelse 5 måneder\n\nIngen væsentlige sygdomme siden sidst.\nAlderssvarende psykomotorisk udvikling (griber efter genstande, kan komme fra ryg til mave).",
-    "Objektivt": "Obj: God AT.\nkranie: ia\nØjne: Ingen skelen. Fixerede og koordinerede øjenbevægelser. Normal rød refleks uden tegn til  kataract/retinoblastom\nOto: ia. Reagerer på lyd.\nCO: ia,\nSt p et c: ia\nAbd: ia\nYdre gen: testes i scrotum / nat feminine",
+    "Anamnese": "Børneundersøgelse 5 måneder\n\nIngen væsentlige sygdomme siden sidst.\nAlderssvarende psykomotorisk udvikling (griber efter genstande, kan komme fra ryg til mave).",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: God AT.\nkranie: ia\nØjne: Ingen skelen. Fixerede og koordinerede øjenbevægelser. Normal rød refleks uden tegn til  kataract/retinoblastom\nOto: ia. Reagerer på lyd.\nCO: ia,\nSt p et c: ia\nAbd: ia\nYdre gen: testes i scrotum / nat feminine",
+    "Tiltak": "",
     "Vurdering": "V: fin trivsel\n\nDiTeKiPol II i ve. lår + Hib II + Prevenar II i hø. lår\nInformation om bivirkninger"
   },
   "name": "børneundersøgelse 5 måneder"

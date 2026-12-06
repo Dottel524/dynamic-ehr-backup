@@ -1,7 +1,11 @@
 {
   "description": "Patient med vaginalt udflåd: farve, konsistens, lugt, varighed, prævention, gynækologisk undersøgelse, wetsmear (leukocytter, clue-celler, svampe) og evt. CT-prøve. Også kaldet udflåd, bakteriel vaginose, svamp, candida, vaginitis.",
   "macros": {
-    "Journalnotat": "Udflåd, farve og konsistens: XX Lugt: XX\nvarighed: XX\nPrævention: XX\nGU: VVP nat. Eksploration ia. Evt. CT prøve urethra/cervix.\nWetsmear: leukocytter (> 1 per 5 epithelceller) , lactobaciller, bakterier (evt. beskrivelse), clue cells, svampehyfer/sporer\nSnifftest: pos/neg\n\nVurdering og plan: XX"
+    "Anamnese": "Udflåd, farve og konsistens: TEKST Lugt: TEKST\nvarighed: TEKST\nPrævention: TEKST\nGU: VVP nat. Eksploration ia. Evt. CT prøve urethra/cervix.\nWetsmear: leukocytter (> 1 per 5 epithelceller) , lactobaciller, bakterier (evt. beskrivelse), clue cells, svampehyfer/sporer\nSnifftest: pos/neg\n\nVurdering og plan: TEKST",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "wet smear – vaginalt udflåd, bakteriel vaginose, candida-vaginitis"
 }

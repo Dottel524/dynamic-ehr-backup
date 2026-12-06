@@ -1,7 +1,11 @@
 {
   "description": "Børneundersøgelse ved 5 uger: fødsel og termin, ernæring (amning, D-vitamin), jerntilskud, trivsel, objektiv undersøgelse og vurdering. Også kaldet 5-ugers undersøgelse, børnecheck, nyfødtundersøgelse.",
   "macros": {
-    "Journalnotat": "Børneundersøgelse 5 uger\n\nFødt til termin _>37+\nErnæring: ammes + D vitamin.\nJern tilskud fra 6 uger til 6 mdr (Præmatur < 37uger eller FV<2500g)\n\nGod kontakt.\nFontanelle/cranie: ia\nØjne: ingen skelen. Normal rød refleks uden tegn til  kataract/retinoblastom\nØreform + hørelse: ia\nCavum oris: ingen ganespalte, ikke kort tungebånd\nCollum: ingen torticollis\nCaviculae: uden tegn på brud/luksation.\nSt.p ia. St.c ia\nAbdomen: ia, ingen tegn på navlegranulom\nGenitalie ext: Testes +/+  Nat femine\nA. femoralis: +/+\nHofter: Galeazzis tegn neg + normal bevægelighed.\nColumna: ia\nMotorisk: normalt bevægemønster og normal tonus. Løfter hoved i bugleje\nHar primitive reflekser.\n\nGod trivsel\nNormal børneundersøgelse"
+    "Anamnese": "Børneundersøgelse 5 uger\n\nFødt til termin _>37+\nErnæring: ammes + D vitamin.\nJern tilskud fra 6 uger til 6 mdr (Præmatur < 37uger eller FV<2500g)\n\nGod kontakt.\nFontanelle/cranie: ia\nØjne: ingen skelen. Normal rød refleks uden tegn til  kataract/retinoblastom\nØreform + hørelse: ia\nCavum oris: ingen ganespalte, ikke kort tungebånd\nCollum: ingen torticollis\nCaviculae: uden tegn på brud/luksation.\nSt.p ia. St.c ia\nAbdomen: ia, ingen tegn på navlegranulom\nGenitalie ext: Testes +/+  Nat femine\nA. femoralis: +/+\nHofter: Galeazzis tegn neg + normal bevægelighed.\nColumna: ia\nMotorisk: normalt bevægemønster og normal tonus. Løfter hoved i bugleje\nHar primitive reflekser.\n\nGod trivsel\nNormal børneundersøgelse",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "børneundersøgelse 5 uger"
 }

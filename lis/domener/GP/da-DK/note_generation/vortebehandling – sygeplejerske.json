@@ -1,7 +1,11 @@
 {
   "description": "Vortebehandling hos sygeplejerske: placering, antal behandlinger i konsultationen, hård hud fjernes, kryobehandling 6x6 sek per vorte og ny tid om en uge. Også kaldet fryse vorter, kryoterapi, plantarvorter, virusvorter.",
   "macros": {
-    "Journalnotat": "Behandling for vorte - placering: XX\nAntal behandlinger i kons: XX\nHård hud fjernes. Cryo 6x6 sek/vorte.\nIgen om en uge\nOpfordres til hjemmebehandling: fjernelse af hård hud x 2 - behandling efter indlægsseddel."
+    "Anamnese": "Behandling for vorte - placering: TEKST\nAntal behandlinger i kons: TEKST\nHård hud fjernes. Cryo 6x6 sek/vorte.\nIgen om en uge\nOpfordres til hjemmebehandling: fjernelse af hård hud x 2 - behandling efter indlægsseddel.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
   },
   "name": "vortebehandling – sygeplejerske"
 }
