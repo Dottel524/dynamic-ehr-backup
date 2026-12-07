@@ -1,9 +1,0 @@
-{
-  "description": "Ny henvisning. Med standardtekst for funn. Også kalt ny henvisning, henvise, sende henvisning.",
-  "macros": {
-    "Funn": "Fremre segment: Bleke øyne, klare hornhinner og det er helt fredelig i fremre kammer begge øyne. Pene iris. Klare linser.\nBakre segment: Klart i corpus begge øyne, innsyn til pene papiller og normale kar. Rent i begge makula.\nIOP:  XX mmHg",
-    "Kontakttype": "Konsultasjon – Kontroll",
-    "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi"
-  },
-  "name": "ny henvisning (pbs)"
-}
