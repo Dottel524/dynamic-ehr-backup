@@ -1,7 +1,7 @@
 {
   "description": "1 dags kontroll katarakt (diagnose: status med intraokulært linseimplantat). Med standardtekst for anamnese, vurdering, funn. Også kalt 1 dags kontroll katarakt, grå stær, kataraktoperasjon, linseoperasjon, oppfølging, kontrolltime.",
   "macros": {
-    "Anamnese": "Førstegangskontroll etter katarakt operasjon høyre/venstre øye 00. Ingen smerter.",
+    "Anamnese": "Førstegangskontroll etter katarakt operasjon høyre/venstre øye DATO. Ingen smerter.",
     "Diagnose": "Z96.1 Status med intraokulært linseimplantat",
     "Funn": "OD/OS\nGENERELT: Blekt øye.\nKORNEA: Klar, blank jevnt speilende. Tette snitt.\nCAM. ANT: Normal postop. reaksjon.\nPUPILLE: Runde.\nLINSE: Pseudofakos på plass.\nOFTALMOSKOPI: Normal sentral fundus.\nGAT (trykk): 00 mmHg.",
     "Kontakttype": "Konsultasjon – Kontroll",

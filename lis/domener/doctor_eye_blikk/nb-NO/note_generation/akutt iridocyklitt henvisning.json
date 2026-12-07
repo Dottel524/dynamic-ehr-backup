@@ -3,7 +3,7 @@
   "macros": {
     "Anamnese": "Henvist til undersøkelse som øyeblikkelig hjelp. Rødt høyre/venstre øye siste 00 dager. Pressende smerte. Fotofobi. Redusert syn. Noe/lite tåresekresjon. Ikke traume. Bruker/bruker ikke kontaktlinser.",
     "Diagnose": "H20.0 Akutt og subakutt iridosyklitt",
-    "Funn": "OD/OS\nGENERELT: Ciliært injisert øye. \nKORNEA: Klar, blank jevnt speilende. Normal sensibilitet. Ingen presipitater.\nCAM. ANT: Korpuskler i fremre kammer, grad 0-+1\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal. Ikke presipitatnedslag på linsens forflate.\nOFTALMOSKOPI: Ingen celler retrolentalt, innsyn til velavgrensede papiller, normalt karforløp, pene forhold i makula og ingen sikre forandringer ellers i fundus ou.\nGAT (trykk): OD 00 mmHg. OS 00 mmHg.",
+    "Funn": "OD/OS\nGENERELT: Ciliært injisert øye. \nKORNEA: Klar, blank jevnt speilende. Normal sensibilitet. Ingen presipitater.\nCAM. ANT: Korpuskler i fremre kammer, grad 00.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal. Ikke presipitatnedslag på linsens forflate.\nOFTALMOSKOPI: Ingen celler retrolentalt, innsyn til velavgrensede papiller, normalt karforløp, pene forhold i makula og ingen sikre forandringer ellers i fundus ou.\nGAT (trykk): OD 00 mmHg. OS 00 mmHg.",
     "Kontakttype": "Konsultasjon – Kontroll",
     "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi",
     "Takst": "400, 4e, 404b*2, 3ad, 4b1, 409*2",

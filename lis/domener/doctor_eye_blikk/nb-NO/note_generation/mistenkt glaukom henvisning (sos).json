@@ -1,14 +1,14 @@
 {
   "description": "Mistenkt glaukom henvisning (diagnose: status med intraokulært linseimplantat; Etterstær). Med standardtekst for anamnese, lab, vurdering, funn. Også kalt mistenkt glaukom henvisning, grønn stær, forhøyet øyetrykk, glaucom, henvise, sende henvisning.",
   "macros": {
-    "Anamnese": "Astma. Seretide og Ventolin. Røker XX sig. om dagen. Mor grå og grønn stær og netthinneavløsning. Optiker påvist økende hypermetropi og noe svekket visus. Kataraktoperasjon i begge øyne av øyelege, dr. med. XX. Merket litt redusert syn ou, ikke metamorfopsi.",
+    "Anamnese": "Kommer til undersøkelse grunnet mistanke om etterstær. Bilateral kataraktoperasjon DATO. Merket litt/noe/ikke redusert syn OU, og/ikke metamorfopsi. Optiker påvist økende hypermetropi og noe svekket visus.\nTidligere sykdommer/ hereditet: TEKST. ",
     "Brevmal": "Åpner brevmal: Brevmal 1",
     "Diagnose": "Z96.1 Status med intraokulært linseimplantat\nH26.4 Etterstær",
-    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet.\nKORNEA  : Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS    : Normale tegninger og farge.\nPUPILLE : Reagerer normalt på lys direkte og indirekte.\nLINSEN  : IOLP ou, min med etterstær XX.\nOFTALMOSKOPI: Godt innsyn til en pene velavgrensede papiller, normalt karforløp, pene forhold i makula og ingen sikre forandringer ellers i fundus ou.\ntrykk  XX mmHg",
-    "Lab": "Autorefraktor,  O.D:   XX, O.S: XX\nAutorefraktor,  O.D: XX, O.S: XX  (nattsyn)\nSubjektiv refraksjon: o.d.   XX, o.s. XX\nVisus med subj. refraksjon: o.d.  XX, o.s.  XX",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og bevegelighet.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nPUPILLE : Reagerer normalt på lys direkte og indirekte.\nLINSE: IOLP OU, minimal med etterstær XX.\nOFTALMOSKOPI: Godt innsyn til pene, velavgrensede papiller, normalt karforløp. Pene forhold i makula og ingen sikre forandringer ellers i fundus OU.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
+    "Lab": "Autorefraktor: OD: 00, OS: 00\nAutorefraktor: OD: 00, OS: 00 (nattsyn)\nVisus: OD: 00, OS: 00\nSubjektiv refraksjon: OD: 00, OS: 00\n",
     "Prosedyre": "XCW99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi\nCXDE00 Ultralydundersøkelse av øye",
     "Takst": "3ad, FG01",
-    "Vurdering": "Minim. med etterstær XX og ikke sentralt. Tørt i makula på OCT. Kontroll om XX år p.g.a. slektsbelastning for glaukom. Får med Amsler kort (ruteark)."
+    "Vurdering": "Minimalt med etterstær XX og ikke sentralt. Tørt i makula på OCT. Kontroll om 00 år. Får med Amsler kort (ruteark)."
   },
   "name": "mistenkt glaukom henvisning (sos)"
 }
