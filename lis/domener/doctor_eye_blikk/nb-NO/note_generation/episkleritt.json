@@ -1,7 +1,7 @@
 {
   "description": "Episkleritt. Med standardtekst for anamnese, vurdering, funn, lab. Også kalt episkleritt, betennelse i det hvite i øyet, overfladisk øyebetennelse.",
   "macros": {
-    "Anamnese": "Henvist til undersøkelse som øyeblikkelig hjelp. Beskriver symptomer på episkleritt i høyre/venstre  øye med injisert, palpasjonsøm sklera i superior/inferior/nasal/temporal sektor.",
+    "Anamnese": "Henvist til undersøkelse som øyeblikkelig hjelp. Beskriver symptomer på episkleritt i høyre/venstre øye med injisert, palpasjonsøm sklera i superior/inferior/nasal/temporal sektor.",
     "Diagnose": "H15.1 Episkleritt",
     "Funn": "OD/OS\nGENERELT: Sektoriell rødfiolett misfarging av episklera superiort/inferiort/nasalt/temporalt med palpasjonsømhet. Avbleking etter dråper med adrenalin.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS : Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Innsyn til velavgrensede papiller, normalt karforløp, rent i makula og ingen sikre forandringer ellers i fundus OU.",
     "Kontakttype": "Konsultasjon – Kontroll",
