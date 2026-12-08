@@ -1,0 +1,11 @@
+{
+  "description": "Kontroll etter laserbehandling av netthinnerift med refraksjon, tensjon og undersøkelse av fremre og bakre segment. Også kalt netthinnerift, retinarift, kontroll lasersikret rift, fremre og bakre segment.",
+  "macros": {
+    "Anamnese": "Møter til kontroll. Lasersikret retinalt rift høyre/venstre øye DATO. Symptomfri fra øynene og opplever synet som tilfredsstillende.",
+    "Diagnose": "H33.3 Netthinnerift uten løsning",
+    "Funn": "OU: Rene øyelokk. Normal conjunctiva tarsi. Blek og normal conjunctiva bulbi. Cornea er jevnt speilende og klar. Fredelige og dype forkamrene. Pupillene er runde og egale. Linsene og vitreus er klare. Papillene er vitale. Macula er normalt konfigurert. Fundus er ren, med netthinnen tilliggende uten rifter eller hull.\n\nOD: Sph: 00, Cyl: 00, Axe: 000, Visus: 00.\nOS: Sph: 00, Cyl: 00, Axe: 000, Visus: 00.\nGAT (trykk, iCare): OD 00 mmHg, OS 00 mmHg.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Takst": "3ad, 400, 404b*2, 403a"
+  },
+  "name": "kontroll etter laserbehandling retinal rift"
+}
