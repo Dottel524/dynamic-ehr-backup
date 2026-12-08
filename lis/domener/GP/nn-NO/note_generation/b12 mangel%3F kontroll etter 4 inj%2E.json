@@ -1,7 +1,7 @@
 {
   "description": "Kontroll etter ei serie med fire B12-injeksjonar ved B12-vitaminmangel. Vurdering av subjektiv betring, objektive funn og vidare behandling eller prøvekontroll. Også kalla cobalamin, B12-kontroll, 4 sprøyter.",
   "macros": {
-    "Anamnese": "Ktr etter 4 inj B12: Subjektivt: Objektivt:",
+    "Anamnese": "Ktr etter 4 inj B12: TEKST Subjektivt: TEKST Objektivt: TEKST",
     "Andre undersøkelser": "",
     "Diagnose": "T91 B12-vitaminmangel",
     "Funn": "",

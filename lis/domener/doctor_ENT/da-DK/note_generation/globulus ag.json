@@ -1,10 +1,10 @@
 {
   "description": "Globus: konsultation. Også kaldet Globulus AG.",
   "macros": {
-    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nKlumpfornemmelse i halsen gennem  uger/måneder. Ikke synkebesvær eller-smerter, ej heller mod ørerne. Ikke vejrtrækningsbesvær. \nIkke stofskiftesyg, ingen kendt allergi. \nIkke vægttab, ikke reflux. Nasalstenose, snorker, tør i mund og svælg om morgenen.\nIkke nakkespændinger\nRyger:",
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nKlumpfornemmelse i halsen gennem  uger/måneder. Ikke synkebesvær eller-smerter, ej heller mod ørerne. Ikke vejrtrækningsbesvær. \nIkke stofskiftesyg, ingen kendt allergi. \nIkke vægttab, ikke reflux. Nasalstenose, snorker, tør i mund og svælg om morgenen.\nIkke nakkespændinger\nRyger: TEKST",
     "Andre undersøkelser": "",
     "Funn": "Obj: upåvirket, stemmen nat, fri resp.\n\nOMD+S: velkalibrerede øregange, intakte trh. i niveau, luft i mellemørerne\nTymp: A/A\nCN + rhinoskopi bilat: Nydelige slimhinder i næsen bilat, klart sekret, ingen polypper.\n\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer, oro + hypopharynx med glatte slimhinder, ikke infektion, ikke susp.  \nPæne, glatte stemmebånd med normal bevægelighed. Synlige del af subglottiske rum frit\n\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, palpatorisk uden susp.\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
-    "Tiltak": "Plan:",
+    "Tiltak": "Plan: TEKST",
     "Vurdering": ""
   },
   "name": "globulus ag"

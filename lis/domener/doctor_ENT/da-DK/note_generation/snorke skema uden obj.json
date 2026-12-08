@@ -1,0 +1,11 @@
+{
+  "description": "Snorking: undersøgelse. Også kaldet snorke skema uden obj.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nKommer mhp undersøgelse af søvnen.\n\nSnorker så det er et problem for partner: Ja/Nej\nSnorker så det er et problem for sig selv:\nHar bemærket pause i sin natlige vejrtrækning: Ja/Nej\nSover du fortrinsvis på ryggen: Ja/Nej\nTobak: TEKST\nMedicin: TEKST\nNatlig vandladning: Ja/Nej\nVægt i kg: TEKST\nHøjde i cm: 00\nBMI: 00\nUdhvilet om morgenen: Ja/Nej\nEr du meget træt om dagen:\nHar du prøvet at vågne med kvælningsfornemmelse: Ja/Nej\nFøler du dig tør i munden når du vågner: Ja/Nej\nHar du morgenhovedpine: Ja/Nej\nHar du søvntrang i løbet af dagen:\n - hvis ja, hvornår?\nHar du kørekort?\nHar du prøvet at falde i søvn bag rattet, mens du selv var fører af bilen:\n - hvis ja, hvor længe er det siden?\nHar du prøvet at være tæt på at falde i søvn bag rattet i bilen:\n - hvis ja, hvad gør du, når det sker?\nEr der personer i din familie, der har søvnapnø (hvis ja - hvem?):\nFøler sig stoppet i en eller begge sider af næsen: Ja/Nej\nEr du tidligere opereret i: Ja/Nej\nØre: TEKST Næse: TEKST Hals: TEKST\nKendt allergi: Ja/Nej\n\nBeskæftigelse: TEKST\nCo-morbiditet: TEKST\nØvrigt: TEKST\n\nEpworth sleepiness-score: 00",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Plan: Udl. CRMudstyr dd, svar på ekons.\n\nDagtræthed og højt AHI-index i kombination kan medføre kørselsforbud\n\nUd fra de foreliggende oplysninger og undersøgelser er det mit klare skøn, at patienten\ni forhold til sin søvnapnø ikke udgør en øget risiko i trafikken. Udviser ligeledes\nansvarlighed for sin tilstand og sin situation, så der er ikke nedlagt kørselsforbud.\nEr dog informeret om de gældende kørekortsmæssige retningslinjer i forhold til både\nsøvnapnø og bilkørsel generelt. Er instrueret i at kontakte os, såfremt situationen\nforandrer sig mod det værre.",
+    "Vurdering": ""
+  },
+  "name": "snorke skema uden obj"
+}

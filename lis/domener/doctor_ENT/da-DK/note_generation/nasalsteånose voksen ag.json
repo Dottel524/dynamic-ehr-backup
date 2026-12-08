@@ -1,0 +1,11 @@
+{
+  "description": "Nasalstenose: konsultation. Også kaldet nasalsteånose voksen AG.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nNasalstenose gennem mange år, begge næsebor, skifter, værst om natten, giver dårlig søvn. Snorker, ikke mistanke om søvnapnø. Sover med åben mund, tør i mund og svælg om morgenen. Normal lugtesans. \nIkke bihulegener\nIngen kendt allergi.\nIkke reflux\nTidl rask i ØNH-omr, også som barn.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft i mellemørerne\nCN + rhinoskopi bilat: Nydelige slimhinder i næsen bilat, klart sekret, ingen polypper.\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer, oro + hypopharynx med glatte slimhinder, ikke infektion, ikke susp.  \nPæne, glatte stemmebånd med normal bevægelighed. Synlige del af subglottiske rum frit\n\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, palpatorisk uden susp.\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: starter mometason, instrueres i teknik. Desloratadin. Kontrol med allergiudredning. Evt turbinoplastik?\nAG",
+    "Vurdering": ""
+  },
+  "name": "nasalsteånose voksen ag"
+}

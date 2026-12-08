@@ -1,0 +1,11 @@
+{
+  "description": "Adenotomi/rør: operation. Også kaldet præ AV + tub.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Plan: taler om muligheder, herunder tubulation bilat samt adenotomi, som findes velindiceret.\nForældrene er informeret om indgrebet mundtligt og skriftligt (version 1, januar  2023), herunder om fasteregler samt om risiko for blødning, flåd og blivende trommehindeperforation i fht tub, i fht AV om risiko for blødning, smerter, velopalatin insuff. og recidiv.\nDesuden om kontrolforløb.\nDe accepterer fuldt.\n\nvægt: \nIkke tidl GA\nrask fraset aktuelle\nmedicin: ingen fast",
+    "Vurdering": ""
+  },
+  "name": "præ av + tub"
+}

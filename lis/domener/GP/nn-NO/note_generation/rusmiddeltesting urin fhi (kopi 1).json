@@ -1,7 +1,7 @@
 {
   "description": "Urinprøve for rusmiddeltesting med vannlating under oppsyn og dokumentasjon av korleis prøven vart teken og tappa over på transportrør. Også kalla urintest rusmiddel, rusmiddeltest, urin rus, rustest, urinprøve rusmiddel, FHI-test.",
   "macros": {
-    "Anamnese": "Ktr rusmiddeltesting Urin.  \nMED:",
+    "Anamnese": "Ktr rusmiddeltesting Urin.  \nMED: TEKST",
     "Andre undersøkelser": "",
     "Diagnose": "P18 Legemiddelmisbruk - kontroll",
     "Funn": "",

@@ -1,0 +1,11 @@
+{
+  "description": "Nesetetthet barn: konsultation. Også kaldet nasalsteånose børn AG.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nFølges af   Nasalstenose gennem mange år, far har lignende. Begge næsebor, skifter, værst om natten, giver dårlig søvn, vågner med hovedpine. Ikke snorken eller søvnapnø, ikke dagtræthed. Sover med åben mund. Normal lugtesans Ingen kendt allergi, men symp var særlig slemme i sommerhalvåret.\nTidl rask i ØNH-omr, også som barn.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat\nCN+fiber: særdeles fyldige slimhinder i næsen, klart sekret, ingen polypper. Rhinophar med AV væv i toppen, obstruerer en smule for choanae, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, palpatorisk uden susp.\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: mometason, instrueres i teknik. Desloratadin. Kontrol med allergiudredning. \nAG",
+    "Vurdering": ""
+  },
+  "name": "nasalsteånose børn ag"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Adenotonsillotomi: operation. Også kaldet tonsillotomi (adenotonsillotomi + tub) operationsnotat.",
+  "macros": {
+    "Anamnese": "j35.3 Hypertrophia tonsillarum et vegetationes adenoides \tag/ag\nOtitis media chronica nonpurulenta uden specifikation\nPt. møder under henvisning til tidligere m.h.p adenotonsillotomi\nBarnets identitet,planlagt indgreb og faste/tørste er bekræftet af forældrene på op-stuen.\n\n\nI G.A. (PL/ET) gøres tubulation membrana tymp. bilat. (B-dræn).\nRigelig væske bilat\nDrypper med cilodex bilat.\n\nDernæst gøres adenotonsillotomi\nBoyle Davies mundgag. Der palperes for submukøs ganespalte, findes ikke. Palperer rhinopharynx, meget stor mængde AV, fjernes med adenotom. Hæmostasen overvåges.\nMostrøst forstørrede tonsiller, hø størst\n\nDer anlægges LA, Xylocain m. adrenalin, i forreste ganebue bilat. Tonsillerne reduceres med monopolar til tilfredsstillende størrelse.\nHæmostasen overvåges.\nFuld hæmostase\n\nSkyller med saltvand, suges rent.\nGagen fjernes, kontroller kæbestilling, tænder intakte.\nBlødning: <10 ml\nKrøller og servietter er afstemt ved operationens afslutning.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Plan: Pt kan gå hjem når velbefindende og blødningsfri. Smertestillende efter vægt de næste 5-7 dage, blød, kølig kost det første døgn, herefter overgang til alm. kost jvf patientinformation.\nRoligt regime 7 dage.\nDrypper ørerne med saltvand x 2 i 1 uge som aftalt.\nKontrol om 1-2 mdr, før ved behov\nAG\n\nObserveres i klinikken postoperativt\nCO: ingen blødning, ingen koagler svt tonsillejer eller oropharynx' bagvæg\nUdskrives velbefindende\nAG",
+    "Vurdering": ""
+  },
+  "name": "tonsillotomi (adenotonsillotomi + tub) operationsnotat"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Tonsiller: konsultation. Også kaldet Tonsillektomi - henv one-stop.",
+  "macros": {
+    "Anamnese": "j35.3 Hypertrophia tonsillarum et vegetationes adenoides \tag/ag\nTonsillitis chronica\nAccepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nFølges af mater.\nGeneret af recidiverende tonsilitter og mellem infektionerne af hypertrofiske tonsiller. Syg med febrilia og synkesmerter x 1/md, tonsillerne hæver, giver kløgning og hoste samt vejrtrækningsbesvær dag og nat. Må sove med hovedet eleveret og en skål ved siden af sengen til spyt og evt hosteudløst opkastning.\nEn del sygedage med fravær.\nMellem infektionerne kløgning og fyldefornememlse i svælget, lette smerter de fleste dage\nGenerne stået på gennem 4 år. Set her i 2022 med lignende symp., ikke set i mellemliggende periode.\nØvr ØNH: Tidl tub x 4, senest 2017\n\nØvr. organsystemer/komorbiditeter: rask\nMedicin: ingen\nVægt: 48 kg\nHøjde 150 cm\n\nIngen kendte allergier",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, mundrespirerer delvist\n\nOMD+S: nat trh i niveau, luft bag\nTymp: A/A\nCN: nat\nCO: normal mundåbning, svært forstørrede tonsiller, der kvælder langt bag og når bagvæggen. Reaktionsløse.\n\nCollum: mikroadenit",
+    "Tiltak": "Plan: God indikation for tonsillektomi + palp AV, mater og Willads intereseret i dette, henviser til vurdering på ØNH Gødstrup.\nHar nævnt one-stop, er interesseret.\n\nAG",
+    "Vurdering": ""
+  },
+  "name": "tonsillektomi - henv one-stop"
+}

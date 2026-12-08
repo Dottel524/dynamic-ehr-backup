@@ -1,0 +1,11 @@
+{
+  "description": "SLIT: kontrol. Også kaldet SLIT 3-års = afsl.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\n\n(udfyld og slet det forkerte)\n\nKommer til 3-års kontrol efter opstart med :\nSynes det seneste år er forløbet fint\n\nBivirkninger i form af : TEKST\nTrykken i ørene?:\nKløe i munden?:\n\nAllergisymptomer før opstart, VAS 1-10:\nEffekt af behandlingen indtil nu, VAS 1-10 :\n\nAnvender fast nasalsteroid, desuden antihistamin efter behov.\n\n\nSpirometri:\nFEV1 : 0,0\nFEV1 Ratio: 0,0\nGrad: TEKST\n\nPrik: TEKST\n\nSniff (ved behov):",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Plan: (ret så det passer)\nAfslutter behandlingen, har haft god effekt.\nMå fortsat bruge antihistamin ved behov\ndesuden fast nasalsteroid\nKontakter os ved behov",
+    "Vurdering": ""
+  },
+  "name": "slit 3-års = afsl"
+}

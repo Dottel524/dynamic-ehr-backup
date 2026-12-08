@@ -1,0 +1,11 @@
+{
+  "description": "Næsefraktur: konsultation. Også kaldet Næserfaktur henvises til GA.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nNy pt.\nFor 5 dage siden fastholdt barnebarn da han skulle have taget blodprøve, han kastede sig bagover og pt brev ramt af hans baghoved svt ve side af næsen og tilstødende del af kinden. Ikke næseblod, men kraftig hævelse. Var i sk.st i Skejby, mist om fraktur.\nIkke mistanke om hæmatomer.\nHævelsen er nu faldet. Synes ikke næse er skæv. Der er fortsat let blodtingeret sekret på ve side, men ikke egentlig næseblod.\nStadig smerter over næseryggen men aftagende.\nHabituelt ikke nasalstenose\n\nHørelse, sammenbid og syn er som vanligt.\nTidl slag mod næsen i forb med håndboldspil for år tilbage, men ikke fraktur, næsen vanligvis lige.\n\nHar haft en del sygdom og smerter - bl.a lang indlæggelse med sepsis og har blodprop i mavereg, Xareltobeh. Har ikke mod på rep i LA.\n\nSocialpæd, arb med unge, der kan være udadreagerende",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft bag\nTymp: A/A\nYdre næse: næseryggen er næsten afhævet. Dev. mod ve og man har indtryk af fraktur over os nasale dxt, udtalt distinkt palp.øm. Ingen sikker diastase. Næsepyramiden står fast. Orbitarande, zygoma og kæbeled nat\n\nCN+rhinoskopi bilat: let fyldige, men i øvrigt upåfaldende slimhinder i næsen. Ingen hæmatomer, septum let dev. med spina, ikke nytilkommet. Ellers klart sekret, ingen polypper.\nFiberskopi: Rhinophar uden rumopfyldende processer, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\n\nCO: Pæne slimhinder over alt, der bemærkes let skurren ved opgab\nCollum: ingen forstørrede lymfeknuder",
+    "Tiltak": "Plan: Mistanke om næsefraktur dxt, tilbyder rep i LA, har ikke mod på dette, stort ønske om GA.\nHenviser til vurdering i Gødstrup, møder i morgen tidlig 8.15 fastende efter aftale med FV.\nEvt tandlægevurdering af kæben hvis fortsat skurren\nIgen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "næserfaktur henvises til ga"
+}

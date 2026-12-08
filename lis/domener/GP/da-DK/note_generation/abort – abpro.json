@@ -3,7 +3,7 @@
   "macros": {
     "Anamnese": "SM 1 dag\nGA\nSoc: TEKST\n\nPt informeres om procedure samt hyppigste komplikationer ved medicinsk og\nkirurgisk abort i form af blødning, infektion, perforation, retineret væv samt ongoing pregnancy, accepterer.\nInformeres om muligheden for støttesamtaler ved egen læge eller evt. Mødrehjælpen.",
     "Andre undersøkelser": "",
-    "Funn": "Objektiv undersøgelse\nUrin -HCG\nGU VVP nat. Uterus skønnes forstørret til\nChlamydiapodning gjort\n\nUdlevering af informationsmateriale.\nPatientønske: kirurgisk: Ja/Nej medicinsk: Ja/Nej i tvivl: TEKST\n\nHenvises til\nBlanket \"anmodning om svangerskabsafbrydelse\" udfyldt og medgivet patienten\n\nPlan for fremtidig prævention: TEKST\nOpfølgning efter abort",
+    "Funn": "Objektiv undersøgelse\nUrin -HCG\nGU VVP nat. Uterus skønnes forstørret til\nChlamydiapodning gjort\n\nUdlevering af informationsmateriale.\nPatientønske: TEKST kirurgisk: Ja/Nej medicinsk: Ja/Nej i tvivl: TEKST\n\nHenvises til\nBlanket \"anmodning om svangerskabsafbrydelse\" udfyldt og medgivet patienten\n\nPlan for fremtidig prævention: TEKST\nOpfølgning efter abort",
     "Tiltak": "",
     "Vurdering": "",
     "Ydelse": "Ydelser\n0101+2143+2133+2175 + evt abortstøttesamtale ved anden konsultation"

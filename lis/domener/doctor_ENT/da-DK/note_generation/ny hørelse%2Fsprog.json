@@ -1,0 +1,11 @@
+{
+  "description": "Hørsel: undersøgelse. Også kaldet Ny hørelse/sprog.",
+  "macros": {
+    "Anamnese": "Patienten er identificert med fulde navn og CPR nummer.\nFølges af mater.\nBagud sprogligt, testet i børnehaven, beskriver dårlig udtale og ordforråd i underkanten. TIdl ørerask. Sover godt. Mater har indtryk af normal hørelse. \nIkke haft AOM.\nHørescreenet ved fødslen. \nFødt uge:\nFølger vækstkurver og børnevacc.program. Ingen med hørenedsættelse i familien. \nAndre med øreproblemer i familien: nej",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, dygtig dreng, men dårlig udtale. \nOMD+S: normale trh i niveau, luft i mellemørerne\nTymp: A/A\nOAE: pass/pass\nCN, CO: nat",
+    "Tiltak": "Plan: normal undersøgelse, ikke mistanke om hørenedsættelse. Igen ved behov",
+    "Vurdering": ""
+  },
+  "name": "ny hørelse/sprog"
+}

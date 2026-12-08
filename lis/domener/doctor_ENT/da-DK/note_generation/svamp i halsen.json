@@ -1,0 +1,11 @@
+{
+  "description": "Halsirritasjon: konsultation. Også kaldet svamp i halsen.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nMøder i klinikken. \nHalsirritation \n\nSpiser og drikker frit, ikke vejrtr.besvær\nStemmen nat\n\nIkke astmabeh, ikke fået AB, ikke diabetes.\nTørre slimhinder gr medicin\n\n\nTidl reflux, kender symp. Føles ikke sådan.\n\nIngen smerter i hals eller mod ørerne. Ikke vejrtrækningsbesvær.\nIkke stofskiftesyg\nTør i mund og svælg",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen antydningsvis ru, fri resp., dog delvist mundresp.\n\nOMD+S: velkalibrerede øregange, intakte trh. i niveau, luft i mellemørerne\nTymp: A/A\n\nCN + rhinoskopi bilat: Særdeles fyldige slimhinder i næsen, især svt conchae inf. Septum under perf, let dev mod hø. Rigeligt klart sekret, ingen polypper.\n\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer\nOrophar nat.  fraset let svampeinfektion svt tungebasis.\nHypopharynx med let diffus irritation svt aryreg bilat, symmetrisk, ikke susp. Recesserne frie, nat stemmebånd uden tumores, normal bevægelighed.\nSynlige del af subglottiske rum frit\n\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, palpatorisk uden susp.\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan:\nAftaler fluconazolbehandling\nKontrolfiberskopi efter 14 dages behandling\nAG",
+    "Vurdering": ""
+  },
+  "name": "svamp i halsen"
+}

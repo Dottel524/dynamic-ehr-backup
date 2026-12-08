@@ -1,0 +1,11 @@
+{
+  "description": "Hørsel: undersøgelse. Også kaldet Ny hørelse, bagud sprogligt, normal US.",
+  "macros": {
+    "Anamnese": "Patienten er identificert med fulde navn og CPR nummer.\n\nFølges af mater\nBagud sprgligt, udtaleproblemer, logopæd i gang, ønsker vurdering af ørerne. Egen læge har fundet flade kurver, første gang dec 2024. \nTidl ørerask. Sover godt, ingen snorken eller urolig søvn. \nFrisk i dagtiden. \nIkke mundresp eller langsomt fødeindtag. \nForældrene har indtryk af normal hørelse.\nIkke haft AOM.\nHørescreenet ved fødslen. Ingen i fam med tidl høreneds\nFølger vækstkurver",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, dygtig til US, fin koop.\nOMD+S: normale trh i niveau, luft i mellemørerne\nTymp: A/A\nOAE: pass/pass, fuldt udslag bilat\nCN: nat\nCO: nat, normal tungebevægelighed, ikke stramt tungebånd, ingen tonsilhypertrofi",
+    "Tiltak": "Plan: normal undersøgelse, ikke mistanke om hørenedsættelse.\nIgen ved behov",
+    "Vurdering": ""
+  },
+  "name": "ny hørelse, bagud sprogligt, normal us"
+}

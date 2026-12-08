@@ -1,0 +1,11 @@
+{
+  "description": "Hørsel: undersøgelse. Også kaldet Ny OBS SOM normal US.",
+  "macros": {
+    "Anamnese": "Patienten er identificert med fulde navn og CPR nummer.\n\nFølges af mater\nSovet uroligt gennem 5 mdr. Mange opvågninger, vil ammes. Sover godt i barnevognen.\nGlad og tilpas i dagtiden, følger milepæle\nIndtryk af normal hørelse.\nAOM-tilfælde: nej\nHørescreenet ved fødslen.\nFølger vækstkurver og børnevacc.program.\nIngen med hørenedsættelse i familien.\nAndre sygdomme: rask",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, god AT, alderssvarende\nOMD+S: nat trh i niveau, luft bag\nTymp: A/A\nOAE: pass/pass\nCN, CO:nat",
+    "Tiltak": "Plan: normal undersøgelse, igen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "ny obs som normal us"
+}

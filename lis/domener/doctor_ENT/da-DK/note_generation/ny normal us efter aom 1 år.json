@@ -1,0 +1,11 @@
+{
+  "description": "Hørsel: undersøgelse. Også kaldet Ny normal US efter AOM 1 år.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nMed far.\nKommer til us af ørerne, AOM for 2-3 mdr sinde + perf. SOv uroligt en måned derefter, herefter normaliseret.\nSOver nu godt og er veltilpas i dagetiden\nIndtryk af normal hørelse, hørescreenet ved fødslen\nFølger vækstkurver og vacc. program",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: helt upåvirket og alderssvarende\nOMD+S: nat øregange og trh i niveau, luft i mellemørerne\nTymp.:A/A\nOAE: pass/pass\nCN: nat\nCO: nat\nCollum: nat",
+    "Tiltak": "Plan: normal undersøgelse, ingen væske, igen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "ny normal us efter aom 1 år"
+}

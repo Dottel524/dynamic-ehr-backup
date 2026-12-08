@@ -1,0 +1,11 @@
+{
+  "description": "Næsefraktur: konsultation. Også kaldet Næsefraktur OBS, ikke fundet.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nOverfaldet for 5 dage siden, fik et par slag mod næsen, som efterflg hævede voldsomt op. Var på sk.st i Aalborg, hvor man ikke kunne be- el afkræfte fraktur.\nHævelsen er nu faldet. Næsen er stadig øm, men ikke skæv el breddeøget.\nNæseblod initialt.\nHørelse, sammenbid og syn er som vanligt. Ikke hovedpine, kvlame.\nAngiver sig i øvr veltilpas. Ikke hovedpine eller svimmelhed",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft bag\nTymp: A/A\n\nYdre næse: næseryggen er lige i frontal- og sideplan. Distinkt øm over os nasale sin, ikke frakturmistanke, ingen diastase.\nOrbitarande, zygoma og kæbeled nat\n\nCN+rhinoskopi bilat: Septum mod ve, ikke nytilk.,fyldige slimhinder i næsen, ingen hæmatomer, klart sekret, ingen polypper.\n\nFiberskopi: Rhinophar uden rumopfyldende processer, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt.",
+    "Tiltak": "Plan: Mistanke om en lille udisloceret næsefraktur sin, vil hele spontant. Undgå slag mod næsen de næste 4 uger.\nIgen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "næsefraktur obs, ikke fundet"
+}

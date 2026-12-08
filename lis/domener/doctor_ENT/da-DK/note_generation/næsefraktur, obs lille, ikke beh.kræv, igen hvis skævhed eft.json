@@ -1,0 +1,11 @@
+{
+  "description": "Næsefraktur: konsultation. Også kaldet Næsefraktur, OBS lille, ikke beh.kræv, igen hvis skævhed eft.",
+  "macros": {
+    "Anamnese": "t14.0b Contusio uden specifikation \tag/ag\nPatienten er identificeret med fulde navn og CPR nummer.\n\nSlag mod næsen for 4 dage siden, vil ikke fortælle nærmere. Let hævelse efterflg. Husker ikke om næseblod. Var på sk.st, anbef. ØNH for en sikkerheds skyld. Ikke skannet.\nHævelsen er nu næsten faldet. Næsen er stadig øm, men ikke skæv el breddeøget. Ligner sig selv.\nNormslt luftflow bilat\n\nHørelse, sammenbid og syn er som vanligt. Ikke hovedpine, kvlame.\nAngiver sig i øvr veltilpas.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nYdre næse: næseryggen er lige i frontal- og sideplan. Distinkt øm over os nasale sin, mistanke om lille fraktur, som dog ikke er disloceret. Ingen diastase.\nOrbitarande, zygoma og kæbeled nat\n\nCN+rhinoskopi bilat: Let fyldige slimhinder i næsen, ingen hæmatomer, klart sekret, ingen polypper.\n\nFiberskopi: Rhinophar uden rumopfyldende processer, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\n\nCO: normal mundåbning",
+    "Tiltak": "Plan: Mistanke om en lille udisloceret næsefraktur sin, vil hele spontant. Undgå slag mod næsen de næste 4 uger.\nKontakter os i løbet af de næste 2-3 dage hvis skævhed efter fuld afhævning\nForstår og accepterer\nIgen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "næsefraktur, obs lille, ikke beh.kræv, igen hvis skævhed eft"
+}

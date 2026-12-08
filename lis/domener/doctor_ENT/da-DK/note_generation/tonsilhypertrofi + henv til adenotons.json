@@ -1,0 +1,11 @@
+{
+  "description": "Tonsilleforstørrelse: konsultation. Også kaldet tonsilhypertrofi + henv til adenotons.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nNy pt, følges af mater.\nSnorker højlydt, apnøer. Mundresp om natten. Urolig søvn, træt i dagtiden, irritabel, småtspisende. Vil helst have blød/flydende. Flere langvarige penicillinkrævende tonsilliter. Konstant forkølet.\nMater + to ældre brødre adenotons.\nAOM x 1, aldrig tubuleret. Ignen øregener aktuelt, hørelsen er normal\nHørescreenet og følger børnevacc.program.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, mundrespirerer\n\nOMD+S: nat trh i niveau, luft bag\nTymp: A/A\nCN: nat\nFiberlaryngoskopi: afstår efter aftale med mater\n\nCO: normal mundåbning, monstrøst forstørrede tonsiller, der opadtil når hinanden i midtlinjen og presser uvula frem. Reaktionsløse.\n\nCollum: mikroadenit",
+    "Tiltak": "Plan: God indikation for tonsillektomi + palp AV, mater intereseret i dette,\nhenviser til vurdering på ØNH Gødstrup.\n\nAG",
+    "Vurdering": ""
+  },
+  "name": "tonsilhypertrofi + henv til adenotons"
+}

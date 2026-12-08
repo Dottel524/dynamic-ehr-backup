@@ -1,0 +1,11 @@
+{
+  "description": "Dysfagi: konsultation. Også kaldet synkebesvær synkestop dysfagi.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nHenv fra egen læge.\nBemærket maden kan sætte sig fast bag sternum, alle fødeenmer, kan sidde længe før passage. Ikke daglige gener, ca x 1/uge. Ind i mellem må han hoste føden op igen. Tidl. skoperet, ia.. Ikke smerter i hals eller mod ører. Aldrig fejlsynkning.\nIrritation i halsen, let rømmetrang. Stemmen let ru ind i mellem, ikke afoni.\nIkke reflux.\nIkke vægttab, kvalme eller opkastning. Ikke vejrtrækningsbesvær.\nAlment helt veltilpas\n\nIkke stofskiftesyg, ingen kendt allergi.\nRyger ikke, ikke nasalstenose/bihlegener",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen lidt ru, fri resp.\nOMD+S: nat trh i niveau, luft i mellemørerne\nTymp: A/A\nCN+fiber: nydelige slimhinder i næsen, klart sekret, ingen polypper. Rhinophar uden rumopfyldende processer, orophar med svampeinfektin svt tungebasis + sidestrenge, gode pladsforhold. Hypophar i øvr nat, frie recesser. Pæne, glatte stemmebånd med normal bevægelighed\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, palpatorisk uden susp.\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan:\nFluconazol, aftaler rtg oesophagus, evt ny skopi. Striktur? Svamperelaterede gener?\nPt tager på 2 mdrs ferie fra i morgen\nAftaler kontrol så snart pt er hjemme igen, før ved behov/forværring\nAG",
+    "Vurdering": ""
+  },
+  "name": "synkebesvær synkestop dysfagi"
+}

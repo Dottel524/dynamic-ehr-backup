@@ -1,0 +1,11 @@
+{
+  "description": "Absces: kontrol. Også kaldet Sårskift - absces med aquacel, afsl.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nTil kontrol og forbindingsskift\nHar det godt og ingen gener. Afebril",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket.\nCollum: fjerner forbinding og aquacel, reaktionsløst. Skyller, klart skyllavand. Gennemgår forsigtigt kaviteten, den er1-2 mm dyb og vurderes at kunne hele fra bunden.\nTør forbinding",
+    "Tiltak": "Plan: kontakter os ved behov/forværring",
+    "Vurdering": ""
+  },
+  "name": "sårskift - absces med aquacel, afsl"
+}

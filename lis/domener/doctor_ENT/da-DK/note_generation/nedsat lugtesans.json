@@ -1,0 +1,11 @@
+{
+  "description": "Lukte: konsultation. Også kaldet Nedsat lugtesans.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nForkølet efteråret 2019, mistede lugtesansen i ofrbondelse hermed. Initialt stort set ingen lugtesans, nu er der en smule lugtesans, men en del helt almindelige lugte er ubehagelige. Smagssansen også nedsat og ændret.\nForsøgt nasonex i lav dosis kort efter debut, ikke effekt.\nLet nasalstenose sin gennem mange år.\nIkke bihulegener, ikke hovedpine, synsforstyrrelser, føleforstyrrelser eller neur. symp. i øvrigt. Ingen kendt allergi.\nRask fraset reflux, gastroskoperet, lukkedefekt, fast PPI.\nTidl rask i ØNH-omr, også som barn.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft i mellemørerne\nTymp: A/A\nCN+fiber: Septum lidt mod hø, kun led fyldige fyldige slimhinder i næsen, klart sekret, ingen polypper. Rhinophar uden rumopfyldende processer, klart sekret, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed.\nCO: normal mundåbning, pæne slimhinder over alt\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel\nSniffin' sticks: 2/12 rigtige svt anosmi.",
+    "Tiltak": "Plan: taler om muligheder. Starter saltvandsskyl og flixonasedråber, instrueres i teknik. Kontrol med allergiudredning. Bestilelr CT bihuler. Info om lugtetræning, medgives link til Flavourklinikkens hjemmeside.\nAG\n\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistaxis.",
+    "Vurdering": ""
+  },
+  "name": "nedsat lugtesans"
+}

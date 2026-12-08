@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet Ny SOM tub balance søvn.",
+  "macros": {
+    "Anamnese": "h65.4c Otitis media chronica nonpurulenta uden specifikation \tag/ag\nPatienten er identificert med fulde navn og CPR nummer.\nMed mater\nGennem 4-5 mdr dårlig trivsel, sover uroligt, mange opvågninger, hiver sig i ørerne, især det højre. Balancen blevet dårligere, falder spontant. Hørelsen er man usikker på. Siger ingen forståelige ord.\nIrritabel i dagtiden, dagplejemor har også bemærket dette. Forkølet x flere\n\nHørescreenet ved fødslen.\nMater tub x flere som barn",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, dygtig dreng\nOMD: SOM + cerumen\nOMS: SOM\nTymp: B/B\nOAE: pass/uro\nCN, CO: nat",
+    "Tiltak": "Plan:\nTaler om muligheder. Der er indikation for tubulation bilat. gr langvarigt forløb, vigende balance, irritabilitet og dårlig sprogudvikling.\nMater er informeret om indgrebet mundtligt og skriftligt (version 2018.1), herunder om fasteregler samt om risiko for blødning, flåd og blivende trommehindeperforation. Desuden om kontrolforløb\nHun accepterer fuldt.\n\nVægt 13 kg\nhjertelungerask\nikke tidl GA\ningen fast medicin",
+    "Vurdering": ""
+  },
+  "name": "ny som tub balance søvn"
+}

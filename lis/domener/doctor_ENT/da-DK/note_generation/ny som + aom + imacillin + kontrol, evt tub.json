@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet Ny SOM + AOM + Imacillin + kontrol, evt tub.",
+  "macros": {
+    "Anamnese": "Patienten er identificert med fulde navn og CPR nummer.\n\nFølges af far\nSovet elendigt on-off gennem flere mdr. Flere småforkølelser. \nEgen læge har målt flade kurver x 2\nUsikker på hørelsen.\nAOM-tilfælde: nej\nHørescreenet ved fødslen. \nFølger vækstkurver og børnevacc.program. Ingen med hørenedsættelse i familien\nStorebror tub\nAndre sygdomme: rask",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, god AT, ikke nakkestiv, forkølet\n\nOMD: oprenser for cerumen, AOM, mastoid nat\nOMS: oprenser for cerumen, SOM\nTymp: B/B\nOAE: pass/pass\nCN, CO: nat",
+    "Tiltak": "Plan: taler om muligheder. Starter Imacillin, aftaler kontrol om 3-4 uger, evt tub hvis ikke bedring. Kontakter os før ved forværring/manglende bedring\nAG\n\n\nImacillin kan give bivirkninger i form af kvalme, diarré og udslæt.",
+    "Vurdering": ""
+  },
+  "name": "ny som + aom + imacillin + kontrol, evt tub"
+}

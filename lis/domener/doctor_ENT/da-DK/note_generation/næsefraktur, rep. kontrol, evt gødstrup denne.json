@@ -1,0 +1,11 @@
+{
+  "description": "Næsefraktur: konsultation. Også kaldet Næsefraktur, rep. Kontrol, evt Gødstrup denne.",
+  "macros": {
+    "Anamnese": "s02.2 Fractura nasi \tag/ag\nPatienten er identificeret med fulde navn og CPR nummer.\n\nFor 5 dage siden fået jernstang mod næsen på jobbet.\nHoldt en delvist fastgjort jernstang i den ene hånd, dens vægt tippede over og vippede op og ramte pt skråt forfra fra øjre svt næseryggen og infraorbitale omr dxt.\nUmiddelbar hævelse over næseryggen, nu aftaget.\nNæseblod de føste to dage, luftpassagen i næsen er forringet.\nSynes næsen er skæv.\n\nVar på skadestuen efter skaden, blev skannet, cerebrum ia, så vidt jeg forstår tegn på næsefraktur.\nAnbefalet ØNH-vurdering.\nHørelse, sammenbid og syn er som vanligt.\nHovedpine og kvlame + opkastninger den første dag. Tolket som let hjernerystelse.\nIkke svimmelhed.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft bag\nTymp: A/A\nYdre næse: næseryggen med sår over os nasale dxt og i samme omr tydelig impression, voldsomt øm ved palp. i omr. Orbitarande, zygoma og kæbeled nat\n\nCN+rhinoskopi ant: septum mod hø fortil, nærmest foldet i sagttalplanet, slanke slimhinder, ingen hæmatomer.\nKlart sekret, ingen polypper.\n\nFiberskopi: Rhinophar uden rumopfyldende processer, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\nCO: normal mundåbning, pæne slimhinder over alt\nCollum: ingen forstørrede lymfeknuder\n\nDetumescerer grundigt. Frakturen rep  til fin stilling. Virker ikke helt stabil. Lægger HT meche som støtte",
+    "Tiltak": "Plan:\nKontrol i morgen eftermiddag (6. dag)\nEvt Gødstrup hvis ikke tilfredsstillende",
+    "Vurdering": ""
+  },
+  "name": "næsefraktur, rep. kontrol, evt gødstrup denne"
+}

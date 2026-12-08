@@ -1,0 +1,11 @@
+{
+  "description": "Globus, svamp: konsultation. Også kaldet svamp i halsen (+ let reflux).",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nKlumpfornemmelse + rømmetrang genenm 9 uger, forudgået af ØLI. \nFøler, hun skal synke forbi en klump. Kan spise alle fødeemner, maden har måske ændret smag - diskret. \nHAr set hvide belægninger bagtil i svælget\nLet reflux, startet PPI med nogen efekt. \nIkke synkebesvær eller-smerter, ej heller mod ørerne. Ikke vejrtrækningsbesvær. \nStemmen uændret\nIngen alarmsymp.\nRyger ikke.\n\nArb i skopiklinik",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\n\nCN+rhinoskopi bilat: septum mod ve, ellers nat slimhinder i næsen, klart sekret, ingen polypper.\n\nFiber: Rhinophar uden rumopfyldende processer, orophar. med svampeinfekiton svt tungebasis og sidestrenge. \nHypophar med symmetrisk let ødematøse aryregioner, ikke susp. Recesserne frie. Ingen belægninger. Pæne, glatte stemmebånd med normal bevægelighed.\n\nCO: normal mundåbning, pæne slimhinder over alt, tonsillektomeret (som barn)\n\nCollum: ingen forstørrede lymfeknuder",
+    "Tiltak": "Plan: Fluconazol, cont PPI i endnu 2-3 uger, kontrol hvis mangl bedring, opretter bruger, må skrive på ekons\n\nAG\n\nFluconazol kan give mavesmerter, diarré, kvalme, hovedpine og hududslæt",
+    "Vurdering": ""
+  },
+  "name": "svamp i halsen (+ let reflux)"
+}

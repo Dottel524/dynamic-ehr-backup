@@ -1,7 +1,7 @@
 {
   "description": "Pasient med kuttskade eller stikkskade i hud (sår, laserasjon, kutt i finger eller anna). Vurdering av djupn, sårrens, sying, lim eller strips, og stivkrampevaksine. Også kalla kutt, sår, sying, stikkskade, laserasjon, stivkrampe.",
   "macros": {
-    "Anamnese": "Kuttskade:",
+    "Anamnese": "Kuttskade: TEKST",
     "Andre undersøkelser": "",
     "Diagnose": "S18 Skade hud kutt/stikk",
     "Funn": "Kuttskade: Ikkje nerve/seneskade distalt.",

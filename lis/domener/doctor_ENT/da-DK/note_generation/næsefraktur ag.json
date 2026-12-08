@@ -1,0 +1,11 @@
+{
+  "description": "Næsefraktur: konsultation. Også kaldet Næsefraktur AG.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nFaldet for 3 dage siden, bøjede sig forover for at luge ukrudt, mistede balancen. Slog ansigtet mod jorden, bar briller. Ikke besvimet. Fået hæmatomer i ansigtet svt brillestellet, således også over næseryggen. \n\nIkke næseblod, fin luftpassage i næsen, synes ikke næsen er skæv. Var på skadestuen, blev ikke skannet, men anbefalet ØNH-vurdering. Hørelse, sammenbid og syn er som vanligt. Ikke hovedpine, kvlame eller svimmelhed. Angiver sig veltilpas.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft bag\nTymp: A/A\nYdre næse: næseryggen er lige, men fortsat noget hævet over næseroden. Kan ikke palpere læse fragmenter og pt angiver ikke ømhed over os nasale. Orbitarande, zygoma og kæbeled nat\nCN+fiber: nydelige slimhinder i næsen, ingen hæmatomer,  klart sekret, ingen polypper. Rhinophar uden rumopfyldende processer, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\nCO: normal mundåbning, pæne slimhinder over alt\nCollum: ingen forstørrede lymfeknuder",
+    "Tiltak": "Plan: Ikke mistanke om næsefraktur, dog med det forbehold, at næsen ikke er afhævet. Tilbyder kontrol, aftalen bliver, at pt kontakter os ved skævhed efter fuld afhævning, helst inden 7-10 dage efter uheldet\nAG",
+    "Vurdering": ""
+  },
+  "name": "næsefraktur ag"
+}

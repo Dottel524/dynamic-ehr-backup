@@ -1,7 +1,7 @@
 {
   "description": "Årleg kontroll av pasient med hypertensjon. Gjennomgang av biverknader og komplikasjonar, syn, høyrsel, fotnatur, medisin og risikofaktorar som tobakk, samt bestilling av årskontrollprøver. Også kalla BT årskontroll, BT-årskontroll, hypertensjon årskontroll, høgt blodtrykk årleg kontroll.",
   "macros": {
-    "Anamnese": "BT årsktr: Har det bra. Biverknad: - Komplikasjoner: - \nHovudproblem: \nSyn: N\nHørsel: N\nF.nat: N\nMED:\nTobakk: -\nAlkohol: måtehald\nFysisk:  ",
+    "Anamnese": "BT årsktr: Har det bra. Biverknad: - Komplikasjoner: - \nHovudproblem: TEKST\nSyn: N\nHørsel: N\nF.nat: N\nMED: TEKST\nTobakk: -\nAlkohol: måtehald\nFysisk: TEKST",
     "Andre undersøkelser": "EKG: Normalt. SR 70/min, ikkje VVH.",
     "Diagnose": "K86 Hypertensjon ukomplisert",
     "Funn": "BT: 000/00 p: 00 rm Vekt: 00 Ødem: -",

@@ -1,0 +1,11 @@
+{
+  "description": "Nasalstenose: konsultation. Også kaldet Naslastenose, halsirritation, mundånding, nasalsteroid + fuc.",
+  "macros": {
+    "Anamnese": "Hypertrophia conchae nasalis\nPatienten er identificeret med fulde navn og CPR nummer.\n\nHoste genenm flere år. Spirometri + rtg thorax er ia. Blodpr viser tegn på jernmangel og D-vit mangel, er i beh.\nHosten er ikke så slem for tiden.\nHalsirritation diffust, mest opadtil bilat.\nSnorker, sover med åben mund, må have vand om natten. Tør i mund og svælg om morgenen. Normal lugtesans.\nIkke bihulegener\nIngen kendt allergi.\nIkke reflux\nIkke ekendt stofskiftesygdom\nSynes hørelsen er blevet dårligere.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft i mellemørerne\nTYmp: A/A\nCN+fiber: Ssærdeles fyldige slimhinder i næsen, rigelige gule skorper fortil, ingen polypper. Rhinophar uden rumopfyldende processer, klart sekret, øvr phar + lar nat. Sejt, klart sekret i valleculaomr. Pæne, glatte stemmebånd med normal bevægelighed.\n\nCO: normal mundåbning, pæne slimhinder over alt, ikke susp, let ømhed svt dybe tyggemusk, ikke susp.\n\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: starter mometason, instrueres i teknik. Fucidin til næsen.\nHåber den bedrede luftpassage i næsen kan mindske mundånding og udtørring af slimhinderne.\nKontrol med aud. Evt senere allergiudreding. Evt turbinoplastik?\nAG",
+    "Vurdering": ""
+  },
+  "name": "naslastenose, halsirritation, mundånding, nasalsteroid + fuc"
+}

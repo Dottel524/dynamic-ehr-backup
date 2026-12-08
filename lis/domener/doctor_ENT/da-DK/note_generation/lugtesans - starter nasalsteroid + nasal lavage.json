@@ -1,0 +1,11 @@
+{
+  "description": "Lukte: konsultation. Også kaldet Lugtesans - starter nasalsteroid + nasal lavage.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nForkølet efteråret 2019, mistede lugtesansen i forbindelse hermed. \n\nInitialt stort set ingen lugtesans, nu er der en smule lugtesans, men en del helt almindelige lugte er ubehagelige. Smagssansen også nedsat og ændret.\nForsøgt nasonex i lav dosis kort efter debut, ikke effekt.\n\nLet nasalstenose sin gennem mange år.\nIkke bihulegener, ikke hovedpine, synsforstyrrelser, føleforstyrrelser eller neur. symp. i øvrigt. Ingen kendt allergi.\nTidl rask i ØNH-omr, også som barn.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft i mellemørerne\nTymp: A/A\n\nCN + rhinoskopi bilat: Nydelige slimhinder i næsen bilat, klart sekret, ingen polypper.\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer, oro + hypopharynx med glatte slimhinder, ikke infektion, ikke susp.  \nPæne, glatte stemmebånd med normal bevægelighed. Synlige del af subglottiske rum frit\n\nCO: normal mundåbning, pæne slimhinder over alt\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel\nSniffin' sticks: 2/12 rigtige svt anosmi.",
+    "Tiltak": "Plan: taler om muligheder. Starter saltvandsskyl og flixonasedråber, instrueres i teknik. Kontrol med allergiudredning. Bestilelr CT bihuler. Info om lugtetræning, medgives link til Flavourklinikkens hjemmeside.\nAG\n\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistaxis.",
+    "Vurdering": ""
+  },
+  "name": "lugtesans - starter nasalsteroid + nasal lavage"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet Ny AOM Imacillin kontorl 1 mdr.",
+  "macros": {
+    "Anamnese": "h66.4 Otitis media purulenta uden specifikation \tag/ag\nPatienten er identificert med fulde navn og CPR nummer.\n\nFølges af mater\nVoldsomme øresmerter for 5 dage siden, sov ikke en hel nat. Efter rår fra vagtlægen panodil.\nEndnu en smertetur for 3 dage siden, var hos egen læge, ikke beh\nForkølet. Klager over smerter, subfebril on-off\n\nEllers haft det godt uden øregener. Astmatisk bronkitis, velreg.\nIndtryk af normal hørelse.\nTub 2019\n\nFølger vækstkurver og børnevacc.program.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, god AT, ikke nakkestiv\nOMD: AOM, ikke perf, mastoid nat\nOMS: intakt trh, retraheret, luftbobler, ikke infektion\nTymp: B/C1\nOAE: pass/pass\nCN, CO: nat",
+    "Tiltak": "Plan: taler om muligheder. Starter Imacillin, aftaler kontrol om 4-6 uger. Kontakter os før ved forværring/manglende bedring\nAG\n\nImacillin kan give bivirkninger i form af kvalme, diarré og udslæt.",
+    "Vurdering": ""
+  },
+  "name": "ny aom imacillin kontorl 1 mdr"
+}

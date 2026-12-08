@@ -1,0 +1,11 @@
+{
+  "description": "Thyreoidea: kontrol. Også kaldet Thyreoidea adenom kontrol.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nKontrol adenomer sin gl thyroidea, tilfældigt fund. Ingen gener, stemmen nat, ingen tryksymp.\nDer er sidst gjort skintigrafi + FNA, benign\nIkke bemærket vækst",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, klinisk euthyr. , stemmen nat\n\nCN + rhinoskopi bilat: nat slimhinder i næsen, gode pladsforhold, klart sekret, ikke polypper\n\nFiberskopi: Nat slimhinder i rhinopharynx, ingen tumores, frie ostier, klart sekret. I øvrigt nat slimhinder oro- og hypopharynx samt larynx, nat bevægelighed af stemmelæber, ingen susp.\n\nUL:  cervikalt lejret glandula thyroidea, multinodøs, hø lap nat. \nVe lap med 2 adenomer\nCentralt: Let hypoekkoisk som sidst. måler 1,6 x 2,0 cm - helt uændret EU ITRADS 3\nKaudalt: Let hypoekkoisk med makrokalc. 2,3 x 2,8 cm, sidst 2,8 x 2,7 x 2,8 cm.  EU TIRADS4 \nLevel I-VI findes uden patologisk udseende lymfeknuder.\n\nAftaler kontrol med UL om 6 mdr, evt afsl hvis uændret\nFør ved behov/forværring",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "thyreoidea adenom kontrol"
+}

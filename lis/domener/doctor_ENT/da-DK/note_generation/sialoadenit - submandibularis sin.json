@@ -1,0 +1,11 @@
+{
+  "description": "Sialoadenit: konsultation. Også kaldet Sialoadenit - submandibularis sin.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nHenv fra egen læge, hævelse ved ve kæberand, tiltagende genenm 5-6 dage, forværring i forbindelse med måltider. Øm på halsen langs kæberanden sin, trækker ikke op mod øret. Dårlig smag i munden, temp 38. Spiser sparsomt, drikker godt. Også synkesmerter, aftagende.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: velkal. øregange, cerumen, intet akut\nTymp: A/A\n\nCN + rhinoskopi bilat: septum mod hø, klart sekret fortil, purulent bagtil, ingen polypper.\n\nFiberlaryngoskopi: Rhinopharynx  med purulent sekret\nOro + hypopharynx med glatte slimhinder, ikke infektion, ikke susp.\nPæne, glatte stemmebånd med normal bevægelighed. Synlige del af subglottiske rum frit\n\nCO: normal mundåbning, ikke trismus, symemtriske let hyperæmiske toniller uden belægninger, slankt peritonsillært bilat, ikke abscesmistanke.\nKlart spyt fra dct wartoni dxt, intet sin, heller ikke pus.\n\nCollum: Gl submandibularis sin hævet og øm, huden nat, øvr store spytkirtler nat.\n\nUL spytkirtler: Ve submandibularis forstørret med inflammeret uds, ingen dialterede gange, ikke abscesmistanke. En forstørret lymfeknude ved bagkanten af kirtlem + en enkelt ikke-forstørret.\nØvr store spytkirtler er nat.",
+    "Tiltak": "Plan: starter bioklavid, råd, kontrol efter endt behandling med UL, før ved forværring.\nAG",
+    "Vurdering": ""
+  },
+  "name": "sialoadenit - submandibularis sin"
+}

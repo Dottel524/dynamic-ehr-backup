@@ -1,0 +1,11 @@
+{
+  "description": "Allergi, priktest: undersøgelse. Også kaldet Priktest med spiro og AGs notat.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nTil kontrol og allergiudredning.\nGod effekt af nasalsteroid, bedre luft i næsen.\nStadig rigeligt slim i halsen, generende. Symp året rundt.\nIngen medicinbivirkninger\nIkke kendt astma, ej heller som barn",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nCN + rhinoskopi bilat: gode pladsforhold, kun let fyldige slimhinder, klart sekret, ingen polypper. \n\nFiberskopi: Rhinophar. uden rumopfyldende processer, men rigeligt klart sekret, øvr phar + lar nat. \nPæne, glatte stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel\n\nSpirometri:\nFEV1 : 0,0\nFEV1 Ratio: 0,0\nGrad: TEKST\n\nPrik: TEKST\n\nSniff: TEKST",
+    "Tiltak": "Plan: Informeres om allergier og strategi/håndtering.\nCont mometason 2 x 2. Desloratadin ( + montelukast.)\nSaltvandsskyl.\nFEV1 i underkanten her, ingen gener. Tilråder kontrol hos egen læge, astma? Tilbudt kontrol om",
+    "Vurdering": ""
+  },
+  "name": "priktest med spiro og ags notat"
+}

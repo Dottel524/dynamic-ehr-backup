@@ -1,0 +1,11 @@
+{
+  "description": "Hørsel: undersøgelse. Også kaldet Ny normal US, 6 mdr gammel.",
+  "macros": {
+    "Anamnese": "z01.1 Undersøgelse af ører og hørelse \tag/ag\n\nAccepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nKommer til us af ørerne, for en sikkerheds skyld.\nMange i omgangskredsen tub.\nSøster ørerask.\nMater øreproblemer som lille\nIndtryk af normal hørelse, hørescreenet ved fødslen\nFølger vækstkurver og vacc. program",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: helt upåvirket og alderssvarende\nOMD+S: nat øregange og trh i niveau, luft i mellemørerne\nTymp.:A/A\nOAE: pass/pass\nCN: nat\nCO: nat\nCollum: nat",
+    "Tiltak": "Plan: normal undersøgelse, ingen væske, igen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "ny normal us, 6 mdr gammel"
+}

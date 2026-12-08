@@ -1,0 +1,11 @@
+{
+  "description": "Hørsel: undersøgelse. Også kaldet Ny prop i øret cerumen barn, glycerin oprens.",
+  "macros": {
+    "Anamnese": "h61.2 Cerumen impactum \tag/ag\nPatienten er identificert med fulde navn og CPR nummer.\n\nFølges af far.\nKlager over \"vand i ørerne\", i starten dxt, nu mest sin.\nTaler meget højt. Godt med sprogligt, testet i børnehaven. Usikker på hørelsen.\nSover uroligt, ingen opvågninger, mistænker night terror, snorker sjældent.\nTidl tub i 2019.\nIkke haft AOM.\nHørescreenet ved fødslen.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, dygtig dreng\nOMD: dræn i cerumen i øregangen, nat trh i niveau, luft i mellemøret\nOMS: okkluderende cerumen, intet indblik\nTymp: A/uspec\nOAE: pass/uspec\nCN, CO: nat",
+    "Tiltak": "Plan: cerumenprop sin, aftaler glycerin til natten i 14 dage, herefter oprens, tymp og OAE.",
+    "Vurdering": ""
+  },
+  "name": "ny prop i øret cerumen barn, glycerin oprens"
+}

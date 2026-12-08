@@ -1,7 +1,7 @@
 {
   "description": "Glaslegeme: konsultation. Også kaldet CUCorpusSammenFald.",
   "macros": {
-    "Anamnese": "Ny Pt. \n\nTidl øjne: \n\nAktuelle: ",
+    "Anamnese": "Ny Pt. \n\nTidl øjne: TEKST\n\nAktuelle: TEKST",
     "Andre undersøkelser": "",
     "Funn": "Obj: \nspl ou: blege bulbi, klare corneae, CA dybe og reaktionsløse, alderssvarende lentes, ingen tobaksstøv\nOft ou + TE i my: klart indblik, velafgrænsede vitale papiller, centrum upåfaldende, kartræ nat, periferier upåfaldende uden huller/rifter",
     "Tiltak": "Informeres om tilstandens beningne natur. Ved forværring (tiltagende fluder, lysglimt eller skygge) skal pt. kontakte øjenlnæge eller 1813",

@@ -1,0 +1,11 @@
+{
+  "description": "Rømmetrang: konsultation. Også kaldet Rømmetrang, start nasalsteroid.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nRømmetrang gennem år, føler, der sidder noget i halsens midtlinje, intensiteten varierer, ingen årstidsvariation.\nFøler slim i halsen, der hober sig på, hvis hun undlader rømmen\nUnderviser, ikke bedring i ferier.\nIngen smerter i hals eller mod ørerne. Omgivelserne er trætte af at høre på rømmelyden.\n\nIkke reflux\nStemmen uændret\nIkke synkebesvær eller-smerter, ej heller mod ørerne. Ikke vejrtrækningsbesvær.\nIkke stofskiftesyg, ingen kendt allergi.\nIkke bihulegener\nIkke nasalstenose\nIngen øregener\nRyger ikke",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\n\nCN+rhinoskopi bilat: Septum nogenlunde midtstillet, let fyldige, fugtige slimhinder i næsen, rigeligt klart sekret, der også løber bagtil, ingen polypper.\n\nFiberskopi:  Rhinophar uden rumopfyldende processer, en del klart sekret, orophar + hypophar nat, ikke susp.\nPæne, glatte stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt, fyldige, symmetriske tonsiller, palpatorisk ikke susp. Uøm svt dybe tyggemusk.\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel, uøm svt jugulum",
+    "Tiltak": "Plan: mistænker retronasal sekretion som årsag til generne.\nStarter mometason, instrueres i teknik og flaskeskift\nAftaler kontrol med allergiudredning, hvis neg evt kost??\nAG\n\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistaxis.",
+    "Vurdering": ""
+  },
+  "name": "rømmetrang, start nasalsteroid"
+}

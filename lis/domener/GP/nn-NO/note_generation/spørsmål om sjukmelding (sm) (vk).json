@@ -6,7 +6,7 @@
     "Funn": "",
     "Kontakttype": "Konsultasjon – Syk/skade",
     "Takst": "2ad, 2dd",
-    "Tiltak": "SM:\nKtr: ",
+    "Tiltak": "SM: TEKST\nKtr: TEKST",
     "Vurdering": "Finn/Finn ikkje grunn til SM fullt/gradert. \n\nKan pas prøva seg i arbeid (heilt/delvis) vurdert ut frå den medisinske tilstanden? \nMå det, vurdert ut frå medisinske forhold, takast spesiell hensyn for at pas kan vera i arbeid? \nKan pas vera i arb.retta aktivitet (heilt/delvis) i ventetida på/under behandling/utgreiing?\nEr arb.uførleiken ift noverande arb, eller ift alt arbeid?\nMedisinsk grunngjeving for atr arb.retta aktivitet vil forverra/vera skadeleg for den medisinske tilstanden?"
   },
   "name": "spørsmål om sjukmelding (sm) (vk)"

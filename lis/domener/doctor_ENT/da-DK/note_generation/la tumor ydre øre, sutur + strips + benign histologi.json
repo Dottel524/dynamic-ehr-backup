@@ -1,0 +1,11 @@
+{
+  "description": "Øre: operation. Også kaldet LA tumor ydre øre, sutur + strips + benign histologi.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nKommer til fjernelse af ardannelse på højre øres for- og bagside, opstået efter piercing.\nLignende på ve side, hvor der dog har været nylig infektion\n\nInformeret om ardannelse, som bliver nogle mm længere end tumors diameter\nInformeret om risiko for blødning, infektion og recidiv.\nFastholder operationsønske",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nYdre øre dxt: ardannelse i folden under helix 5 x 3 mm, brusk i bunden. Læsionen er gennemgående og der er lille arvævsdannelse på bagsiden også, ligger på tværs af ørets længderetning,  4-5 mm i diameter.\n\nEfter ønske fra og aftale med pt gøres i LA ekscision af tumor. Bådformet tæt på tumor, fjernes in toto, arvæv i bunden. Reaktionsløst. Ikke synlig forbindelse til ørets bagside. Huden undermineres og lukkes med ethilon 5.0, 3 suturer, herover steristrips.",
+    "Tiltak": "Plan: suturer skal fjernes om 6-7 dage, medgives tid. Infektions - og blødningsvarsel. Præp. til histologisk undersøgelse, ventes benignt, svar på ekons.",
+    "Vurdering": ""
+  },
+  "name": "la tumor ydre øre, sutur + strips + benign histologi"
+}

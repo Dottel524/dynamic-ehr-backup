@@ -1,0 +1,11 @@
+{
+  "description": "Sialoadenit, spytsten: konsultation. Også kaldet Sialoadenit spytsten.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\nHenv fra egen læge, hævelse ved hø kæberand i forbindelse med måltider, stået på gennem 2 dage. Øm over submandibularis dxt, trækker lidt op mod øret, ikke dårlig smag i munden, ikke bemærket febrilia, veltilpas.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\n\nObj: upåvirket, stemmen nat, fri resp.\nOMD+S: velkal. øregange, nat trh i niveau, luft i mellemørerne\nTymp: A/A\nCN: nydelige slimhinder i næsen, klart sekret, ingen polypper.\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, palpatorisk uden susp. Klart spyt fra dct wartoni bilat, uøm udførselsgang uden konkrementer\nCollum: Gl submandibularis dxt hævet og øm,huden nat, øvr store spytkirtler nat. Ingen forstørrede lymfeknuder, gl. thyr ej palpabel\nUL spytkirtler: Hø submandibularis forstørret med dilateret gangsystem, inflammeret væv. Ikke abscesmistanke.. Øvr store spytkirtler er nat. Ikke set forstørrede lymfeknuder",
+    "Tiltak": "Plan: starter roxithromycin, råd, kontrol 2 dage med UL obs absces, før ved forværring.\nAG\n\nMakrolid kan give bivirkninger i form af kvalme og mavesmerter.",
+    "Vurdering": ""
+  },
+  "name": "sialoadenit spytsten"
+}

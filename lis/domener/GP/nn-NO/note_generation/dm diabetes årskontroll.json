@@ -1,7 +1,7 @@
 {
   "description": "Årleg kontroll av pasient med type 2-diabetes. Gjennomgang av notat frå sjukepleiar, syn, høyrsel, fotundersøking, medisin, tobakk, alkohol og fysisk aktivitet, samt årskontrollprøver og risikovurdering. Også kalla DM årskontroll, diabetes årskontroll, sukkersjuke årleg kontroll, DM2.",
   "macros": {
-    "Anamnese": "Diabetes årsktr. jfr notat spl.\nHovudproblem: \nSyn: N\nHørsel: N\nF.nat: N\nMED:\nTobakk: -\nAlkohol: måtehald\nFysisk:  \n",
+    "Anamnese": "Diabetes årsktr. jfr notat spl.\nHovudproblem: TEKST\nSyn: N\nHørsel: N\nF.nat: N\nMED: TEKST\nTobakk: -\nAlkohol: måtehald\nFysisk: TEKST\n",
     "Andre undersøkelser": "EKG: Normalt SR 70/min.",
     "Diagnose": "T90 Type II diabetes",
     "Funn": "God allmenntilstand. Vanleg hald. BT: 000/00 p: Cor/pulm: ua.",

@@ -1,0 +1,11 @@
+{
+  "description": "Hørsel: undersøgelse. Også kaldet Ny US af hørelsen, OAE, normal US.",
+  "macros": {
+    "Anamnese": "z01.1 Undersøgelse af ører og hørelse \tag/ag\nAccepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nKommer til us af hørelsen.\nEgen læge målt lidt væske april 2022, havde haft covid kort tid forinden.\nUsikker på hørelsen.\nTaler højt ind i mellem, normal sprogudvikling\nTidl ørerask\nHørescreenet ved fødslen",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMD+S:  nat øregange og trh i niveau, luft i mellemørerne\nTymp.:A/A\nOAE\nCN: nat\nCO: nat\nCollum: nat",
+    "Tiltak": "Plan: normal hørelse, ingen væske, igen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "ny us af hørelsen, oae, normal us"
+}

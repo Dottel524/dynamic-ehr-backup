@@ -1,0 +1,11 @@
+{
+  "description": "Epistaxis: kontrol. Også kaldet Rhino Rapid fjerne.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nKommer til fjernelse af af RR i ve næseblod jvf ovenst.\nAnlagt i går hos egen læge, blødt livligt flere gange den seneste uge. \nDet har ikke blødt siden anlæggelsen, hverken fortil el bagtil, alment tilpas.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nCN: hø side nat, fjerner ukompliceret RR sin, let diffust vulnerabel slimhinde i næsekav, men ingen oplagte blødningskilder. Ingen tumor. Frit til rhinophar.\nCO: intet akut, ingen blødning på bagvæggen",
+    "Tiltak": "Plan:\nMedgivet epistaxisråd. Roligt regmine, koldt, skal søge læge ved recidiv.\n\nAG",
+    "Vurdering": ""
+  },
+  "name": "rhino rapid fjerne"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "SLIT: kontrol. Også kaldet SLIT 2-årskontrol efter opstart af immunterapi.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer\n\nKommer til 2-års kontrol efter opstart med :\nSynes det seneste år er forløbet fint\n\nBivirkninger i form af : TEKST\nTrykken i ørene?:\nKløe i munden?:\n\nAllergisymptomer før opstart, VAS 1-10:\nEffekt af behandlingen indtil nu, VAS 1-10 :\n\nAnvender fast nasalsteroid, desuden antihistamin efter behov.\n\nSpirometri:\nFEV1 : 0,0\nFEV1 Ratio: 0,0\nGrad: TEKST\n\nPrik: TEKST\n\nSniff: TEKST",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Plan: Fortsætter/afslutter behandlingen  \nAccepterer, plan, undersøgelse og behandling",
+    "Vurdering": ""
+  },
+  "name": "slit 2-årskontrol efter opstart af immunterapi"
+}

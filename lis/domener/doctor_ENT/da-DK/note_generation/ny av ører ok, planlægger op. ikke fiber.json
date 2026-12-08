@@ -1,0 +1,11 @@
+{
+  "description": "Adenoide vegetationer: konsultation. Også kaldet Ny AV ører ok, planlægger OP. Ikke fiber.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nFølges af forældre.\nAltid nasalstenose, mundresp dag og nat. Snorker højlydt, ikke søvnapnø. Sover med åben mund.\nAdskillige, langvarige forkølelser, næsmest konstant forkølet vingteren igennem, korte forkølelsespauser i forsommeren.\nSvært ved at spise, smasker, savler\nSutten hænger i den ene mundvig\nIngen kendt allergi i familien\nIngen øreproblemer\nIkke børneeksem.\nRask\nSproget er i gang, men udtalen er dårlig, virker tæt",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, konstant mundrespirerende, siger ikke noget. Ikke forkølet\n\nOMD+S: nat trh i niveau, luft i mellemørerne\nTymp:  A/A\nOAE: pass/pass\nCN: nat, afstår fra fiber efter aftaler med forældrene.\n\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, ikke infektion, ikke forstørrede\nCollum: ingen forstørrede lymfeknuder",
+    "Tiltak": "Plan: taler om muligheder, herunder adenotomi, som findes velindiceret.\nForældrene er interesseret i dette.\nForældrene er informeret om indgrebet mundtligt og skriftligt (version 3, jan 2023), herunder om fasteregler samt om risiko for blødning, smerrter og recidiv.\nDesuden om kontrolforløb.\nDe accepterer fuldt.\n\nvægt: 14 kg\nIkke tidl GA\nrask fraset aktuelle\nmedicin: ingen fast\n\nAG",
+    "Vurdering": ""
+  },
+  "name": "ny av ører ok, planlægger op. ikke fiber"
+}

@@ -1,7 +1,7 @@
 {
   "description": "Glaukom: undersøgelse. Også kaldet CUStdScreenGlau.",
   "macros": {
-    "Anamnese": "Møder mhp. screening for grøn stær. \nFamiliær disponeret. \n\nTidl øjne øvrigt: \n\n\nSubj: ",
+    "Anamnese": "Møder mhp. screening for grøn stær. \nFamiliær disponeret. \n\nTidl øjne øvrigt: TEKST\n\n\nSubj: TEKST",
     "Andre undersøkelser": "",
     "Funn": "Obj: \nspl: blege reaktionsløse forhold, CA dybe, cornea klare, alderssvarende lentes\noft + OCT ou i my: klart indblik til velafrænsede papiller med normal neurobremme, centrum upåfaldende, kar normale, periferier upåfaldende\n\nauto-perimetri: valid, ingen forandringer",
     "Tiltak": "",

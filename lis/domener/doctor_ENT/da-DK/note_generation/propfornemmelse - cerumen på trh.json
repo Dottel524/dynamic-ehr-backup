@@ -1,0 +1,11 @@
+{
+  "description": "Cerumen: konsultation. Også kaldet Propfornemmelse - cerumen på trh.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nIntermitterende fugt og propfornemmelse i især ve øre. Forværring når musik på IØpropper. \nInfektion sin i juni, Cilodex med god effekt.\nHørelsen er fin.\nIkke nasalstenose/bihulegener\nIkke tinnitus\nIkke svimmelhed.\n\nTidl ørerask. \nIkke allergi",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: intakte trh i niveau, ingen akutte forandringer, luft i mellemørerne. Cerumen klods på trh sin, fjernes.\nTymp: A/A",
+    "Tiltak": "Plan: olie pn, igen ved behov\n\nAG",
+    "Vurdering": ""
+  },
+  "name": "propfornemmelse - cerumen på trh"
+}

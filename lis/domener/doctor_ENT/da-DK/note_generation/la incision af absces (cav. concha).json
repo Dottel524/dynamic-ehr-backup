@@ -1,0 +1,11 @@
+{
+  "description": "Absces: operation. Også kaldet LA incision af absces (cav. concha).",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nAkut\nFor et år siden incideret absces svt til caum concha dxt. Nu gennem dage recidiv. Smerter, tager smertestillende, svært ved at ligge på øret.\nSidst dicillin med god effekt. Ikke bemærket, om der har været en udfyldning i omr i mellemtiden.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: helt upåvirket\nOMD: Nat trh og øregang. Absces i cav. concha dxt nedadtil, fluktuerende, 8 mm i diameter.\nEfter aftaler med pt lægges LA svt punktum max. og abscessen incideres, udtømmer pus + en smule atherommasse, poder, skyller med saltvand, aquacel, tør forbinding",
+    "Tiltak": "Plan: igen om 2.-3 dage til skift, før ved manglende bedring. Dicillin. Ammer - ok\nAG\n\nDicillin: kan bevirke kvalme,opkastning,mave-smerter,diarre og hud udslæt.",
+    "Vurdering": ""
+  },
+  "name": "la incision af absces (cav. concha)"
+}

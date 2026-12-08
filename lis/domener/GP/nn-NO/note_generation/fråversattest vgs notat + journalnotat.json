@@ -1,13 +1,13 @@
 {
   "description": "Pasient som ynskjer fråversattest frå vidaregåande skule på grunn av sjukdom, med notat til skulen og journalnotat. Også kalla fråværsattest, fråværsdokumentasjon VGS, skulefråvær, attest for fråvær, sjukdomsfråvær skule.",
   "macros": {
-    "Anamnese": "Pas ynskjer fråversattest frå VGS pga sjukdom: ",
+    "Anamnese": "Pas ynskjer fråversattest frå VGS pga sjukdom: TEKST",
     "Andre undersøkelser": "",
     "Diagnose": "A97 Kontakt/undersøkelse for administrativt formål",
     "Funn": "",
     "Kontakttype": "E-Dialog – Attest",
     "Takst": "Div",
-    "Tiltak": "Fråversattest i VGS: ",
+    "Tiltak": "Fråversattest i VGS: TEKST",
     "Vurdering": ""
   },
   "name": "fråversattest vgs notat + journalnotat"

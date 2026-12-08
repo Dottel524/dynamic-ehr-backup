@@ -1,7 +1,7 @@
 {
   "description": "Kontroll av pasient med cøliaki (glutenintoleranse). Spørsmål om glutenfri kost, magesymptom, vektutvikling, livskvalitet og vurdering av blodprøvar. Også kalla glutenintoleranse, glutenallergi, cøliakikontroll.",
   "macros": {
-    "Anamnese": "CØLIAKI-kontroll: Har det bra. Gluten-fri-kost går fint. Ikkje mageplager. Vekta stabil. Elles frisk. Livskvalitet VAS(0-10): \nAndre sjukdomar:\nHovudproblem: \nTobakk: - \nAlkohol: måtehald \nFysisk: vanleg bra form.",
+    "Anamnese": "CØLIAKI-kontroll: Har det bra. Gluten-fri-kost går fint. Ikkje mageplager. Vekta stabil. Elles frisk. Livskvalitet VAS(0-10): \nAndre sjukdomar: TEKST\nHovudproblem: TEKST\nTobakk: - \nAlkohol: måtehald \nFysisk: vanleg bra form.",
     "Andre undersøkelser": "",
     "Diagnose": "D99 Cøliaki",
     "Funn": "God allmenntilstand. Vanleg hald. BT: 000/00 P: Cor/Pulm/Abdomen: ua. Ikkje gl.svulst.\nHøyde: 00 Vekt: 00 BMI: 00",

@@ -1,13 +1,13 @@
 {
   "description": "Pasient som ynskjer behandling for vorter (virusvorter, plantarvorter, vorte på hand eller fot) som har vart i fleire månader. Vurdering og behandling. Også kalla virusvorter, vorte, plantarvorte, frysing.",
   "macros": {
-    "Anamnese": "Ynskjer behandling for vorter: I fleire mnd. hatt vorte på høgre/venstre hand/fot. Plager: ",
+    "Anamnese": "Ynskjer behandling for vorter: I fleire mnd. hatt vorte på høgre/venstre hand/fot. Plager: TEKST",
     "Andre undersøkelser": "",
     "Diagnose": "S03 Vorter",
     "Funn": "Hand/fot: vorte ",
     "Kontakttype": "Konsultasjon – Syk/skade",
     "Takst": "2ad, 2dd",
-    "Tiltak": "Samtale/info om tilstand/behandlingsmogelegheiter. Pas får Info_NEL om tilstanden. \nSjølvbehandling:\n1) Verucid liniment (reseptfritt) påførast kvar kveld dgl. 1-2 ggr i veka fjernar ein hinna og dødt vortevev, og fortset behandlinga på same vis til adekvat effekt.  \n2) Maursyre (Vortefri reseptfritt): påførast 1 gong i veka til adekvat effekt. \n3) Frysebehandla (reseptfritt) kvar 2-3 veke til adekvat effekt.\nBehandling her ved legesenteret:\nTangentiell bruk av skalpell + Frysebehandling 30-40 sek kvar 2-3 veke til adekvat effekt.\n\nDei bestemmer seg til å prøva: ",
+    "Tiltak": "Samtale/info om tilstand/behandlingsmogelegheiter. Pas får Info_NEL om tilstanden. \nSjølvbehandling:\n1) Verucid liniment (reseptfritt) påførast kvar kveld dgl. 1-2 ggr i veka fjernar ein hinna og dødt vortevev, og fortset behandlinga på same vis til adekvat effekt.  \n2) Maursyre (Vortefri reseptfritt): påførast 1 gong i veka til adekvat effekt. \n3) Frysebehandla (reseptfritt) kvar 2-3 veke til adekvat effekt.\nBehandling her ved legesenteret:\nTangentiell bruk av skalpell + Frysebehandling 30-40 sek kvar 2-3 veke til adekvat effekt.\n\nDei bestemmer seg til å prøva: TEKST",
     "Vurdering": "Alle vorter er virusbetinga, og går som regel bort av seg sjølv - men det kan ta nokre år.  \nHandvorter kan ein ofte forventa å behandla bort.\nFotvorter behandlar ein til dei ikkje er smertefulle/ømme å gå på (vanskeleg å få dei heilt bort). "
   },
   "name": "vorter"

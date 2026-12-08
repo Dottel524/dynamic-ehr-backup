@@ -1,14 +1,14 @@
 {
   "description": "Årleg kontroll av pasient med KOLS. Gjennomgang av notat frå sjukepleiar, tung pust, røyking, syn, høyrsel, medisin og risikofaktorar, med spirometri og årskontrollprøver. Også kalla KOLS årleg kontroll, KOLS-årskontroll, røykelunger.",
   "macros": {
-    "Anamnese": "KOLS årskontroll: jfr notat spl. Problem/utfordring? (røyking/tung pust/livsstil).  \nHovudproblem: \nSyn: N\nHørsel: N\nF.nat: N\nMED:\nTobakk: -\nAlkohol: måtehald\nFysisk:  \nTa med noe annet også her; Noe/noe_annet:  ",
+    "Anamnese": "KOLS årskontroll: jfr notat spl. Problem/utfordring? (røyking/tung pust/livsstil).  \nHovudproblem: TEKST\nSyn: N\nHørsel: N\nF.nat: N\nMED: TEKST\nTobakk: -\nAlkohol: måtehald\nFysisk:  \nTa med noe annet også her; Noe/noe_annet: TEKST",
     "Andre undersøkelser": "",
     "Diagnose": "R95 KOLS",
     "Funn": "God allmenntilstand. Vanleg hald. Ikkje tungpuste/cyanose i ro. BT: 000/00 p: 00 Cor: ua. Pulm: svekka resp.lyd, forlengd exp, framandlyd? Føter: distal puls (a.dorsalis pediis/a.tibialis posterior) normal.",
     "Kontakttype": "Konsultasjon – Årskontroll",
     "Lab": "Blodprøver \"Årskontroll\" (evt + proBNP)\nSpirometri\nEKG",
     "Takst": "701a, 2cd, 2cdd, 2ad, 2dd, 10c*2, 707, 2cdd, 712, 701c, 507c, 507d",
-    "Tiltak": "Indikasjon for medisinendring? \nGjennomgang av device bruk v spl?\nLike viktig er: Motiverande samtale livsstil/mosjon/vekt, evt oppfølging v spl? \nKontroll/vidare oppfølging:",
+    "Tiltak": "Indikasjon for medisinendring? \nGjennomgang av device bruk v spl?\nLike viktig er: Motiverande samtale livsstil/mosjon/vekt, evt oppfølging v spl? \nKontroll/vidare oppfølging: TEKST",
     "Vurdering": "KOLS-kalkulator (lim inn samandrag under \"Vurdering\")"
   },
   "name": "kols årskontroll"

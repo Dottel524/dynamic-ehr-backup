@@ -1,9 +1,9 @@
 {
   "description": "BPPV: konsultation. Også kaldet dix.",
   "macros": {
-    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nDebut med svimmelhed:\nSvimmelheden opstår ved:\nTidligere lignende tilfælde:\nDix-Hallpike: ",
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nDebut med svimmelhed: TEKST\nSvimmelheden opstår ved: TEKST\nTidligere lignende tilfælde: Ja/Nej\nDix-Hallpike: TEKST",
     "Andre undersøkelser": "",
-    "Funn": "Tymp:\nIngen: hovedpine,kvalme, eller hørenedsættelse i forbindelse med anfald.\nIngen kendt allergi eller nakkespændinger.\nDer udføre Epley's manøvre.\nMedgivet råd vedr. hovedstilling de næste par dage.\nKontrol om 2 uger.",
+    "Funn": "Tymp: TEKST\nIngen: hovedpine,kvalme, eller hørenedsættelse i forbindelse med anfald.\nIngen kendt allergi eller nakkespændinger.\nDer udføre Epley's manøvre.\nMedgivet råd vedr. hovedstilling de næste par dage.\nKontrol om 2 uger.",
     "Tiltak": "",
     "Vurdering": ""
   },

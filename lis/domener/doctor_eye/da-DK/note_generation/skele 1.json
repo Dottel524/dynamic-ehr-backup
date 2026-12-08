@@ -1,11 +1,11 @@
 {
   "description": "Skele: undersøgelse. Også kaldet Skele 1.",
   "macros": {
-    "Anamnese": "Externa: nat\n\nCover test: ",
+    "Anamnese": "Externa: nat\n\nCover test: TEKST",
     "Andre undersøkelser": "",
-    "Funn": "Visus OD 3 m:\nVisus OS 3 m:\nNærvisus\n\nKonvergens:\n\nMotilitet:\n\nTNO:",
+    "Funn": "Visus OD 3 m: TEKST\nVisus OS 3 m:\nNærvisus\n\nKonvergens: TEKST\n\nMotilitet: TEKST\n\nTNO: TEKST",
     "Tiltak": "",
-    "Vurdering": "Konklusion:"
+    "Vurdering": "Konklusion: TEKST"
   },
   "name": "skele 1"
 }

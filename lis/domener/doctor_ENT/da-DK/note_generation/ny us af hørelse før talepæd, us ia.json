@@ -1,0 +1,11 @@
+{
+  "description": "Hørsel: undersøgelse. Også kaldet Ny US af hørelse før talepæd, US ia.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nKommer til us af hørelsen.\nBagud sprogligt, udtaleproblemer, forstår alt. \nSkal i gang hos talepæd. og man ønsker US af hørelsen forud for dette\nTaler i normalt toneleje\nTidl ørerask\nHørescreenet ved fødslen\nSover godt, snorker ikke",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, dygtig dreng\nOMD+S: oprenser en smule, herefter nat øregange og trh i niveau, luft i mellemørerne\nTymp.:A/A\nOAE: pass/pass, fuldt udslag\nØvr ØNH ia",
+    "Tiltak": "Plan: normal hørelse, ingen væske, igen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "ny us af hørelse før talepæd, us ia"
+}

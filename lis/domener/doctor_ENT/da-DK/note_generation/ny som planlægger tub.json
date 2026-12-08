@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet Ny SOM planlægger tub.",
+  "macros": {
+    "Anamnese": "h65.4c Otitis media chronica nonpurulenta uden specifikation \tag/ag\nPatienten er identificert med fulde navn og CPR nummer.\n\nMed mater\nGennem 3 mdr elendig søvn, vågner hver time natten igennem, græder, virker smertepåvirket. Sover lidt bedre i klapvognen med eleveret hovedgærde.\nSlår sig på ørerne og hiver i dem. Vil ammes natten igennem.\nHørelsen tror mater er ok.\nIrritabel i dagtiden. Kender symp fra bror, helt samme mønster\nForkølet x flere\nIkke AOM\nHørescreenet ved fødslen.\nMater tub x flere som barn\nBror tub",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende, opmærksom\nOMD: SOM\nOMS: SOM\nTymp: B/B\nOAE: ref/ref\nCN, CO: nat",
+    "Tiltak": "Plan:\nTaler om muligheder, herunder nasalsteroid/afventen og tub. Ønsker tub.\nDer er indikation for tubulation bilat. gr langvarigt forløb, elendig søvn.\nMater er informeret om indgrebet mundtligt og skriftligt (version 1, januar  2023)\nherunder om fasteregler samt om risiko for blødning, flåd og blivende trommehindeperforation. Desuden om kontrolforløb\nHun accepterer fuldt.\n\nVægt :\nhjertelungerask\nikke tidl GA, men mater og storebror GA uden problemer\ningen fast medicin",
+    "Vurdering": ""
+  },
+  "name": "ny som planlægger tub"
+}

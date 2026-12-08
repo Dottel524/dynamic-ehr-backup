@@ -1,0 +1,11 @@
+{
+  "description": "Hørsel: undersøgelse. Også kaldet Ny hørelse, sprog ia - normal US.",
+  "macros": {
+    "Anamnese": "Patienten er identificert med fulde navn og CPR nummer.\n\nFølges af forældre\nBegyndt at tale højt, børnehaven har foreslået ørevurdering.\nLangt fremme sprogligt og har altid været det.\nTidl ørerask. Sover godt. Forældrene har indtryk af normal hørelse.\nIkke haft AOM.\nHørescreenet ved fødslen.\nFølger vækstkurver",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, dygtig til US, fin koop.\nOMD+S: normale trh i niveau, luft i mellemørerne\nTymp: A/A\nOAE: pass/pass\nCN, CO: nat",
+    "Tiltak": "Plan: normal undersøgelse, ikke mistanke om hørenedsættelse.\nIgen ved behov",
+    "Vurdering": ""
+  },
+  "name": "ny hørelse, sprog ia - normal us"
+}

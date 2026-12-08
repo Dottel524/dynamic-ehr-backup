@@ -1,0 +1,11 @@
+{
+  "description": "Hørsel: undersøgelse. Også kaldet Ny SOM.",
+  "macros": {
+    "Anamnese": "Patienten er identificert med fulde navn og CPR nummer.\nFølges af\nSovet elendigt gennem   mdr, også dårlig søvn i barnevognen. \nIndtryk af   hørelse. \nAOM-tilfælde:  \nHørescreenet ved fødslen. \nFødt uge:\nFølger vækstkurver og børnevacc.program. \nIngen med hørenedsættelse i familien. \nAndre med øreproblemer i familien: TEKST\nAndre sygdomme: TEKST",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, god AT, alderssvarende\nOMD+S: TEKST\nTymp: TEKST\nOAE: TEKST\nCN, CO: TEKST",
+    "Tiltak": "Plan: TEKST",
+    "Vurdering": ""
+  },
+  "name": "ny som"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Tonsillitt: konsultation. Også kaldet Tonsillit.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nAkut fra egen læge\n\nTonsillit for 2 uger siden, primcillin med effekt, men generne aldrig helt væk.\nNu gennem et døgn synkesmerter, mest sin + udtråling til ve øre. Svært ved at spise, kan drikke.\nIkke vejrtrækningsbesvær. Ikke målt temp, skiftevis fryser og sveder.\n\nTonsillit x flere de senere år + i barndommen. En del sygedage til følge.\nOgså generet af tonsilpropper.\nIngen ØNH-gener i øvrigt.\nArb i børnehave.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, fri resp.\nOMD+S: intakte trh. i niveau, luft i mellemørerne\nTymp: A/A\n\nCN+rhinoskopi bilat: bundcrista, nat slimhinder i næsen, klart sekret, ikke polypper\n\nFiberskopi: ike AV: tonsillerne kvælder langt bagud og når næsten bagvægen, symmetrisk. Epiglottis bleg og skarprandet, let inflammerede slimhinder i hypopharynx, gode pladsforhold. Larynx nat, normal stemmebåndsbevægelighed. Ikke abscesmistanke.\n\nCO: normal mundåbning uden trismus. Svært forstørrede, inflammerede tonsiller med punktformede belægninger. Slankt peritonsillært bilat, symmetrisk.Palpationsøm svt forreste ganebue bilat, mest sin. Ikke absces aktuelt\n\nCollum: mikroadenit, gl. thyr ej palpabel",
+    "Tiltak": "Plan: starter bioklavid + metronidazol.\nPamol 1 g x 3-4, Ibumetin 400 mg pn max x 4, instrueret.\nKontorl om 2 dage obs abscesudvikling, før ved forværring/mangl. bedring\nEvt tonsillektomi i rolig fase, vi har talt om det.\nAG",
+    "Vurdering": ""
+  },
+  "name": "tonsillit"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Nasalstenose: konsultation. Også kaldet Nasalstenose starter mome og nasal lavage, kontrol med prik.",
+  "macros": {
+    "Anamnese": "Rhinitis chronica\n\nNasalstenose gennem flere år, begge næsebor, men mest ve. Værst om natten, sover med åben mund, giver dårlig søvn, tør i halsen + slim om morgenen. Fået nosestrips af ven, det hjælper.\nSLim i halsen efter anstrengelse, kan nærmest føle kvælning hvis ikke han spytter ud. Ikke årstidsvariation.\nREflux,  Pantoprazol 40 mg mane. Ikek gastroskoperet, har ikke mod på det.\n\nNormal lugtesans.\nIkke bihulegener\nIngen kendt allergi.\nOfte influenza",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\n\nOMD+S: nat trh i niveau, luft i mellemørerne\nTymp: A/A\nCN+rhinoskopi bilat: Septum devierer mod ve  fortil, desuden særdeles fyldige slimhinder i næsen bilat, rigeligt klart sekret, ingen polypper.\n\nFiberskopi: Ikke glad for US. Rhinophar uden rumopfyldende processer, en del klart sekret, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed.\n\nCO: normal mundåbning, pæne slimhinder over alt.\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: starter mometason, instrueres i teknik.\nNasal lavage, instrueres\nEvt kir. vurdering. Hvis ikke ønskes evt elkonkotomi?\nKontrol med allergiudredning.\n\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistaxis.",
+    "Vurdering": ""
+  },
+  "name": "nasalstenose starter mome og nasal lavage, kontrol med prik"
+}

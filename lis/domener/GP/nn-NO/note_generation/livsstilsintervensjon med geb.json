@@ -1,14 +1,14 @@
 {
   "description": "Livsstilskonsultasjon med fokus på risiko for sjukdom som diabetes og hjarte- og karsjukdom (FINDRISC, overvekt, kosthald, fysisk aktivitet). Samtale om motivasjon og mål for livsstilsendring. Også kalla GEB, grønn resept, livsstilsendring, kosthald og trening, FINDRISC, overvekt.",
   "macros": {
-    "Anamnese": "LIVSSTILSKONSULTASJON med GEB:\nRisiko for sjukdom: Diabetes/hjerte-kar-sjukdom/belastingssjukdomar. (ev FINDRISK/NORRISK på Snarveg (F9))\nTidlegare erfaring med livsstilsintervensjon?\nNoverande kosthald:\nHovudutfordring:\nProblem/utfordring? \nMotivasjon for endring? \nBarrierer?",
+    "Anamnese": "LIVSSTILSKONSULTASJON med GEB: TEKST\nRisiko for sjukdom: Diabetes/hjerte-kar-sjukdom/belastingssjukdomar. (ev FINDRISK/NORRISK på Snarveg (F9))\nTidlegare erfaring med livsstilsintervensjon?\nNoverande kosthald: TEKST\nHovudutfordring:\nProblem/utfordring? \nMotivasjon for endring? \nBarrierer?",
     "Andre undersøkelser": "",
     "Diagnose": "A23 Risiko for sykdom IKA\nT83 Overvekt",
     "Funn": "BT: 000/00 p: 00 Høyde: 00 cm Vekt: 00 kg BMI: 00 Midjemål: 00 cm",
     "Kontakttype": "Konsultasjon – Årskontroll",
     "Lab": "glukose, HBA1c og lipidprofil: XX",
     "Takst": "2ad, 2dd, 101",
-    "Tiltak": "Motiverande samtale (GEB) livsstil/mosjon/vekt. \nUtfordringar:\nMål:\nPlan for endring:\nKontroll/vidare oppfølging:",
+    "Tiltak": "Motiverande samtale (GEB) livsstil/mosjon/vekt. \nUtfordringar: TEKST\nMål: TEKST\nPlan for endring: TEKST\nKontroll/vidare oppfølging: TEKST",
     "Vurdering": "(ev Diabetes: Retningslinjer for  Risikovurdering/diagnostikk på Snarveg (F9))"
   },
   "name": "livsstilsintervensjon med geb"

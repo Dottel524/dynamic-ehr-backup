@@ -1,0 +1,11 @@
+{
+  "description": "Svamp: kontrol. Også kaldet Svamp, kontrol efter endt beh.",
+  "macros": {
+    "Anamnese": "Til kontorl efter fluconazol. Bedring. Kan nu ligge ned og falde i søvn unden halsirritation\nSpiser og drikker frit, ikke vejrtr.besvær\nStemmen nat\nTørre slimhinder gr medicin\n\nIngen smerter i hals eller mod ørerne.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat.\n\nCN + rhinoskopi bilat: Septumlidt mod hø, nat slimhinder i næsen\n\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer\nOrophar nat. , ingen svampeinfektion, ikke susp.\nHypopharynx nat. Recesserne frie, nat stemmebånd uden tumores, normal bevægelighed.\nSynlige del af subglottiske rum frit\n\nCO: normal mundåbning, pæne slimhinder over alt, ikke svampeinf.",
+    "Tiltak": "Plan:\nKontrol ved behov.",
+    "Vurdering": ""
+  },
+  "name": "svamp, kontrol efter endt beh"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Svimmelhed: konsultation. Også kaldet Svimmelhed AG.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nTil udredning af svimmelhed.\n\nVarighed af svimmelhed, hvornår startet: TEKST\nEr svimmelheden konstant: Ja/Nej\nHvornår har der sidst været anfald:\nSvimmelheden opstår ved/hvad udløser svimmelhed: \nHvordan føles svimmelheden?\n- du eller omgivelserne kører rundt som i en karrusel:\n- du føler det gynger som på et skib: \n- balanceusikkerhed, skridt til siden, vil gerne gå med støtte: TEKST\n\n\n\nTidligere svimmel: \nProblemer med balancen i øvrigt, bliver du nemt køresyg?\nUndersøgt hos egen læge: TEKST\nUndersøgt hos neurolog: TEKST\nMR-skanning: TEKST\nLedsagende kvalme/opkast:\nLedsagende fylde/propfornemmelse i ørerne (ja/nej):\nHovedpine eller migræne: TEKST\nSvært ved at focusere: TEKST\nDårligt syn: TEKST\nHørenedsættelse:\nForværring i hørenedsættelse når svimmel (ja/nej):\nTinnitus (beskriv: pulssynkron/sus/hyl):\nForværring/ændring i tinnitus når svimmel (ja/nej):\n\nEr der nakke/ryg problemer: Ja/Nej\nAllergi: TEKST\nSygemeldt: TEKST\nMedicin: TEKST",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: alment upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft i mellemørerne\nTymp: A/A\nAud: TEKST\nRinne: TEKST\nWeber: TEKST\nCN: TEKST\nCO: TEKST\nCollum: nat\n\nOtoneu:\nGang og stand ia. Romberg neg, ingen dysdiadokokinese. \nFNF ia. \nIkke skewdeviation.\nLinjegang: TEKST\nKranienerve 3-7 + 9-12: i.a. 1 og 2 angives uændrede\nKN 8: aud som anført. \nIngen SNBBB, ej heller blikretningsnystagmus. \nImpulstest neg\nHeadshake neg\nDix-Hallpike og lat. buegangstest neg\n\n\n\nSpontannystagmus: TEKST\nDix-Hallpike med VNG-brille:               (der er gjort Epleys dxt/sin)\nLateral buegangstest med VNG-brille: TEKST\nVNG: TEKST\nVHIT: TEKST",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: TEKST"
+  },
+  "name": "svimmelhed ag"
+}

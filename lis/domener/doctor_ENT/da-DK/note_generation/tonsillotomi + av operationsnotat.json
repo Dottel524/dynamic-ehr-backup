@@ -1,0 +1,11 @@
+{
+  "description": "Tonsiller: operation. Også kaldet Tonsillotomi + AV operationsnotat.",
+  "macros": {
+    "Anamnese": "Pt. møder under henvisning til tidligere m.h.p adenotonsillotomi\nPatientens identitet,planlagt indgreb og faste/tørste er bekræftet af pt på op-stuen.\n\nI G.A. (PL/ET) gøres adenotonsillotomi\nBoyle Davies mundgag. Der palperes for submukøs ganespalte, findes ikke. Palperer rhinopharynx, meget stor mængde AV, fjernes med adenotom. Hæmostasen overvåges.\nSvært forstørrede tonsiller, en del tonsilpropper. Ingen infektion\n\nDer anlægges LA, Xylocain m. adrenalin, i forreste ganebue bilat. Tonsillerne reduceres med monopolar til tilfredsstillende størrelse.\nHæmostasen overvåges, elkoagulerer forsigtigt bilat\nFuld hæmostase\n\nSkyller med saltvand, suges rent.\nGagen fjernes, kontroller kæbestilling, tænder intakte.\nBlødning: <10 ml\nKrøller og servietter er afstemt ved operationens afslutning.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Plan: Pt kan gå hjem når velbefindende og blødningsfri. Smertestillende efter vægt de næste 5-7 dage, blød, kølig kost det første døgn, herefter overgang til alm. kost jvf patientinformation.\nRoligt regime 7 dage.\nKontrol om 1-2 mdr, før ved behov\nAG\n\nObserveres i klinikken postoperativt\nCO: ingen blødning, ingen koagler svt tonsillejer eller oropharynx' bagvæg\nUdskrives velbefindende\nAG",
+    "Vurdering": ""
+  },
+  "name": "tonsillotomi + av operationsnotat"
+}

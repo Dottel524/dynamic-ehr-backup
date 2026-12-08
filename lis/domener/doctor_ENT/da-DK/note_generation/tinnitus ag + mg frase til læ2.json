@@ -1,0 +1,11 @@
+{
+  "description": "Tinnitus: konsultation. Også kaldet Tinnitus AG + MG frase til LÆ2.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nKommer mhp vurdering af tinnitus\nDebut med tinnitus, hvornår startet: TEKST\nStartet pludseligt/snigende: TEKST\nBegge sider (ja/nej/hvilken):\n\nPåvirkning af søvn: ja/nej\nPåvirkning af koncentration, hukommelse: ja/nej\nVAS når tinnitus er værst: 1-10 (ingen gener - værst tænkelige gener)\nVAS når tinnitus er bedst: 1-10 (ingen gener - værst tænkelige gener)\nForværrende faktorer: TEKST\nLindrende faktorer: TEKST\nKæbeledsproblemer: nej\nKendt depression: Ja/Nej\nStress: TEKST\nTidligere behandlingstiltag: Ja/Nej\n\nWhip-lash: ja/nej.\n\nMyoser i nakke og skuldre: TEKST\nStøjdisponeret: TEKST\nKendt nedsat hørelse: Ja/Nej\nHørelse varierende: \nProblemer med at skelne?\nHøres tinnitus som en susen, hylen, summende lyd: (angiv hvilken)\nFølger tinnitus pulsen (pulssynkron):\n\nI hvilke situationer generer lyden?\nGenerer den om aftenen, når du skal falde i søvn?\n\nHøreproblemer som barn: TEKST\nHøreprobleme/tinnitus i familien: TEKST\n\nAndre symptomer f.eks hovedpine: TEKST migræne: TEKST kvalme: TEKST svimmelhed: TEKST\nForhøjet blodtryk:\nMR-scannet hjerne eller hørenerver?",
+    "Andre undersøkelser": "",
+    "Funn": "Tymp: TEKST\nRhinne: TEKST\nWeber: TEKST\nAUD: TEKST",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "tinnitus ag + mg frase til læ2"
+}

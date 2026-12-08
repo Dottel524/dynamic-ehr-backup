@@ -1,0 +1,11 @@
+{
+  "description": "Næsefraktur: konsultation. Også kaldet Næsefraktur ikke fundet voksen ung.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer\n\nNy pt.\nFor 4 dage siden faldet ned af en kældertrappe og slået næsen. På skadestuen, ikke skannet, anbef, ØNH vurdering. Ikke frakturmist.\nHævelse initialt, let næseblod.\nSynes ikke næsen er skæv. fortsat berøringsøm.\nFin luftpassage i næsen\nBemærket gule skorper\n\nHørelse, sammenbid og syn er som vanligt. Ikke hovedpine, ikke kvalme eller svimmelhed.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft bag\nTymp: A/A\n\nYdre næse: næseryggen er lige i frontal. og sideplan. Næsten afhævet. Stadig misfarvet.\nNæsepyramiden står fast, ingen fejlstilling, let palp.øm diffust.\nIngen palp. diastase. Orbitarande, zygoma og kæbeled nat\n\nCN+rhinoskopi bilat: Septum mod ve, ikke nytilkommet, rigelige gule skorper, ligner staph. Ellers nat slimhinder. Klart sekret, ingen polypper. Ingen hæmetomer\n\nFiberskopi: Rhinophar uden rumopfyldende processer, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt",
+    "Tiltak": "Plan: Ikke mistanke om behandlingskrævende næsefraktur\nHT til næsen 7 dage.\nIgen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "næsefraktur ikke fundet voksen ung"
+}

@@ -7,8 +7,8 @@
     "Funn": "",
     "Kontakttype": "Konsultasjon – Vaksinasjon",
     "Takst": "2ad, 2dd",
-    "Tiltak": "Tilrår:\nVaksiner:\nMyggstikkprofylakse:\nMalariaprofylakse:",
-    "Vurdering": "Konf NEL som tilrår oppdatering av Boostrix polio, og i tillegg:"
+    "Tiltak": "Tilrår: TEKST\nVaksiner: TEKST\nMyggstikkprofylakse: TEKST\nMalariaprofylakse: TEKST",
+    "Vurdering": "Konf NEL som tilrår oppdatering av Boostrix polio, og i tillegg: TEKST"
   },
   "name": "reisevaksinasjon"
 }

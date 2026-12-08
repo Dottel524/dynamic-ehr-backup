@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet Ny SOM + AOM, nasonex + imacillin.",
+  "macros": {
+    "Anamnese": "Patienten er identificert med fulde navn og CPR nummer.\n\nFølges af mater\nSovet elendigt on-off siden juni 2021. Var lige startet i dagpleje ved debut. Flere småforkølelser. Også dårlig søvn i barnevognen. Tiltagende på det seneste. Indtryk af normal hørelse.\nAOM-tilfælde: nej\nHørescreenet ved fødslen. \nFødt uge:\nFølger vækstkurver og børnevacc.program. Ingen med hørenedsættelse i familien.\nAndre sygdomme: rask",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, god AT, ikke nakkestiv\nOMD: cerumen, AOM, mastoid nat\nOMS: luft + væske, undertryk\nTymp: B/C1\nOAE: pass/pass\nCN, CO: nat",
+    "Tiltak": "Plan: taler om muligheder. Starter Imacillin + NAsonex, aftaler kontrol om 4-6 uger, evt tub hvis ikke bedring. Kontakter os før ved forværring/manglende bedring\nAG\n\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistaxis.\n\nImacillin kan give bivirkninger i form af kvalme, diarré og udslæt.",
+    "Vurdering": ""
+  },
+  "name": "ny som + aom, nasonex + imacillin"
+}

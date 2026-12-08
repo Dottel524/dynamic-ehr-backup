@@ -1,0 +1,11 @@
+{
+  "description": "Tungebånd: konsultation. Også kaldet TUngebånd ikke klippes.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nMed forældre. OBS stramt tungebånd, sutteteknikken ikke så god, mater supplerer med flaske.\nTungespidsen kan føres ud over læben.\nHar fået ammevejl.\nSundhedspl. er i tvivl om tungebåndet er stramt.\n\nFødt uge 40+6, ukompliceret. FV 3462 g\nIngen i fam. beh. for stramt tungebånd",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nCO: Ikke behandlingskrævende tungebånd. TABBY 7.\nIgen ved behov\nForts kontakt til sundhedspl\nAG",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "tungebånd ikke klippes"
+}

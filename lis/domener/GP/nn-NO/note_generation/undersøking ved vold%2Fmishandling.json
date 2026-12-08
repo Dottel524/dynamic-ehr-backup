@@ -1,14 +1,14 @@
 {
   "description": "Pasient som har vore utsett for vald eller mishandling. Pasientens eiga forklaring i fritekst, dokumentasjon av skadar og funn, vurdering og vidare oppfølging. Også kalla mishandling, overgrep, vald i nære relasjonar, rettsmedisinsk undersøking.",
   "macros": {
-    "Anamnese": "Undersøkte si forklaring i fritekst:\n*skriv akkurat slik pas fortel hendinga. Ikkje lag eit kort samandrag!\n*få med tid siden skaden/hendinga\n\nUndersøktes si forklaring i fritekst:\n Tid siden hendinga:\n Angitt relasjon til voldsutøvar:\n Busituasjon:\n Barn i husstand:\n Truslar/tvang:\n Fysisk vald:\n Seksuell vald (vurder kontakt med overgrepsmottaket):\n Fysiske symptom:\n\nPsykisk tilstand ved undersøkinga:  ",
+    "Anamnese": "Undersøkte si forklaring i fritekst:\n*skriv akkurat slik pas fortel hendinga. Ikkje lag eit kort samandrag!\n*få med tid siden skaden/hendinga\n\nUndersøktes si forklaring i fritekst: TEKST\n Tid siden hendinga: TEKST\n Angitt relasjon til voldsutøvar: TEKST\n Busituasjon: TEKST\n Barn i husstand: TEKST\n Truslar/tvang: TEKST\n Fysisk vald:\n Seksuell vald (vurder kontakt med overgrepsmottaket):\n Fysiske symptom: TEKST\n\nPsykisk tilstand ved undersøkinga: TEKST",
     "Andre undersøkelser": "",
     "Diagnose": "A99 Undersøkelse ved vold/mishandling",
-    "Funn": "Psykisk tilstand?\nHelie kroppen undersøkt utvendig: Ja: Nei: Kvifor ikkje: \n Kroppsundersøking:\n Halsgrep: Ja: Nei: Hvis ja beskriv:\n\nSjekka for petekkier i gane/munn:\nSjekka for petekkier bak øyrene:\nSjekka for blod i øyrene:\nRuggeøm trakea/larynx:  ",
+    "Funn": "Psykisk tilstand?\nHelie kroppen undersøkt utvendig: Ja/Nei Kvifor ikkje: TEKST\n Kroppsundersøking: TEKST\n Halsgrep: Ja/Nei Hvis ja beskriv: TEKST\n\nSjekka for petekkier i gane/munn: TEKST\nSjekka for petekkier bak øyrene: TEKST\nSjekka for blod i øyrene: TEKST\nRuggeøm trakea/larynx: TEKST",
     "Kontakttype": "Konsultasjon – Syk/skade",
     "Takst": "2ad, 2dd, 2cd, 2cdd",
-    "Tiltak": "Suturert: Ja: Nei: Antal:\nTeke bilete: Ja: Nei:\nLaga skisser: Ja: Nei:\nMedisinsk oppfølging og/eller henvisning vidare:\nEpikrise fastlege (spør pas): Ja: Nei:\nPsykososial oppfølging:  ",
-    "Vurdering": "Biologisk sporsikring utført: Ja: Nei: Kor:\nFarevurdering gjennomført: Ja: Nei:\nSikkerhetsplanlegging gjennomgått: Ja: Nei:  "
+    "Tiltak": "Suturert: Ja/Nei Antal: TEKST\nTeke bilete: Ja/Nei\nLaga skisser: Ja/Nei\nMedisinsk oppfølging og/eller henvisning vidare: TEKST\nEpikrise fastlege (spør pas): Ja/Nei\nPsykososial oppfølging: TEKST",
+    "Vurdering": "Biologisk sporsikring utført: Ja/Nei Kor: TEKST\nFarevurdering gjennomført: Ja/Nei\nSikkerhetsplanlegging gjennomgått: Ja/Nei  "
   },
   "name": "undersøking ved vold/mishandling"
 }

@@ -1,0 +1,11 @@
+{
+  "description": "Reflux: konsultation. Også kaldet Reflux klumpfornemmelse.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nKlumpfornemmelse i halsen on-off, tiltagende de seneste uger/mdr. Samtidig tiltagende dårlig ånde og forværring i kendt reflux.\nMavesyre i munden når hun bøjer sig forover. Tidl gastroskoperet og har også tidl brugt Pantoprazol med god effkt. Ingen refluxbeh aktuelt.\nStemmen uændret nu, men har været væk et par gange\n\nIkke synkebesvær eller-smerter, ej heller mod ørerne. Ikke vejrtrækningsbesvær.\nIkke stofskiftesyg\nUændrede bihulegener, nasalsteroid bruges fast, lindrer\nIkke vægttab\nInd i mellem propper i ørerne\nRyger ikke.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft bag\nTymp: A/A\nCN+rhinoskopi bilat: nydelige slimhinder i næsen, klart sekret, ingen polypper.\n\nFiberskopi: Rhinophar uden rumopfyldende processer, orophar nat, hypophar med diffust let irriterede slimhinder svt aryreg, ikke susp.\nPæne, glatte stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt, ikke susp, uøm svt dybe tyggemuskulatur\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel, let diffus ømhed over jugulum.",
+    "Tiltak": "Plan: mistænker reflux som årsag til aktuelel gener\nAftaler Pantoprazol 40 mg x 1 i 4 uger, opfølgning hos egen læge.\nEleveret hovedgærde, kost\nFortsætter mometason 2 x 2, god effekt\nTilbudt kontrol ved behov\nAG\n\nPantoprazol kan give kvalme, opkastning, diarré, hovedpine, svimmelhed og flatulens",
+    "Vurdering": ""
+  },
+  "name": "reflux klumpfornemmelse"
+}

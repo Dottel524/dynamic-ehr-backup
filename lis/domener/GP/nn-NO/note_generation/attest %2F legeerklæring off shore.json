@@ -1,7 +1,7 @@
 {
   "description": "Pasient som kjem for helseattest til arbeid offshore (olje og gass, Norsk olje og gass). Kontroll av ID og eigenerklæring, vurdering av helsekrav, undersøking og utfylling av legeerklæring. Også kalla offshore helseattest, oljearbeidar, petroleum, Norsk olje og gass-attest.",
   "macros": {
-    "Anamnese": "Kjem for off shore attest: Pas er kjend/har førevist gyldig ID, og signerer på medteken utfylt eigenerklæring (som skal innscannast i journal). Pas er frisk fysisk og psykisk. \nSyn: normalt Hørsel: normal Fysisk form: god. Tobakk: - Alkohol: måtehald Rus: ikkje problem \nStilling/funksjon:",
+    "Anamnese": "Kjem for off shore attest: Pas er kjend/har førevist gyldig ID, og signerer på medteken utfylt eigenerklæring (som skal innscannast i journal). Pas er frisk fysisk og psykisk. \nSyn: normalt Hørsel: normal Fysisk form: god. Tobakk: - Alkohol: måtehald Rus: ikkje problem \nStilling/funksjon: TEKST",
     "Andre undersøkelser": "AUDIOMETRI: (250-500-750-1000-1500-2000-3000-4000-6000-8000)Hz\nHØ: 20+20+20+20+20+20+20+20+20+20\nVE: 20+20+20+20+20+20+20+20+20+20",
     "Diagnose": "A97 Attest/undersøkelse helbred INA",
     "Funn": "God allmenntilstand. Høyde: 00 cm Vekt: 00 kg BMI: 00 Livvidde: 000 BT: 000/00 p: 00 rm Oto/fauces/coll/axiller/cor/pulm/abdomen/perifer sirk/reflekser: u.a. Visus: ukorr 1,0 od/os/ou. Donders: u.a. Talestemme 2m: ua. Fargesyn: (kun 1. g.)",

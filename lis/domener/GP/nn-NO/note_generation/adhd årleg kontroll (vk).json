@@ -2,7 +2,7 @@
   "description": "Årleg kontroll hjå pasient med kjend ADHD som bruker medisin (til dømes Aduvanz). Gjennomgang av trivsel, effekt og biverknader av behandlinga, blodtrykk og puls, og fornying av resept. Også kalla ADHD-kontroll, årskontroll ADHD, ADHD medisinkontroll, ADD kontroll.",
   "macros": {
     "Anamnese": "Årleg kontroll ADHD: Har det bra. Trivsel. \nADHD: diagnose sett av TEKST: utprøving/oppstart ev medisiner med god effekt av TEKST.\nMED: Aduvanz 50mg x1. \nTobakk: - \nAlkohol: måtehald\nFysisk: vanleg bra form ",
-    "Andre undersøkelser": "EKG: ",
+    "Andre undersøkelser": "EKG: TEKST",
     "Diagnose": "P81 ADHD",
     "Funn": "God allmenntilstand. Vanleg hald. BT: 000/00 P: Cor/Pulm: ua.  \nHøyde: 00\nVekt: 00\nBMI: 00",
     "Kontakttype": "Konsultasjon – Årskontroll",

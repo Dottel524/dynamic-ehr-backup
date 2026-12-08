@@ -1,0 +1,11 @@
+{
+  "description": "Tonsiller: konsultation. Også kaldet Tonsillotomi + AV her.",
+  "macros": {
+    "Anamnese": "j35.3 Hypertrophia tonsillarum et vegetationes adenoides \tag/ag\nAccepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nTil kontrol, følges af mater.\nSnorker højlydt, apnøer. Mundresp om natten. Urolig søvn, træt i dagtiden, irritabel.\nAltid mundresp. og hørlig vejrtrækning.\nAdenotomi + tub april 2022\nIngen øregener aktuelt, hørelsen er normal\nHørescreenet og følger børnevacc.program.\nTonsillit x 1.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, mundrespirerer\n\nOMD+S: nat trh i niveau, luft bag\nTymp: C1/A\nCN: nat\nFiberlaryngoskopi: afstår\n\nCO: normal mundåbning, monstrøst forstørrede tonsiller, der opadtil næsten når hinanden i midtlinjen. Reaktionsløse.\n\nCollum: mikroadenit",
+    "Tiltak": "Plan: God indikation for tonsillotomi + palp AV, mater intereseret i dette,\nstor mistanke om recidiv af AV.\nPlan: God indikation for adenotonsillotomi.\nMater er informeret om indgrebet mundtligt og skriftligt (version 1 jan. 2023), herunder om anæstesi, fasteregler, præ- og postoperativ smerterbehandling, postoperative kostråd, samt om risiko for blødning, infektion, smerter, velopalatin insufficiens, stemmeændring og recidiv med behov for regelret tonsillektomi på et senere tidspunkt\nSygemelding en uge.\nDesuden om kontrolforløb.\nHun accepterer fuldt.\n\n\nPræanæstesiologisk",
+    "Vurdering": "vurdering:\nHjerte-lungerask.\nTidl. GA uden problemer\nLøse tænder: Nej.\nMedicin: ingen fast\nVægt: 00\nHøjde:\n\nrp. Bonyl efter skema\nrp. Panodil efter skema\n\nNSAID kan bevirke mavesmerter og irrtation af abdominalslimhinden. Hvis der optræder bivirkninger seponeres beha"
+  },
+  "name": "tonsillotomi + av her"
+}

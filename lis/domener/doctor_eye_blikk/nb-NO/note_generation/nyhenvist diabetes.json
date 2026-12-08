@@ -3,7 +3,7 @@
   "macros": {
     "Anamnese": "Henvist fra fastlegen for øyeus grunnet DM1/DM2 siden 00. Insulinbehandlet/Tablettbehandlet. HbA1c sist på 00 %. Tidligere øyefrisk, ingen plager nå.",
     "Diagnose": "E10.9 Diabetes mellitus type 1 uten komplikasjoner",
-    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og bevegelighet. Aldersnormale forhold.\n\nOptomap foto + spaltelampe:\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSE: Lett slør.\nOFTALMOSKOPI: Klart i sentrale corpus OU. Papiller med normal farge og ekskavasjon. Ingen NVD. Pene forhold i makula. Ingen NVE eller red spots. Tilliggende netthinne ou.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.\nSynsfelt ad modum Donders: OD: normale yttergrenser, OS: normale yttergrenser",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og bevegelighet. Aldersnormale forhold.\n\nOptomap foto + spaltelampe: TEKST\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSE: Lett slør.\nOFTALMOSKOPI: Klart i sentrale corpus OU. Papiller med normal farge og ekskavasjon. Ingen NVD. Pene forhold i makula. Ingen NVE eller red spots. Tilliggende netthinne ou.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.\nSynsfelt ad modum Donders: TEKST OD: normale yttergrenser, OS: normale yttergrenser",
     "Prosedyre": "CKDP10 Fundusfotografi\nCXX99 Annen øyeundersøkelse\nCGFT00 Ultralyd biomikroskopi av hornhinne",
     "Takst": "3ad*3, 400*2, FG01",
     "Vurdering": "Ingen tegn til diabetes retinopati. Kontroll om 00 år med Optomap foto, rekontakt tidligere hvis behov."

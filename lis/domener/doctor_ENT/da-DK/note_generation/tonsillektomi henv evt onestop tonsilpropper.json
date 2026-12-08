@@ -1,0 +1,11 @@
+{
+  "description": "Tonsiller: konsultation. Også kaldet Tonsillektomi henv evt onestop tonsilpropper.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nSvært generet af tonsilpropper som løsnes hver eller hveranden dag, lugter og smager grimt. Dårlig ånde. Fylder meget. Arbejder som lærer og er tæt på eleverne, bange for, om hun lugter.\nIrritation ved mandlerne om morgenen især og op til propperne løsnes.\nFjerner selv propperne mekanisk.\nStået på i et år+\nEnkelte tonsilliter.\n\nØvr. organsystemer/komorbiditeter: rask\nMedicin: ingen\nVægt: 65kg\nHøjde 163 cm\n\nIngen kendte allergier",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\n\nCN+fiber: septum let breddeøget medn fine pladsforhold bilat,ikke polypper, phar + lar uden rumopfyldende processer, nat slimhinder, normalt uds. stemmelæber med normal bevægelighed.\n\nCO: normal mundåbning, små kryptede tonsiller med tonsilpropper\nReaktionsløse i øvr\n\nCollum: mikroadenit",
+    "Tiltak": "Plan: God indikation for tonsillektomi, henviser til vurdering på ØNH Gødstrup.\nHar nævnt one-stop, er interesseret.\n\nAG",
+    "Vurdering": ""
+  },
+  "name": "tonsillektomi henv evt onestop tonsilpropper"
+}

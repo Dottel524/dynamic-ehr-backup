@@ -1,0 +1,11 @@
+{
+  "description": "Otoneurologi: undersøgelse. Også kaldet otoneu.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: alment upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft i mellemørerne\nTymp: A/A\nAud: TEKST\nCN: TEKST\nCO: TEKST\nCOllum: TEKST\n\nOtoneu:\nGang og stand ia. Romberg neg, ingen dysdiadokokinese. FNF ia. Ikke skewdeviation.\nKranienerve 3-7 + 9-12: i.a. 1 + 2 angives normale \nKN 8: aud som anført. Ingen SNBBB, ej heller blikretningsnystagmus. Impulstest neg, headshake neg, Dix-Hallepike og lat. buegangstest neg\n\nRinne: +/+\nWeber: midt",
+    "Tiltak": "",
+    "Vurdering": "Konklusion: TEKST"
+  },
+  "name": "otoneu"
+}

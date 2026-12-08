@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet Ny SOM + AOM, Imacillin + tub.",
+  "macros": {
+    "Anamnese": "Patienten er identificert med fulde navn og CPR nummer.\n\nFølges af forældre\nSovet elendigt gennem 3-4 mdr. Vågen for hver 1-2 timer natten igennem, vil ammes/drikke. VIl ikke ligge ned, ej heller på puslebordet. Skriger og vender sig. Sover bedre når han ligger op ad forældrene med hovedet hævet eller sidder på armen.\nFlere småforkølelser.\nEgen læge har målt flade kurver x 2\nUsikker på hørelsen.\nAOM-tilfælde: x 1 primo juli 24, Imacillin med god, omend kortvarig effekt.\nHaft let flåd fra ve øre i forgårs forudgået af skrig.\n\nHørescreenet ved fødslen.\nFølger vækstkurver og børnevacc.program.\nIngen med hørenedsættelse i familien\nForældre øreraske\nAndre sygdomme: rask\nFamilien er presset",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, god AT, ikke nakkestiv, let forkølet\n\nOMD: Injiceret trh, SOM, mastoid nat\nOMS: AOM, let fugt, mastoid nat\nTymp: B/B\n\nCN, CO: nat",
+    "Tiltak": "Plan:\nTaler om muligheder. Der er indikation for tubulation bilat. LAngvarigt forløb, AOM x 2 på 1½ md, presset familie.\nForældre er informeret om indgrebet mundtligt og skriftligt (version 3, januar 2023), herunder om fasteregler samt om risiko for blødning, flåd og blivende trommehindeperforation. Desuden om kontrolforløb.\nDerudover startes Imacillin\nDe accepterer fuldt.\n\nvægt: 12 kg\nhjertelungerask\nIngen fast medicin\nTidl GA ? nej\n\nAG",
+    "Vurdering": ""
+  },
+  "name": "ny som + aom, imacillin + tub"
+}

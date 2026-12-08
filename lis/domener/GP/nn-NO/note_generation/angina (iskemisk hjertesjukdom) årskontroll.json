@@ -1,7 +1,7 @@
 {
   "description": "Årleg kontroll av pasient med angina pectoris og iskemisk hjartesjukdom. Gjennomgang av symptom, komplikasjonar, syn, høyrsel, fotnatur og medisin, risikofaktorar som tobakk og alkohol, og bestilling av årskontrollprøver. Også kalla hjartekrampe, kransåresjukdom, KHS, iskemisk hjartesjukdom, brystsmerter.",
   "macros": {
-    "Anamnese": "Angina årsktr. Har det bra. Stabil angina. Komplikasjonar: - Biverknad: - \nHovudproblem: \nSyn: N\nHørsel: N\nF.nat: N\nMED:\nTobakk: -\nAlkohol: måtehald\nFysisk:  ",
+    "Anamnese": "Angina årsktr. Har det bra. Stabil angina. Komplikasjonar: - Biverknad: - \nHovudproblem: TEKST\nSyn: N\nHørsel: N\nF.nat: N\nMED: TEKST\nTobakk: -\nAlkohol: måtehald\nFysisk: TEKST",
     "Andre undersøkelser": "EKG: Normalt. SR 70/min, ikkje VVH.",
     "Diagnose": "K74 Iskemisk hjertesykdom med angina pectoris",
     "Funn": "God allmenntilstand. Vanleg hald. BT: 000/00 p: 00 rm Cor/pulm: u.a. Ødem: - \nHøgd: 00 cm Vekt: 00 kg  BMI: 00",

@@ -1,0 +1,11 @@
+{
+  "description": "Tonsillitt: kontrol. Også kaldet Tonsillit - kontrol 2 dage efter beh start. det går godt.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nTil aftalt kontorl. VÆsentlig bedring. Afebril, tager ikke smertestillende, spiser og drikker frit. Ikke vejrtrækningsproblemer. LEt trykken i begge ører on-off.\nTåler behandlingen.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp., god AT\n\nOMD+S: velkal. øregange, nat trh i niveau, luft i mellemørerne\nTymp: A/A\n\nCN + rhinoskopi bilat: Nydelige slimhinder i næsen bilat, klart sekret, ingen polypper.\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer, oro + hypopharynx med glatte slimhinder, ikke infektion, ikke susp.  Gode pladsforhold\nPæne, glatte stemmebånd med normal bevægelighed. Synlige del af subglottiske rum frit\n\nCO: normal mundåbning, højtliggende tunge. Væsentlig bedring, tonsillerne uden belængninger, beskeden inflammation, slankt peritonsillært. Ingen susp.",
+    "Tiltak": "Plan: Fortsætter primcillin 800 mg x 4 og metronidazol 500 mg x 3 til i alt en uges behandling, kontakter os ved behov/forværring/manglende bedring",
+    "Vurdering": ""
+  },
+  "name": "tonsillit - kontrol 2 dage efter beh start. det går godt"
+}

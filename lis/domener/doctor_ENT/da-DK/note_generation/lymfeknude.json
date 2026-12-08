@@ -1,0 +1,11 @@
+{
+  "description": "Lymfeknute: konsultation. Også kaldet lymfeknude.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nHwnv fra egn læge.\nGEnnem et par mdr bemærket lille lymfeknude ved kæbevinklen dxt, måske komemt efter ØLI, usikker. Størrelsen varierer, har undladt at berøre den de seneste dage, og nu er den ikke palpabel. Fortsat let ømhed i omr. Ikke måltidsrelation. Blodpr screen ia.\nIkke B-symp.\nFøler sig frisk og rask.\nIngen kroniske sygdomme",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp., god AT\n\nOMD+S: velkal. øregange, nat trh i niveau, luft i mellemørerne\nTymp: A/A\n\nCN + rhinoskopi bilat: Nydelige slimhinder i næsen bilat, klart sekret, ingen polypper.\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer, oro + hypopharynx med glatte slimhinder, ikke infektion, ikke susp.\nPæne, glatte stemmebånd med normal bevægelighed. Synlige del af subglottiske rum frit\n\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller nat, ikke susp.\n\nCollum: kan ikke sikkert palpere lymfeknuden , pt kan heller ikke, gl. thyr ej palpabel.\n\nUL hals: gl. thyreoidea cervicalt lejret, homogen, ingen adenomer. Ingen forstørrede lymfeknuder på halsen, gl. submandibularis + parotis normale bilat. Svt den tidl palpable lymfeknude  - hvor pt er antydningsvis øm - findes to benigntuds, længdeovale lymfeknuder med hilus, 4 mm på korteste led, helt benignt uds. Tilsvarende på ve side (3mm)",
+    "Tiltak": "Plan: Ser an, informeres. Igen ved behov/vækst",
+    "Vurdering": ""
+  },
+  "name": "lymfeknude"
+}

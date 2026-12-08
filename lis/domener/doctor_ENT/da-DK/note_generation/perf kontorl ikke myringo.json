@@ -1,0 +1,11 @@
+{
+  "description": "Trommehinneperforasjon: kontrol. Også kaldet Perf kontorl ikke myringo.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nAccepterer, plan, undersøgelse og behandling.\n\nMed mater til aftalt kontrol efter AOM.\nPerf dxt i hvert fald siden 2020.\nDet går godt, god og hurtil effekt af cilodex + bioklavid.\nSynes hørelsen er fin, bemærker ikke sideforskel.\nIkke smerter/flåd efter vand i øret fraset enkelte gange i pool i Italien.\nVæret i spa uden problemer\nIvrig rytter, kan have smertejag i øret efter rideture i blæst og regn.\nMen alt i alt beskedne gener",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende\nOMD: tør central perf opadtil fortil, godt drænstor\nOMS: intakt trh. i niveau, luft i mellemøret.\nTymp: åben/A (kan ikke indlæses)\nAud: netop i normalomr dxt, fraset  ved 1kHz hvor tærsklen er 25 dB. Ve normal",
+    "Tiltak": "Plan: taler om muligheder, herunder kir. vurdering mhp myringoplastik. Ikke interesseret, beskedne gener, mange ridestævner forude.\nKontrol om 1 år, før ved behov.\nEvt antibiotika til feriekufferten til sommer",
+    "Vurdering": ""
+  },
+  "name": "perf kontorl ikke myringo"
+}

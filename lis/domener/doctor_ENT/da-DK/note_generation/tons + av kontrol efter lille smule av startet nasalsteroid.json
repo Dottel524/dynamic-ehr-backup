@@ -1,0 +1,11 @@
+{
+  "description": "Adenotonsillotomi: kontrol. Også kaldet tons + AV kontrol efter lille smule AV startet nasalsteroid.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nAccepterer, plan, undersøgelse og behandling.\n\nMed far til aftalt kontrol efter  adenotonsillotomi den .\nGlat forløb efter OP. Godt smertedækket. Ingen blødning.\nVeltilpas.\nSover godt, rigtig god effekt af operationen. De seneste 14 dage være forkølet og er begyndt af snorke lidt igen, ikke hver nat. Frisk og veludhvilet om morgenen.\nIkke nasalstenose, ingen øregener",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende, nasalrespirerer\nCN + rhinoskopi bilat: Nydelige slimhinder i næsen bilat, klart sekret, ingen polypper.\nFiberlaryngoskopi: Rhinopharynx med gode pladsforhold. I ve side af loftet en lille ø af AV, dækker 1/4 af ve choana, tubaostierne frie. Oro + hypopharynx med glatte slimhinder, ikke infektion, ikke susp.\nPæne, glatte stemmebånd med normal bevægelighed. Synlige del af subglottiske rum frit\n\nCO: velophelede tonsillejer, gode pladsforhold",
+    "Tiltak": "Plan: starter mometason 2 x 1 i 2 mdr, pause hvis symptomfri. Aftaler kontrol før sommerferien, aflyser hvis ikke behov.",
+    "Vurdering": ""
+  },
+  "name": "tons + av kontrol efter lille smule av startet nasalsteroid"
+}

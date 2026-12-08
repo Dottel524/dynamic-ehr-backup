@@ -1,0 +1,11 @@
+{
+  "description": "Peritonsillær absces: konsultation. Også kaldet Peritons AG.",
+  "macros": {
+    "Anamnese": "j36.9 Abscessus peritonsillaris \tag/ag\nTonsillitis acuta uden specifikation\nAccepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nAkut fra egen læge, følges af mater. Halssmerter tiltagende gennem 5 dage, initialt bilat, nu mest dxt, stråler mod hø øre og pt har sært ved at gabe. Svært ved at spise og drikke, senest spist i går middag. Ikke vejtrækningsbesvær i dagtid, men om natten er det svært, føler, halsen lukker til.\nFår fast smertestillende, dog ikke i dag, men ikke antibiotika.\nKendt tonsilhypertrofi, men ikke recidiverende halsbetændelser.\nEgen læge finder CRP 97.\nDer er taget blodpr for bl. a EBV. INgen med mononukleose i omgangskredsen.\nAfebril  (?)\nCovid neg for 4 dage siden\nEllers rask.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: akut påvirket, kartoffeltale. Fri resp in siddende stilling. Varm og tør.\n\nOMD+S: velkal. øregange, nat trh i niveau, luft i mellemørerne\nTymp: A/A\nCN+fiber: nydelige slimhinder i næsen, klart sekret, ingen polypper. Rhinophar med inflammeret pude AV, gode pladsforhold i pharynx + larynx. Epiglottis er bleg og skarprandet. Pæne, glatte stemmebånd med normal bevægelighed\nCO: trismus, svært forstørrede tonsiller, ikke belægninger, højre prominerer over midtlinjen og skubber uvula frem, ødem af forreste ganebue, mistænker absces dxt. Snævre forhold.\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: Får tid til vurdering på ØNH Holstebro kl 12.30, holder sig fastende ind til dag. Sidst spist i går middag, må tage smert",
+    "Vurdering": ""
+  },
+  "name": "peritons ag"
+}

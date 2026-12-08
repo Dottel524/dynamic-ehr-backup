@@ -1,0 +1,11 @@
+{
+  "description": "Mucocele: konsultation. Også kaldet Præ mucocele barn GA.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nMed forældre\nHenv fra egen læge til vurdering af udfyldning på tungens underside. Været til stede en måneds tid. Str varierer. Generer. Gnider mod tænderne. Ikke smerter, ikke infektion.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: helt upåvirket, dygtig pige.\nCO: på tungens underside 1 cm bag spidsen ses en eksofytisk voksende bredbaset, slimhindedækket tumor, reaktionsløs i omgivelserne, måler i dag 5-6 mm i diameter. Blød, ligner mucocele.",
+    "Tiltak": "Plan: taler om muligheder herunder ekscision i GA.\nForældrene er informeret om risiko for blødning, infektion, smerter samt recidiv.\nFormentlig er det nødvendigt med en selvopløselig sutur i slimhinden.\nGerne is bagefter\n\nForældre er informeret om fasteregler\nDe accepterer fuldt.\n\nhjertelungerask\nIngen fast medicin\nIkke tidl GA",
+    "Vurdering": ""
+  },
+  "name": "præ mucocele barn ga"
+}

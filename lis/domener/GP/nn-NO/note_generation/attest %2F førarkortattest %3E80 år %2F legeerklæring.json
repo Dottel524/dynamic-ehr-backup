@@ -1,7 +1,7 @@
 {
   "description": "Eldre pasient over 80 år som kjem for førarkortattest. Vurdering av køyreevne, syn, kognisjon, sjukdom og medisinbruk, og utfylling av legeerklæring for fornying av førarkort. Også kalla førarkort 80+, aldersgrense førarkort, helseattest eldre sjåførar.",
   "macros": {
-    "Anamnese": "Kjem for førarkortattest >80 år. Bilkøyring går fint. Utfordringar:",
+    "Anamnese": "Kjem for førarkortattest >80 år. Bilkøyring går fint. Utfordringar: TEKST",
     "Andre undersøkelser": "",
     "Diagnose": "A97 Attest/undersøkelse førerkort",
     "Funn": "BT: 000/00 p: 00 rm Visus: ukorr 1,0 od/os/ou. Donders: u.a. Hørsel: Kviskreprøve 5m u.a.",

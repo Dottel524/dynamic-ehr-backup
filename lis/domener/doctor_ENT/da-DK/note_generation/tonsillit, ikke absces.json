@@ -1,0 +1,11 @@
+{
+  "description": "Tonsillitt: konsultation. Også kaldet Tonsillit, ikke absces.",
+  "macros": {
+    "Anamnese": "Akut fra egen læge\n\nHalssmerter genenm 2 dage, initialt temp 39,4, startet primcillin i går, allerede lidt bedre\nSynkesmerter, ikke udtråling til ørerne. Kan gabe fuldt.\nKan spise og kan drikke.\nIkke vejrtrækningsbesvær.\n\nIkke tidl tonsillit.\nIngen ØNH-gener i øvrigt, spec ikke nasalstenose eller skorper.\nTidl kokainmisbrug som 18 - 20-årig.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, fri resp.\nOMD+S: intakte trh. i niveau, luft i mellemørerne\nTymp: A/A\n\nCN+rhinoskopi bilat: \nNat slimhinder i næsen, klart sekret, ikke polypper\n\nFiberskopi: ikke AV, en del sekret i rhinopharynx, tonsillerne kvælder en smule bagud  symmetrisk. Epiglottis bleg og skarprandet, let inflammerede slimhinder i hypopharynx, gode pladsforhold. Larynx nat, normal stemmebåndsbevægelighed. Ikke abscesmistanke.\n\nCO: normal mundåbning uden trismus. Forstørrede, inflammerede tonsiller med punktformede belægninger. Hø større end venstre. Slankt peritonsillært bilat, symmetrisk. Ikke palpationsøm svt forreste ganebue bilat. Ikke absces.\n\nCollum: mikroadenit, gl. thyr ej palpabel",
+    "Tiltak": "Plan: cont primcillin 800 mg x 4 i 7 dage, kontakt hvis ikke væsentlig bedring efter et par dage, instrueret i tegn på peritons. absces.\nAG",
+    "Vurdering": ""
+  },
+  "name": "tonsillit, ikke absces"
+}

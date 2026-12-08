@@ -1,0 +1,11 @@
+{
+  "description": "Nasalstenose: kontrol. Også kaldet nasalsteånose kontrol.",
+  "macros": {
+    "Anamnese": "Kontrol. Det går godt. Ikke længere nasalstenose, ej heller om natten, sover godt. Bruger ikke otrivin. Ingen medicinbivirkninger. \nEn smule slim i halsen on-off, men sjældent. \nHar ikke holdt pause med mometason, turde ikke.\nNu begyndende trykken foran ørerne. Skærer ikke tænder.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nCN+rhinoskopi bilat: Septum mod hø, snævre anatomiske forhold, men slanke slimhinder og fin luftpassage bilat. Ingen polypper. Klart sekret.\n\nFiber: Rhinophar uden rumopfyldende processer, klart sekret, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed.\nCO: normal mundåbning, pæne slimhinder over alt",
+    "Tiltak": "Plan: Cont. mometason, evt forsøge pause til foråret, må gerne fortsætte.\nTandlæge\nKontrol ved behov\nAG\n\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistax",
+    "Vurdering": ""
+  },
+  "name": "nasalsteånose kontrol"
+}

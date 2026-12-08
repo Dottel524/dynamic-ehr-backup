@@ -1,0 +1,11 @@
+{
+  "description": "Nasalpolypper: kontrol. Også kaldet næsepolypper, FESS, kontrol.",
+  "macros": {
+    "Anamnese": "Sinuitis chronica, andre former\nPatienten er identificeret med fulde navn og CPR nummer.\nAccepterer, plan, undersøgelse og behandling.\n\nNy pt, følges af ÆF. Pt taler lidt dansk, ÆF taler engelsk. Kommer fra Polen.\nFEES på privat klinik i Polen for 4 år siden, polypper + kron. sinuit.\n\nDet går stadig rigtig godt, tilfreds med luftpassagen i næsen, ikke bihulegener. Lugtesansen ok\nBruger fast Aphiasone 2 x 1, supplerer med flixonase til natten.\nNasal lavage pn, bruges efterhånden sjældent.\n\nMultiallergi, pollen, husdyr, skimmelsvamp, støv\nIkke astma\nIkke børneeksem",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: velkalibrerede øregange, intakte trh. i niveau, luft i mellemørerne\nTymp: A/A\n\nCN+rhinoskopia bilat + sinoskopi bilat: lille glat polyp i toppen af næsekav. sin., ikke obstruerende. Stor septumferf bagtil, vomer nærmest manglende. Stor åbning til sin max. og ethmoidet. Frit og reaktionsløst.\nIkke susp. Klart sekret.\n\nFiber: Rhinophar uden rumopfyldende processer, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt, ikke susp.\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: fortsætter aphiasone 2 x 1 + flixonase til natten, nasal lavage pn.\nTilbudt kontrol om 6 mdr, før ved behov\nEvt desloratadinen hvis ønskes\nAG\n\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistaxis.",
+    "Vurdering": ""
+  },
+  "name": "næsepolypper, fess, kontrol"
+}

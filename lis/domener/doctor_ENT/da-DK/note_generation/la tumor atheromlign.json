@@ -1,0 +1,11 @@
+{
+  "description": "Atherom: operation. Også kaldet LA tumor atheromlign.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nKnudedannelse i panden gennem et par år, opstået efter hovedtraume. Generer kosmetisk. Langsom vækst. Ikke infektion, ikke smerter.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nKranium: i panderegionen mod ve nær hårgrænsens midtlinje ses en afrundet, huddækket blød tumor, ligner atherom, 15 mm i diameter, mobil\nØnsker fjernelse i LA. Informeret om ardannelse, infektions- og blødningsrisiko.Fuld accept.\n\nEfter ønske fra og aftale med pt gøres i LA ekscision af tumor, ligner atherom og der udtømms en smule atherommasse, alt med. 5 suturer, ethinon 5.0, herover steristrips.",
+    "Tiltak": "Plan: suturer skal fjernes om 1 uge, medgives tid. Infektions - og blødningsvarsel. Præp. til histologisk undersøgelse, forventes benignt.\nSvar på ekons\n\nAG",
+    "Vurdering": ""
+  },
+  "name": "la tumor atheromlign"
+}

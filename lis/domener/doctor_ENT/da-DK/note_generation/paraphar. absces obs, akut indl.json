@@ -1,0 +1,11 @@
+{
+  "description": "Parafaryngeal absces: konsultation. Også kaldet Paraphar. absces obs, akut indl.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nAkut med mater, henv fra egen læge\n4 dages anmnese med halssmerter, tiltagende, efterhånden mest i højre side, stråler mod hø øre. Intet spist eller drukket de seneste 4 dage. Kan ikke synke sit spyt og ikke sluge smertestillende tabl, får nu supp. panodil\nDe seneste 2 døgn set hos egen læge + vagtlæge x 3, startet Primcillin, som også er svær at indtage.\nFebril og efterhånden afkræftet, tabt ca 7 kg de seneste dage\nIkke andre med lign. symp på efterskolen.\n\nMonospot negativ, CRP målt x 2, 113, stigende til 143 hos vagtlægen i aftes.\n\nTubuleret x flere, senest 2014. Klaget over høreneds de senest mdr.\nIkke haft primær herpesinfektion så vidt vides.\nIngen tonsillitanamnese",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: akut påvirket, bleg,, let hæshed, ikke stridor, tydeligt utilpas. Spytter konstant gr synkesmerter. Fri resp. Ikke nakkestiv\n\nOMD+S: velkalibrerede øregange, intakte, sklerotiske, let retraherede trh., luft i mellemørerne\nTYmp: C1/C2\nCN + rhinoskopi bilat: Nydelige slimhinder i næsen bilat, klart sekret, ingen polypper.\n\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer, oropharynx præget af fyldige, inflammerede tonsiller, der kvælder bagud, pussegl diffust over slimhinder + flere søer i hypopharynx. Parapharyngealt på hø side særligt inflammeret slimhinde med belægninger, let asymmetri, fylde på hø side. Epiglottis er bleg og skarprandet.\nPæne, glatte stemmebånd med normal bevægelighed. Synlige del af subglottiske rum frit.\nDer er gode pladsforhold.\n\nCO: normal mundåbning, inflammerede tonsiller med belægninger, slank peritonsillært. Svt hø ganebue en udstandset læsion, kunne ligne herpes, men er påfaldende dyb. Ikke andre læsioner\nCollum: Ømme forstørrede LN, huden nat.",
+    "Tiltak": "Plan: Svær tonsillit, mistanke om parapharyngeal absces dxt. Påvirket almentilstand, dehydratio.\nEfter aftale med vagthavende på ØNH Gødstrup kan pt modtages til akut vurdering. Er fastende",
+    "Vurdering": ""
+  },
+  "name": "paraphar. absces obs, akut indl"
+}

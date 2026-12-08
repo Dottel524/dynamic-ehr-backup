@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet Ny SOM + AV, planlægger OP.",
+  "macros": {
+    "Anamnese": "h65.4c Otitis media chronica nonpurulenta uden specifikation \tag/ag\nVegetationes adenoides\nPatienten er identificert med fulde navn og CPR nummer.\n\nNy pt. Følges af mater.\nHørenedsættelse sidste vinter og igen denne vinter. Synes hørelsen har været OK i sommerperioden.\nBagud sprogligt\nFlere opvågninger hver nat. Snorker.\nSpiser langsomt, måltiderne tager en time. Spiser de fleste fødevarer. Smasker.\nEgen læge har målt SOM x 2 med mdrs mellemrum\nEn del forkølelser\n\nIkke haft AOM.\nHørescreenet ved fødslen.\nFølger vækstkurver og børnevacc.program. Ingen med hørenedsættelse i familien.\nAndre med øreproblemer i familien: to øldre brødre tub, den ene også adenotomi.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, dygtig dreng, meget på hjerte og mange spørgsmål, udtalen ikke helt på plads. KOnstant mundresp. under hele kons. Ikke forkølet\nOMD+S: SOM\nTymp: B/B\nOAE: ref/ref\nCN: nat\nCO: ikke tonsilhypertrofi",
+    "Tiltak": "Plan: taler om muligheder, herunder retub samt palp. AV med fjernelse ved pos. fund. Stor AV-mistanke.\nMater er interesseret i dette.\nMater er informeret om indgrebet mundtligt og skriftligt (version 1 januar 2023 ), herunder om fasteregler samt om risiko for blødning, flåd og blivende trommehindeperforation.\nRecidivrisiko i fht AV. Desuden om kontrolforløb.\nHun accepterer fuldt.\n\nVægt: ca 17 kg\nIkke tidl GA\nRask fraset aktuelle\nMedicin: ingen fast",
+    "Vurdering": ""
+  },
+  "name": "ny som + av, planlægger op"
+}

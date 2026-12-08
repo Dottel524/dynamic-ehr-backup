@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet Ny AV + SOM, starter NS, kontrol, evt OP.",
+  "macros": {
+    "Anamnese": "Patienten er identificert med fulde navn og CPR nummer.\n\nNy pt. Følges af mater.\nOfte problemer med ørerne, tryk og smerter.\nUsikker på hørelsen\nSpriogligt går det godt, dansk og ukrainsk.\nSnorker.\nMundresp\nSpiser langsomt og smasker lidt. \nEgen læge har målt SOM \nEn del forkølelser\n\nIkke haft AOM.\nHørescreenet ved fødslen\n\nFølger vækstkurver og børnevacc.program. \nMater øreprobl som barn",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, dygtig dreng. Konstant mundresp. Ikke forkølet\nOMD+S: SOM\nTymp: B/B\nOAE: pass/pass\nCN: nat",
+    "Tiltak": "Plan: taler om muligheder, aftaler mometason 1 x 1, sep otrivin. KOntrol 5-6 uger, evt tub + adenotomi. \n\nAG\n\n\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistaxis.",
+    "Vurdering": ""
+  },
+  "name": "ny av + som, starter ns, kontrol, evt op"
+}

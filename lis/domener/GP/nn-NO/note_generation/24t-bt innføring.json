@@ -2,7 +2,7 @@
   "description": "Registrering av 24-timars blodtrykksmåling med resultat for dag og natt (blodtrykk og puls med gjennomsnitt og variasjon). Også kalla 24t-BT, ABPM, ambulatorisk blodtrykksmåling, døgnblodtrykk, innføring av måleresultat.",
   "macros": {
     "Anamnese": "",
-    "Andre undersøkelser": "24t-BT DAG: BT: 000(000-000)/00(00-00) p: 00(00-00)\n24t-BT NATT: BT: 000(000-000)/00(00-00) p: 00(00-00)",
+    "Andre undersøkelser": "24t-BT DAG: TEKST BT: 000(000-000)/00(00-00) p: 00(00-00)\n24t-BT NATT: TEKST BT: 000(000-000)/00(00-00) p: 00(00-00)",
     "Funn": "",
     "Tiltak": "",
     "Vurdering": ""

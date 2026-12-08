@@ -1,7 +1,7 @@
 {
   "description": "Pasient som kjem for helseattest til førarkort (køyreevne, syn, bilkøyring). Spørsmål om utfordringar i trafikken, sjukdom og medisinbruk, og vurdering av om helsekrava er oppfylte. Også kalla helseattest førarkort, førarkortfornying, helsekrav førarkort.",
   "macros": {
-    "Anamnese": "Kjem for førarkortattest kl: Bilkøyring går fint. Utfordringar:",
+    "Anamnese": "Kjem for førarkortattest kl: Bilkøyring går fint. Utfordringar: TEKST",
     "Andre undersøkelser": "",
     "Diagnose": "A97 Attest/undersøkelse førerkort",
     "Funn": "BT: 000/00 p: 00 rm Visus: ukorr 1,0 od/os/ou. Donders: u.a. Hørsel: Kviskreprøve 5m u.a.",

@@ -1,0 +1,11 @@
+{
+  "description": "Adenoide vegetationer: konsultation. Også kaldet Ny AV.",
+  "macros": {
+    "Anamnese": "j30.4 Rhinitis allergica uden specifikation \tag/ag\nCerumen impactum\nPatienten er identificeret med fulde navn og CPR nummer.\n\nFølges af forældre.\nAltid nasalstenose, mundresp dag og nat. Snorker højlydt, ikke søvnapnø. Sover med åben mund.\nSvært ved at spise, smasker\nIngen kendt allergi, far har støvmideallergi.\nI udredning for astma, har fået buventol, brugt en enkelt gnag\nTidl ørerask\nIkke børneeksem.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp. Voldsomt forkølet.\n\nOMD+S: nat trh i niveau, luft i mellemørerne\nTymp:  A/A\nCN+fiber: særdeles fyldige slimhinder i næsen, rigelig klart sekret, en smule AV, men ikke obstruerende.\nCO: normal mundåbning, pæne slimhinder over alt, tonsiller med nat uds, ikke infektion, ikke forstørrede\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: nasonex, instrueres i teknik.\nKOntrol med prik, evt adenotomi?\nRelevant med astmaudredning.\n\nHar aftalt ny fiber næste gang, klarede det fint med hjælpe fra forældre\nAG",
+    "Vurdering": ""
+  },
+  "name": "ny av"
+}

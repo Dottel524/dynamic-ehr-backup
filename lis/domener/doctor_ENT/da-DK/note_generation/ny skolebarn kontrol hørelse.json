@@ -1,0 +1,11 @@
+{
+  "description": "Hørsel: undersøgelse. Også kaldet Ny skolebarn kontrol hørelse.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nKommer til us af hørelsen.\nAOM med perf dxt for 2 mdr siden, beh med øredråber.\nIngen øregener, hørelsen er normaliseret, ingen smerter\nTidl tub + AOM som lille",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket\nOMD+S: velkalibrerede øregange, intakte trh. i niveau, luft i mellemørerne\nTymp.:A/A\nAud: Normal hørelse.\nCN: nat\nCO: nat\nCollum: nat",
+    "Tiltak": "Plan: normal hørelse, igen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "ny skolebarn kontrol hørelse"
+}

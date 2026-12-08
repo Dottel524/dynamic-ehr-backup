@@ -1,0 +1,11 @@
+{
+  "description": "Sinuitt: konsultation. Også kaldet Sinuit.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nGennem 10 dage tiltagende trykken over kæbehuler og mellem øjnene samt over panden. Hovedpine. Varm, ikke målt temp. Sekret i halsen, en del at udpudse. Bruger mometason 2 x 2.\nNæseskyller med saltvand. Suppl med otrivin\n\nCRP kun let forhøjet hos egen læge i sidste uge",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\n\nCN + rhinoskopia bilat: inflammerede slimhinder i næsen, mest dxt, rigeligt halvpurulent sekret bagtil bilat, ingen polypper.\n\nFiberskopi: Rhinophar uden rumopfyldende processer, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt.\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: roxithromycin/bioklavid.\nCont NS\nCont dagl nasal lavage\nTilbudt kontrol\nAG",
+    "Vurdering": ""
+  },
+  "name": "sinuit"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Tonsiller: konsultation. Også kaldet Tonsillit x flere, tonsilpropper, kronisk tons, henv.",
+  "macros": {
+    "Anamnese": "j35.0 Tonsillitis chronica \tag/ag\nAccepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nGennem adskillige år haft tonsillit ca 6 gange/år, syg en uge med febrilia og synkesmerter og trykken i ørerne. Antibiotika x mange, men går efterhånden sjældent til lægen, klarer sig med smertestillende.\nMellem infektionerne meget ofte haæsondt. Tonsilpropper, der lugter og smager grimt.\n\nAOM med perf x flere, tub som barn.\nIkke nasalstenose.\n\nSelvstændig grafisk designer, bor alene med børn på 4 og 6 år.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat\nOMD+S: intakte trh. i niveau, luft i mellemørerne\nTymp: A/A\nCN + rhinoskopi bilat: Septum mog hø. Nydelige slimhinder i næsen bilat, klart sekret, ingen polypper. Gode pladsforhold.\n\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer, oro + hypopharynx med glatte slimhinder, ikke infektion, ikke susp.\nPæne, glatte stemmebånd med normal bevægelighed. Synlige del af subglottiske rum frit\n\nCO: normal mundåbning, pæne slimhinder over alt, let forstørrede, kronisk uds, kryptede tonsiller med tonsilptopper, mest sin, ikke susp. ikke infektion aktuelt.\n\nCollum: ingen forstørrede lymfeknuder",
+    "Tiltak": "Plan: henviser til vurdering mhp tonsillektomi.\nInformeret om indgreb og sygemelding.\nPt meget interesseret i OP\nHer igen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "tonsillit x flere, tonsilpropper, kronisk tons, henv"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Peritonsillær absces: konsultation. Også kaldet Peritons voksen.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nAkut fra egen læge.\nHalssmerter tiltagende gennem 4 dage, initialt bilat, nu mest sin, stråler mod ve øre og pt har sært ved at gabe. Svært ved at spise og drikke, har fået lidt yoghurt.\nIkke taget smertestillende.\nStartet primcillin 800 mg x 3 i går via vagtlægen.\nIkke vejtrækningsbesvær.\nIkke tidl tonsillit",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: ikke akut påvirket, let kartoffeltale. Fri resp. Varm og tør.\n\nOMD+S: velkal. øregange, nat trh i niveau, luft i mellemørerne\nTymp: A/A\n\nCN+rhinoskopi bilat: fyldige slimhinder i næsen, klart sekret, ingen polypper.\n\nFiberskopi: Rhinophar nat, gode pladsforhold i pharynx + larynx. Epiglottis er bleg og skarprandet. Pæne, glatte stemmebånd med normal bevægelighed\n\nCO: let trismus, forstørrede tonsiller, let ødem af forreste ganebue, mistænker absces sin, I xylocainanæstesi gørs prøvepunktur x 2 uden udhentning af ous.\n\nCollum: let adenit,, huden nat",
+    "Tiltak": "Plan:\nTonsillit, OBS udvikling af absces sin.\nCresc. Primcillin 800 mg x 4\nRp. Metronidazol 500 mg x 3\nRp Panodil 1 g x 4\nRp Ibumetin 400 mg pn max x 3 - OBS alminox hvis reflux\nKontrol i morgen, vagtlæge ved forværring i aften/nat\nAG",
+    "Vurdering": ""
+  },
+  "name": "peritons voksen"
+}

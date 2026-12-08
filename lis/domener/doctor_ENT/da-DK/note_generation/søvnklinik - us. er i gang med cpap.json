@@ -1,0 +1,11 @@
+{
+  "description": "Søvnapnø: undersøgelse. Også kaldet Søvnklinik - US. er i gang med CPAP.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\n\nI gang med CPAP via søvnklinikken, bedt om vurdering her.\nAHI ca 28, CPAP fungerer perfekt.\nAltid nasalstenose, mest dxt, ikke kendt allergi, ingen gener fra hals eller ører\nBruger otrivin on-off",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp. ET over middel\n\nOMD+S: nat trh i niveau, luft i mellemørerne\nTymp: A/A\n\nCN + rhinoskopi bilat: Meget fyldige slimhinder i næsen bilat, især svt conchae inf i næsen, klart sekret, ingen polypper\n\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer, rigeligt klart sekret, orophar nat, tungebasis nat og symmetrisk, hypophar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed. Gode pladsforhold.Synlige del af subglottiske rum frit\n\nCO: normal mundåbning, pæne slimhinder over alt, let højtliggende tunge, FTP2, nat oropharyngeal overgang, nat AP-diameter i oropharynx. Tonsiller med nat uds, ikke forstørrede, ikke susp.\n\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel",
+    "Tiltak": "Plan: forts CPAP, starter nasonex, instrueres, kontrol med allergiudredning\nElkonkotomi? Grundig detum næste gang\nAG",
+    "Vurdering": ""
+  },
+  "name": "søvnklinik - us. er i gang med cpap"
+}

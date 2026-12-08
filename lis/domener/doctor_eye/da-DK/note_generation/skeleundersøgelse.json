@@ -3,7 +3,7 @@
   "macros": {
     "Anamnese": "",
     "Andre undersøkelser": "",
-    "Funn": "Visus o dx:\nVisus o sin\nNærvisus o dx: \nNærvisus o sin\nMotilitet\nKonvergens\nTNO:",
+    "Funn": "Visus o dx:\nVisus o sin\nNærvisus o dx: \nNærvisus o sin\nMotilitet\nKonvergens\nTNO: TEKST",
     "Tiltak": "",
     "Vurdering": ""
   },

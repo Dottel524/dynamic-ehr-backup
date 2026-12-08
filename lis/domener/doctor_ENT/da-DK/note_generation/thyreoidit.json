@@ -1,0 +1,11 @@
+{
+  "description": "Thyreoidea: konsultation. Også kaldet Thyreoidit.",
+  "macros": {
+    "Anamnese": "e04.1a Adenoma thyreoideae \tag/ag\nThyreoiditis non suppurativa\nObs på grund af mistanke om ikke spec sygdom eller tilstand\nPatienten er identificeret med fulde navn og CPR nummer.\n\nHenv fra egen læge\nTrykfornememlse på halsens forside, tiltagende. Intet om natten/i liggende stilling, men generne tiltager op ad dagen.\nKlumpfornemmelse, rømmetrang. Ikke slim i halsen .Ikke synkebesvær eller-smerter, ej heller mod ørerne. Ikke vejrtrækningsbesvær.\nIkke reflux\n\nTidl lavt stofskifte, eltroxinbehandlet i 2018 og 2019.\nFarmor stor struma, opereret, far stofskifterask så vidt vides.\nIngen kendt allergi. Astma.\nAlment helt veltilpas.\nTidl ryger\n\nJvf henv:\nI februar 2019 UL  af glandula thyreoidea viser at denne har normal størrelse og form. I nedre pol af venstre thyreoidealap ses et 4 mm stort isoekkoisk adenom, derudover er ikke fokal patologi glandula thyreoidea.\n\nIkke nasalstenose",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp., god AT, rømmer sig en del\n\nOMD+S: velkal. øregange, nat trh i niveau, luft i mellemørerne\nTymp: A/A\n\nCN + rhinoskopi bilat: Septum mod ve + bundcrista. Nydelige slimhinder i næsen bilat, klart sekret, ingen polypper.\n\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer, oropharynx, hypopharynx med let ødematøse slimhinder svt aryreg bilat, ikke susp, ellers nat slimhinder, ikke infektion, ikke susp.\nPæne, glatte stemmebånd med normal bevægelighed. Synlige del af subglottiske rum frit\n\nCO: normal mundåbning, pæne slimhinder over alt,\n\nCollum: ingen forstørrede lymfeknuder, gl. thyr netop palpabel, let ømhedi omr.\n\nUL: Let diffust forstørret, rigeligt vaskulariseret gl. thyr. Thyreoidit?\nGenfinder den lille proces i ve thyr. lap, velafgrænset, let hypoekkoisk, ingen mikrokalcifikationer, måler 4 x 4 mm, uændret. EU-TIRADS 4",
+    "Tiltak": "Plan:  Thyr.tal på lab inkl anti-TPO og TRAb. Svar på ekons. AFtaler kontrol og fiber/UL om 4-6 uger. Mistænker thyreoidit, hvilket vi også har talt om",
+    "Vurdering": ""
+  },
+  "name": "thyreoidit"
+}

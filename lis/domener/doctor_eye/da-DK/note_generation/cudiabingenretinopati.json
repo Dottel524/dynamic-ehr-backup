@@ -1,7 +1,7 @@
 {
   "description": "Diabetes: kontrol. Også kaldet CUDiabIngenRetinopati.",
   "macros": {
-    "Anamnese": "Ny pt. \nHar fået konstateret \n\n\nSubj: ",
+    "Anamnese": "Ny pt. \nHar fået konstateret \n\n\nSubj: TEKST",
     "Andre undersøkelser": "",
     "Funn": "objektivt: blege bulbi, klare cornea, nat iris uden NVI, alderssvarende lentes, \noft + foto + OCT i my ou: klart indblik, velafgrænsede papiller, nat kartræ, periferi tilliggende, ingen NVD eller NVE. Ingen retinopati. Ingen CME.",
     "Tiltak": "",

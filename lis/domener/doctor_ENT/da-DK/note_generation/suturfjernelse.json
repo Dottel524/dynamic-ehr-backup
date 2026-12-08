@@ -1,0 +1,11 @@
+{
+  "description": "Suturfjerning: kontrol. Også kaldet suturfjernelse.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nKommer til suturfjernelse.\nGlat forløb, ikke smerter, ikke infektion.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj:\nReaktionsløs, sufficient og velophelet cicatrice.\nFjerner sutur x 5\nSteristrips",
+    "Tiltak": "Plan: Råd. Steristrips 3 mdr for optimalt resultat\nIgen ved behov.\nHistologisvar sendes på ekons\nAG",
+    "Vurdering": ""
+  },
+  "name": "suturfjernelse"
+}

@@ -1,7 +1,7 @@
 {
   "description": "Pasient som blir lagd inn i kommunal ØHD-seng (kommunal akutt døgnplass, KAD) med venflon, standard blodprøvar, behandlingsplan og observasjon med vitale parametrar og TEWS-score. Også kalla KAD, kommunal akutt døgnplass, ØHD-seng, innlegging kommunal døgnplass, øyeblikkeleg hjelp døgnopphald.",
   "macros": {
-    "Anamnese": "Pas vert innlagt i kommunal ØHD-seng pga: ",
+    "Anamnese": "Pas vert innlagt i kommunal ØHD-seng pga: TEKST",
     "Andre undersøkelser": "EKG: SR med frekvens  Ikkje iskemi/ledningsforstyrrelser.",
     "Diagnose": "A99 Helseproblem/sykdom ikke spesifisert/lokalisert",
     "Funn": "Allmenntilstand:\nTørr og varm i huda.\nBT: 000/00  P: 00 rm Temp: 00,0 RF: 00 %SpO2:  00\nPupiller: runde, sidelike, reagerer likt på lys.\nCavum oris: normale slimhinner, ikkje hovne tonsiller/puss.\nCor: normale hjertetonar, regelmessig aksjon, ingen høyrbare bilydar.\nPulm: sonor perkusjonslyd, normale respirasjonslydar, ingen framandlyd.\nAbdomen: mjuk/uøm, ikkje palpabel lever/milt, ikkje bankeøm nyrelosjer\nEkstremiteter: Ikkje ødem. God puls i ATP bilateralt.\nHud: upåfallande\nGrovnevrologisk us: Hjernenerver/kraft/sens/koordinasjon/tempo/Romberg ua. Ikkje nakkestiv/lyssky/kvalm.",

@@ -1,7 +1,7 @@
 {
   "description": "Pasient som kjem for prøvetaking for MRSA (meticillinresistente gule stafylokokkar, bakterieprøve frå nase, hals og svelg). Prøvetaking etter kontakt eller opphald i utlandet. Også kalla MRSA-screening, resistente bakteriar, MRSA-prøve.",
   "macros": {
-    "Anamnese": "Kjem for MRSA måling pga: ",
+    "Anamnese": "Kjem for MRSA måling pga: TEKST",
     "Andre undersøkelser": "",
     "Diagnose": "A98 Målrettet undersøkelse INA",
     "Funn": "",

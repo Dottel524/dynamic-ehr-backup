@@ -1,0 +1,11 @@
+{
+  "description": "Akut høretab: konsultation. Også kaldet Sudden deafness, MR, pred.",
+  "macros": {
+    "Anamnese": "h91.2a Høretab, akut uden specifikation \tag/ag\nTinnitus\nAccepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nNy pt. Kommer akut mhp vurdering af pludseligt opstået, højresidig hørenedsættelse samt forværring i eksisterende, højfrekvent tinnitus.\nStartede i går.\nKendt let hørenedsættelse og har tidl mistet hørelsen på denne måde, altid kommet tilbage. Husker ikke, om han har fået behandling.\nTidl fulgt hos ørelægen i Nykøbing. Mener vanligvis at høre symmetrisk\nMusiker.\n\nI øvrigt helt upåvirket. Ikke hovedpine, synsforstyrrelser eller føreforstyrrelser. Let trykken for hø øre, ikke egentlig svimmelhed\nDiabetes.\nIkke kendt hypertension",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: helt upåvirket, stemmen nat, fri resp.\nOMD+S: intakte trh i niveau, luft i mellemørerne, oprenser en smule SIN\nTymp: A/A, reflekser udløses\nAUD: TEKST\nCN: na\nCO: nat\nCOllum: nat\n\nOtoneu:\nGang og stand ia.\nKranienerve 3-7 + 9-12: i.a. KN 1+2 ej US, angives normale\nKN 8: aud som anført. Ingen SNBBB, ej heller blikretningsnystagmus.\nNormal sens. svt ekstremiteter",
+    "Tiltak": "",
+    "Vurdering": "Konklusion:\nMistænker anamnestisk sudden deafness dxt. Ingen tidl aud til sammenligning. Starter prednisolon, ingen kontraindikationer, pantoprazol i beredskab. Instrueres.\nBeder om MR cerebrum inkl KN 8.\nKontrol med aud efter endt beh, før ved behov/forværring/medicinbiv.\nKontakt til egen læge US af BT\n\nMetalskema: TEKST\nhøjde:   cm\nvægt: kg\nikke pacemaker\nikke klaustrofobi\nmetal i kroppen:\nIkke kontraindikationer i øvrigt\nkreatinin på lab\n\nAG"
+  },
+  "name": "sudden deafness, mr, pred"
+}

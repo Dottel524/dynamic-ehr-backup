@@ -1,0 +1,11 @@
+{
+  "description": "Adenotonsillotomi: konsultation. Også kaldet præ AV+ tons - fuldt notat.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\nAccepterer, plan, undersøgelse og behandling.\n\nMed mater til aftalt kontrol.\nBrugt nasonex, ingen bedring.\nOgså forsøgt astmamedicin, ingen effekt.\nSnorker påny voldsomt, mundresp konstant, urolig søvn, træt og irritavbel i dagtiden, påvirket trivsel. Kortluntet, mangler overskud.\nDobbeltsynker, vil drikke meget til måltider, synkebesvær, undgår grove fødevarer.\nSmasker, savler lidt\n\nIkke mistanke til ørerne\nBørneeksem\nAllergiblodpr neg.\n\nMater netop tonsillektomeret gr rec. tonsillit\nAnton har ikke haft tonsillit",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, alderssvarende, konstank mundrespirerende, savler, let forkølet\nOMD+S: dræn in situ, tørre\nTymp: åben/åben\nOAE: pass/pass\nCN: let forkølet\nCO: tonsilhypertrofi, reaktionsløse, 1 cms diastase.",
+    "Tiltak": "Plan: taler om muligheder, herunder adenotonsillotomi, som findes velindiceret.\nDesuden aftales priktest i samme GA.\nDrænene er in situ\n\nMater er interesseret i dette.\nMater er informeret om indgrebet mundtligt og skriftligt (version 1 jan. 2023), herunder om anæstesi, fasteregler, præ- og postoperativ smerterbehandling, postoperative kostråd, samt om risiko for blødning, infektion, smerter, velopalatin ganeinsufficiens og recidiv.\nSygemelding en uge.\nDesuden om kontrolforløb.\nDe accepterer fuldt.\n\nPræanæstesiologisk",
+    "Vurdering": "vurdering:\nHjerte-lungerask.\nIngen mistanke om bløde, øvre luftveje.\nTidl. GA uden problemer\nAllergi: Nej.\nLøse tænder: Nej.\nMedicin: ingen fast\nVægt: \n\nrp. Bonyl efter skema\nrp. Panodil efter skema\n\nNSAID kan bevirke mavesmerter og irrtation af abdominalslimhinden. Hvis der optræder bivirkninger seponeres beh."
+  },
+  "name": "præ av+ tons - fuldt notat"
+}

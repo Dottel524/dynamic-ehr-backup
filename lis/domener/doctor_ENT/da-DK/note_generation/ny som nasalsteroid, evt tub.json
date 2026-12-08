@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet Ny SOM nasalsteroid, evt tub.",
+  "macros": {
+    "Anamnese": "Patienten er identificert med fulde navn og CPR nummer.\n\nFølges af far\nSovet elendigt gennem 1-2 mdr, vågner x mange, ked af det. Også dårlig søvn i barnevognen.\nlLidt bedre efter elevation af hovedgærde. OK på puslebordet\nUsikker på hørelsen, mistænker nedsættelse. Reagerer på tiltale, men mest forfra\nAOM-tilfælde:  nej\nHørescreenet ved fødslen.\nFølger vækstkurver og børnevacc.program.\nIngen med hørenedsættelse i familien.\nAndre med øreproblemer i familien: Storebror Samuel tub\nAndre sygdomme: rask",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, god AT, alderssvarende\nOMD+S: SOM, ikke infektion\nTymp: B/A afrundet\nOAE: ref/pass\nCN, CO:nat",
+    "Tiltak": "Plan: taler om muligheder, informeres. AFtaler nasalsteroid, kontrol 4-6 uger, evt tub.\n\nAG\n\nNasalsteroid:\nOplyst om, at indholdsstoffet er binyrebarkhormon og at næsesprayen ikke giver systemiske bivirkninger.\nEneste bivirkning er i sjældne tilfælde epistaxis.",
+    "Vurdering": ""
+  },
+  "name": "ny som nasalsteroid, evt tub"
+}

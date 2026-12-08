@@ -1,0 +1,11 @@
+{
+  "description": "Næsefraktur: konsultation. Også kaldet Næsefratur rep.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nBoldspil for 8 dage siden, modspillers arm mod næse, hævelse og kraftig næseblod. Ikke besvimet. Nu afhævet, lidt skæv + nedsat luftpassage. Normal lugtesans.\nHørelse, sammenbid og syn er som vanligt. Ikke hovedpine, kvalme eller svimmelhed. Angiver sig veltilpas.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft bag\nTymp: A/A\nYdre næse: tippen med antydningsvis dev. mod ve. indtryk af impression svt kanten af os nasale sin. Også øm her. I øvrigt uøm.\nOrbitarande, zygoma og kæbeled nat\n\nCN+fiber: fyldige slimhinder i næsen, ingen hæmatomer, klart sekret, ingen polypper. Rhinophar uden rumopfyldende processer, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\nTaler om muligheder, pt ønsker repositionsforsøg. Detumescerer grundigt, med elevatorium reponeres det lille fragment på ve side, tilfredsstillende stilling. Efterflg næseblod fra lille arteriole på septim sin, detum x 2, og lægger til sidst en løs HT- meche, fikseres på næseryggen\n\nCO: normal mundåbning, pæne slimhinder over alt\nCollum: ingen forstørrede lymfeknuder",
+    "Tiltak": "Plan: Fjerner selv mechen i aften, is i munden, undgå slag på næsen i 4 uger. Kontakt her til hvis recediv/frakturskred.\nFuld accept.",
+    "Vurdering": ""
+  },
+  "name": "næsefratur rep"
+}

@@ -1,7 +1,7 @@
 {
   "description": "Første svangerskapskontroll (første konsultasjon i svangerskapet) med termin, tidlegare svangerskap, tobakk, alkohol, sjukdom, medisin og livsstil, samt prøvetaking og ultralyd. Også kalla første SVK, første gravidkontroll, svangerskapsstart, helsekort for gravide.",
   "macros": {
-    "Anamnese": "Kjem med mannen: Gravid med s. mens. DD.MM.YYYY dvs veke 00 + 0 (TUL: DD.MM.YYYY): Alt vel. Tidl. grav: Tobakk: - Alkohol: måtehald - Rus: - \nElles frisk. \nMED: ",
+    "Anamnese": "Kjem med mannen: Gravid med s. mens. DD.MM.YYYY dvs veke 00 + 0 (TUL: DD.MM.YYYY): Alt vel. Tidl. grav: TEKST Tobakk: - Alkohol: måtehald - Rus: - \nElles frisk. \nMED: TEKST",
     "Andre undersøkelser": "",
     "Diagnose": "W78 Svangerskapskontroll",
     "Funn": "God allmenntilstand. Vanleg hald. BT: 000/00 p: 00 Ødem: 0\nHøyde: 00\nVekt: 00\nBMI: 00",

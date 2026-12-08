@@ -1,0 +1,11 @@
+{
+  "description": "Vertigo: kontrol. Også kaldet Vestibulæ kontrol sep 2023.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\nKontrol med vestibulær undersøgelse.\nPt. fortæller at han næsten ikke mærker svimmelheden længere.\n\nVAS score ved første undersøgelse: 00\nVAS score : 00\nVestibulær undersøgelse: stadig dårlig vestibulærfunktion på venstreside. Normal reaktion på højre.\nV-Hit: TEKST\nGain dxt: 0,96\nGain sin: 0,26\nKonf JM\nPt. kan kontakte os ved forværring/et",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "",
+    "Vurdering": ""
+  },
+  "name": "vestibulæ kontrol sep 2023"
+}

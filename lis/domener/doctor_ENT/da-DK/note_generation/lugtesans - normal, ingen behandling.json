@@ -1,0 +1,11 @@
+{
+  "description": "Lukte: konsultation. Også kaldet Lugtesans - normal, ingen behandling.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nØnsker undersøgelse af lugtesansen. \nSmagssansen er normal.\nIngen ændring i covidperioden\nIkke plaget af forkølelser - ingen tæthed i næsen.\nHar ikke anvendt næsespray på noget tidspunkt.\nIkke bihulegener, ikke hovedpine, synsforstyrrelser, føleforstyrrelser eller neur. symp. i øvrigt. Ingen kendt allergi.\nTidl rask i ØNH-omr, også som barn.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft i mellemørerne\nTymp: A/A\nCN+rhinoskopi ant: Septum i midtlinjen, slanke slimhinder i næsen, klart sekret, ingen polypper. Rhinophar uden rumopfyldende processer, klart sekret, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed.\n\nCO: normal mundåbning, pæne slimhinder over alt\nCollum: ingen forstørrede lymfeknuder, gl. thyr ej palpabel\n\nSniffin' sticks: 11/12 rigtige svt normosmi",
+    "Tiltak": "Plan: normal undersøgelse, pt lettet over dette, igen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "lugtesans - normal, ingen behandling"
+}

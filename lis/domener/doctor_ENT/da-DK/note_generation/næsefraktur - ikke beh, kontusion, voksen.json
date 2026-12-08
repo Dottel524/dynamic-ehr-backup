@@ -1,0 +1,11 @@
+{
+  "description": "Næsefraktur: konsultation. Også kaldet Næsefraktur - ikke beh, kontusion, voksen.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nNy pt.\nFor 6 dage siden faldet over kantsten og slået ansigtet mod jorden. PÅ skadestuen, skannet x 2, overnattede på sygehuset. Ikke påvist næsefraktur.\nAnbefalet ØNH vurdering. Ikke mistanke om hæmatomer.\n\nSynes ikke næsen er skæv. Ikke smerter\nFin luftpassage i næsen - uændret\nIkke næseblod\n\nHørelse, sammenbid og syn er som vanligt. Ikke hovedpine, ikke kvalme eller svimmelhed.\nHar været hos optikeren - brillerne er skrammede, desuden været hos tandlæge, en tand er knækket\nAngiver at have det godt\nFår blodfortyndende beh.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft bag, HAbruger\nTymp: A/A\n\nYdre næse: næseryggen er lige i frontal. og sideplan. Næsten afhævet. Stadig misfarvet. Sår over næseryggen svt brillen, inspiceres, sårskorpe på, ikke infektion\nNye steristrips.\nNæsepyramiden står fast. Klik ved palp svt nedre afgrænsning af os nasale dxt, ingen fejlstilling, ikke smerter\nIngen palp. diastase. Orbitarande, zygoma og kæbeled nat\nMisfarvning i hunden over begge kinder\n\nCN+rhinoskopi bilat: misfarvning svt columella strækkende sig ind på hø side af septum, ingen fluktuation, ikke hæmatom. Ellers nat slimhinder. Klart sekret, ingen polypper.\n\nFiberskopi: Rhinophar uden rumopfyldende processer, øvr phar + lar nat. Pæne, glatte stemmebånd med normal bevægelighed\n\nCO: normal mundåbning, pæne slimhinder over alt, protese\nCollum: ingen forstørrede lymfeknuder",
+    "Tiltak": "Plan: Ikke mistanke om behandlingskrævende næsefraktur\nIgen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "næsefraktur - ikke beh, kontusion, voksen"
+}

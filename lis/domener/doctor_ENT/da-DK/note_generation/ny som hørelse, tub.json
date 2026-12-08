@@ -1,0 +1,11 @@
+{
+  "description": "Otitis media: konsultation. Også kaldet Ny SOM hørelse, tub.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer\n\nMed forældre. Bagud sprogligt, udtalen er dårlig. Børnehaven har også kommenteret dette og anbefalet ørelæge. Usikker på hørelsen, taler højt og beder ofte om gentagelser.\nVeltilpas i øvrigt. Fin trivsel.\nAltid sovet godt. Ikke snorken, ikke mundresp, spiser uden problemer\n\nHørescreenet ved fødslen. Følger vækstkurver og vacc.program\nMaters andre børn tub x flere",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, dygtig dreng, siger ikke meget\nOMD: SOM\nOMS: SOM\nTymp: B/B\nOAE: ref/ref\nCN, CO: nat",
+    "Tiltak": "Plan:\nTaler om muligheder. Der er indikation for tubulation bilat. gr langvarigt forløb, dårlig sprogudvikling.\nForældrene er informeret om indgrebet mundtligt og skriftligt (version 3, 2023), herunder om fasteregler samt om risiko for blødning, flåd og blivende trommehindeperforation. Desuden om kontrolforløb\nDe accepterer fuldt.\n\nVægt 13 kg\nhjertelungerask\nikke tidl GA\ningen fast medicin\nTidl GA",
+    "Vurdering": ""
+  },
+  "name": "ny som hørelse, tub"
+}

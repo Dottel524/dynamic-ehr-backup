@@ -1,0 +1,11 @@
+{
+  "description": "Næsefraktur: konsultation. Også kaldet Næsefraktur ikke fundet barn.",
+  "macros": {
+    "Anamnese": "Ny pt.\nFor 4 dage siden faldet ud af sengen og slået næseryggen mod en reol.\n\nKraftig næseblod initialt, hævelse over næseryggen og nasalstenose. Blev set af lægevagten og anbefalet ØNH vurdering. Ikke mistanke om hæmatomer.\nHævelsen er nu faldet. Synes ikke næse er skæv. Der er ikke næseblod eller nasalstenose.\nStadig lette smerter over næseryggen men aftagende.\n\nHørelse, sammenbid og syn er som vanligt.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nOMD+S: nat trh i niveau, luft bag\nTymp: A/A\nYdre næse: næseryggen er lige i frontal. og sideplan. Næsten afhævet.\nDer kan ikke palperes løse fragmenter og pt angiver kun beskeden, diffus ømhed over os nasale. Ingen diastase. Næsepyramiden står fast. Orbitarande, zygoma og kæbeled nat\n\nCN+rhinoskopi bilat: let fyldige, men i øvrigt upåfaldende slimhinder i næsen. Forkølet. Ingen hæmatomer\nCO: normal mundåbning, pæne slimhinder over alt\nCollum: ingen forstørrede lymfeknuder",
+    "Tiltak": "Plan: Ikke mistanke om næsefraktur, råd\nIgen ved behov\nAG",
+    "Vurdering": ""
+  },
+  "name": "næsefraktur ikke fundet barn"
+}

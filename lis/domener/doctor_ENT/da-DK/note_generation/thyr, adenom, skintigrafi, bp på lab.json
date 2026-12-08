@@ -1,0 +1,11 @@
+{
+  "description": "Skjoldbruskkjertel: konsultation. Også kaldet thyr, adenom, skintigrafi, BP på lab.",
+  "macros": {
+    "Anamnese": "Patienten er identificeret med fulde navn og CPR nummer.\n\nHenv fra egen læge\n\nGlobulus, rømmetrang gennem flere måneder. Ikke synkebesvær eller-smerter, ej heller mod ørerne. Ikke vejrtrækningsbesvær. Værst om morgenen, bedre over middag.LEt trykfornememlse på halsens forside i rygleje.\nIrritation i halsens midtlinje over jugulum + lidt kranielt herfor.\nIkke stofskiftesyg, ingen kendt allergi.\n\nStofskiftesygdom i familien: Mater stor struma, fik radiojod.\n\nAlment helt veltilpas. Ikke reflux, ej heller i forb. med graviditet.\nTidl ryger",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp. Klinisk euthyreoid\n\nOMD+S: nat\nTymp: A/A\nCN + rhinoskopi bilat: Nydelige slimhinder i næsen bilat, klart sekret, ingen polypper.\nFiberlaryngoskopi: Rhinopharynx uden rumopfyldende processer, oro + hypopharynx med glatte slimhinder, ikke infektion, ikke susp.\nPæne, glatte stemmebånd med normal bevægelighed. Synlige del af subglottiske rum frit\n\nCO: normal mundåbning, pæne slimhinder over alt, ikke susp.\nCollum: ingen forstørrede lymfeknuder, gl. thyr netop palpabel\n\nUL hals: Gl. thyreoidea cervicalt lejret, let forstørret og med multinodøst præg.\n\nHø lap homogen\nVe lap med to processer\n\n1. \"bagtil\" En hypoekkoisk, velafgrænset proces uden mikrokalcifikationer,\nmål:  cm\nEU-TIRADS\n\n2. \"lateralt\" En hypoekkoisk, velafgrænset proces uden mikrokalcifikationer,\nmål:  cm\nEU-TIRADS\n\nUdelukkende ikke-forstørrede, ovale lymfeknuder på halsen.",
+    "Tiltak": "Plan:  thyrtal på lab, skintigrafi, svar på ekons. Talt om udfald.\nFNA hvis indikation.\nEvt forsøge PPI",
+    "Vurdering": ""
+  },
+  "name": "thyr, adenom, skintigrafi, bp på lab"
+}

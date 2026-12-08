@@ -1,0 +1,11 @@
+{
+  "description": "Sialoadenit: kontrol. Også kaldet Sialoadenit, kontrol efter beh.",
+  "macros": {
+    "Anamnese": "Accepterer, plan, undersøgelse og behandling.\nPatienten er identificeret med fulde navn og CPR nummer.\n\nKontrol. Fuldstændig symptomfri. Afgang af ildelugtende sekret i forbindelse med antibiotikabehandlingen, herefter nat.",
+    "Andre undersøkelser": "",
+    "Funn": "Obj: upåvirket, stemmen nat, fri resp.\nCO: normal mundåbning, pæne slimhinder over alt, mundbunden nat, ingen ømhed, ingen konkrementer i dct whartoni bilat. Klart spyt.\nCollum: Ingen hævelse svt submandibularis, ingen forstørrede lymfeknuder.\n\nUL spytkirtler: Symmetriske forhold svt gl. submandibularis, normal kirtelstruktur bilat, ingen tumores, ingen dilaterede gangsystemer. Ikke set forstørrede lymfeknuder",
+    "Tiltak": "Plan: råd, igen ved forværring. \nAG",
+    "Vurdering": ""
+  },
+  "name": "sialoadenit, kontrol efter beh"
+}

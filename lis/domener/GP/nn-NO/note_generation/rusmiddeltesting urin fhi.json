@@ -1,7 +1,7 @@
 {
   "description": "Kontroll med rusmiddeltesting av urin (legemiddelmisbruk, LAR, avhengnad, urinprøve for rusmiddel FHI). Samtale om medisin og resultat. Også kalla urinprøve rus, LAR, narkotikatest, FHI-skjema, rusmiddelkontroll.",
   "macros": {
-    "Anamnese": "Ktr rusmiddeltesting Urin.  \nMED:",
+    "Anamnese": "Ktr rusmiddeltesting Urin.  \nMED: TEKST",
     "Andre undersøkelser": "",
     "Diagnose": "P18 Legemiddelmisbruk - kontroll",
     "Funn": "",
