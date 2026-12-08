@@ -1,7 +1,7 @@
 {
   "description": "Herpes zoster ansikt uten affeksjon av øyet (diagnose: herpes zoster uten komplikasjoner). Med standardtekst for anamnese, vurdering, funn, lab. Også kalt herpes zoster ansikt uten affeksjon av øyet, helvetesild, zoster.",
   "macros": {
-    "Anamnese": "Henvist til undersøkelse som øyeblikkelig hjelp. Herpes zoster i TEKST. Merket TEKST, men fullt visus. Startet med Valtrex tbl 500 mg 2x3 DATO. Symptomer fra TEKST i 00 dager. Generelt stort sett frisk.",
+    "Anamnese": "Henvist til undersøkelse som øyeblikkelig hjelp. Herpes zoster i TEKST. Merket TEKST, men fullt visus. Startet med Valtrex tbl 500 mg 2x3 DD.MM.YYYY. Symptomer fra TEKST i 00 dager. Generelt stort sett frisk.",
     "Brevmal": "Åpner brevmal: Brevmal 1",
     "Diagnose": "B02.9 Herpes zoster uten komplikasjoner",
     "Funn": "GENERELT: Kraftig rubor og grupper av små vesikler i pannen. Ikke lesjon på nesetupp (Hutchinsons tegn).\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold. Korpuskler i fremre kammer gr 0 (<celle).\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Godt innsyn til pene, velavgrensede papiller, normalt karforløp. Pene forhold i makula og ingen sikre forandringer ellers i fundus ou.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",

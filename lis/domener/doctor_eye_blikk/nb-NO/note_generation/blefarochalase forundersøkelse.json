@@ -7,7 +7,7 @@
     "Kontakttype": "Konsultasjon – Kontroll",
     "Prosedyre": "CXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi\nCXDP00 Fotografisk opptak av øyets ytre deler",
     "Takst": "3ad, 4b1, 4e, 400, 403a, 404b*2, 404a*2, 405a*2",
-    "Vurdering": "Det foreligger medisinsk indikasjon for blefarochalase-operasjon begge øvre øyelokk. Øyebrynsptose vil begrense effekt noe. Det er gitt informasjon om operasjon og risiko, samt tatt bilde. Pasienten får time til operasjon hos NAVN."
+    "Vurdering": "Det foreligger medisinsk indikasjon for blefarochalase-operasjon begge øvre øyelokk. Øyebrynsptose vil begrense effekt noe. Det er gitt informasjon om operasjon og risiko, samt tatt bilde. Pasienten får time til operasjon hos TEKST."
   },
   "name": "blefarochalase forundersøkelse"
 }

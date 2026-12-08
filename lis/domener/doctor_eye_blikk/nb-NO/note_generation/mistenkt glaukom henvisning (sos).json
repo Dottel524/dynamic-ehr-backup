@@ -1,7 +1,7 @@
 {
   "description": "Mistenkt glaukom henvisning (diagnose: status med intraokulært linseimplantat; Etterstær). Med standardtekst for anamnese, lab, vurdering, funn. Også kalt mistenkt glaukom henvisning, grønn stær, forhøyet øyetrykk, glaucom, henvise, sende henvisning.",
   "macros": {
-    "Anamnese": "Kommer til undersøkelse grunnet mistanke om etterstær. Bilateral kataraktoperasjon DATO. Merket litt/noe/ikke redusert syn OU, og/ikke metamorfopsi. Optiker påvist økende hypermetropi og noe svekket visus.\nTidligere sykdommer/ hereditet: TEKST. ",
+    "Anamnese": "Kommer til undersøkelse grunnet mistanke om etterstær. Bilateral kataraktoperasjon DD.MM.YYYY. Merket litt/noe/ikke redusert syn OU, og/ikke metamorfopsi. Optiker påvist økende hypermetropi og noe svekket visus.\nTidligere sykdommer/ hereditet: TEKST. ",
     "Brevmal": "Åpner brevmal: Brevmal 1",
     "Diagnose": "Z96.1 Status med intraokulært linseimplantat\nH26.4 Etterstær",
     "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og bevegelighet.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nPUPILLE : Reagerer normalt på lys direkte og indirekte.\nLINSE: IOLP OU, minimal med etterstær XX.\nOFTALMOSKOPI: Godt innsyn til pene, velavgrensede papiller, normalt karforløp. Pene forhold i makula og ingen sikre forandringer ellers i fundus OU.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
