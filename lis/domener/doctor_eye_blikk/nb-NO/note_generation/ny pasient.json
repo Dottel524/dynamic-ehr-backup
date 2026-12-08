@@ -2,7 +2,7 @@
   "description": "BK_ny pas_2. Med standardtekst for anamnese, funn. Også kalt bk_ny pas_2.",
   "macros": {
     "Anamnese": "Henvist fra fastlege for øyeundersøkelse grunnet TEKST.\nØye anamnese: Tidligere øyefrisk. Bruker/bruker ikke linser.\nGenerell anamnese: TEKST.",
-    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og bevegelighet.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSE: På plass og normal.\nOFTALMOSKOPI: Godt innsyn til pene, velavgrensede papiller med normal farge og ekskvasjon, normalt karforløp. Pene forhold i makula, tilliggende netthinne, og ingen sikre forandringer ellers i fundus ou.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.\nSynsfelt ad modum Donders: TEKST OD: Normale yttergrenser, OS: Normale yttergrenser.",
+    "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og bevegelighet.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSE: På plass og normal.\nOFTALMOSKOPI: Godt innsyn til pene, velavgrensede papiller med normal farge og ekskvasjon, normalt karforløp. Pene forhold i makula, tilliggende netthinne, og ingen sikre forandringer ellers i fundus ou.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.\nSynsfelt ad modum Donders: OD: Normale yttergrenser, OS: Normale yttergrenser.",
     "Prosedyre": "CGFT00 Ultralyd biomikroskopi av hornhinne\nCXX99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi"
   },
   "name": "ny pasient"

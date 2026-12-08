@@ -3,7 +3,7 @@
   "macros": {
     "Anamnese": "Kommer til avtalt SLT-laserbehandling grunnet glaucom høyre/venstre øye. Informeres grundig om behandling karakter, risiko og forventet resultat og aksepterer dette.",
     "Diagnose": "H40.1 Primært glaukom med åpen forkammervinkel",
-    "Funn": "Kammervinkelen er åpen og godt pigmentert. Etter informert samtykke gjøres i dråpeanestesi: TEKST\nOD/OS: SLT med 00 Burst inferiort i kammervinkelen, 00 mJ, totalt 00 mJ.\nUkomplisert. 1 dråpe Iopidine gitt rett etter behandlingen i det aktuelle øyet. ",
+    "Funn": "Kammervinkelen er åpen og godt pigmentert. Etter informert samtykke gjøres i dråpeanestesi: \nOD/OS: SLT med 00 Burst inferiort i kammervinkelen, 00 mJ, totalt 00 mJ.\nUkomplisert. 1 dråpe Iopidine gitt rett etter behandlingen i det aktuelle øyet. ",
     "Prosedyre": "CHD05 Selektiv lasertrabekuloplastikk\nCXX99 Annen øyeundersøkelse",
     "Takst": "407",
     "Vurdering": "Bruker Monopex øyedråper x 3 i 00 dager i det aktuelle øyet. Kontroll om 00 mnd."
