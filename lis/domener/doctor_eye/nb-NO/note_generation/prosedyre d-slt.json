@@ -1,0 +1,13 @@
+{
+  "description": "Prosedyrenotat for D-SLT (selektiv lasertrabekuloplastikk) ved glaukom, med vurdering og kontroll. Også kalt D-SLT, SLT, selektiv laser, glaukomlaser, prosedyre SLT.",
+  "macros": {
+    "Anamnese": "Møter til planlagt bilateral D-SLT behandling. ",
+    "Diagnose": "H40.1 Primært glaukom med åpen forkammervinkel",
+    "Funn": "GAT (trykk): OD 00 mmHg, OS 00 mmHg.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Prosedyre": "CHD05 Selektiv lasertrabekuloplastikk",
+    "Tiltak": "Iopidine gis 00 min før, og Alcaine 00 min før prosedyre. Pasient stående, legger på øyelokkssperre og ny dråpe alcain. Totalt 000 skudd per side gjennomføres på 00 sekund, ukomplisert.",
+    "Vurdering": "Ukomplisert D-SLT behandling OU. Yellox x 2 OU i en uke. Kontroll om 00 dager/uker/måneder."
+  },
+  "name": "prosedyre d-slt"
+}

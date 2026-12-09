@@ -1,12 +1,12 @@
 {
   "description": "Prosedyrenotat for YAG-kapsulotomi (laserbehandling av etterstær). Også kalt YAG, YAG-laser, etterstær, kapsulotomi, sekundær katarakt, laserdiscisjon.",
   "macros": {
-    "Anamnese": "Pasient møter til planlag YAG kapsulotomi OU. Katarakt operert, siste tiden økende blendingsplager og tåkesyn. Informert om risikofaktorer som flytere og mulig netthinnerift / avløsning.",
+    "Anamnese": "Møter til planlagt YAG kapsulotomi OU. Katarakt operert, siste tiden økende blendingsplager og tåkesyn. Informert om risikofaktorer som flytere og mulig netthinnerift / avløsning.",
     "Diagnose": "H26.4 Etterstær",
     "Kontakttype": "Konsultasjon – Kontroll",
     "Prosedyre": "CJB10 Laserdiscisjon av sekundær katarakt",
-    "Tiltak": "Energi 2,0-3,0 mJ. Lager kryssåpning i bakre kapsel, ukomplisert prosedyre, ingen pitting.",
+    "Tiltak": "Energi 00-00 mJ. Lager kryssåpning i bakre kapsel, ukomplisert prosedyre, ingen pitting.",
     "Vurdering": "Ukomplisert YAG kapsulotomi OU. Drypper Tobrasone x 4 OU i en uke."
   },
-  "name": "prosedyre yag kapsulotomi (mgu)"
+  "name": "yag kapsulotomi bilateralt"
 }

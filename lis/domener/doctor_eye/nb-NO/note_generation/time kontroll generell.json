@@ -1,0 +1,9 @@
+{
+  "description": "Planlagt generell kontrolltime med visus, AR, tensjon (iCare) og spaltelampeundersøkelse. Også kalt generell kontroll, kontrolltime, øyekontroll, rutinekontroll.",
+  "macros": {
+    "Anamnese": "Møter til planlagt kontrolltime.",
+    "Funn": "Visus: OD: 00, OS: 00\nAutorefraktor: OD: 00, OS: 00  Visus: OD: 00, OS: 00\nTensjon (iCare): OD 00 mmHg, OS 00 mmHg\n\nOD: Ingenting å bemerke externa. Blek bulbus. Kornea klar, blank og jevnt skinnende. Veldannet forkammer uten tegn til reaksjon. Iris u.a. Egen klar linse. Rent i korpusrom. Innsyn til velavgrenset pen papille. Rent i macula. Normale kararkader og tilliggende perifer netthinne.\n\nOS: Ingenting å bemerke externa. Blek bulbus. Kornea klar, blank og jevnt skinnende. Veldannet forkammer uten tegn til reaksjon. Iris u.a. Egen klar linse. Rent i korpusrom. Innsyn til velavgrenset pen papille. Rent i macula. Normale kararkader og tilliggende perifer netthinne.",
+    "Kontakttype": "Konsultasjon – Kontroll"
+  },
+  "name": "time kontroll generell"
+}

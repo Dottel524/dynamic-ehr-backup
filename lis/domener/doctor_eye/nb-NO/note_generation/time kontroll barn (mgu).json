@@ -1,9 +1,0 @@
-{
-  "description": "Planlagt kontroll av barn med visus (Lea), AR (Plusoptix), skiaskopi i cycloplegi, samsyn og cover test. Også kalt barnekontroll, kontroll barn, barn øyekontroll, barn kontroll.",
-  "macros": {
-    "Anamnese": "Pasient møter til planlagt kontrolltime. Følges grunnet",
-    "Funn": "Visus ukorrigert (Lea): XX // XX\n\nAR Plusoptix: XX // XX\n\nSkiaskopi i cycloplegi: XX\n\nSamsyn: Ser samtlige figurer på Lang II.\n\nCT: Ortofori på nær og avstand.\n\n\n\nOU: Ingenting å bemerke externa. Bleke bulbi. Kornea klare, blanke og jevnt skinnende. Veldannet forkamre uten tegn til reaksjon. Iris u.a. Egne klare linser.\n\n      Rent i korpusrom. Innsyn til velavgrenset pen papille. Rent i macula. Normale kararkader.",
-    "Kontakttype": "Konsultasjon – Kontroll"
-  },
-  "name": "time kontroll barn (mgu)"
-}

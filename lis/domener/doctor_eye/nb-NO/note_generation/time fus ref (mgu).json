@@ -3,7 +3,7 @@
   "macros": {
     "Anamnese": "Pasient møter til planlagt vurdering av refraktiv kirurgi.\n\n- Tidligere sykdommer:\n\n- Tidligere øyesykdommer:\n\n- Faste medikamenter:\n\n- Hereditet: XX\n\n\n\nMotivasjon for refraktiv kirurgi:\n\n- Yrke/profesjon\n\n- Fritid/hobby\n\n- Spesifikke plager",
     "Andre us": "Tårestatus:\n\n- OSDI:\n\n- T-BUT:\n\n- Keratograf: XX\n\n\n\nBiometri og Verion tatt.\n\nOCT: XX\n\nOptomap tatt.",
-    "Funn": "Visus: XX // XX\n\nAR: XX // XX\n\nTensjon (iCare): XX // XX mmHg\n\n\n\nOU: Ingenting å bemerke externa. Bleke bulbi. Kornea klar, blank og jevnt skinnende. Veldannet forkammer uten tegn til reaksjon. Iris u.a. Egne klare linser.\n\n      Rent i korpusrom. Innsyn til velavgrenset pene papillre. Rent i macula. Normale kararkader og tilliggende perifer netthinne.",
+    "Funn": "Visus: XX // XX\n\nAR: XX // XX\n\nTensjon (iCare): XX // XX mmHg\n\n\n\nOU: Ingenting å bemerke externa. Bleke bulbi. Kornea klar, blank og jevnt skinnende. Veldannet forkammer uten tegn til reaksjon. Iris u.a. Egne klare linser. Rent i korpusrom. Innsyn til velavgrenset pene papillre. Rent i macula. Normale kararkader og tilliggende perifer netthinne.",
     "Kontakttype": "Konsultasjon – Kontroll"
   },
   "name": "time fus ref (mgu)"
