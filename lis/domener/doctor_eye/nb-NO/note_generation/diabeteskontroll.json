@@ -1,0 +1,10 @@
+{
+  "description": "Planlagt diabeteskontroll hos øyelege med visus, AR, tensjon, spaltelampe og netthinneundersøkelse (retinopatikontroll). Også kalt diabeteskontroll, DM kontroll, diabetes øyekontroll, retinopati kontroll.",
+  "macros": {
+    "Anamnese": "Møter til planlagt diabeteskontroll. DM1/DM2, insulinbehandlet/tablettbehandlet. Sist HbA1c 00%. ",
+    "Funn": "Visus: OD: 00, OS: 00\nAutorefraktor: OD: 00, OS: 00  \nTensjon (iCare): OD 00 mmHg, OS 00 mmHg\n\nOD: Ingenting å bemerke externa. Blek bulbus. Kornea klar, blank og jevnt skinnende. Veldannet forkammer uten tegn til reaksjon. Iris u.a, ingen NVI. Egen klar linse. Rent i korpusrom. Innsyn til velavgrenset pen papille. Rent i macula. Normale kararkader, ingen retinopati.\n\nOS: Ingenting å bemerke externa. Blek bulbus. Kornea klar, blank og jevnt skinnende. Veldannet forkammer uten tegn til reaksjon. Iris u.a, ingen NVI. Egen klar linse. Rent i korpusrom. Innsyn til velavgrenset pen papille. Rent i macula. Normale kararkader, ingen retinopati.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Vurdering": "Ingen behandlingskrevende retinopati. Ny kontroll om 00 år."
+  },
+  "name": "diabeteskontroll"
+}

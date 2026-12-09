@@ -1,0 +1,12 @@
+{
+  "description": "Operasjonsnotat for fjerning av løs hud på øyelokkene (blefarochalasis). Også kalt blefarochalasis, blefaroplastikk, øyelokksplastikk, dermatochalasis, løs hud øyelokk.",
+  "macros": {
+    "Anamnese": "Daglig plaget med tyngdefølelse samt oppadrettet synsskygge grunnet hengende øyelokkshud.",
+    "Diagnose": "H02.3 Løs hud på øyelokk",
+    "Funn": "Blefarochelase som legger seg over cilierekkene.\nAd modum Donders: bilaterale synsfeltutfall i øvre synsfelt.",
+    "Kontakttype": "Konsultasjon",
+    "Prosedyre": "CBB10 Eksisjon av løs hud i øyelokk",
+    "Tiltak": "Det er medisinsk indikasjon for og det utføres: CBB10 Eksisjon av løs hud øvre øyelokk: Tegner opp med tusj i sittende stilling. Vasker med Klorhexidin og bedøver med Xylocain med adrenalin. Eksiderer løs hud og syr intracutant med Premiliene 6-0. Teiper over. \n\nStingfjerning om 1 uke (trekk sutur i temopral retning, det er ingen knuter)."
+  },
+  "name": "bilateral blefarochelaseoperasjon"
+}

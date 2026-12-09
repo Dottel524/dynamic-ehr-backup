@@ -1,0 +1,12 @@
+{
+  "description": "Operasjonsnotat for standard kataraktoperasjon (fakoemulsifikasjon med implantasjon av linse) – fritt behandlingsvalg (FBV), begge øyne (OU). Også kalt kataraktoperasjon, grå stær operasjon, fako, linseoperasjon, FBV.",
+  "macros": {
+    "Anamnese": "Møter til planlagt bilateral kataraktoperasjon. Klar indikasjon for operasjon OU. FBV pasient.",
+    "Andre us": "IOL: 00 // 00.",
+    "Diagnose": "H25.9 Uspesifisert aldersbetinget grå stær",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Prosedyre": "CJE20 Fakoemuls med implantasjon av kunstig linse i bakre kammer\nZXA10 Bilateral",
+    "Tiltak": "OD: Kataract - Verion posisjonering. Hovedsnitt i bratteste akse og to sideporter 60 grader på hovedsnittet. Fyller fremre kammer med visko. Rhexis. Hydrodisseksjon og mobilisering av kjernen. Quickchop fjerning av kjerne. Fjerner kortex med bimanuell I/A. Polerer bakre kapsel Fyller kapselsekken med visko og implanterer IOL ukomplisert. Suger ut visko med bimanuell I/A. Antibiotika intrakameralt. Hydrerer snittene. Ukomplisert inngrep.\n\nOS: Kataract - Verion posisjonering. Hovedsnitt i bratteste akse og to sideporter 60 grader på hovedsnittet. Fyller fremre kammer med visko. Rhexis. Hydrodisseksjon og mobilisering av kjernen. Quickchop fjerning av kjerne. Fjerner kortex med bimanuell I/A. Polerer bakre kapsel Fyller kapselsekken med visko og implanterer IOL ukomplisert. Suger ut visko med bimanuell I/A. Antibiotika intrakameralt. Hydrerer snittene. Ukomplisert inngrep."
+  },
+  "name": "bilateral kataraktoperasjon fbv"
+}

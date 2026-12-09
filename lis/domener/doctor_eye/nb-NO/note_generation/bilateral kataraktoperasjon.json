@@ -2,7 +2,7 @@
   "description": "Notatmal for planlagt bilateral kataraktoperasjon med fakoemulsifikasjon og implantasjon av linse i hvert øye (OD og OS), med CDE og IOL-opplysninger. Også kalt notatmal katarakt, kataraktoperasjon, fako, linseoperasjon, operasjonsnotat katarakt.",
   "macros": {
     "Anamnese": "Møter til planlagt bilateral kataraktoperasjon. Klar indikasjon for operasjon OU.",
-    "Andre us": "IOL:  Micropure ou",
+    "Andre us": "IOL:  Micropure OU.",
     "Diagnose": "H25.9 Uspesifisert aldersbetinget grå stær\nZ96.1 Status med intraokulært linseimplantat",
     "Kontakttype": "Konsultasjon – Kontroll",
     "Prosedyre": "CJE20 Fakoemuls med implantasjon av kunstig linse i bakre kammer",
