@@ -1,8 +1,8 @@
 {
   "description": "Ortoptisk skjeleundersøkelse (META) ved esoforie (latent innoverskjeling) uten briller: visus, cover test, motilitet, konvergens og stereosyn. Også kalt esoforie, innoverskjeling, latent skjeling, META esoforie uten briller, skjelekontroll uten briller.",
   "macros": {
-    "Funn": "VOD: XX\n\nVOS: XX\n\nCT: XX N: esoforie\n\n      A: esoforie\n\nMot: XX\n\nConv.: XX cm inn til nese\n\nPCT: XX N : eso\n\n       A : eso\n\nStereo: Lang XX TNO XX",
+    "Funn": "Visus: OD: 00, OS: 00\nCover test: N: esofori, A: esofori\nMotilitet: TEKST\nKonvergens.: 00 cm inn til nese\nPCT: N: 00 eso, A: 00 eso\nStereo: Lang 00 arcsec, TNO 00 arcsec",
     "Kontakttype": "Konsultasjon – Kontroll"
   },
-  "name": "meta: esoforie u briller (mh)"
+  "name": "esoforiundersøkelse uten briller"
 }
