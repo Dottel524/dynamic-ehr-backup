@@ -1,0 +1,3 @@
+{"comment": "Skal det være tallverdier eller tekst etter IOL?", "id": "xutgfx4bla", "name": "operasjon katarakt torisk fbv od (mgu)", "profile": "eye", "status": "Avklaring", "ts": "2026-12-10T15:55:19Z", "user": "sasah"}
+{"comment": "Endret fra kun OD til både OD/OS, vurdere å slette OS forløpet.", "id": "eptv7dryxg", "name": "operasjon katarakt torisk fbv od (mgu)", "profile": "eye", "ts": "2026-12-10T15:55:42Z", "user": "sasah"}
+{"from": "operasjon katarakt torisk fbv od (mgu)", "name": "kataraktoperasjon torisk fbv od/os", "profile": "eye", "ts": "2026-12-10T15:55:47Z", "type": "rename", "user": "sasah"}

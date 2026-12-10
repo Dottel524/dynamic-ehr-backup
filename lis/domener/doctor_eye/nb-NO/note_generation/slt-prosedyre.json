@@ -1,0 +1,13 @@
+{
+  "description": "Prosedyrenotat for SLT (selektiv lasertrabekuloplastikk) ved glaukom, med vurdering og kontroll. Også kalt SLT, selektiv laser, glaukomlaser, trabekuloplastikk, prosedyre SLT.",
+  "macros": {
+    "Anamnese": "Møter til planlagt SLT behandling OD/OS/OU. ",
+    "Diagnose": "H40.1 Primært glaukom med åpen forkammervinkel",
+    "Funn": "Tensjon (iCare): OD 00 mmHg, OS 00 mmHg.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Prosedyre": "CHD05 Selektiv lasertrabekuloplastikk",
+    "Tiltak": "Bedøves med Tetracain, legger på SLT / goniolinse. Energi 00 - 00 mJ. Tidvis champagnebobler. Totalt ca 00 skudd.",
+    "Vurdering": "Ukomplisert SLT behandling OD/OS/OU. Yellox x 2 OD/OS/OU i en uke. Kontroll her om 00 dager/uker."
+  },
+  "name": "slt-prosedyre"
+}

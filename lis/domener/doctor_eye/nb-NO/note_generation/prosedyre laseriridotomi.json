@@ -1,0 +1,11 @@
+{
+  "description": "Prosedyrenotat for laseriridotomi ved glaukom (trang kammervinkel). Også kalt iridotomi, laseriridotomi, YAG iridotomi, laser iris, trang kammervinkel.",
+  "macros": {
+    "Anamnese": "Møter til planlagt laseriridotomi OD/OS/bilateralt.",
+    "Diagnose": "H40.1 Primært glaukom med åpen forkammervinkel",
+    "Prosedyre": "CHC05 Laseriridotomi",
+    "Tiltak": "Energi 00 mJ, trippelburst deretter enkeltskudd. Sikter i krypt oppad temporalt. Gjennombrudd og pigmentgjennomstrømming. Lett blødning som stopper spontant. Tilsammen 00 skudd, totalenergi: 00 mJ.",
+    "Vurdering": "Ukomplisert iridotomi OD/OS/OU. Drypper med Tobrasone x 4 i en uke. Kontrolltime her om 00 dager/uker."
+  },
+  "name": "prosedyre laseriridotomi"
+}

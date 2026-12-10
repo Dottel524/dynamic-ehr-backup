@@ -1,7 +1,7 @@
 {
   "description": "Operasjonsnotat for småkirurgi på øyelokket ved lokal forandring. Også kalt småkirurgi, øyelokkskirurgi, lokal kirurgi, hudforandring øyelokk, fjerne føflekk øyelokk.",
   "macros": {
-    "Anamnese": "Pasient møter for småkirurgi, plaget av plagsom , ønsker å få denne fjernet.",
+    "Anamnese": "Møter for småkirurgi. Plaget av plagsom TEKST, ønsker å få denne fjernet.",
     "Diagnose": "H02.9 Uspesifisert tilstand i øyelokk",
     "Kontakttype": "Konsultasjon – Kontroll",
     "Prosedyre": "CBB99 Annet inngrep ved lokal forandring i øyelokk",

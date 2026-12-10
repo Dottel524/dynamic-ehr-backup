@@ -1,0 +1,11 @@
+{
+  "description": "Oppfølging ved IPL-behandling (intens pulset lys) av tørre øyne og MGD, med meibografi og vurdering av behandlingen. Også kalt IPL, lysbehandling, tørre øyne, MGD, meibomsk kjertel, IPL og MGX.",
+  "macros": {
+    "Anamnese": "Møter til IPL behandling nummer 00.\nStatus: TEKST.\nNåværende behandling: TEKST.",
+    "Andre us": " IPL innstillinger brukt: 00 sek pulse, 00% kjøling, 00 j/cm2.",
+    "Funn": "OU: Bleke øyelokk, ingen puss eller blefaritt. Bleke bulbi. Klare cornea. Dype forkamre. Pen og ren pseudofak status OU.\n\nOSS: 00.\nMeibiografi: grad 00.\nMeibum-sekresjon: 00/få/ingen uttrykkbare kjertler.\nMeibum-kvalitet: klar/uklar/granulær/tykt væske.\nNIKBUT: 00 sekunder.\nTårefilmtykkelse/ Lipiview: 00 nm.",
+    "Kontakttype": "Konsultasjon – Oppfølging",
+    "Vurdering": "Ukomplisert IPL +MGX i dag."
+  },
+  "name": "ipl behandling"
+}
