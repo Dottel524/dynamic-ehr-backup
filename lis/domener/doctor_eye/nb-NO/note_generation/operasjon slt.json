@@ -1,11 +1,11 @@
 {
   "description": "Operasjonsnotat for SLT (selektiv lasertrabekuloplastikk) ved glaukom med åpen kammervinkel. Også kalt SLT, selektiv laser, glaukomlaser, trabekuloplastikk, laserbehandling glaukom.",
   "macros": {
-    "Anamnese": "Indikasjon for",
+    "Anamnese": "Indikasjon for SLT OD/OS/OU.",
     "Diagnose": "H40.1 Primært glaukom med åpen forkammervinkel",
     "Kontakttype": "Konsultasjon – Syk",
     "Prosedyre": "CHD05 Selektiv lasertrabekuloplastikk",
-    "Tiltak": "Legger på gonioskopilinse. Godt innsyn og identifiserbare vinkelstrukturer. Setter ca 120 merker fordelt i alle kvadranter. Tidvis champagnebobler."
+    "Tiltak": "Legger på gonioskopilinse. Godt innsyn og identifiserbare vinkelstrukturer. Setter ca 000 merker fordelt i alle kvadranter. Tidvis champagnebobler."
   },
-  "name": "operasjon slt (mgu)"
+  "name": "operasjon slt"
 }

@@ -1,0 +1,10 @@
+{
+  "description": "Kontroll ved tørre øyne med refraksjon, tensjon og undersøkelse av øyelokk, cornea og tårefilm. Også kalt tørre øyne kontroll, TØ kontroll, TØ ktr, tørt øye, sicca.",
+  "macros": {
+    "Anamnese": "Møter til kontroll av tørre øyne.\nStatus: TEKST. \nDrypper med: TEKST. ",
+    "Diagnose": "M35.0 Sicca-syndrom",
+    "Funn": "Sph: OD: 00, OS 00\nCyl: OD: 00, OS 00\nAkse: OD: 00, OS 00\nVisus: OD: 00, OS: 00\n\nTensjon: OD 00 mmHg, OS 00 mmHg\nOSS: OD 00, OS 00\nSchirmer 1: 00 mm/ 5 min\n\nSpaltealmpe OU: Rene øyelokk, bleke bulbi, rene og klare cornea. Dype forkamre, runde og egale pupiller, rene linser, rene vitreus OU.\nBakre segment OU: Vitale papiller, rene sentralfundus, tilliggende og normale midt og perifere fundus.\n\nØyelokk/ Meibum OU: Meibiografi viser ingen/lett/moderat/uttalt dropout grad 00. Sekresjon grad 00. Kvalitet grad 00.",
+    "Kontakttype": "Konsultasjon – Kontroll"
+  },
+  "name": "kontroll tørre øyne"
+}

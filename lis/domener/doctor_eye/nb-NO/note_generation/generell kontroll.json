@@ -1,0 +1,9 @@
+{
+  "description": "Generell kontroll med subjektiv refraksjon, tensjon og undersøkelse av øyelokk og fremre segment, med pseudofak status. Også kalt Per snarvei, generell kontroll, oppfølging, pseudofak kontroll.",
+  "macros": {
+    "Anamnese": "Møter til kontroll.",
+    "Funn": "Subjektiv refraksjon: OD: 00, OS: 00\nGAT (trykk): OD 00 mmHg, OS 00 mmHg\nØyelokk: OD: TEKST, OS: TEKST\nOSS: OD: 00, OS: 00\n\nOU: Bleke bulbi, rene øyelokk, klare cornea, dype forkamre, runde og egale pupiller. Pen og ren pseudofak status OU. Vitale papiller, rene og tilliggende fundus ellers. ",
+    "Kontakttype": "Konsultasjon – Oppfølging"
+  },
+  "name": "generell kontroll"
+}
