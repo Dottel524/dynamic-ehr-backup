@@ -1,9 +1,9 @@
 {
   "description": "Patient med viral øvre luftvejsinfektion (ØLI): objektiv undersøgelse af almentilstand, ører og svælg og behandling med pcm og pn. Også kaldet forkølelse, virusinfektion, snue og hoste.",
   "macros": {
-    "Anamnese": "Komorbiditet: ingen/kol\nVarighed og debut: symptomer gennem 000 dage. \nAlment: feber/subfebril/afebril. Vanlig/begrænset væskeindtag.\nSvælg: ia/halssmerter.\nNedre luftveje: ia/tør hoste/hoste med ekspektorat. Dyspnø/Ingen dyspnø. ",
+    "Anamnese": "Komorbiditet: ingen/kol\nVarighed og debut: symptomer gennem 000 dage. \nAlment: feber/subfebril/afebril. Vanlig/Begrænset væskeindtag. PCM: ja/nej\nSvælg: ia/halssmerter.\nLuftveje: ia/tør hoste/hoste med ekspektorat.",
     "Andre undersøkelser": "",
-    "Funn": "AT:  fremstår ikke akut/akut påvirket. Fri og rolig respiration/Besværet. Sat 000%, P 000, RF 000.\nCavum oris: ingen/let/moderat rubor. Tonsiller naturlige/hævede/fjernet. Belægninger/uden belægninger. \nSt. c: regelmæssig rytme = perifer puls. Ingen mislyde.\nSt. p: vesikulær respiration bilateralt. Ingen bilyde. \nLymfeadenopati: ja/nej ",
+    "Funn": "AT:  fremstår ikke akut/akut påvirket. Fri og rolig respiration/Besværet. Sat 000%, P 000, RF 000.\nCavum oris: ingen/let/moderat rubor. Tonsiller naturlige/hævede/fjernet. Belægninger/Uden belægninger. \nSt. c: regelmæssig rytme = perifer puls. Ingen mislyde.\nSt. p: vesikulær respiration bilateralt. Ingen bilyde. \nLymfeadenopati: ja/nej ",
     "Lab": "CRP: 000 mg/L",
     "Tiltak": "",
     "Vurdering": "Obs. viral ØLI. "
