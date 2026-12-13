@@ -3,9 +3,10 @@
   "macros": {
     "Anamnese": "",
     "Andre undersøkelser": "",
-    "Funn": "Spl iM:\n- Hyperæmi: Ingen/Let/Moderat/Svær\n- Chemosis: Ingen/(Til stede)\n- Flu: (Ingen farvning)/(Punktat keratitis)/Pseudodenrit/Epiteldefekt\n- Sekret: Intet/Let/Moderat/Rigeligt serøst/mukøst/purulent sekret\n- Lysvej: Ingen/(Til stede)",
-    "Tiltak": "",
-    "Vurdering": "Let/Moderat/Svær conjuctivitis primært betinget af adenovirus type 00.\n\nSættes i beh. med TEKST OD/OS/OU\n\n- Forklarer pt. at medicinen ikke behandler virus, men de følgegener virus påfører\n- Forklarer at lidelsen er smitsom, at hyppig håndvask er nødvendigt, at papirhåndklæder med fordel kan bruges og at håndtryk bør undgåes.\n- Forklarer at der kan være bivirkninger ved TEKST fx TEKST\n\nPt. er indforstået med planen og samtykker"
+    "Funn": "Side: OD/OS/OU\nSpl. (uden dilatation)/(i mydriasis)/(i cycloplegi)\n- Hyperæmi: Ingen/Let/Moderat/Svær\n- Chemosis: Ingen/(Til stede)\n- Flu: (Ingen farvning)/(Punktat keratitis)/Pseudodenrit/Epiteldefekt\n- Sekret: Intet/Let/Moderat/Rigeligt serøst/mukøst/purulent sekret\n- Lysvej: Ingen/(Til stede)",
+    "Lab": "",
+    "Tiltak": "- Forklarer pt. at medicinen ikke behandler virus, men de følgegener virus påfører\n- Forklarer at lidelsen er smitsom, at hyppig håndvask er nødvendigt, at papirhåndklæder med fordel kan bruges og at håndtryk bør undgåes.\n- Forklarer at der kan være bivirkninger ved TEKST fx TEKST\n\nPt. er indforstået med planen og samtykker",
+    "Vurdering": "Let/Moderat/Svær adenoviral konjunktivitis/keratokonjunktivitis uden/med hornhindeaffektion. \n\nSættes i beh. med TEKST OD/OS/OU"
   },
   "name": "adenovirus (positivt fund)"
 }

@@ -1,0 +1,11 @@
+{
+  "description": "Hypermetropi: undersøgelse. Også kaldet alderssv hyper.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Undersøgelse (i cycloplegi)/(uden cygloplegi) viser alderssvarende/TEKST hypermetropi\n\nSpl. (uden dilatation)/(i mydriasis)/(i cyclopegi): Naturlige forhold/TEKST\nOft. (uden dilatation)/(i mydriasis)/(i cyclopegi): Naturlige forhold/TEKST",
+    "Tiltak": "Kontrol om 00 mnd.",
+    "Vurdering": "Konklusion: Alderssvarende/Let/Moderat/Svær hypermetropi\n(Ingen brilleindikation)/(Indikation for briller)"
+  },
+  "name": "alderssvarende hypermetropi 2"
+}
