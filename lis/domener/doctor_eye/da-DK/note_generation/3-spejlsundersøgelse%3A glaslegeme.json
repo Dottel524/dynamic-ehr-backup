@@ -1,0 +1,11 @@
+{
+  "description": "Glaslegeme: konsultation. Også kaldet 3 spejl forklaring-glaslegeme.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Medgives pjece om glaslegemesammenfald og nethindeløsning fra Øjenforeningen \"Værn om Synet\".\n\nInformeres grundigt om aldersbetingede glaslegemeforandringer og glaslegemesammenfald.\n\n- Pt. oplyses om symptomer på nethindeløsning i form af lysglimt og gardinfornemmelse.\n- Pt. informeres om, at pt. altid ses akut ved sådanne symptomer.\n- Opstår symptomerne i weekenden, informeres pt. om, at det er klogt at henvende sig på skadestuen, der kan viderevisitere til vagthavende øjenlæge.",
+    "Vurdering": "Konklusion: Fredeligt glaslegemesammenfald"
+  },
+  "name": "3-spejlsundersøgelse: glaslegeme"
+}
