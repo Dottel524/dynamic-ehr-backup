@@ -1,0 +1,14 @@
+{
+  "description": "Årlig kontroll hos pasient med kjent ADHD som bruker medisin. Gjennomgang av trivsel, effekt og bivirkninger av behandlingen, blodtrykk og puls, og fornyelse av resept. Også kalt ADHD-kontroll, årskontroll ADHD, ADHD medisinkontroll, ADD kontroll.",
+  "macros": {
+    "Anamnese": "Kommer til årskontroll for ADHD. Diagnosen ble stilt av TEKST i 0000. Medikamentell behandling initiert og titrert i spesialisthelsetjenesten ved TEKST. Bruker for tiden TEKST mg x 00.\n\nOpplever god/moderat/liten/ingen effekt av behandlingen, særlig med hensyn til TEKST. Effekten inntrer etter ca. 00 minutter og varer i ca. 00 timer. Eventuelle restsymptomer eller symptomforverring ved avtagende effekt: TEKST.\n\nFungerer godt/tilfredsstillende/dårlig i hverdagen med hensyn til arbeid, studier, sosiale relasjoner og daglige gjøremål. TEKST.\n\nBivirkninger og toleranse\n- Søvn og innsovning: TEKST.\n- Appetitt og vektutvikling: TEKST.\n- Humør, angst, uro og irritabilitet: TEKST.\n- Hjertebank, brystsmerter, dyspné eller synkope: TEKST.\n- Øvrige bivirkninger: TEKST.\nMedikamentet tas regelmessig/uregelmessig. Erfaring ved glemte doser eller behandlingspauser: TEKST. Pasienten ønsker å fortsette/justere/avslutte behandlingen.\n\nNikotin: TEKST.\nAlkohol: TEKST.\nAndre rusmidler: TEKST.\nFysisk aktivitet: TEKST.",
+    "Andre undersøkelser": "EKG: TEKST",
+    "Diagnose": "P81 ADHD",
+    "Funn": "Allmenntilstand og psykisk status: TEKST.\n\n- BT: 000/00 mmHg.\n- Hvilepuls: 000/min, regelmessig/uregelmessig.\n- Vekt: 00 kg. Endring siden forrige kontroll: TEKST.\n- Høyde: 000 cm. BMI: TEKST.\n\nCor: TEKST.\nPulmones: TEKST. ",
+    "Kontakttype": "Konsultasjon – Årskontroll",
+    "Takst": "2ad, 2dd, 701a, 2cd, 2cdd, 615, 707, 10b",
+    "Tiltak": "Samtale om tilstand/behandling. Resept. Årlig kontroll.",
+    "Vurdering": "ADHD med god/partiell/utilstrekkelig symptomkontroll under behandling med TEKST. Funksjonsnivået vurderes som bedret/uendret/forverret. Behandlingen tolereres godt/tilfredsstillende/dårlig.\n\nEtter samlet vurdering av behandlingseffekt, funksjonsnivå, bivirkninger og pasientens ønsker vurderes det å foreligge fortsatt/usikker/manglende indikasjon for medikamentell behandling."
+  },
+  "name": "adhd årlig kontroll (vk)"
+}

@@ -1,8 +1,8 @@
 {
   "description": "Ortoptisk skjeleundersøkelse (META) ved exoforie (latent utoverskjeling) med briller: visus, cover test, motilitet, konvergens og stereosyn. Også kalt exoforie, utoverskjeling, latent skjeling, META exoforie med briller, skjelekontroll med briller.",
   "macros": {
-    "Funn": "VOD: XX c.c.: XX\n\nVOS: XX c.c.: XX\n\nCT: N c.c.: exoforie              s.c.: exoforie\n\n      A c.c.: exoforie\n\nMot: XX\n\nConv: XX cm inn til nese\n\nPCT: N c.c.: XX\n\n        A c.c.: XX\n\nStereo: TNO XX Lang XX",
+    "Funn": "Visus: \n    - OD: 00, c.c.: 00\n    - OS: 00,  c.c.: 00\n\nCover test: \n    - N c.c.: exofori       s.c.: exofori\n    - A c.c.: exofori\n\nMotilitet: TEKST\nKonvergens.: 00 cm inn til nese\nPCT: N c.c.: 00 eso, A: 00 eso\nStereo: Lang 00 arcsec, TNO 00 arcsec\n",
     "Kontakttype": "Konsultasjon – Kontroll"
   },
-  "name": "meta: exoforie m briller (mh)"
+  "name": "exofori med briller"
 }

@@ -1,0 +1,10 @@
+{
+  "description": "Ortoptisk skjeleundersøkelse (META) ved esotropie (innoverskjeling) med briller: visus, cover test, motilitet, konvergens og stereosyn. Også kalt esotropi, innoverskjeling, skjeling innover, META esotropie med briller, skjelekontroll med briller.",
+  "macros": {
+    "Diagnose": "H53.2 Dobbeltsyn",
+    "Funn": "Visus: \n    - OD: 00, c.c.: 00\n    - OS: 00,  c.c.: 00\n\nCover test: \n    - N c.c.: esotropi       s.c.: esotropi\n    - A c.c.: esotropi\n\nMotilitet: TEKST\nKonvergens.: 00 cm inn til nese\nPCT: N c.c.: 00 eso, A: 00 eso\nStereo: Lang 00 arcsec, TNO 00 arcsec",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Takst": "3ad, 400, 410"
+  },
+  "name": "esotropi med briller"
+}

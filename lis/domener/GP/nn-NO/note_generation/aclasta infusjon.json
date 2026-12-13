@@ -1,14 +1,15 @@
 {
   "description": "Pasient med påvist osteoporose som kjem for infusjon med Aclasta (zoledronsyre). Spørsmål om biverknader etter førre infusjon, kalsium og vitamin D, hydrering og tannproblem, og gjennomføring av intravenøs infusjon med oppfølging. Også kalla zoledronsyre, bisfosfonat, osteoporosebehandling, benskjørleik.",
   "macros": {
-    "Anamnese": "Pas. kjem for 00. infusjon med Aclasta pga påvist osteoporose pga TEKST. Der er avtalt behandling i 00 år, deretter etter P1NP.\nBiverknader etter forrige infusjon? Ja/Nei\nTilskot av kalsium og vitamin D? Ja/Nei\nVelhydrert før administrering? Ja/Nei (spesielt gjeld dette eldre (>65 år) og pasientar behandla med diuretika).\nObs tannproblemer? Ja/Nei",
+    "Anamnese": "Kommer til 00. infusjon med Aclasta grunnet osteoporose påvist ved TEKST. Det er planlagt behandling i 00 år før ny vurdering av behandlingsbehovet. Forrige infusjon gitt TEKST.\n\nBivirkninger etter forrige infusjon: Ja/Nei/Uaktuelt. TEKST\nNye lavenergibrudd siden sist: Ja/Nei.\nRegelmessig tilskudd av kalsium og vitamin D: Ja/Nei.\nTannproblemer, sår i munnhulen eller planlagt invasiv tannbehandling: Ja/Nei.\nNyoppståtte smerter i lår, hofte eller lyske: Ja/Nei.\n\nVæskeinntaket siste døgn har vært tilfredsstillende/redusert. Eventuell interkurrent sykdom, væsketap eller bruk av legemidler med betydning for nyrefunksjonen: TEKST.",
     "Andre undersøkelser": "",
     "Diagnose": "L95 Osteoporose",
-    "Funn": "",
+    "Funn": "God/Redusert allmenntilstand. Fremstår klinisk velhydrert/dehydrert. Vekt 00 kg.",
     "Kontakttype": "Konsultasjon – Oppfølging/kontroll",
+    "Lab": "Blodprøver fra TEKST viser kreatinin 000 µmol/L, eGFR 00 ml/min/1,73 m², albumin 00 g/L, kalsium TEKST mmol/L og 25-OH-vitamin D 00 nmol/L.\n\nBeregnet kreatininclearance (Cockcroft-Gault): 00 ml/min.\nP1NP: TEKST µg/L.",
     "Takst": "2ad, 2dd, 100, 10c",
-    "Tiltak": "Pas. drikk 1 glas vatn før infusjonen. Veneflon i høgre/venstre arm. Får Aclasta 5 mg (100 ml) langsamt iv (med infusjonssett) over >15 min. (LOT 000). Komplikasjonsfritt. Pas drikk eit glas vatn etter infusjonen.\nInformert om smertestillande (paracet, Ibux) som førebygging mot muskel/ledd- og hovudverk.",
-    "Vurdering": "Blodprøvar (kreatinin/GFR/kalsium/albumin/D-vitamin) før infusjon er normale. "
+    "Tiltak": "Pasienten drikker 00 ml vann før infusjonen. Perifert venekateter anlegges i høyre/venstre arm. Aclasta 5 mg (100 ml) administreres intravenøst over 00 minutter (minimum 15 minutter). Batchnummer TEKST. Infusjonen forløper komplikasjonsfritt/med reaksjon. TEKST. Pasienten drikker ytterligere 00 ml vann etter infusjonen.\n\nInformert om mulige forbigående influensalignende symptomer, hodepine, muskel- og leddsmerter de første dagene etter infusjonen. Anbefalt paracetamol ved behov, tilstrekkelig væskeinntak og videre inntak av kalsium og vitamin D.\n\nInformert om å ta kontakt ved uttalte eller vedvarende bivirkninger, redusert diurese, parestesier, muskelkramper, kjeveplager eller nyoppståtte lår- eller lyskesmerter.",
+    "Vurdering": "Osteoporose med vedvarende behandlingsindikasjon. Nyrefunksjon, kalsium- og vitamin D-status samt hydreringsstatus vurdert. Det foreligger ingen/følgende kontraindikasjoner mot dagens infusjon: TEKST."
   },
   "name": "aclasta infusjon"
 }
