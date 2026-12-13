@@ -3,9 +3,9 @@
   "macros": {
     "Anamnese": "",
     "Andre undersøkelser": "",
-    "Funn": "Refraktion i cyclogyl viser anisometropi\nspl i M OU nat\nFundus Foto OU: nat",
-    "Tiltak": "",
-    "Vurdering": "Konklusion: anisometropi og let amblyopi.\nDer er indikation for brille."
+    "Funn": "Refraktion i cyclogyl viser anisometropi.\n\nSpl. (uden dilatation)/(i mydriasis)/(i cyclopegi): (Normale forhold)/TEKST\nFundusfoto OU: (Ikke foretaget)/(Normale forhold)/TEKST",
+    "Tiltak": "Ktrl. om 00 mn",
+    "Vurdering": "Konklusion: Anisometropi uden/med amblyopi.\n\nIndikation for brille."
   },
   "name": "anisometropi i cyclogyl"
 }

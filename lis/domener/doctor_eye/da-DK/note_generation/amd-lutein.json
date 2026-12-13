@@ -1,11 +1,11 @@
 {
   "description": "AMD: konsultation. Også kaldet AMD-Lutein.",
   "macros": {
-    "Anamnese": "Pt. har let/moderat/svær AMD",
+    "Anamnese": "",
     "Andre undersøkelser": "",
-    "Funn": "",
-    "Tiltak": "Informeres om Lutein og Zeaxanthin og disse stoffers betydning for synspigmentet.\n\nTilråder kost rig på disse stoffer.\n\nPt. har druser, størrelsen bestemmer graden af sygdommen.\nEndnu er druserne små-mellemstore, og man anbefaler derfor ikke Mega dosis vitaminer endnu gr bivirkninger.\n\nMedgives pjecer fra Værn Om Synet \"AMD\" og \"Om Vitaminer og AMD",
-    "Vurdering": ""
+    "Funn": "Makula: Små/Mellemstore/Store druser OS/OD/OU",
+    "Tiltak": "Størrelsen af druser bestemmer graden af sygdommen. Der anbefales derfor ikke megadosis vitaminer endnu pga. bivirkninger.\n\nInformeres om lutein og zeaxanthin og deres betydning for synspigmentet.\nTilråder kost rig på disse stoffer.\n\nMedgives pjecer \"AMD\" og \"Om Vitaminer og AMD.\n\nKtrl. om 00 mnd.",
+    "Vurdering": "Tidlig/Intermediær AMD uden/med tegn på neovaskulær aktivitet"
   },
   "name": "amd-lutein"
 }

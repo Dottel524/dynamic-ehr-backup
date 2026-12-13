@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: kontrol. Også kaldet Blandingscataract.",
+  "macros": {
+    "Anamnese": "Synsgener: Ingen/Blænding/(Nedsat læsesyn)/(Nedsat funktion i dagligdag).",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. (uden dilatation)/(i mydriasis)/(i cyclopegi) OD/OS/OU : Blandingskatarakt OD/OS/OU\nOft. (uden dilatation)/(i mydriasis)/(i cyclopegi): (Ikke foretaget)/(Normale forhold)/TEKST\nFundusfoto OD/OU/OS: (Ikke foretaget)/(Normale forhold)/TEKST",
+    "Tiltak": "Ktrl. om 00 mnd.",
+    "Vurdering": "Konklusion: VOD/VOS/VOU nedsat pga. blandingskatarakt.\n\nIngen/(Der er) operationsindikation."
+  },
+  "name": "blandingskatarakt"
+}
