@@ -1,8 +1,8 @@
 {
   "description": "Generell øyekontroll med subjektiv refraksjon, tensjon, FBUT, Schirmer og fremre segment. Også kalt Per kontroll, kontroll, øyekontroll, tørre øyne kontroll.",
   "macros": {
-    "Anamnese": "Møter til kontroll.\n\nStatus: XX\n\nØyedråper/behandling: XX\n\nSymptomer/ subjektive plager",
-    "Funn": "Subjektiv refraksjon: XX\n\n\n\nTensjon: XX mmHg\n\nVitalfarge cornea: XX\n\nFBUT: XX\n\nSchirmer: XX\n\nFremre segment OU: Bleke bulbi, rene øyelokk, ingen puss, bleke conjunctiva tarsi, rene og klare cornea, dype forkamre, egale pupill,  rene linser og klare vitreus\n\nBakre segment OU: Vitale papiller, rene macula, tilliggende fundus uten rifter eller hull",
+    "Anamnese": "Møter til kontroll. Status: TEKST.  Symptomer: TEKST.  Øyedråper/ behandling: TEKST.",
+    "Funn": "Subjektiv refraksjon: OD: 00, OS: 00\nGAT (trykk): OD 00 mmHg, OS 00 mmHg\nVitalfarge cornea: TEKST\nFBUT: 00 sek\nSchirmer: OD: 00 mm, OS: 00 mm\n\nFremre segment OU: Bleke bulbi, rene øyelokk, ingen puss, bleke conjunctiva. Tarsi rene og klare cornea. Dype forkamre. Egale pupiler. Rene linser og klare vitreus.\n\nBakre segment OU: Vitale papiller. Rene macula, tilliggende fundus uten rifter eller hull.",
     "Kontakttype": "Konsultasjon – Kontroll"
   },
   "name": "per-kontroll (pj)"

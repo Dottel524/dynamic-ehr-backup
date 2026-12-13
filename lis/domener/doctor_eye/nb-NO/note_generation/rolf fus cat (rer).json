@@ -1,7 +1,7 @@
 {
   "description": "Privat utredning for kataraktoperasjon (FUS katarakt) med anamnese, refraksjon, IOP, spaltelampe og vurdering. Også kalt ROLF FUS CAT, FUS katarakt, privat kataraktutredning, kataraktvurdering.",
   "macros": {
-    "Anamnese": "HELFO\n\nPasienten er henvist for katarakt operasjon OU fra\n\nSubj opplever pasienten økende grad av slørsyn som ikke korigeres med briller.\n\nOH: XX\n\nGH: XX\n\nFamilie: XX",
+    "Anamnese": "HELFO\n\nHenvist for katarakt operasjon OD/OS/OU fra TEKST. Opplever økende grad av slørsyn som ikke korigeres med briller.\n\nOH: XX\n\nGH: XX\n\nFamilie: XX",
     "Andre us": "Eyestar / Argos / Optomap utført",
     "Diagnose": "H25.1 Kjernestær hos eldre",
     "Funn": "IOP: XX mmHg\n\nAR: XX\n\n\n\nSL OD: Eksterna uten anmerkning, C/L rolig, cornea klar, rolig forkammer, rund og egal pupille, kjernesklerose / kortikonukleær katarakt, NEG PEX, klar vitreous.\n\nSL OS: Eksterna uten anmerkning, C/L rolig, cornea klar, rolig forkammer, rund og egal pupille, kjernesklerose / kortikonukleær katarakt, NEG PEX, klar vitreous.\n\nFUNDUS OD: Vital papille, ren macula, normalt karforløp, tilliggende netthinne\n\nFUNDUS OS: Vital papille, ren macula, normalt karforløp, tilliggende netthinne",
