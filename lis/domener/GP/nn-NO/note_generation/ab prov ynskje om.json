@@ -1,15 +1,16 @@
 {
   "description": "Kvinne som ynskjer abort etter uønskt svangerskap. Samtale og informasjon, graviditetstest, underlivsundersøking, prøvetaking og time ved gynekologisk poliklinikk for svangerskapsavbrot. Også kalla abort, ab. prøve, provosert abort, ynskje om avbrot.",
   "macros": {
-    "Anamnese": "Ynskjer ab. prov. Gravid med s. mens. DD.MM.YYYY. Frisk/underlivsfrisk.",
+    "Anamnese": "Pasienten ønsker/vurderer abort. G 00 P 00.\nSiste menstruasjon startet DD.MM.YYYY. Datoen er sikker/usikker.\nGraviditetstest (dato og resultat) – TEKST.\nMagesmerter – ja/nei. Vaginalblødning – ja/nei.\n\nRelevante sykdommer og faste legemidler – TEKST.\n",
     "Andre undersøkelser": "",
     "Diagnose": "W79 Uønsket svangerskap",
-    "Funn": "BT: 000/00 p: 00 GU: uterusstr tilsv. amenoreen. Tek chlam/cyt.",
+    "Funn": "Allmenntilstand god/redusert.\nBlodtrykk 000/00 mmHg. Puls 00 slag per minutt.\nAbdominal undersøkelse – TEKST.\nGynekologisk undersøkelse – TEKST. Det tas prøve til SOI/cytologi. ",
     "Kontakttype": "Konsultasjon – Annet",
+    "Lab": "Graviditetstest i urin positiv/negativ.",
     "Skjema": "Begjæring om svangerskapsavbrudd",
     "Takst": "2ad, 2dd, 215, 110, 705h, 701a, 701c, 103b",
-    "Tiltak": "Lang samtale/info. Time Gyn.pol. VS DD.MM.YYYY kl HH:MM. Prev.veil.",
-    "Vurdering": ""
+    "Tiltak": "Informasjon og veiledning om svangerskapsavbrudd, aktuelle abortmetoder og videre forløp – TEKST.\n\nAvtale om kontakt med gynekologisk poliklinikk – TEKST.\n\nPrevensjonsveiledning og pasientens ønsker om fremtidig prevensjon – TEKST.\n\nRåd om når pasienten bør kontakte lege – TEKST.\nVidere oppfølging – TEKST.",
+    "Vurdering": "Svangerskapslengden anslås til 00 uker og 00 dager"
   },
   "name": "ab prov ynskje om"
 }
