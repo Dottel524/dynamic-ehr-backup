@@ -1,11 +1,11 @@
 {
   "description": "Patient med absces (byld): hvor og hvor længe, afebril, første gang, ingen disposition, undersøgelse, incision og information. Også kaldet bylder, bakteriel infektion i huden, furunkel.",
   "macros": {
-    "Anamnese": "Abscess i TEKST  siden",
+    "Anamnese": "Absces\n\nLokalisation, varighed: hævelse lokaliseret TEKST, opstået over 000 dage.\nSymptomer: rødme, varme og dunkende smerte. \nAlment: ingen feber, kulderystelser eller alment utilpashed. \n",
     "Andre undersøkelser": "",
-    "Funn": "Obj afebril.\n1.gang. ingen disp.\nObj: AT god.\nStørrelse fluktuation\n\nLokalbedøvelse m xylokain + adrenalin. Absces incideres, tømmes for pus. podning til D+R. Kavitet gennemgåes med skarpske og septa nedbrydes. Skylles til klart skyllevand med NaCl og kavitet udtamponeres med meche.\n\nSmertestillende Rp. ibumetin 400mg x 3 + pcm 1 g x 3-4\nMeche fjernes imorgen. dgl. skyl med bruser x 2 + sæbe + klorhexidin. igen ved tegn på recidiv.",
-    "Tiltak": "",
-    "Vurdering": ""
+    "Funn": "AT: alment upåvirket, afebril.\nLokalisation: 000 cm svt. TEKST. Udfyldning fremstår rød, varm og øm med ingen/begyndende/tydelig fluktuation. ",
+    "Tiltak": "Den anlægges 000 ml Lidokain med adrenalin efter 000 x afspritning. Spids incision på mest fluktuerende sted. Udtømmes rigeligt/sparsomt ildelugtende/gulligt pus. Kaviteten eksploreres og skylles med isotonisk NaCl. Der indlægges meche/dræn/lades åben.\n\nSmertestillende Rp. ibumetin 400mg x 3 + pcm 1 g x 3-4\nMeche fjernes imorgen. dgl. skyl med bruser x 2 + sæbe + klorhexidin. igen ved tegn på recidiv.",
+    "Vurdering": "000 cm absces svt. TEKST. "
   },
   "name": "absces / byld"
 }
