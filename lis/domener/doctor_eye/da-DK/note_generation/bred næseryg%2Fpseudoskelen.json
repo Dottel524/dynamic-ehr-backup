@@ -1,0 +1,11 @@
+{
+  "description": "Pseudoskelen: undersøgelse. Også kaldet bred næseryg.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Externa: Bred næseryg.\nNaturlig motilitet og konvergens.\nParallelle akser.",
+    "Tiltak": "Forklarer forældrene om bred næseryg, der imiterer skelen, og derfor kaldes pseudoskelen.\n\nBarnet skal undersøges igen omkring 00-års alderen, når det kan medvirke til en synsprøve. Vil da igen foretage skeleundersøgelse, udvide pupillerne, undersøge brydning og nethinde samt undersøge samsyn.",
+    "Vurdering": "Konklusion: Ingen skelen og ingen mistanke om nedsat syn. \n\n"
+  },
+  "name": "bred næseryg/pseudoskelen"
+}

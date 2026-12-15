@@ -1,0 +1,11 @@
+{
+  "description": "Break up (tørre øjne), break-up time, BUT, tårefilmens brudtid, tårefilmbrudtid, nedsat tårefilmstabilitet, øjentørhed, tørre øjne, tørhed i øjnene, kunstige tårer",
+  "macros": {
+    "Anamnese": "Symptomer: Øjentørhed",
+    "Andre undersøkelser": "",
+    "Funn": "BUT: Lidt/Moderat/Svært nedsat\nMeimbolske kirtler: Normale/tilstoppede",
+    "Tiltak": "Pt. sættes i beh. med øjendråber TEKST 00 gange dgl.\n\nForklarer pt., at tårefilmen spaltes for hurtigt, og at dette giver øjentørhed. Tårene beskytter ikke hornhinden optimalt. \n\nMedgives informationsark.",
+    "Vurdering": ""
+  },
+  "name": "break up (tørre øjne)"
+}

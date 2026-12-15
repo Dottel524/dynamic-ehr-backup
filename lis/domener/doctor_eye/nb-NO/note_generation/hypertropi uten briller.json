@@ -1,0 +1,11 @@
+{
+  "description": "Ortoptisk kontroll ved hypertropi (vertikal skjeling) uten briller, med dobbeltsyn: visus, cover test, motilitet og stereosyn. Også kalt hypertropi, vertikal skjeling, oppoverskjeling, dobbeltsyn, skjelekontroll uten briller.",
+  "macros": {
+    "Anamnese": "",
+    "Diagnose": "H50.2 Vertikal konkomiterende skjeling\nH53.2 Dobbeltsyn",
+    "Funn": "Visus: OD: 00, OS: 00\nCover test: N: hypertropi, A: hypertropi\nMotilitet: TEKST\nKonvergens.: 00 cm inn til nese\nPCT: N: 00, A: 00\nStereo: Lang 00 arcsec, TNO 00 arcsec",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Takst": "3ad, 400, 410"
+  },
+  "name": "hypertropi uten briller"
+}
