@@ -1,0 +1,12 @@
+{
+  "description": "FBV-utredning for kataraktoperasjon (henvist), med anamnese, IOP, AR, spaltelampe og vurdering av indikasjon for operasjon. Også kalt ROL FUS CAT, FUS katarakt, FBV katarakt, kataraktutredning, utredning før kataraktoperasjon.",
+  "macros": {
+    "Anamnese": "FBV. HELFO. Henvist for kataraktoperasjon fra TEKST. Pasienten opplever økende grad av slørsyn som ikke korigeres med briller.\n\nØyehelse: TEKST. \nGenerell helse: TEKST. \nHereditet: TEKST. ",
+    "Andre us": "Biometri / Verion tatt.",
+    "Diagnose": "H25.1 Kjernestær hos eldre",
+    "Funn": "GAT (trykk): OD 00 mmHg, OS 00 mmHg.\nAutorefraktor: OD: 00, OS: 00 \nVisus: OD: 00, OS: 00\n\nSL OD: Eksterna uten anmerkning, C/L rolig, cornea klar, rolig forkammer, rund og egal pupille, kjernesklerose, klar vitreous.\nSL OS: Eksterna uten anmerkning, C/L rolig, cornea klar, rolig forkammer, rund og egal pupille, kjernesklerose, klar vitreous.\n\nFUNDUS OD: Vital papille, ren macula, normalt karforløp, tilliggende netthinne.\nFUNDUS OS: Vital papille, ren macula, normalt karforløp, tilliggende netthinne.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Vurdering": "1) Klar indikasjon for kataraktoperasjon. Opereres i dag OU som planlagt.\n\n2) Klar indikasjon for kataraktoperasjon, settes opp til dette. Utlevert Thealoz Duo x1, Tobrasone x2, Yellox x1. Infobrosjyre og dryppeinformasjon utlevert.\n\n2) Indikasjon for TIOL. Ønsker og får TIOL copayment.\n\n3) Postop kontroll avtalt om 00 dager/uker."
+  },
+  "name": "utredning karataktoperasjon (helfo)"
+}

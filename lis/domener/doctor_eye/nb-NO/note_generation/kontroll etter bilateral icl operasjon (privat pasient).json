@@ -1,0 +1,13 @@
+{
+  "description": "Kontroll etter bilateral ICL-operasjon hos privatpasient, med IOP, UVA, AR og spaltelampeundersøkelse. Også kalt ICL kontroll, ICL ktr, kontroll etter ICL, refraktiv kontroll, REE ICL.",
+  "macros": {
+    "Anamnese": "Privat. Kontroll etter bilateral ICL operasjon.\nPreop: TEKST. Synet oppleves som TEKST. ",
+    "Andre us": "Optomap OD: Vital papille, ren macula, normalt karforløpr, tilliggende netthinne.\nOptomap OS: Vital papille, ren macula, normalt karforløpr, tilliggende netthinne.",
+    "Diagnose": "Z96.1 Status med intraokulært linseimplantat",
+    "Funn": "GAT (trykk): OD 00 mmHg, OS 00 mmHg.\nVisus: OD: 00, OS: 00\nAutorefraktor: OD: 00, OS: 00\nAnterion vault OD: 00 um, OS 00 um\n\nSL OD: C/L rolig, cornea klar, rolig i forkammer, rund og egal pupille, ICL pent sentrert med fin voult, klar egen linse, godt innsyn til fundus.\n\nSL OS: C/L rolig, cornea klar, rolig i forkammer, rund og egal pupille, ICL pent sentrert med fin voult, klar egen linse, godt innsyn til fundus.",
+    "Kontakttype": "Konsultasjon – Kontroll",
+    "Lab": "",
+    "Vurdering": "Pen status med ICL. Settes opp til kontroll om 00 dager/uker."
+  },
+  "name": "kontroll etter bilateral icl operasjon (privat pasient)"
+}
