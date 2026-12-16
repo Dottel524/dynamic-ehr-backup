@@ -1,0 +1,11 @@
+{
+  "description": "Børneanamnese: konsultation. Også kaldet børneanamnese.",
+  "macros": {
+    "Anamnese": "Hovedpine gennem længere tid. \nBarn født før/til  termin, naturlig fødsel, naturlig udvikling.\n\nNeurologiske symptomer: Ja/Nej\nMigræne i familien: Ja/Nej\nAllergi i familien: Ja/Nej\nForældre bruger briller: Ja/Nej \n\nIngen klager over nedsat syn.",
+    "Andre undersøkelser": "",
+    "Funn": "Motilitet og samsyn: Normalt/TEKST",
+    "Tiltak": "",
+    "Vurdering": "Barnets øjne forklarer/(forklarer ikke) hovedpinen."
+  },
+  "name": "børneanamnese (hovedpine)"
+}
