@@ -1,11 +1,11 @@
 {
   "description": "Patient med absces (byld): hvor og hvor længe, afebril, første gang, ingen disposition, undersøgelse, incision og information. Også kaldet bylder, bakteriel infektion i huden, furunkel.",
   "macros": {
-    "Anamnese": "Absces\n\nLokalisation, varighed: hævelse lokaliseret TEKST, opstået over 000 dage.\nSymptomer: rødme, varme og dunkende smerte. \nAlment: ingen feber, kulderystelser eller alment utilpashed. \n",
+    "Anamnese": "Absces\n\nLokalisation, varighed: hævelse lokaliseret TEKST, opstået over 000 dage.\nSymptomer: rødme, varme og dunkende smerte. \nAlment: ingen feber, kulderystelser eller almen utilpashed. \n",
     "Andre undersøkelser": "",
     "Funn": "AT: alment upåvirket, afebril.\nLokalisation: 000 cm svt. TEKST. Udfyldning fremstår rød, varm og øm med ingen/begyndende/tydelig fluktuation. ",
-    "Tiltak": "Den anlægges 000 ml Lidokain med adrenalin efter 000 x afspritning. Spids incision på mest fluktuerende sted. Udtømmes rigeligt/sparsomt ildelugtende/gulligt pus. Kaviteten eksploreres og skylles med isotonisk NaCl. Der indlægges meche/dræn/lades åben.\n\nSmertestillende Rp. ibumetin 400mg x 3 + pcm 1 g x 3-4\nMeche fjernes imorgen. dgl. skyl med bruser x 2 + sæbe + klorhexidin. igen ved tegn på recidiv.",
-    "Vurdering": "000 cm absces svt. TEKST. "
+    "Tiltak": "Smertestillende \nRp. Paracetamol 1 g x 4 dagligt.\nRp. Ibumetin 400 mg x 3 dagligt. \nSåfremt der indlægges meche aftales fjernelse i morgen ellers vejledes pt. i daglig sårpleje med skylning, samt infektionsvarsles. ",
+    "Vurdering": "000 cm absces svt. TEKST.  \n\nDer anlægges 000 ml Lidokain med/uden adrenalin efter 000 x afspritning. Spids incision på det mest fluktuerende sted. Udtømmes rigeligt/sparsomt pus. Kaviteten eksploreres med skarpske og skylles med isotonisk NaCl. Der indlægges meche/åben drænage. "
   },
   "name": "absces / byld"
 }
