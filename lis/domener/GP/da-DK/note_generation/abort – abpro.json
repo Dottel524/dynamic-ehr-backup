@@ -4,8 +4,8 @@
     "Anamnese": "Abort\nGraviditet: para 000, gravida 000\nSM 1 dag: TEKST\nGA: 000+000\nSymptomer: ingen vaginalblødning eller smerter. \nSoc: TEKST. Afklaret. ",
     "Andre undersøkelser": "",
     "Funn": "Urin-HCG: positiv/negativ.\nGU VVP nat. \nPodning for klamydia og gonorre: ja/nej\n",
-    "Tiltak": "",
-    "Vurdering": "Pt. informeres om procedure samt hyppigste komplikationer ved medicinsk og\nkirurgisk abort i form af blødning, infektion, perforation, retineret væv samt ongoing pregnancy, accepterer.\n\nInformeres om muligheden for støttesamtaler ved egen læge, kommune eller Mødrehjælpen.\n\nFremtidig prævention: TEKST\nHenvises til gynækologisk afdeling/praktiserende gynækolog mhp. provokeret abort. Opfølgning efter abort ved behov/efter aftale.",
+    "Tiltak": "Fremtidig prævention: TEKST\nHenvises til gynækologisk afdeling/praktiserende gynækolog mhp. provokeret abort. Opfølgning efter abort ved behov/efter aftale.",
+    "Vurdering": "Pt. informeres om procedure samt hyppigste komplikationer ved medicinsk og\nkirurgisk abort i form af blødning, infektion, perforation, retineret væv samt ongoing pregnancy, accepterer.\n\nInformeres om muligheden for støttesamtaler ved egen læge, kommune eller Mødrehjælpen.",
     "Ydelse": "Ydelser\n0101+2143+2133+2175 + evt abortstøttesamtale ved anden konsultation"
   },
   "name": "abort – abpro"

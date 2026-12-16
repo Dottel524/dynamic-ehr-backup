@@ -1,11 +1,11 @@
 {
   "description": "Ortostatisk blodtryksmåling: 5 minutters hvile liggende, BT og puls liggende og efter at patienten har rejst sig (umiddelbart og efter 1 og 3 minutter). Også kaldet ortostatisk hypotension, svimmelhed ved at rejse sig, BT liggende-stående.",
   "macros": {
-    "Anamnese": "Ortostatisk blodtryksmåling: TEKST\nUr til tidstagning\n5 minutters hvile i liggende stilling.\nBT i liggende - rejser\nBT: 000/00\nSymptomer: TEKST\nBT: 000/00\nSymptomer: TEKST\nBT: 000/00\nSymptomer: TEKST\nBT: 000/00\nP: TEKST\n\nFortsætter så længe BT falder (kan være > 10 min) - afsluttes hvis pt bliver dårlig.",
-    "Andre undersøkelser": "",
+    "Anamnese": "Ortostatisk blodtryksmåling\n\nIndikation og symptomer: svimmelhed/nær-synkope/faldtendens ved stillingsskift.\nMedicin: TEKST. ",
+    "Andre undersøkelser": "Liggende (efter 5 min. hvile): BT 000/00 mmHg, P 000.\nStående 1 min.: BT 000/00 mmHg, P 000. Symptomer: ja/nej.\nStående 2 min.: BT 000/00 mmHg, P 000. Symptomer: ja/nej.\nStående 3 min.: BT 000/00 mmHg, P 000. Symptomer: ja/nej.",
     "Funn": "",
-    "Tiltak": "P:\n\n1. BT umiddelbart efter pt har rejst sig: TEKST\nP:\n\n2. BT - 3 min senere\nP:\n\n3. BT - 3 min efter 2. BT.",
-    "Vurdering": ""
+    "Tiltak": "Såfremt der findes ortostatisk hypotension rådes pt. til langsomt stillingsskift, rigelig væske og evt. kompressionsstrømper.\n\nMedicin: dim/cont TEKST.\nOpfølgning aftales om 000 uger. ",
+    "Vurdering": "Ortostatisk hypotension: ja/nej. \n "
   },
   "name": "blodtryk – ortostatisk måling"
 }

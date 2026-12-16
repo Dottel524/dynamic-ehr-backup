@@ -1,11 +1,11 @@
 {
   "description": "Allergikonsultation: symptomer og tidspunkt, varighed, familiær disposition, husdyr, astma, tidligere allergimedicin og planlagte undersøgelser. Også kaldet allergi, høfeber, fødevareallergi, priktest, allergiudredning.",
   "macros": {
-    "Anamnese": "Allergikonsultation\n\nSymptomer, hvilke og hvornår: TEKST\nVarighed: TEKST\nFamiliære dispositioner/husdyr: TEKST\nAstma/lfu: TEKST\nHar du prøvet allergimedicin/effekt: TEKST\n\nevt lab (særligt hvis der skal hyposensibiliseres)\n\nInfo om astma-allergi.dk og pollental- app\n\nKrydsreaktioner, kan henvise til: TEKST\nhttps://www.astma-allergi.dk/viden-om/allergi/fodevareallergi/hvad-skal-du-undga/frugt-gront-og-krydderier/\n\nInstruks for medicinsk behandling af luftvejsallergi ligger under \"fagligt\".",
+    "Anamnese": "Allergiudredning\n\nSymptomer og varighed: TEKST. Stået på gennem 000 måneder/år.\nVariation og eksponering: sæsonbetinget/helårs. Forværring ved kontakt med TEKST. \nFamiliære dispositioner: atopi i familien ja/nej. Kendt med/Ikke kendt med atopisk eksem, astma og/eller høfeber. \nTidligere behandling: TEKST.",
     "Andre undersøkelser": "",
-    "Funn": "",
-    "Tiltak": "",
-    "Vurdering": ""
+    "Funn": "AT: alment upåvirket. Ubesværet respiration.\nØjne: konjunktival injektion ja/nej. \nCavum nasi: rhinorrhoea ja/nej. \nSt. p: vesikulær respiration bilateralt. Ingen bilyde. \nHud: TEKST. ",
+    "Tiltak": "Rp. inhalationspanel for udvalgte allergener. \nInformeret om sanering og eksponeringsreduktion. \n\nDer aftales opfølgende samtale til svar på blodprøver og evt. opstart af behandling. ",
+    "Vurdering": "Obs. allergi"
   },
   "name": "allergiudredning"
 }

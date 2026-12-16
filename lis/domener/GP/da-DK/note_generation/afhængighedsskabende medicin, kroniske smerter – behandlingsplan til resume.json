@@ -1,11 +1,11 @@
 {
   "description": "Behandlingsplan for afhængighedsskabende medicin ved kroniske smerter: diagnose, opstartsår, medicin (tidligere og nuværende), udtrapningsforsøg og receptfornyelse, til resumé. Også kaldet opioider, smertebehandling, vanedannende medicin.",
   "macros": {
-    "Anamnese": "Afhængighedsskabende medicin: TEKST\nDiagnose: TEKST\nOpstart år: TEKST\nMedicin (tidligere/nuværende):\nUdtrapningsforsøg: TEKST\nReceptfornyelse ved spl. hver 3 måned. årskontrol ved læge md/år",
+    "Anamnese": "Opfølgning på afhængighedsskabende medicin. \n\nPræparat og indikation: TEKST.\nCompliance: god/manglende. Intet sideforbrug af alkohol eller euforiserende stoffer.\nEffekt: tilstrækkelig/aftagende effekt på symptomer. \nBivirkninger: ingen/lette. \nUdtrapningsforsøg: TEKST\n",
     "Andre undersøkelser": "",
-    "Funn": "",
-    "Tiltak": "",
-    "Vurdering": ""
+    "Funn": "AT: alment upåvirket. Vågen og klar. Ej tegn på påvirkning eller abstinenser. ",
+    "Tiltak": "FMK afstemmes. Recept udstedes til 000 dage/uger.\nNy personlig fremmødekontrol aftales om 000 måneder.",
+    "Vurdering": "Fortsat indikation for behandling/planlagt nedtrapning.\nDrøftet muligheden for reduktion/seponering. Pt. er motiveret/aktuelt ikke motiveret."
   },
   "name": "afhængighedsskabende medicin, kroniske smerter – behandlingsplan til resume"
 }
