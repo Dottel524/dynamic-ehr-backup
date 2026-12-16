@@ -1,11 +1,11 @@
 {
   "description": "Børneundersøgelse ved 1 år: sygdomme siden sidst, samspil, kost, psykomotorisk udvikling, objektiv undersøgelse (kranie, øjne, ører, hjerte, lunger, abdomen, hofter), vurdering og vaccination. Også kaldet 1-års undersøgelse, børnecheck.",
   "macros": {
-    "Anamnese": "Børneundersøgelse 1 år\n\nIngen væsentlige sygdomme siden sidst. Godt samspil i familien.\n\nFår alsidig kost. Alderssvarende psykomotorisk udvikling (Kravler, leger i siddende stilling, kan gå.) og begyndende sprog/pludrer.",
-    "Andre undersøkelser": "",
-    "Funn": "Obj.: God AT. Fin kontakt.\nKranie: ia.\nØjne: Ingen skelen. Fixerede og koordinerede øjenbevægelser. Normal rød refleks uden tegn til  kataract/retinoblastom\nOto: ia. Reagerer på lyd.\nØrer: Otoskopi, hørelse: ia.\nCO: TEKST Tænder: Frembrud og hygiejne.\nSt c: TEKST ia St. p: ia.\nAbd.: ia.\nYdre gen.: +/+ testis i scrotum. Nat feminine\nMotorik: alderssvarende.",
-    "Tiltak": "",
-    "Vurdering": "Vurdering: fin trivsel\n\nDiTeKiPol III i ve. lår + Hib IÍI + Prevenar III i hø. lår\nInformation om bivirkninger"
+    "Anamnese": "Børneundersøgelse 1 år\n\nFamiliens trivsel: velfungerende familie uden aktuelle belastninger. God kontakt og tilknytning mellem barn og forældre. \nBarnets trivsel: glad, nysgerrig og socialt opsøgende. God søvn. Naturlig vandladning og afføring. \nKost og hygiejne: får alsidig kost. D-vitamin 10 mikrogram dgl. og tandbørstning m. fluortandpasta.\nUdvikling og milepæle: alderssvarende psykomotorisk udvikling (kravler, leger i siddende stilling, kan gå.) og begyndende sprog med enkelte ord. ",
+    "Andre undersøkelser": "Der noteres højde, vægt og hovedomfang i børnejournalen. ",
+    "Funn": "AT: Vågen og klar med god kontakt.\nKranie: ia.\nØjne: ingen skelen. Parallelle og koordinerede øjenbevægelser. Normal rød refleks uden tegn til katarakt eller retinoblastom. \nOto: ia. Reagerer på lyd, samt normal otoskopi. \nCavum oris: frembrud af 000 tænder. \nSt c: ia.\nSt. p: ia.\nAbdomen: ia.\nYdre gen: +/+ testis i scrotum/nat. feminine\nMotorik: alderssvarende med symmetrisk tonus og bevægemønster. ",
+    "Tiltak": "12 måneders vaccination: informeret om bivirkninger, samtykker. \nDiTeKiPolAct-Hib III i højre/venstre lår og pneumokok III i højre/venstre lår.\n\nAftaler næste børneundersøgelse ved 15 måneder. ",
+    "Vurdering": "Barnet vurderes alderssvarende fysisk, motorisk samt psykosociale udvikling. \n"
   },
   "name": "børneundersøgelse 1 år"
 }
