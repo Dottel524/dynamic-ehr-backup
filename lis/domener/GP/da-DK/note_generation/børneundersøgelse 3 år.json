@@ -1,11 +1,11 @@
 {
   "description": "Børneundersøgelse ved 3 år: sygdomme siden sidst, psykomotorisk udvikling, objektiv undersøgelse, vurdering og plan. Også kaldet 3-års undersøgelse, børnecheck.",
   "macros": {
-    "Anamnese": "Børneundersøgelse 3 år\n\nIngen væsentlige sygdomme siden sidst. Alderssvarende psykomotorisk udvikling (renlig, klæder sig selv af og på, spiser med ske/gaffel, leger selvstændigt og med andre, taler i korte sætninger).",
-    "Andre undersøkelser": "",
-    "Funn": "Obj: God AT.\nØjne: Ingen skelen. Fixerede og koordinerede øjenbevægelser. Normal rød refleks uden tegn til  kataract/retinoblasto.\nOto: ia.\nCO: ia,\nSt p et c: ia\nAbd: ia\nYdre gen: testes i scrotum",
-    "Tiltak": "Plan: Fortsæt med D-vitamin tilskud 10ug til 4 årsalder - herefter 5-10ug dgl oktober til og med april.",
-    "Vurdering": "V: fin trivsel"
+    "Anamnese": "Børneundersøgelse 3 år. Ledsaget af mor/far/begge. \n\nSiden sidst (sygdom og indlæggelser): ia/afvigende\nFamiliens trivsel og forældre-barn-samspil: god/belastet\nBarnets trivsel (børnehave/overgang, søvn, renlighed/elimination): ia/afvigende\nKost, skærm og hygiejne (alsidig kost, D-vit 10 mikrogram, tandbørstning m. fluor, sikkerhed): ia/afvigende\nUdvikling (3-hjulet cykel, hopper med samlede ben, 5-8 ords sætninger, forstår spørgsmål, rolleleg/samspil): ia/afvigende\nHørelse: ia/afvigende",
+    "Andre undersøkelser": "Der noteres højde og vægt i børnejournalen: ia/afvigende",
+    "Funn": "AT (vågen og klar, god kontakt og autonomi): ia/afvigende\nØjne (ingen skelen, normal rød refleks): ia/afvigende\nSynsprøve (Østerbergs tavle 3 m): OD/OS (ia/ej gennemført)\nCavum oris: ia/afvigende\nSt. c: ia.\nSt. p: ia.\nAbdomen: ia.\nMotorik (tonus, balance og bevægemønster): alderssvarende/afvigende",
+    "Tiltak": "Cont. D-vitamintilskud 10 µg dagligt (til 4 år).\nVaccinationsstatus (følger program): ja/nej\nAftaler næste børneundersøgelse ved 4 år (inkl. Di-Te-Ki-Pol revaccination).",
+    "Vurdering": "Barnet vurderes alderssvarende fysisk, motorisk, sprogligt samt psykosocialt."
   },
   "name": "børneundersøgelse 3 år"
 }
