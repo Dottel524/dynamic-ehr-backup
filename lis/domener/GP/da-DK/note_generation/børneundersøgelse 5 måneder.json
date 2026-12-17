@@ -1,11 +1,11 @@
 {
   "description": "Børneundersøgelse ved 5 måneder: sygdomme siden sidst, psykomotorisk udvikling, objektiv undersøgelse (kranie, øjne, ører, hjerte, lunger, abdomen, hofter), vurdering og vaccination. Også kaldet 5-måneders undersøgelse, børnecheck.",
   "macros": {
-    "Anamnese": "Børneundersøgelse 5 måneder\n\nIngen væsentlige sygdomme siden sidst.\nAlderssvarende psykomotorisk udvikling (griber efter genstande, kan komme fra ryg til mave).",
-    "Andre undersøkelser": "",
-    "Funn": "Obj: God AT.\nkranie: ia\nØjne: Ingen skelen. Fixerede og koordinerede øjenbevægelser. Normal rød refleks uden tegn til  kataract/retinoblastom\nOto: ia. Reagerer på lyd.\nCO: ia,\nSt p et c: ia\nAbd: ia\nYdre gen: testes i scrotum / nat feminine",
-    "Tiltak": "",
-    "Vurdering": "V: fin trivsel\n\nDiTeKiPol II i ve. lår + Hib II + Prevenar II i hø. lår\nInformation om bivirkninger"
+    "Anamnese": "Børneundersøgelse 5 måneder. Ledsaget af mor/far/begge.\n\nSiden sidst (sygdom og indlæggelser): ia/afvigende\nFamiliens trivsel og netværk: TEKST\nBarnets trivsel (amning eller modermælkserstatning, opstart af skemad, søvn, naturlig vandladning og afføring): TEKST, ia/afvigende\nForebyggelse (D-vit 10 µg dagligt): ja/nej/dækket af modermælkserstatning\nUdvikling (god øjenkontakt, smiler og pludrer, griber ud efter genstande, hovedkontrol, triller og støtter på strakte arme i bugleje): ia/afvigende",
+    "Andre undersøkelser": "Der noteres højde, vægt og hovedomfang i børnejournalen: ia/afvigende",
+    "Funn": "AT (vågen og klar, god kontakt): ia/afvigende\nKranium og fontanelle (blød, i niveau, ingen skævhed): ia/afvigende\nØjne (ingen skelen, normal rød refleks): ia/afvigende\nHørelse (vender hovedet mod lydkilde eller stemme): ia/afvigende\nCavum oris (evt. tandfrembrud): ia/afvigende\nSt. c. (ingen mislyd) et St. p.: ia/afvigende\nAbdomen: ia/afvigende\nYdre genitalia: +/+ testis i scrotum/nat. feminine\nHofter (symmetrisk abduktion): ia/afvigende\nMotorik og neurologi (tonus, symmetriske bevægelser, faldreaktion begyndende): alderssvarende/afvigende",
+    "Tiltak": "Cont. D-vitamintilskud 10 µg dagligt.\nVaccinationsstatus: informeret om bivirkninger, samtykker.\nRp. Di-Te-Ki-PolHib 2 + Prevenar 2 (5 mnd)\nAftaler næste børneundersøgelse ved 12 måneder.",
+    "Vurdering": "Barnet vurderes alderssvarende fysisk, motorisk samt kontaktmæssigt."
   },
   "name": "børneundersøgelse 5 måneder"
 }

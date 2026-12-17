@@ -1,11 +1,11 @@
 {
   "description": "Børneundersøgelse ved 5 uger: fødsel og termin, ernæring (amning, D-vitamin), jerntilskud, trivsel, objektiv undersøgelse og vurdering. Også kaldet 5-ugers undersøgelse, børnecheck, nyfødtundersøgelse.",
   "macros": {
-    "Anamnese": "Børneundersøgelse 5 uger\n\nFødt til termin _>37+\nErnæring: ammes + D vitamin.\nJern tilskud fra 6 uger til 6 mdr (Præmatur < 37uger eller FV<2500g)\n\nGod kontakt.\nFontanelle/cranie: ia\nØjne: ingen skelen. Normal rød refleks uden tegn til  kataract/retinoblastom\nØreform + hørelse: ia\nCavum oris: ingen ganespalte, ikke kort tungebånd\nCollum: ingen torticollis\nCaviculae: uden tegn på brud/luksation.\nSt.p ia. St.c ia\nAbdomen: ia, ingen tegn på navlegranulom\nGenitalie ext: Testes +/+  Nat femine\nA. femoralis: +/+\nHofter: Galeazzis tegn neg + normal bevægelighed.\nColumna: ia\nMotorisk: normalt bevægemønster og normal tonus. Løfter hoved i bugleje\nHar primitive reflekser.\n\nGod trivsel\nNormal børneundersøgelse",
-    "Andre undersøkelser": "",
-    "Funn": "",
-    "Tiltak": "",
-    "Vurdering": ""
+    "Anamnese": "Børneundersøgelse 5 uger. Ledsaget af mor/far/begge.\n\nGraviditet, fødsel og neonatalperiode (GA, fødselsvægt, PKU og neonatal hørescreening): TEKST, 000 gram, ia/afvigende.\nFamiliens trivsel, tilknytning og netværk: TEKST.\nBarnets trivsel (ernæring, amning, modermælkserstatning, søvn, gylp, naturlig vandladning og afføring): TEKST, ia/afvigende\nForebyggelse (D-vit 10 µg fra 2 uger): ja/nej/dækket af modermælkserstatning\nUdvikling (øjenkontakt, begyndende socialt smil, løfter hovedet kortvarigt i bugleje): ia/afvigende",
+    "Andre undersøkelser": "Der noteres højde, vægt og hovedomfang i børnejournalen: ia/afvigende",
+    "Funn": "AT (vågen, pæn hudfarve uden icterus eller cyanose, god kontakt): ia/afvigende\nKranium og fontanelle (blød, i niveau): ia/afvigende\nØjne (ingen skelen, normal rød refleks): ia/afvigende\nHørelse (reagerer på pludselige lyde): ia/afvigende\nCavum oris (ganespalte udelukket, tungebånd): ia/afvigende\nCollum (torticollis): ia/afvigende\nSt. c. (ingen mislyd) et St. p.: ia/afvigende\nFemoralispulse: føles bilat. ia/afvigende\nAbdomen (blødt, uden organomegali, navle ophelet): ia/afvigende\nYdre genitalia: +/+ testis i scrotum/nat. feminine\nHofter (Ortolani, Barlow): ia/afvigende\nColumna og ekstremiteter (symmetri, ingen sakral fordybning): ia/afvigende\nMotorik og neurologi (tonus, symmetriske bevægelser, griberefleks og Moro): alderssvarende/afvigende",
+    "Tiltak": "Cont. D-vitamintilskud 10 µg dagligt.\nAftaler næste børneundersøgelse ved 5 måneder (samt 3-mnd. vaccination).",
+    "Vurdering": "Barnet vurderes alderssvarende fysisk, motorisk samt kontaktmæssigt."
   },
   "name": "børneundersøgelse 5 uger"
 }

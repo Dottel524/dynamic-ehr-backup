@@ -1,11 +1,11 @@
 {
   "description": "Børneundersøgelse ved 5 år: sygdomme siden sidst, samspil, psykomotorisk udvikling, objektiv undersøgelse (øjne, visus, ører, mund og tænder, columna, thorax, abdomen, genitalia, fødder), vurdering og vaccination. Også kaldet 5-års undersøgelse, børnecheck.",
   "macros": {
-    "Anamnese": "Børneundersøgelse 5 år\n\nIngen væsentlige sygdomme siden sidst. Godt samspil med omgivelser.\nAldersvarende psykomotorisk udvikling (renlig, sætningsdannelse, fri gang og god finmotorik).",
-    "Andre undersøkelser": "",
-    "Funn": "Obj: God AT.\nØjne: ia, ingen skelen\nVisus på snellens børnetavle.\nOto: ia\nCO: ia, tandstatus god.\nColumna: normale krumninger, ikke skoliose\nSt c et p: ia\nAbd.: ia\nYdre gen.: testes i scrotum\nFødder: ingen platfodhed.\nAldersvarende motorik.",
-    "Tiltak": "",
-    "Vurdering": "V: fin trivsel\n\nVaccination. Info vedr biv."
+    "Anamnese": "Børneundersøgelse 5 år. Ledsaget af mor/far/begge. \n\nSiden sidst (sygdom og indlæggelser): ia/afvigende\nFamiliens trivsel og netværk: god/belastet\nBarnets trivsel (børnehave, kammerater, søvn, renlighed dag/nat): ia/afvigende\nKost, bevægelse, skærm og hygiejne (alsidig kost, tandbørstning m. fluor, trafik/sikkerhed): ia/afvigende\nUdvikling og skoleparathed (cykler uden støttehjul, hinker/balancerer, tegner detaljeret, nuanceret sprog, koncentration, sociale spilleregler): ia/afvigende",
+    "Andre undersøkelser": "Der noteres højde og vægt i børnejournalen: ia/afvigende",
+    "Funn": "AT (vågen og klar, god kontakt og modenhed): ia/afvigende\nØjne (ingen skelen, normal rød refleks): ia/afvigende\nSynsprøve (Østerbergs tavle 3 m): OD/OS (ia/ej gennemført)\nHørescreening (audiometri / hviskestemme): ia/afvigende\nCavum oris (tandskifte/tandstatus): ia/afvigende\nSt. c: ia.\nSt. p: ia.\nAbdomen: ia.\nMotorik (tonus, koordination, grov- og finmotorik): alderssvarende/afvigende",
+    "Tiltak": "Vaccinationsstatus: informeret om bivirkninger, samtykker.\nRp. Di-Te-Ki-Pol revaccination (5 år)\nAfslutter de forebyggende børneundersøgelser i almen praksis og overgår til sundhedsplejerske i indskolingen.\n",
+    "Vurdering": "Barnet vurderes alderssvarende fysisk, motorisk, sprogligt samt psykosocialt og skoleparat."
   },
   "name": "børneundersøgelse 5 år"
 }
