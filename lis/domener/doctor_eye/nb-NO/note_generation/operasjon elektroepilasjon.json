@@ -1,7 +1,7 @@
 {
   "description": "Operasjonsnotat for elektroepilasjon (fjerning av øyevipper) ved entropion og trikiasis. Også kalt elektroepilasjon, epilasjon, trikiasis, innoverrettede vipper, fjerne øyevipper.",
   "macros": {
-    "Anamnese": "Møter til planlagt elektroepilasjon av cilier, plagsom trichiasis høyre/venstre/begge øye , ingen effekt av tradisjonell behandling.",
+    "Anamnese": "Møter til planlagt elektroepilasjon av cilier. Plagsom trichiasis høyre/venstre/begge øye/øyne , ingen effekt av tradisjonell behandling.",
     "Diagnose": "H02.0 Entropion og trikiasis av øyelokk",
     "Kontakttype": "Konsultasjon – Kontroll",
     "Prosedyre": "CBG00 Elektrolyseepilasjon av cilier",

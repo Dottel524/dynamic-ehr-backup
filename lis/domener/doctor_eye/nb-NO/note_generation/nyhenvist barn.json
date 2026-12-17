@@ -1,8 +1,8 @@
 {
   "description": "Førstegangsvurdering av nyhenvist barn med anamnese, visus (Lea), AR (Plusoptix), skiaskopi i cycloplegi, samsyn og cover test. Også kalt nyhenvist barn, ny henvisning barn, førstegangs barn, barn ny pasient.",
   "macros": {
-    "Anamnese": "Møter til planlagt førstegangsvurdering. Henvist fra TEKST.\nFødt til termin, tidligere frisk og normal utvikling.",
-    "Funn": "Visus ukorrigert (Lea): XX // XX\n\nAR Plusoptix: XX // XX\n\nSkiaskopi i cycloplegi: XX\n\nSamsyn: Ser samtlige figurer på Lang II.\n\nCT: Ortofori på nær og avstand.\n\nOU: Ingenting å bemerke externa. Bleke bulbi. Kornea klare, blanke og jevnt skinnende. Veldannet forkamre uten tegn til reaksjon. Iris u.a. Egne klare linser.\nRent i korpusrom. Innsyn til velavgrenset pen papille. Rent i macula. Normale kararkader.",
+    "Anamnese": "Møter til planlagt førstegangsvurdering. Henvist fra TEKST grunnet TEKST. \nFødt prematurt/til termin. Normal/forsinket utvikling. \nTidligere sykdommer: TEKST.",
+    "Funn": "Visus ukorrigert (Lea): OD: 00, OS: 00\nAR Plusoptix: OD: 00, OS: 00\nSkiaskopi i cycloplegi: OD: 00, OS: 00\nSamsyn (Lang II): Ser ingen/en/to/alle figurer\nCover test: Ortofori/Exofori/Esofori/Exotropi/Esotropi på nær og/eller avstand\n\nOU: Ingenting å bemerke externa. Bleke bulbi. Kornea klare, blanke og jevnt skinnende. Veldannet forkamre uten tegn til reaksjon. Iris u.a. Egne klare linser.\nRent i korpusrom. Innsyn til velavgrenset pen papille. Rent i macula. Normale kararkader.",
     "Kontakttype": "Konsultasjon – Kontroll"
   },
   "name": "nyhenvist barn"

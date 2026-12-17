@@ -3,7 +3,7 @@
   "macros": {
     "Anamnese": "",
     "Diagnose": "H50.2 Vertikal konkomiterende skjeling",
-    "Funn": "Visus: OD: 00, OS: 00\nCover test: N: hyperfori, A: hyperfori\nMotilitet: TEKST\nKonvergens.: 00 cm inn til nese\nPCT: N: 00, A: 00\nStereo: Lang 00 arcsec, TNO 00 arcsec",
+    "Funn": "Visus: OD: 00, OS: 00\nCover test: N: hyperfori, A: hyperfori\nMotilitet: TEKST\nKonvergens.: 00 cm inn til nese\nPCT: N c.c.: 00 Δ hyperfori, A: 00 Δ hyperfori\nStereo: Lang 00 arcsec, TNO 00 arcsec\n",
     "Kontakttype": "Konsultasjon – Kontroll",
     "Takst": "4b1, 400, 410"
   },
