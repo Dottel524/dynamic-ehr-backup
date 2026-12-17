@@ -4,10 +4,10 @@
     "Anamnese": "HELFO. Henvist for katarakt operasjon OD/OS/OU fra TEKST. Opplever økende grad av slørsyn som ikke korigeres med briller.\n\nØyehelse: TEKST.\nGenerell helse: TEKST.\nHereditet: TEKST.",
     "Andre us": "Eyestar / Argos / Optomap utført",
     "Diagnose": "H25.1 Kjernestær hos eldre",
-    "Funn": "GAT (trykk): OD 00 mmHg, OS 00 mmHg\nAutorefraktor: OD: 00, OS: 00\n\nSL OD: Eksterna uten anmerkning, C/L rolig, cornea klar, rolig forkammer, rund og egal pupille, kjernesklerose / kortikonukleær katarakt, NEG PEX, klar vitreous.\n\nSL OS: Eksterna uten anmerkning, C/L rolig, cornea klar, rolig forkammer, rund og egal pupille, kjernesklerose / kortikonukleær katarakt, NEG PEX, klar vitreous.\n\nFUNDUS OD: Vital papille, ren macula, normalt karforløp, tilliggende netthinne\n\nFUNDUS OS: Vital papille, ren macula, normalt karforløp, tilliggende netthinne",
+    "Funn": "GAT (trykk): OD 00 mmHg, OS 00 mmHg\nAutorefraktor: OD: 00, OS: 00\n\nSL OD: Eksterna uten anmerkning, C/L rolig, kornea klar, rolig forkammer, rund og egal pupille, kjernesklerose / kortikonukleær katarakt, NEG PEX, klar vitreous.\n\nSL OS: Eksterna uten anmerkning, C/L rolig, kornea klar, rolig forkammer, rund og egal pupille, kjernesklerose / kortikonukleær katarakt, NEG PEX, klar vitreous.\n\nFUNDUS OD: Vital papille, ren macula, normalt karforløp, tilliggende netthinne.\n\nFUNDUS OS: Vital papille, ren macula, normalt karforløp, tilliggende netthinne.",
     "Kontakttype": "Konsultasjon – Kontroll",
-    "Lab": "AD: XX",
-    "Vurdering": "1) Klar indikasjon for katarakt operasjon. Opereres i dag OD/OS/OU som planlagt.\n\n1) Klar indikasjon for kataract operasjon. Settes opp til kataract operasjon. Infobrosjyre og dryppeinformasjon utlevert. Utlevert Thealoz Duo x1, Spersadex x2, Yellox x1.\n\n2) Indikasjon for TIOL: Ønsker og får TIOL copayment.\n\n3) Postop kontroll avtalt her/hos henvisende øyelege."
+    "Lab": "AD: 00.",
+    "Vurdering": "1) Klar indikasjon for katarakt operasjon. Opereres i dag OD/OS/OU som planlagt.\n\n1) Klar indikasjon for katarakt operasjon. Settes opp til katarakt operasjon. Infobrosjyre og dryppeinformasjon utlevert. Utlevert Thealoz Duo x1, Spersadex x2, Yellox x1.\n\n2) Indikasjon for TIOL: Ønsker og får TIOL copayment.\n\n3) Postop kontroll avtalt her/hos henvisende øyelege."
   },
   "name": "forundersøkelse kataraktoperasjon"
 }
