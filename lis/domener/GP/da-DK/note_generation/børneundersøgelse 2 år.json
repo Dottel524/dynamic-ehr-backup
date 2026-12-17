@@ -1,11 +1,11 @@
 {
   "description": "Børneundersøgelse ved 2 år: sygdomme siden sidst, kontakt og tillid, psykomotorisk udvikling, objektiv undersøgelse, vurdering og plan. Også kaldet 2-års undersøgelse, børnecheck.",
   "macros": {
-    "Anamnese": "Børneundersøgelse 2 år\nIngen væsentlige sygdomme siden sidst.\n\nAlderssvarende kontakt og tillid til omgivelser. Alderssvarende psykomotorik udvikling (kan gå på trapper,stable klodser, sprog , forstår korte beskeder).",
-    "Andre undersøkelser": "",
-    "Funn": "Obj: God AT.\nØjne: Ingen skelen. Fixerede og koordinerede øjenbevægelser. Normal rød refleks uden tegn til  kataract/retinoblastom.\nOto: ia.\nCO: ia,\nSt p et c: ia\nAbd: ia\nYdre gen: testes i scrotum",
-    "Tiltak": "plan: Fortsæt med D-vitamin tilskud 10ug til 4 årsalder - herefter 5-10ug dgl oktober til og med april.",
-    "Vurdering": "V: fin trivsel"
+    "Anamnese": "Børneundersøgelse 2 år. Ledsaget af mor/far/begge. \n\nSiden sidst (sygdom og indlæggelser): ia/afvigende \nFamiliens trivsel: god/belastet\nBarnets trivsel (glad, nysgerrig, god søvn, naturlig vandladning og afføring): ia/afvigende\nKost og hygiejne (alsidig kost, D-vit 10 mikrogram, tandbørstning m. fluor): ia/afvigende\nUdvikling (løber, går på trapper, stabler 4-6 klodser, 2-ords-sætninger, forstår korte beskeder, parallelleg): ia/afvigende\nHørelse: ia/afvigende",
+    "Andre undersøkelser": "Der noteres højde og vægt i børnejournalen: ia/afvigende",
+    "Funn": "AT (vågen og klar, god kontakt): ia/afvigende\nØjne (ingen skelen, normal rød refleks): ia/afvigende\nCavum oris: ia/afvigende\nSt c: ia.\nSt. p: ia.\nAbdomen: ia.\nMotorik (tonus og bevægemønster): alderssvarende/afvigende",
+    "Tiltak": "Cont. D-vitamin tilskud 10ug dagligt. \nVaccinationsstatus (følger program, senest 15 mnd MFR): ja/nej\nAftaler næste børneundersøgelse ved 3 år. ",
+    "Vurdering": "Barnet vurderes alderssvarende fysisk, motorisk samt psykosocialt. "
   },
   "name": "børneundersøgelse 2 år"
 }
