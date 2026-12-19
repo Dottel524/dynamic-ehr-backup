@@ -1,7 +1,7 @@
 {
   "description": "Nyhenvisning diabetes II (diagnose: diabetes mellitus type 2 uten kompl). Med standardtekst for anamnese, vurdering, funn. Også kalt nyhenvisning diabetes ii, sukkersyke, diabetesretinopati, netthinnekontroll ved diabetes, henvise, sende henvisning.",
   "macros": {
-    "Anamnese": "Henvist til kontroll p.g.a. diabetes type II. HbA1c  00 mmol/mol",
+    "Anamnese": "Henvist til kontroll p.g.a. diabetes type II. HbA1c 00 mmol/mol.",
     "Diagnose": "E11.9 Diabetes mellitus type 2 uten kompl",
     "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og bevegelighet.\nKORNEA: Klar, blank jevnt speilende.\nFORKAMMER: Normal dybde og innhold.\nIRIS: Normale tegninger og farge. Ingen rubeose.\nLINSE: På plass og normal.\nOFTALMOSKOPI: Innsyn til velavgrensede papiller, normalt karforløp. Pene forhold i makula og ingen sikre forandringer ellers i fundus OU.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg",
     "Prosedyre": "XCW99 Annen øyeundersøkelse\nCKDP10 Fundusfotografi",

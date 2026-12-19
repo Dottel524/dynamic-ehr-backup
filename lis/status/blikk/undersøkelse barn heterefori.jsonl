@@ -5,3 +5,4 @@
 {"id": "yy4uta4jd4", "name": "undersøkelse barn", "profile": "blikk", "target": "x809e1ywyh", "ts": "2026-12-07T18:23:21Z", "type": "delete", "user": "sasah"}
 {"comment": "ER \"lang\" i funn ment som visus lang? \nByttet fra \"covertest utført\" til \"covertest uten manifest skjeling\" + lagt til \"Alternerende covertest viser heterofori\" siden diagnosen satt er heterofori og det manglet funn spesifikt for diagnosen.", "id": "xp6v459dm1", "name": "undersøkelse barn", "profile": "blikk", "target": "lu50vvxymn", "ts": "2026-12-07T18:23:49Z", "type": "edit", "user": "sasah"}
 {"comment": "slette denne? finnes annen mer utfyllende forløp om barnundersøkelsen.", "id": "vs5llp4vej", "name": "undersøkelse barn", "profile": "blikk", "ts": "2026-12-17T19:22:22Z", "user": "sasah"}
+{"from": "undersøkelse barn", "name": "undersøkelse barn heterefori", "profile": "blikk", "ts": "2026-12-19T16:39:16Z", "type": "rename", "user": "sasah"}
