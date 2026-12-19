@@ -2,3 +2,6 @@
 {"comment": "- vurdere å legge \"pga kontaktlinsebruk i vurdering\" som noe som kan evt slettes (dersom pas ikke bruker).", "id": "adoy97klrg", "name": "bakteriell keratitt som øyeblikkelig hjelp", "profile": "blikk", "ts": "2026-12-03T15:11:13Z", "user": "sasah"}
 {"id": "zktjc5uwke", "name": "bakteriell keratitt som øyeblikkelig hjelp", "profile": "blikk", "status": "Avklaring", "ts": "2026-12-03T15:11:17Z", "user": "sasah"}
 {"id": "w568t1iuqc", "name": "bakteriell keratitt som øyeblikkelig hjelp", "profile": "blikk", "status": "Ferdig", "ts": "2026-12-17T19:20:00Z", "user": "sasah"}
+{"comment": "- vurdere å legge \"pga kontaktlinsebruk i vurdering\" som noe som kan evt slettes (dersom pas ikke bruker).\n- Bruker/bruker ikke som varibel.", "id": "p1u6fmbtr0", "name": "bakteriell keratitt som øyeblikkelig hjelp", "profile": "blikk", "target": "adoy97klrg", "ts": "2026-12-19T15:30:27Z", "type": "edit", "user": "sasah"}
+{"comment": "- Slette dette? Finnes samme forløp med flere detaljer (\"bakteriell keratitt som ØHJ med brevmal\"", "id": "nlqt49kuv3", "name": "bakteriell keratitt som øyeblikkelig hjelp", "profile": "blikk", "ts": "2026-12-19T15:32:43Z", "user": "sasah"}
+{"id": "cuoq3efvkb", "name": "bakteriell keratitt som øyeblikkelig hjelp", "profile": "blikk", "status": "Avklaring", "ts": "2026-12-19T15:32:45Z", "user": "sasah"}

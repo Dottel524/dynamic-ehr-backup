@@ -1,7 +1,7 @@
 {
   "description": "Chalazion operasjon. Med standardtekst for anamnese, vurdering, funn, andre us. Også kalt chalazion operasjon, hagelkorn, kul i øyelokket.",
   "macros": {
-    "Anamnese": "Kontroll grunnet chalazion siste 00 uker. Vedvarende symptomer til tross for konservativ behandling.",
+    "Anamnese": "Chalazion siste 00 uker. Vedvarende symptomer til tross for konservativ behandling.",
     "Andre us": "",
     "Diagnose": "H00.1 Chalazion",
     "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og beveglighet. Chalazion øvre/nedre høyre/venstre øyelokk. Ikke forenlig med BCC.",

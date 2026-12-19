@@ -1,3 +1,5 @@
 {"id": "kmuc33ias2", "name": "akutt iridocyklitt henvisning", "profile": "blikk", "status": "Påbegynt", "ts": "2026-12-02T14:13:05Z", "user": "sasah"}
 {"comment": "OD/OS variabel", "id": "kbel1prp99", "name": "akutt iridocyklitt henvisning", "profile": "blikk", "status": "Avklaring", "ts": "2026-12-05T13:33:22Z", "user": "sasah"}
 {"id": "90909ya3vq", "name": "akutt iridocyklitt henvisning", "profile": "blikk", "status": "Ferdig", "ts": "2026-12-17T19:16:55Z", "user": "sasah"}
+{"comment": "Bruker/bruker ikke kontaktlinser-- variabel.", "id": "csznlzoevr", "name": "akutt iridocyklitt henvisning", "profile": "blikk", "ts": "2026-12-19T15:29:32Z", "user": "sasah"}
+{"id": "lw8s6og0uo", "name": "akutt iridocyklitt henvisning", "profile": "blikk", "target": "kbel1prp99", "ts": "2026-12-19T15:29:35Z", "type": "delete", "user": "sasah"}

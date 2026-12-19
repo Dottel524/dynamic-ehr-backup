@@ -4,3 +4,5 @@
 {"from": "bakteriell keratitt som øyeblikkelig hjelp med lab og brev", "name": "bakteriell keratitt som øyeblikkelig hjelp med brev", "profile": "blikk", "ts": "2026-12-06T11:52:49Z", "type": "rename", "user": "sasah"}
 {"id": "id8oc8b34w", "name": "bakteriell keratitt som øyeblikkelig hjelp med brev", "profile": "blikk", "status": "Ferdig", "ts": "2026-12-06T11:52:51Z", "user": "sasah"}
 {"comment": "Flere ord som ikke skal være variabler under \"lab\". OD/OS må være variabler.", "id": "paj23ydu8h", "name": "bakteriell keratitt som øyeblikkelig hjelp med brev", "profile": "blikk", "target": "zzprz6zsww", "ts": "2026-12-06T11:53:13Z", "type": "edit", "user": "sasah"}
+{"comment": "Bruker/ bruker ikke linser som variabler. Fjerne \"pga kontaktlinse bruk\" i vurdering?", "id": "mbdmebb199", "name": "bakteriell keratitt som øyeblikkelig hjelp med brev", "profile": "blikk", "ts": "2026-12-19T15:33:37Z", "user": "sasah"}
+{"id": "sc2kh6efr4", "name": "bakteriell keratitt som øyeblikkelig hjelp med brev", "profile": "blikk", "target": "zzprz6zsww", "ts": "2026-12-19T15:33:39Z", "type": "delete", "user": "sasah"}
