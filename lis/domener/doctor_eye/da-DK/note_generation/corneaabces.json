@@ -1,0 +1,11 @@
+{
+  "description": "Cornea absces, hornhindebetændelse, hornhindesår, cornealt infiltrat, corneainfektion, keratitis, bakteriel keratitis, øjenbetændelse, sår på hornhinden",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OD/OS/OU: \nIngen/Let/Moderat/Svær hyperæmi\nOpadtil/Nedadtil/Centralt/Lateralt på cornea ses flu-farvbart cirkulært infiltrat.\nStromal reaktion: Ingen/Let/Moderat/Svær\nLysvej: Ingen/TEKST\nPus: Intet/TEKST",
+    "Tiltak": "Opstarter beh. øjendråber Oftaquix 8 x dgl. i 2 dage, derefter 6 x dgl. mod øjenbetændelse.\n\nDesuden Kloramfenikol \"DAK\", 1%, 1 stribe 6 x dgl. mod øjenbetændelse.\n\nPt. pauserer kontaktlinser under behandlingen.",
+    "Vurdering": "Cornea abces OD/OS/OU.\n\n"
+  },
+  "name": "corneaabces"
+}

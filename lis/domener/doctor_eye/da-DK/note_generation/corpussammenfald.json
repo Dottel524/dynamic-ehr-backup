@@ -1,11 +1,11 @@
 {
   "description": "Glaslegeme: konsultation. Også kaldet Corpussammenfald.",
   "macros": {
-    "Anamnese": "",
+    "Anamnese": "Lysglimt og fluer i 00 dage/uger",
     "Andre undersøkelser": "",
-    "Funn": "",
-    "Tiltak": "",
-    "Vurdering": "Vurdering: Corpussammenfald O . Ingen retinale rifter eller huller. Ingen præretinal eller intraretinale hæmoragier. Retina tilliggende. Amotiovarsles. I tilfælde af nye eller tiltagende lysglimt, nye fluer eller en skygge i synsfeltet skal der tages akut kontakt til øjenlæge/1813 mhp visitering til passende kontrol.Patient er informeret om ovenstående og samtykker behandling og plan."
+    "Funn": "Retinale rifter: Ingen/TEKST\nRetinale huller: Ingen/TEKST\nHæmoragier: Ingen/TEKST\nRetina: Tilliggende\n\n",
+    "Tiltak": "Amotiovarsel: I tilfælde af nye eller tiltagende lysglimt, nye fluer eller en skygge i synsfeltet, skal der tages akut kontakt til øjenlæge eller vagtlæge.\n\nPatient er informeret om ovenstående og samtykker behandling og plan.",
+    "Vurdering": "Corpussammenfald OD/OS/OU"
   },
   "name": "corpussammenfald"
 }

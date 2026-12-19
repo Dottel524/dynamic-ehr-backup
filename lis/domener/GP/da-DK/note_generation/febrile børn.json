@@ -3,9 +3,9 @@
   "macros": {
     "Anamnese": "Akut febrilt barn. Ledsaget af mor/far/begge. \n\nFeber gennem 000 dage. Tp målt til 000 °C (målt rektalt/øre/pande).\nAlmentilstand: vanlig/sløv. \nVæskeindtag og diureser: god/nedsat. \nFokusområde (hoste, dyspnø, øresmerter, halssmerter, opkast, diarre, mavesmerter, udslæt): TEKST. \nFølger vaccinationsprogram: ja/nej.",
     "Andre undersøkelser": "",
-    "Funn": "AT (fin kontakt, fri respiration uden indtrækninger): Upåfaldende/afvigende. \nHud (varm og tør, ingen udslæt eller petekkier, kapillærrespons < 2 sek., slimhinder fugtige): ia/afvigende.\nNeurologi (ingen NRS): ia/afvigende. \nOto: ia/afvigende. \nCavum oris (ingen øget rødme, tonsilsvulst eller belægninger): ia/afvigende. \nCollum (adenit): ia/afvigende. \nStet c.+ p. : ia.\nAbd.: Blødt og uømt. Frie nyreloger.\nKonklusion\nPlan",
+    "Funn": "AT (fin kontakt, fri respiration uden indtrækninger): Upåfaldende/afvigende. \nHud (varm og tør, ingen udslæt eller petekkier, kapillærrespons < 2 sek., slimhinder fugtige): ia/afvigende.\nNeurologi (ingen NRS): ia/afvigende. \nOto: ia/afvigende. \nCavum oris (ingen øget rødme, tonsilsvulst eller belægninger): ia/afvigende. \nCollum (adenit): ia/afvigende. \nStet c.+ p. : ia/afvigende.\nAbdomen: ia/afvigende.",
     "Tiltak": "",
-    "Vurdering": ""
+    "Vurdering": "Upåvirket febrilt barn. Der aftales at se an. \n\nRåd om væske, afklædning og evt. paracetamol ved ubehag. Informeret om alarmsymptomer og varslet om ny kontakt. "
   },
   "name": "febrile børn"
 }
