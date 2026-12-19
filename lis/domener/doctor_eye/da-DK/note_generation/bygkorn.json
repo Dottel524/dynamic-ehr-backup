@@ -1,0 +1,11 @@
+{
+  "description": "Bygkorn: konsultation. Også kaldet CUBygkorn.",
+  "macros": {
+    "Anamnese": "Let rødme og hævelse på øvre/nedre øjenlåg OD/OS/OU",
+    "Andre undersøkelser": "",
+    "Funn": "Spl.:\nBulbi: Blege\nForkammer: Dybt og reaktionsløst\nLinse: Naturlig\nLille/Mellemstort/Stort bygkorn på øvre/nedre øjenlåg",
+    "Tiltak": "Plan:\n- HTP salve x 3 dgl. i 00 dage \n- Cilietoilette og varmekompresser\n\nKan få ny tid ved behov. ",
+    "Vurdering": ""
+  },
+  "name": "bygkorn"
+}
