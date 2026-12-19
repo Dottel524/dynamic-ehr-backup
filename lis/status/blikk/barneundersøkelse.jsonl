@@ -3,3 +3,5 @@
 {"comment": "Har/ ikke har som variabel tekst. Flere steder med 0-tallet som ikke har blitt variabel.", "id": "zdo85dkkjb", "name": "barn", "profile": "blikk", "target": "alz2hdd6g7", "ts": "2026-12-03T15:23:15Z", "type": "edit", "user": "sasah"}
 {"id": "tavlnht1lu", "name": "barn", "profile": "blikk", "status": "Avklaring", "ts": "2026-12-05T13:35:40Z", "user": "sasah"}
 {"from": "barn", "name": "barneundersøkelse", "profile": "blikk", "ts": "2026-12-17T19:21:45Z", "type": "rename", "user": "sasah"}
+{"comment": "Finnes et anet forløp med undersøkelse av barn, normale funn. Vurdere å slette den andre siden denne har mer deltaljer?", "id": "cev5a11fni", "name": "barneundersøkelse", "profile": "blikk", "ts": "2026-12-19T14:26:48Z", "user": "sasah"}
+{"id": "xq1gs1urdf", "name": "barneundersøkelse", "profile": "blikk", "status": "Ferdig", "ts": "2026-12-19T14:26:50Z", "user": "sasah"}

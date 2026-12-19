@@ -1,0 +1,11 @@
+{
+  "description": "Efterstær: konsultation. Også kaldet CUFAEfterstær.",
+  "macros": {
+    "Anamnese": "Tidligere opereret for græ stær OD/OS/OU.\nNu tiltagende sløring.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OU: Let/Moderat/Svær efterstær OD/OS/OU, IOL in situ.\nOft.: Intet/Let/Moderat/Svært sløret indblik OD/OS/OU.",
+    "Tiltak": "Henvises til YAG-laserbehandling.",
+    "Vurdering": "Efterstær OD/OS/OU."
+  },
+  "name": "efterstær (positivt fund)"
+}

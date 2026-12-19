@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: konsultation. Også kaldet CUFAKATSESAN.",
+  "macros": {
+    "Anamnese": "Sløret syn OD/OS/OU",
+    "Andre undersøkelser": "",
+    "Funn": "Spl: Let/Moderat/Svær katarakt OD/OS/OU\nForkammer: Dybe og reaktionsløse.\nCornea: Klare.\nOft: Let/Moderat/Svært sløret indblik.\nPapiller: Naturlige.\nCentrum og periferi: Naturligt.",
+    "Tiltak": "Ktrl. om 00 mnd. ",
+    "Vurdering": "Grå stær OD/OS/OU uden væsentlige gener. Ses an."
+  },
+  "name": "katarakt (ses an)"
+}

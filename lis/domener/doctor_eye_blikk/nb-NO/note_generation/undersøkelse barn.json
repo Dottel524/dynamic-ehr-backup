@@ -1,7 +1,7 @@
 {
   "description": "Undersøkelse barn (diagnose: heterofori). Med standardtekst for anamnese, funn. Også kalt undersøkelse barn, barneundersøkelse, øyeundersøkelse hos barn.",
   "macros": {
-    "Anamnese": "Henvist grunnet TEKST. Kommer med mor/far.\nFamilie: TEKST. ",
+    "Anamnese": "Henvist grunnet TEKST. Kommer med mor/far.\nFamilie: TEKST. Tidligere sykdommer: TEKST. ",
     "Diagnose": "H50.5 Heterofori",
     "Funn": "GENERELT: Bleke konjunktiva. Covertest uten manifest skjeling. Alternerende covertest viser heterofori. I mydriasis sees klare medier og god rød refleks i alle retninger bilateralt.\nINDIREKTE OFTALMOSKOPI: Pene papiller og makula. \nVisus: OD 00, OS 00. \nVisus lang: OD 00, OS 00. \nC-skia: OD 00, OS 00. ",
     "Kontakttype": "Konsultasjon – Kontroll",

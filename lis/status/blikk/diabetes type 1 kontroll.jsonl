@@ -3,3 +3,4 @@
 {"comment": "vurdere slette denne? finnes en annen DMT1 kontroll som er mer utfyllende", "id": "rxu8yn44gz", "name": "diabetes type 1 kontroll", "profile": "blikk", "ts": "2026-12-03T15:49:46Z", "user": "sasah"}
 {"id": "en003kg7n3", "name": "diabetes type 1 kontroll", "profile": "blikk", "status": "Ferdig", "ts": "2026-12-06T19:02:34Z", "user": "sasah"}
 {"id": "zpj2e0daru", "name": "diabetes type 1 kontroll", "profile": "blikk", "status": "Avklaring", "ts": "2026-12-06T19:02:35Z", "user": "sasah"}
+{"comment": "vurdere slette denne? finnes en annen DMT1/2 kontroll som er mer utfyllende", "id": "cigjh9dibd", "name": "diabetes type 1 kontroll", "profile": "blikk", "target": "rxu8yn44gz", "ts": "2026-12-19T14:42:27Z", "type": "edit", "user": "sasah"}
