@@ -1,10 +1,10 @@
 {
   "description": "1. konsultation ved hjernerystelse (commotio): skadeanamnese (dato), symptomer og symptomdebut, fokuseret neurologisk undersøgelse, komorbiditet, information om god prognose, folder, Rivermead PCS og søvnhygiejne. Også kaldet hovedtraume, commotio cerebri, whiplash.",
   "macros": {
-    "Anamnese": "1. Konsultation hjernerystelse\nSkadeanamnese (dato:)\nSymptomer: TEKST\nSymptomdebut: TEKST",
+    "Anamnese": "1. Konsultation hjernerystelse\n\nSkadeanamnese (dato og mekanisme): TEKST. \nSymptomdebut: TEKST.\nSymptomer (bevidsthedstab, amnesi og opkastninger): ia/afvigende. \nKomorbiditet: tidl. commotio eller whiplash: ja/nej. \nLangvarige smerter: ja/nej\nTidligere angst eller depression: Ja/Nej\nMigræne: TEKST\n",
     "Andre undersøkelser": "",
-    "Funn": "Obj: fokuseret neurologisk undersøgelse, evt. Dix-hallpikes, nakke\n\nComorbiditet: tidl. commotio/whiplash: TEKST Langvarige SM: TEKST Tidligere angst eller depression: Ja/Nej, migræne: TEKST\n\nInformation om god prognose. Råd om at holde sig i ro de første 2 dage herefter gradvist genoptage både fysiske og kognitive aktiviteter under hensyn til opblussen i symptomer og med hyppige pauser.\n\nUdlever informationsfolder (https://dcfh.dk/information-om-hjernerystelse-til-patienter-og-paaroerende/vejleding-om-hjernerystelse/)\nUdlever Rivermead PCS questionnaire\nUdlever ark/link søvnhygiejniske råd.\n\nStillingtagen til SM.\nEvt. Henvisning til fys/kiropraktor mhp manuel behandling og eller vestibulær træning.\nOpfølgning om 2-4 uger ved fortsatte symptomer.",
-    "Tiltak": "",
+    "Funn": "Der foretages systematisk neurologisk undersøgelse: ia/afvigende. \n\n\n\n",
+    "Tiltak": "Information om god prognose samt alarmsymptomer. Råd om at holde sig i ro de første 2 dage herefter gradvist genoptage både fysiske og kognitive aktiviteter under hensyn til opblussen i symptomer og med hyppige pauser.\nStillingtagen til smertestillende: TEKST. \n\nOpfølgning ve",
     "Vurdering": ""
   },
   "name": "hjernerystelse, commotio – 1. kons"

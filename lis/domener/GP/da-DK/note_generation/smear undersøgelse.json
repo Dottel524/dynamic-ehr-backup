@@ -1,7 +1,7 @@
 {
   "description": "Rutinesmear: ingen gyn-gener, ikke tidligere celleforandringer, gynækologisk undersøgelse, smear taget og svar. Også kaldet celleprøve, livmoderhalskræftscreening, cervixcytologi, HPV.",
   "macros": {
-    "Anamnese": "Kommer til livmoderhalskræftscreening.\nKontaktblødning, smerter eller tyngdefornemmelse: ja/nej.\nTidligere celleforandringer: ja/nej.\nSM: TEKST.\n",
+    "Anamnese": "Kommer til livmoderhalskræftscreening.\nKontaktblødning, smerter eller tyngdefornemmelse: ja/nej.\nTidligere celleforandringer: ja/nej.\nSM: TEKST.\nPrævention: TEKST.\n",
     "Andre undersøkelser": "",
     "Funn": "GU: VVP nat. Eksploration ia. Smear tages.",
     "Tiltak": "",
