@@ -1,7 +1,7 @@
 {
   "description": "Objektiv undersøgelse og vurdering ved dermoskopi af hudforandringer: seborrhoisk keratose, nævus og andre benigne forandringer, med information om ændringer og opfølgning. Også kaldet modermærke, hudtumor, aldersvorte.",
   "macros": {
-    "Anamnese": "Seb. keratose: TEKST\n\nGenerer pt. fjerner elementet tangentielt i LA. Pt. inf. om risiko for infektion og ardannelse. Accepterer.\n\nEl.\nPt. informeret om at genhenvende sig ved ændring i størrelse, form eller overflade. Pt. accepterer.\n\nBenignt nævus: TEKST\nSv.t. TEKST ses dermaskopisk velafgrænset pigmenteret læsion på TEKST x 00 mm. Elementet er symmetrisk og organiseret. Ingen væsentlige farveskift i pigmenteringen. Ingen kliniske eller dermoskopiskte tegn på malignitet.",
+    "Anamnese": "Seb. keratose: TEKST\n\nGenerer pt. fjerner elementet tangentielt i 000 ml Lidokain med/uden adrenalin. Pt. informeres om risiko for infektion og ardannelse. Samtykker til behandling. \n\nEl.\nPt. informeret om at genhenvende sig ved ændring i størrelse, form eller overflade. Pt. accepterer.\n\nBenignt nævus: TEKST\nSv.t. TEKST ses dermaskopisk velafgrænset pigmenteret læsion på TEKST x 00 mm. Elementet er symmetrisk og organiseret. Ingen væsentlige farveskift i pigmenteringen. Ingen kliniske eller dermoskopiskte tegn på malignitet.",
     "Andre undersøkelser": "",
     "Funn": "Sv.t. TEKST ses velafgrænset dermoskopisk oplagt seb. keratose på 00 mm med milialignende cyster og comedolignende åbninger.",
     "Tiltak": "",

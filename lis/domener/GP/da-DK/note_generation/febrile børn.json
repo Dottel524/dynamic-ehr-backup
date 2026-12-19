@@ -1,9 +1,9 @@
 {
   "description": "Barn med feber: varighed, spiser og drikker, våde bleer, vaccinationsprogram, objektiv undersøgelse (TP, RF, puls, almentilstand, hud, ører, svælg, lunger) og information til forældre. Også kaldet feber hos børn, febrilia, sygt barn.",
   "macros": {
-    "Anamnese": "Febrile børn\n\nFeber siden . Spiser og drikker. Våde bleer. Opmærksom. Kan afledes.\nFulgt vaccinationsprogram.",
+    "Anamnese": "Akut febrilt barn. Ledsaget af mor/far/begge. \n\nFeber gennem 000 dage. Tp målt til 000 °C (målt rektalt/øre/pande).\nAlmentilstand: vanlig/sløv. \nVæskeindtag og diureser: god/nedsat. \nFokusområde (hoste, dyspnø, øresmerter, halssmerter, opkast, diarre, mavesmerter, udslæt): TEKST. \nFølger vaccinationsprogram: ja/nej.",
     "Andre undersøkelser": "",
-    "Funn": "Obj.: TEKST\nVærdier TP RF Puls\nAlment helt upåvirket. Fin kontakt. Fri resp uden indtrækninger. Pæne farver.\nVarm og tør. Normohyd med nat kapillær respons centralt. Ej NRS. Hud ingen\nudslæt.\nOto: TEKST\nCO: ingen øget rødme, tonsilsvulst eller belægninger.\nCollum: ingen adenit. Stet c.+ p. : ia.\nAbd.: Blødt og uømt. Frie nyreloger.\nKonklusion\nPlan",
+    "Funn": "AT (fin kontakt, fri respiration uden indtrækninger): Upåfaldende/afvigende. \nHud (varm og tør, ingen udslæt eller petekkier, kapillærrespons < 2 sek., slimhinder fugtige): ia/afvigende.\nNeurologi (ingen NRS): ia/afvigende. \nOto: ia/afvigende. \nCavum oris (ingen øget rødme, tonsilsvulst eller belægninger): ia/afvigende. \nCollum (adenit): ia/afvigende. \nStet c.+ p. : ia.\nAbd.: Blødt og uømt. Frie nyreloger.\nKonklusion\nPlan",
     "Tiltak": "",
     "Vurdering": ""
   },

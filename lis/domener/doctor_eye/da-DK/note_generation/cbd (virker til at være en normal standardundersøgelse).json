@@ -1,0 +1,11 @@
+{
+  "description": "CBD, normal standardundersøgelse, standard",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OU:\nBulbi: Blege\nCornea: Klare\nForreste afsnit: Naturlig\nFornix inferior: Naturlig\n\nOft. og FF OU i mydriasis:\nPapiller: Naturlige\nKar og makula: Naturlig\nEkstravasater: Ingen\nPeriferie: Naturlig\n",
+    "Tiltak": "Ingen ktrl.)/(Ktrl. om 00 mnd.)",
+    "Vurdering": "Normal øjenstatus"
+  },
+  "name": "cbd (virker til at være en normal standardundersøgelse)"
+}

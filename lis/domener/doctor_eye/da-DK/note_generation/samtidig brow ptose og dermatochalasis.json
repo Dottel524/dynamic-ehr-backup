@@ -1,0 +1,11 @@
+{
+  "description": "Ptose/dermatochalasis: konsultation. eye brow ptose",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Øjenbryn, position: Lavtsiddende\nØvre øjenlåg, hud: Overskydende hud.\nLågrand ift. pupil: Nær pupil.\nSynsfelt: Ingen/Let/Moderat/Svær påvirkning.",
+    "Tiltak": "Pt. er indforstået med ovenstående og ønsker operation for tunge øjenlåg på disse vilkår.",
+    "Vurdering": "Samtidig dermatochalasis og brow ptose med ingen/let/moderat/svær synsfeltpåvirkning.\n\nPts. symp. kan delvist afhjælpes med operation for tunge øjenlåg, men ikke fuldkomment, da der skal pandeløft til, som dog er en større operation. \n\n"
+  },
+  "name": "samtidig brow ptose og dermatochalasis"
+}

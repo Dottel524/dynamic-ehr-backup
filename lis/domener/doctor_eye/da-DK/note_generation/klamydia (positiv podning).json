@@ -1,0 +1,12 @@
+{
+  "description": "Klamydia (positiv podning), positiv klamydiatest, klamydiapodning positiv, Chlamydia trachomatis, klamydiainfektion, positiv STI-test, positiv test for kønssygdom, kønssygdomstest, podning for klamydia, klamydia",
+  "macros": {
+    "Anamnese": "Øjenpodning positiv for klamydia OD/OS/OU.\n\n\n\n",
+    "Andre undersøkelser": "",
+    "Funn": "Follikler: Ingen/TEKST\nSekret: Intet/TEKST",
+    "Korrespondanse": "Kopi af dagens notat til e.l. efter samtale med pt. og informeret samtykke.",
+    "Tiltak": "Pts. beh. ændres til: Øjendråber Azyter: En dråbe 2 gange dgl. i 3 dage. \n\nPt. skal desuden henvende sig til e.l. til genital podning og systemisk behandling. Pts. evt. partner skal også behandles.",
+    "Vurdering": "Klamydia-konjunktivitis"
+  },
+  "name": "klamydia (positiv podning)"
+}

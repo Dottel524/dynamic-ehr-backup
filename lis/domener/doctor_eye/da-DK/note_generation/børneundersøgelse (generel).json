@@ -1,0 +1,11 @@
+{
+  "description": "Børneundersøgelse (generel), pædiatrisk undersøgelse, børnekontrol, helbredsundersøgelse af barn, almen børneundersøgelse, rutineundersøgelse af barn, børnecheck, børnetjek, generel undersøgelse af barn",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Ydre inspektion (stilling og leje): Naturlig/TEKST\nMotilitet: Naturlig/TEKST\nKonvergens: Naturlig/TEKST\nCover test: Ortoforia/TEKST\nStereotest: Naturlig/TEKST\n\nPupiller: (Runde og egale)/TEKST\nLysreaktion, direkte og indirekte belysning: Naturlig/TEKST\n\nSpl. OU/OD/OS: Naturlig/TEKST\n\nFundusfoto og OCT OU/OD/OS: Naturlig/TEKST\nPapiller: Uden/Med tegn på ødem",
+    "Tiltak": "(Ingen ktrl.)/(Ktrl om 00 mnd.)",
+    "Vurdering": "Konklusion: Helt normal alderssvarende øjenfunktion."
+  },
+  "name": "børneundersøgelse (generel)"
+}
