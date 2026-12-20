@@ -1,9 +1,9 @@
 {
   "description": "CVO: konsultation. Også kaldet CUMRCVO.",
   "macros": {
-    "Anamnese": "Sløret syn på \n\nTidl: TEKST",
+    "Anamnese": "Sløret syn OD/OS/OU",
     "Andre undersøkelser": "",
-    "Funn": "Obj: \nSpl: blege reaktionsløse forhold, incip kat\noft ou: klart indlbik, CVO i  øje, upåfaldende",
+    "Funn": "Spl.: blege reaktionsløse forhold, incip kat\noft ou: klart indlbik, CVO i  øje, upåfaldende",
     "Tiltak": "Plan: \nCentral veneokklusion\n  rp. henvisning til Glostrup",
     "Vurdering": ""
   },
