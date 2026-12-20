@@ -1,11 +1,11 @@
 {
   "description": "Fjernelse af suturer: cikatrice sufficient og reaktionsløs, og råd om solbeskyttelse. Også kaldet sting ud, trådfjernelse, tråde ud.",
   "macros": {
-    "Anamnese": "Suturfjenelse.\nCicatrice ses sufficient og reaktionsløs.\nRåd i forhold til solbeskyttelse.",
-    "Andre undersøkelser": "",
+    "Anamnese": "Suturfjenelse efter 000 dage, loksaliseret svt. TEKST. \n",
+    "Andre undersøkelser": "Cikatrice ses sufficient ophelet og reaktionsløs.",
     "Funn": "",
     "Tiltak": "",
-    "Vurdering": ""
+    "Vurdering": "Ingen mistanke om infektion. \nRåd i forhold til solbeskyttelse."
   },
   "name": "suturfjernelse"
 }

@@ -3,7 +3,7 @@
   "macros": {
     "Anamnese": "Møter til planlagt bilateral iStent implantasjon.",
     "Diagnose": "H40.1 Primært glaukom med åpen forkammervinkel",
-    "Funn": "Preoperativ IOP: 00 // 00 mmHg.",
+    "Funn": "Preoperativ IOP: OD 00 mmHg, OS 00 mmHg",
     "Kontakttype": "Konsultasjon – Kontroll",
     "Prosedyre": "CHD50 Implantasjon av kateter til fremre kammer",
     "Tiltak": "OD: iStent - Legger to snitt på 1 og 2 mm. Fyller fremre kammer med visko. Dekker kornea med tung visco og introduserer gonioskop etter at pasient og mikroskop er vinklet optimalt. God visualisering av kammervinkel.\n\nIntroduserer iSteninjektor. Implanterer 2 stk iStent med 2 klokketimers avstand i trabekelverket nedad. Synlig refluks av blod. Fjerner visko og hydrerer insisjonene.\n\nOS: iStent - Legger to snitt på 1 og 2 mm. Fyller fremre kammer med visko. Dekker kornea med tung visco og introduserer gonioskop etter at pasient og mikroskop er vinklet optimalt. God visualisering av kammervinkel.\n\nIntroduserer iSteninjektor. Implanterer 2 stk iStent med 2 klokketimers avstand i trabekelverket nedad. Synlig refluks av blod. Fjerner visko og hydrerer insisjonene."

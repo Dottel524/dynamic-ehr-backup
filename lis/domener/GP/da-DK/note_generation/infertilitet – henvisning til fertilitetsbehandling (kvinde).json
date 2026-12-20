@@ -3,7 +3,7 @@
   "macros": {
     "Anamnese": "Infertilitet - henvisning til fertilitetsbehandling (kvinde)\n\nUhonoreret graviditetsønske > 12 måneder: ja/nej.\nMenstruationscyklus (21-35 dage): regelmæssig/uregelmæssig.\nPara og grav: TEKST.\nTidl underlivsinfektioner, endometriose eller kirurgi: ja/nej. \nPartners cpr.nr. (hvis der er en partner): 000, herunder om partner har børn fra tidligere forhold: ja/nej.\nTobak og alkoholforbrug: ja/nej. ",
     "Andre undersøkelser": "Rutinemæssig livmoderscreening: ia/afvigende. \nKlamydiapodning taget: ja/nej.\nVaccinationsstatus: fulgt/ikke fulgt.",
-    "Funn": "Højde:\nVægt:\nBMI: ",
+    "Funn": "Højde: 000 cm.\nVægt: 000 kg.\nBMI: ",
     "Tiltak": "",
     "Vurdering": "Indledende blodprøver rekvireres mhp. udelukkelse af smitsomme sygdomme. Såfremt normale informeres pt. og henvises til privatpraktiserende gynækolog. "
   },

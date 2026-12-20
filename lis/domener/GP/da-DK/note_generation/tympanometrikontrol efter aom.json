@@ -1,11 +1,11 @@
 {
   "description": "Tympanometri-kontrol 8 uger efter akut mellemørebetændelse (AOM): søvn, trivsel, otoskopi og tympanometrikurver og vurdering af behov for yderligere kontrol. Også kaldet ørekontrol, otitis media, mellemørebetændelse.",
   "macros": {
-    "Anamnese": "Tympanometri-kontrol 8 uger efter AOM\nSover fint om natten. Tager sig ikke til ørene. Trives.",
-    "Andre undersøkelser": "",
-    "Funn": "Obj: TEKST Otoskopi: ia. Tympanometri-kurver: TEKST hø: A, ve: A",
-    "Tiltak": "P: ej indikation for yderligere kontrol",
-    "Vurdering": ""
+    "Anamnese": "Tympanometri-kontrol 8 uger efter AOM. Ledsaget af mor/far/begge. \nSover fint om natten. Tager sig ikke til ørene, ej længere nedsat hørelse. Trives. Ingen nytilkomne klager. ",
+    "Andre undersøkelser": "Tympanometri: A-kurver svt. højre og venstre øre. ",
+    "Funn": "Otoskopi: ia. ",
+    "Tiltak": "",
+    "Vurdering": "Normal tympanometri. Ej indikation for yderligere kontrol. "
   },
   "name": "tympanometrikontrol efter aom"
 }

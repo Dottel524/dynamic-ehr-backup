@@ -1,9 +1,9 @@
 {
   "description": "Objektiv undersøgelse ved obs discusprolaps: columna, bevægelighed, bankeømhed, Lasegue og neurologi i underekstremiteterne. Også kaldet iskias, lændesmerter, rygsmerter, diskusprolaps.",
   "macros": {
-    "Anamnese": "",
+    "Anamnese": "Obs. diskusprolaps\n\nDebut og varighed: TEKST.\nTidligere rygsmerter: TEKST. \nUdstrålende smerter: ja/nej. \nKraftnedsættelse: ja/nej.\nSensibilitetsudfald og paræstesier (ridebukseområdet): ja/nej. \nVandladning, afføring: vanlig/afvigende.",
     "Andre undersøkelser": "",
-    "Funn": "Columna: fri bev. ingen bankeømhed af proc. spinosi. Neg lasegue. UE bilat normal, egal kraft, sensibilitet og reflekser.",
+    "Funn": "Columna: \nInspektion: ingen hævelse, misfarvning, sår eller fejlstilling.\nBevægelse: TEKST-\nPalpation: ømhed svt. TEKST. \nKraft (hoftefleksion, knæekstension, ankel, dorsal- og plantarfleksion): Nedsat kraft svt. TEKST med en MRC 000. \nSensibilitet  (L4–S1 samt ridebukseområde ved behov): ia/afvigende.\nLasegue: positiv/negativ. \nReflekser (patella, hase og achilles): ia/afvigende. \n",
     "Tiltak": "",
     "Vurdering": ""
   },

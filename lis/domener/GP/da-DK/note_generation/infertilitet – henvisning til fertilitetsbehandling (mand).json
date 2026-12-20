@@ -3,8 +3,8 @@
   "macros": {
     "Anamnese": "Infertilitet - henvisning til fertilitetsbehandling (mand)\n\nUhonoreret gravidtitetsønske > 12 måneder: ja/nej\nPartners cpr.nr.: 000, herunder om partner har børn fra tidligere forhold: ja/nej.\nTidl. kryptorkisme, infektion eller genitalkirurgi: ja/nej.\nTidl. kønssygdomme og klamydiapodning taget: ja/nej.\nTobak og alkoholforbrug: ja/nej.\nAnabole steroider / relevant medicin: ja/nej.",
     "Andre undersøkelser": "",
-    "Funn": "",
-    "Tiltak": "Sædprøve rekvireres (abstinens 2-5 dage) samt indledende blodprøver mhp. udelukkelse af smitsomme sygdomme. \n\nSåfremt normale informeres pt. og der sendes særskilt henvisning til en privatpraktisterende gynækolog. ",
+    "Funn": "Højde: 000 cm\nVægt: 000 kg\nBMI: ",
+    "Tiltak": "Sædprøve rekvireres (abstinens 2-5 dage) samt indledende blodprøver mhp. udelukkelse af smitsomme sygdomme. \n\nSåfremt normale informeres pt, og svarene vedlægges partners henvisning til privatpraktiserende gynækolog.",
     "Vurdering": ""
   },
   "name": "infertilitet – henvisning til fertilitetsbehandling (mand)"
