@@ -1,11 +1,12 @@
 {
   "description": "Patient med kendt KOL og forværring eller mistanke om pneumoni: sidste FEV1, MRC og saturation, øgede symptomer (hoste, åndenød, sekretion), purulent sputum, objektiv undersøgelse (st.pulm., rhonchi, krepitation, saturation) og plan. Også kaldet KOL-opblussen, lungebetændelse.",
   "macros": {
-    "Anamnese": "Kendt KOL. \nSidste FEV1%: 00 MRC: TEKST og saturation: 00\nNuværende: TEKST\nØget symptomer hoste åndenød sekretion\nØget purulent sputum\nObs comorbiditet: Astma, Kardielt, DM, cancer pulm overvej billeddiagnostik.",
+    "Anamnese": "Kendt med KOL. \n\nDebut og varighed: TEKST.\nSymptomer: \nFeber, aktuel temperatur: TEKST. \nHoste, dyspnø, sekretion: ja/nej.\nØget purulent sputum: ja/nej. \nBrystsmerter: ja/nej. \nMRC: 000. ",
     "Andre undersøkelser": "",
-    "Funn": "Obj \nSt c  ia\nst.p: ia (eller rhonchi / krepitation / forlænget ekspiration\nUE: TEKST\nMRC: TEKST\nSaturation (obs hvis under 90 hos KOL. Habituelle SAT): 00 RF obs over 20: 00 Puls: 00\nCRP\nVed eksacerbation: TEKST\nRp prednisolon 37,5mg x 1 i 5 dage \nVed pneumoni: TEKST\nRp Amoxicillin 750mg x 3 i 5 dage \n\nPlan opfølgning evt. med CRP 4-7-10 dage. Udredning KOL/astma, Henvisning til rehabilitering: TEKST",
-    "Tiltak": "",
-    "Vurdering": ""
+    "Funn": "AT: TEKST. RF 000, Sat 000%, P 000\nSt. c: ia/afvigende. \nSt.p: ia/afvigende. \n",
+    "Lab": "CRP: 000 mg/L",
+    "Tiltak": "Øger SABA TEKST p.n.\nRp prednisolon 37,5 mg x 1 i 5 dage \nRp Amoxicillin 1 g x 3 i 5 dage \n\nVarslet om ny kontakt ved manglende bedring eller forværring. ",
+    "Vurdering": "Moderat KOL i eksacerbation. "
   },
   "name": "kol – eksacerbation/pneumoni"
 }

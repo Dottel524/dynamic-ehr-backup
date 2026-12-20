@@ -1,10 +1,10 @@
 {
   "description": "Patient ønsker sterilisation (vasektomi): antal børn, familie og parforhold, overvejelsestid, information om 6 måneders betænkningstid og om indgrebet, risici og fortrydelse og henvisning. Også kaldet vasektomi, mandlig sterilisation, prævention.",
   "macros": {
-    "Anamnese": "Har TEKST børn\nFamilie/parforhold.\nOvervejet sterilisering i 00 måneder.\n\nInfo om normalt 6 mdr betænkningstid. Info om indgreb, risiko med infektion og kortvarige postoperative smerter, samt minimal risiko for spontan rekanalisering og at der skal laves sædprøve typisk 3 mdr efter.\nRp henv til kir.\nAnmodning om sterilisation uderskrives  og pt medbringer den hos kir.",
+    "Anamnese": "Antal børn: TEKST.\nFast parforhold: ja/nej.\nOvervejet sterilisering > 6 mdr.: ja/nej.\nAlder ≥ 26 år (18–25 år, obs. 6 mdr. betænkningstid): ja/nej.\nHabil og fast bopæl i Danmark: ja/nej.",
     "Andre undersøkelser": "",
     "Funn": "",
-    "Tiltak": "",
+    "Tiltak": "Informeret om indgreb, risiko med infektion og kortvarige postoperative smerter, samt minimal risiko for spontan rekanalisering og at der skal laves sædprøve typisk 3 mdr efter, obs. på præv\nAnmodning om sterilisation underskrives og pt medbringer den hos kir.\nRp. henvisning til urologisk ambulatorium. ",
     "Vurdering": ""
   },
   "name": "sterilisation – mand"
