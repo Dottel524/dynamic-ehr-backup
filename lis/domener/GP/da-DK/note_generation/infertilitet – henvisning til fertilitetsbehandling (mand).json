@@ -1,10 +1,10 @@
 {
   "description": "Henvisning af par til fertilitetsbehandling med fokus på manden: anamnese og baggrund, undersøgelser og henvisningsplan. Også kaldet barnløshed, ufrivillig barnløshed, sædundersøgelse, fertilitetsklinik.",
   "macros": {
-    "Anamnese": "Infertilitet - henvisning til fertilitetsbehandling (mand)\n\nUhonoreret gravidtitetsønske .: TEKST\nBarn/graviditet med tidligere partner: TEKST\nRelevante kroniske sygdomme: TEKST\nPartners cpr.nr.",
+    "Anamnese": "Infertilitet - henvisning til fertilitetsbehandling (mand)\n\nUhonoreret gravidtitetsønske > 12 måneder: ja/nej\nPartners cpr.nr.: 000, herunder om partner har børn fra tidligere forhold: ja/nej.\nTidl. kryptorkisme, infektion eller genitalkirurgi: ja/nej.\nTidl. kønssygdomme og klamydiapodning taget: ja/nej.\nTobak og alkoholforbrug: ja/nej.\nAnabole steroider / relevant medicin: ja/nej.",
     "Andre undersøkelser": "",
     "Funn": "",
-    "Tiltak": "Plan: TEKST\nRp infertilitetspakke (mand) BP+ sædprøve lægges på hotel.\nHIV/HEP (<2 år gl.)\nUdlevering af info vedr udførelse af sædprøve (e-kons kopieret ind fra fagligt).\nRp urin CT/GK\nFMK ajourføres\n\nVed svært nedsat sædkvalitet, bør parret henv. til hospitalsregi med mulighed for IVF eller ICSI. Ellers kan henvises til fertilitetsbehandling ved fertilitetsklinik (refhost: gyn).",
+    "Tiltak": "Sædprøve rekvireres (abstinens 2-5 dage) samt indledende blodprøver mhp. udelukkelse af smitsomme sygdomme. \n\nSåfremt normale informeres pt. og der sendes særskilt henvisning til en privatpraktisterende gynækolog. ",
     "Vurdering": ""
   },
   "name": "infertilitet – henvisning til fertilitetsbehandling (mand)"
