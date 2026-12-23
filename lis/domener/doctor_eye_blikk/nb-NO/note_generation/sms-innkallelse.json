@@ -1,7 +1,0 @@
-{
-  "description": "Kort journalnotat: SMS-innkallelse. Også kalt sms-innkallelse.",
-  "macros": {
-    "Anamnese": "SMS innkallelse sendt fra venteliste."
-  },
-  "name": "sms-innkallelse"
-}

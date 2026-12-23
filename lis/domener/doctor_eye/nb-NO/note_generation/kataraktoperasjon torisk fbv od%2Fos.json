@@ -1,7 +1,7 @@
 {
   "description": "Operasjonsnotat for kataraktoperasjon med torisk linse (korrigerer astigmatisme) – fritt behandlingsvalg (FBV), høyre øye (OD). Også kalt torisk linse, torisk IOL, astigmatisme, kataraktoperasjon torisk, fako torisk, FBV.",
   "macros": {
-    "Anamnese": "Møter til planlagt høyresidig/venstresidig kataraktoperasjon. Klar indikasjon for operasjon OD/OS, torisk IOL. FBV pasient.",
+    "Anamnese": "Møter til planlagt høyresidig/venstresidig kataraktoperasjon. Klar indikasjon for operasjon OD/OS, torisk IOL. ",
     "Andre us": "IOL: TEKST.",
     "Diagnose": "H25.9 Uspesifisert aldersbetinget grå stær\nH52.2 Astigmatisme",
     "Kontakttype": "Konsultasjon – Kontroll",
