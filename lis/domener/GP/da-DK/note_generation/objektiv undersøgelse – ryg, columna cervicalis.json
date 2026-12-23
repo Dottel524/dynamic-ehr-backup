@@ -1,11 +1,11 @@
 {
   "description": "Anamnese og objektiv undersøgelse ved nakkesmerter (columna cervicalis): udstrålende smerter, nedsat kraft, føleforstyrrelser, bevægelighed, bankeømhed og neurologi. Også kaldet nakke, nakkesmerter, nakkestivhed, cervikalcolumna.",
   "macros": {
-    "Anamnese": "Nakkesmerter\n\nDebut og varighed: ",
+    "Anamnese": "Nakkesmerter\n\nDebut og varighed: TEKST\nTidligere nakkesmerter: ja/nej.\nUdløsende årsag: TEKST\nSmertelokalisation og karakter: TEKST\nUdstrålende smerter: ja/nej\nNedsat kraft og sensibilitet i OE: ia/afvigende. \nSmertestillende: ja/nej. ",
     "Andre undersøkelser": "",
-    "Funn": "Ingen udstrålende smerter, nedsat kraft eller føleforstyrrelser\nIngen feber\nObj: TEKST\nFri bevægelighed af columna cervicalis i alle plan\nGår upåvirket.\nIngen bankeømhed over processus spinosi\nNormal kraft, sensibilitet og reflekser på OE bilat.\nForamen kompressionstest ia",
+    "Funn": "Columna cervicalis:\nInspektion: ingen hævelse, misfarvning, sår eller fejlstilling.\nBevægelse: ia/afvigende.\nBankeømhed over processus spinosi: ja/nej\nForamen kompressionstest: ia/afvigende.\nNormal kraft, sensibilitet og reflekser på OE bilat: ja/nej.",
     "Tiltak": "",
-    "Vurdering": ""
+    "Vurdering": "Informeret om god prognose, råd om at forblive aktiv inden for smertegrænsen. Smertestillende: TEKST. \n\nVarsel ved manglende bedring eller nytilkomne neurologiske udfald, da ny kontakt. \n"
   },
   "name": "objektiv undersøgelse – ryg, columna cervicalis"
 }

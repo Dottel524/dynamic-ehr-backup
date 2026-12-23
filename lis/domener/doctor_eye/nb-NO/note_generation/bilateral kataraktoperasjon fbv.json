@@ -1,7 +1,7 @@
 {
   "description": "Operasjonsnotat for standard kataraktoperasjon (fakoemulsifikasjon med implantasjon av linse) – fritt behandlingsvalg (FBV), begge øyne (OU). Også kalt kataraktoperasjon, grå stær operasjon, fako, linseoperasjon, FBV.",
   "macros": {
-    "Anamnese": "Møter til planlagt bilateral kataraktoperasjon. Klar indikasjon for operasjon OU. FBV pasient.",
+    "Anamnese": "Møter til planlagt bilateral kataraktoperasjon. Klar indikasjon for operasjon OU. ",
     "Andre us": "IOL: OD 00, OS 00.",
     "Diagnose": "H25.9 Uspesifisert aldersbetinget grå stær",
     "Kontakttype": "Konsultasjon – Kontroll",
