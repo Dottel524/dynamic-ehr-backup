@@ -1,11 +1,11 @@
 {
   "description": "Objektiv undersøgelse af prostata ved rektal eksploration: størrelse, konsistens, regelmæssighed og ømhed. Også kaldet ER, rektalundersøgelse, prostatapalpation.",
   "macros": {
-    "Anamnese": "Forstørret prostata\n\n",
-    "Andre undersøkelser": "",
-    "Funn": "ER Prostata føles regelmæssig med nat størrelse og konsistens. Ingen smerter",
-    "Tiltak": "",
-    "Vurdering": ""
+    "Anamnese": "Forstørret prostata.\n\nDebut og varighed: TEKST.\nTømningssymptomer (startbesvær, slap stråle, afbrudt vandladning, efterdryp, fornemmelse af ufuldstændig blæretømning): ia/afvigende. \nFyldningssymptomer (pollakisuri, nykturi, vandladningstrang): ia/afvigende. \nAlarmsymptomer (vægttab, feber, nattesved, knoglesmerter, hæmaturi): TEKST.\nFamiliær disposition: ja/nej. ",
+    "Andre undersøkelser": "Urinstix: ia/afvigende. ",
+    "Funn": "Rektaleksploration: normal sfinktertonus. Prostata vurderes normal/let/moderat forstørret med glat/fast-elastisk/hård/knudret/asymmetrisk overflade, uøm/øm ved palpation. Ingen suspekt tumor eller blod på handsken. ",
+    "Tiltak": "Pt. får tilsendt DAN-PSS og VVS og kommer til opfølgende kontrol. ",
+    "Vurdering": "Obs. LUTS. "
   },
   "name": "objektiv undersøgelse – prostata"
 }
