@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: konsultation. Også kaldet CUStdKatarakt.",
+  "macros": {
+    "Anamnese": "Symptomer: \n- Tiltagende sløret syn OD/OS/OU\n- Blænding: Ja/Nej\n\nTidligere: TEKST.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OU: Blege bulbi, klare cornea, dybe og reaktionsløse forkamre, iris naturlige, intet/begyndende/let/moderat/svær katarakt.\n\nOft. + OCT OU i mydriasis: Klart indblik, velafgrænsede papiller, naturligt kartræ, naturlige centra uden ødem, periferi uden patologi, huller eller rifter.",
+    "Tiltak": "Henvises til TEKST.",
+    "Vurdering": "Symptomgivende grå stær OU/OD/OS med påvirket visus. \n"
+  },
+  "name": "katarakt, standard"
+}

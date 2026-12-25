@@ -1,0 +1,11 @@
+{
+  "description": "AMD: kontrol. Også kaldet CUStdKtrlAMD.",
+  "macros": {
+    "Anamnese": "Kontrol af tør AMD OD/OS/OU.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OU: Blege bulbi, klare cornea, dybe og reaktionsløse forkamre, iris naturlige, ingen/begyndende/let/moderat/svær katarakt.\n\nOft. + OCT OU i mydriasis: Klart indblik, velafgrænsede papiller, naturligt kartræ, periferi uden patologi. Centrum med tør AMD OD/OS/OU.",
+    "Tiltak": "Ktrl. om 00 mnd. \n",
+    "Vurdering": "Tør AMD OD/OS/OU.\n\nIngen/Let/Moderat/Svær sygdomsprogression. "
+  },
+  "name": "amd kontrol std."
+}

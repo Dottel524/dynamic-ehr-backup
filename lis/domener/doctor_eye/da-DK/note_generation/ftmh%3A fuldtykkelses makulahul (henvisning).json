@@ -1,0 +1,11 @@
+{
+  "description": "FTMH: konsultation. Også kaldet CUStdFTMHHenv.",
+  "macros": {
+    "Anamnese": "Symptomer: Centralt sløret syn på OD/OS/OU",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OU: Blege bulbi, klare cornea, dybe og reaktionsløse forkamre, iris naturlige, intet/begyndende/let/moderat/svær katarakt.\n\nOft. + OCT: Klart indblik, velafgrænsede papiller, FTMH OD/OS/OU, naturlig periferi.",
+    "Tiltak": "",
+    "Vurdering": "FTMH OD/OS/OU\n\nHenvises til TEKST."
+  },
+  "name": "ftmh: fuldtykkelses makulahul (henvisning)"
+}
