@@ -1,11 +1,12 @@
 {
   "description": "Resultat af urindyrkning med Flexicult: bakterie, antal og følsomhed (mecillinam, nitrofurantoin, ampicillin, sulfa, trimethoprim) og plan for behandling. Også kaldet urindyrkning, resistens, urinvejsinfektion.",
   "macros": {
-    "Anamnese": "Flexicult.\nBakterie: TEKST\nAntal: TEKST\nFølsomhed:\n1. Mecilllinam\n2. Nitro\n3. Ampicillin\n4. Sulfa\n5. Trimetoprim\nPlan behandling med: TEKST i 00 dage.\nRecept lagt på server. Pt informeret pr tlf.",
+    "Anamnese": "",
     "Andre undersøkelser": "",
     "Funn": "",
-    "Tiltak": "",
-    "Vurdering": ""
+    "Lab": "Bekræftet UVI med en positiv urindyrkning. \nBakterie: TEKST. ",
+    "Tiltak": "Følsom for standardbehandling. Der laves en recept på følgende: \nRp. TEKST x 3 dagligt i 3/5 dage.\nPt. er informeret om ovenstående og varslet om ny kontakt ved feber, flankesmerter eller manglende bedring. ",
+    "Vurdering": "Kompliceret/ukompliceret UVI. "
   },
   "name": "urin – flexicult, beskrivelse/resultat (urindyrkning)"
 }

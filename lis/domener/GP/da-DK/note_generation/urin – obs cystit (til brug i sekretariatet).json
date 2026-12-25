@@ -1,11 +1,11 @@
 {
   "description": "Telefon- eller sekretariatsbrug ved obs cystitis: symptomer (dysuri, pollakisuri, feber, flankesmerter), varighed, tidligere pyelonefrit, urinstix, dyrkning (Flexicult, borsyre) og opstart af behandling. Også kaldet blærebetændelse, urinvejsinfektion, UVI.",
   "macros": {
-    "Anamnese": "Obs UVI\n\nDebut og varighed: TEKST\nTidligere pyelonefrit eller flergangscystit: ja/nej\nSymptomer (dysuri, pollakisuri, feber, flankesmerter): ja/nej\nFeber: ja/nej\nMavesmerter: ja/nej\n",
-    "Andre undersøkelser": "Urinstix: positiv/negativ\nLeukocytter: +/++/+++ ",
-    "Funn": "",
-    "Tiltak": "Plan: (Dyrkning flexicult, Borsyre)\nSvar på mail - Pt. ringer i morgen\nOpstartet behandling med: TEKST\n\nNy kontakt til læge ved manglende bedring.\nEvt. udleveret selexid i TEKST antal dage\n\nOBS CAVE: TEKST",
-    "Vurdering": ""
+    "Anamnese": "Debut og varighed: TEKST.\nTidligere pyelonefrit eller flergangscystit: ja/nej.\nSymptomer:\nAlment påvirket: ja/nej.\nDysuri: ja/nej.\nPollakisuri: ja/nej.\nFlankesmerter: ja/nej.\nFeber: ja/nej.\nMavesmerter: ja/nej. \nGraviditet: ja/nej/ej relevant. \nUdflåd og genital kløe: ja/nej.",
+    "Andre undersøkelser": "Urinstix: positiv/negativ.\nLeukocytter: +/++/+++/negativ.\nNitrit: positiv/negativ. \nProtein: +/++/+++/negativ.\nBlod: +/++/+++/negativ. ",
+    "Funn": "AT: ia/afvigende. ",
+    "Tiltak": "Rp. urin til D+R. Svar på e-konsultation, når dyrkning foreligger.\nOpstart af empirisk behandling TEKST/afventer D+R svar før opstart af behandling. \nNy kontakt til læge ved akut forværring eller manglende bedring efter 2-3 dage. ",
+    "Vurdering": "Obs. ukompliceret/kompliceret UVI"
   },
   "name": "urin – obs cystit (til brug i sekretariatet)"
 }
