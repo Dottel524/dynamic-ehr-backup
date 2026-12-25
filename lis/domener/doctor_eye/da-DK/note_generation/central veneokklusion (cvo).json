@@ -1,0 +1,11 @@
+{
+  "description": "CVO: konsultation. Også kaldet CUMRCVO.",
+  "macros": {
+    "Anamnese": "Sløret syn OD/OS/OU",
+    "Andre undersøkelser": "",
+    "Funn": "Spl.: Blege bulbi, reaktionsløst forkammer, ingen/begyndende/moderat/svær katarakt.\nOft.: Klart indblik. CVO på OD/OS/OU. Andet øje upåfaldende. ",
+    "Tiltak": "Henvises til TEKST.",
+    "Vurdering": "Central veneokklusion OD/OS/OU."
+  },
+  "name": "central veneokklusion (cvo)"
+}

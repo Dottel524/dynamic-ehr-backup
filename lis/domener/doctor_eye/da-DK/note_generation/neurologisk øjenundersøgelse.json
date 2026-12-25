@@ -1,0 +1,11 @@
+{
+  "description": "Neurologi: undersøgelse. Også kaldet CUNeuro.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Objektivt:\nEksterna: Naturlig\nLejring: Naturlig\nMotilitet: Naturlig\nCover-Test: Normal undersøgelse\nSynsfelt for hånd: Normale ydergrænser OU\nFarvemætning: Ser ens rød farve på begge øjne\n\nPupiller: Runde og egale, normal reaktion for direkte og indirekte lys, ingen RAPD.\n\nSpl.: Blege bulbi, reaktionsløse forhold, dybe forkamre, naturlig iris, ingen/begyndende/let/moderat/svær katarakt.\n\nOft. + OCT i mydriasis: \nPapiller: Velafgrænsede med naturlig neurobræmme.\nPapilødem: Intet\nCentrum: Upåfaldende\nKartræ: Naturligt\nPeriferie: Upåfaldende",
+    "Tiltak": "Kontrol: Ingen/(Om 00 mnd.)",
+    "Vurdering": "Normal undersøgelse."
+  },
+  "name": "neurologisk øjenundersøgelse"
+}
