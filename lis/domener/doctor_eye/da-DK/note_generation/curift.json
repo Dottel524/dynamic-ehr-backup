@@ -1,10 +1,10 @@
 {
   "description": "Nethinderift: konsultation. Også kaldet CURift.",
   "macros": {
-    "Anamnese": "Aktuelle: \nHar haft fluer/lysglimt for  øje",
+    "Anamnese": "Symptomer: Lysglimt og fluer OD/OS/OU",
     "Andre undersøkelser": "",
-    "Funn": "obj: \nspl ou: blege bulbi, klare cornea, CA dybe og reaktionsløse, pigment , alderssvarende lentes\nOft + TE i my ou: klart indblik, velafgrænsede vitale papiller, nat centra og kartræ. Rift kl. \n\nVurdering og",
-    "Tiltak": "plan: \nRift kl. o \nHenvises til Glostrup mhp. laserbehandling",
+    "Funn": "Objektivt: \nEksterna: Naturlig\nStilling: Naturlig\nLejring: Naturlig\nMotilitet: Naturlig\n \nSpl. OU: blege bulbi, klare cornea, CA dybe og reaktionsløse, pigment , alderssvarende lentes\n\nOft + TE i my ou: klart indblik, velafgrænsede vitale papiller, nat centra og kartræ. Rift kl. \n\n",
+    "Tiltak": "Rift kl. 00 OD/OS/OU\n\nHenvises til TEKST mhp. laserbehandling.",
     "Vurdering": ""
   },
   "name": "curift"

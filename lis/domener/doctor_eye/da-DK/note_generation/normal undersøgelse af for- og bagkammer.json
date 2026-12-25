@@ -1,0 +1,11 @@
+{
+  "description": "Normalt funn: undersøgelse. Også kaldet CUNormalForBag.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Objektivt: \nEksterna: Naturlig\nStilling: Naturlig\nLejring: Naturlig\nMotilitet: Naturlig\n\nSpl. OU: Blege bulbi, klare cornea, dybe og reaktionsløse forkamre, iris naturlige, intet/begyndende/let/moderat/svær katarakt.\n\nOft. + fundusfoto i mydriasis OU: Klart indblik, velafgrænsede papiller, naturligt kartræ, naturlige centra uden ødem, periferi uden patologi, huller eller rifter.",
+    "Tiltak": "Kontrol: Ingen/(Om 00 mnd).",
+    "Vurdering": "Normal undersøgelse."
+  },
+  "name": "normal undersøgelse af for- og bagkammer"
+}
