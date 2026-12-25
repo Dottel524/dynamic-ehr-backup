@@ -1,0 +1,11 @@
+{
+  "description": "ERM: kontrol. Også kaldet CUStdKtrlERM.",
+  "macros": {
+    "Anamnese": "Symptomer: Normalt/Sløret/Forvrænget syn.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OU: Blege bulbi, klare cornea, dybe og reaktionsløse forkamre, iris naturlige, ingen/begyndende/let/moderat/svær katarakt.\n\nOft. + OCT: ERM OD/OS/OU\n",
+    "Tiltak": "Ktrl. om 00 mnd.",
+    "Vurdering": "ERM OD/OS/OU. Ses an for nu."
+  },
+  "name": "erm kontrol (ses an)"
+}

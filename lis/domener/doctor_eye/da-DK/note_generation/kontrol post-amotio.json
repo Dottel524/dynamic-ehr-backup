@@ -1,0 +1,11 @@
+{
+  "description": "Amotio: kontrol. Også kaldet CUStdKtrlPostAmotioDxt.",
+  "macros": {
+    "Anamnese": "Symptomer: Ingen væsentlige gener. ",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OD/OS/OU: Tilladelig rødme, cornea klare, forkammer dybt med enkelte celler, lentes ingen/let/moderat/svær katarakt.\n\nOft. i mydriasis: Ca. 00% gas, tilliggende i væskefase.",
+    "Tiltak": "Pt. informeres om postoperativt forløb inkl. mulige komplikationer herunder blødning, infektion samt re-nethindeløsning. \n\nVi drøfter symptomer og lægekontakt.\n\nKtrl. om 00 mnd./år.",
+    "Vurdering": "Tilfredsstillende forhold. "
+  },
+  "name": "kontrol post-amotio"
+}

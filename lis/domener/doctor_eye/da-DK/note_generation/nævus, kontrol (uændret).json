@@ -1,0 +1,11 @@
+{
+  "description": "Nævus: kontrol. Også kaldet CUStdKtrlNaevus.",
+  "macros": {
+    "Anamnese": "Kontrol af nævus.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OU: Blege bulbi, klare cornea, dybe og reaktionsløse forkamre, iris naturlige, ingen/begyndende/let/moderat/svær katarakt.\n\nOft. + fundusfoto i mydriasis OU: Klart indblik, velafgrænsede papiller, naturligt kartræ, naturlige centra uden ødem, upåfaldende periferi.\n\nNævus OD/OS/OU.",
+    "Tiltak": "Ktrl. om 00 mnd/år. ",
+    "Vurdering": "Uændret nævus OD/OS/OU"
+  },
+  "name": "nævus, kontrol (uændret)"
+}
