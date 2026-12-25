@@ -1,7 +1,7 @@
 {
   "description": "Patienten er informeret om hyppigste og alvorlige bivirkninger og samtykker til behandling. Også kaldet informeret samtykke, bivirkningsinformation.",
   "macros": {
-    "Anamnese": "Pt er informeret om hyppigste og alvorlige bivirkninger og samtykker til behandling",
+    "Anamnese": "Pt. er informeret om hyppigste og alvorlige bivirkninger og samtykker til behandling",
     "Andre undersøkelser": "",
     "Funn": "",
     "Tiltak": "",
