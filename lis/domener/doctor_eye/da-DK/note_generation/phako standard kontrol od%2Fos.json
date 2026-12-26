@@ -1,0 +1,11 @@
+{
+  "description": "Phako: kontrol. Også kaldet custdktrphako.",
+  "macros": {
+    "Anamnese": "Ktrl. efter phako OD/OS/OU.\nSubjektivt: Bedring af syn.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl: Blege bulbi, klare corneae, dybe og reaktionsløse forkamre, iris naturlige, IOL in situ.\nOft.: Klart indblik, velafgrænsede papiller, tilliggende nethinde.",
+    "Tiltak": "Ktrl: Ingen/(00 mnd)\n\nPt. kontakter akut ved smerter, tiltagende rødme eller synsnedsættelse.",
+    "Vurdering": "Rolige forhold efter phako op."
+  },
+  "name": "phako standard kontrol od/os"
+}
