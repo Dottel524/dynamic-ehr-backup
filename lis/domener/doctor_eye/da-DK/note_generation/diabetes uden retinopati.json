@@ -1,11 +1,11 @@
 {
   "description": "Diabetes: kontrol. Også kaldet CUDiabIngenRetinopati.",
   "macros": {
-    "Anamnese": "Ny pt. \n\nHar fået konstateret diabetes type 00",
-    "Andre undersøkelser": "",
+    "Anamnese": "Diabetes type 00.\nSymptomer: Ingen. ",
+    "Andre undersøkelser": "HbA1c: 00 mmol/mol",
     "Funn": "Objektivt: Blege bulbi, klare cornea, naturlig iris uden NVI, alderssvarende linser.\n\nOft., FF og OCT OU i mydriasis: Klart indblik, velafgrænsede papiller, naturligt kartræ, periferi tilliggende. Ingen NVD, NVE eller CME. ",
     "Tiltak": "Ktrl. om 2 år",
     "Vurdering": "Ingen diabetisk retinpati eller makulopati. "
   },
-  "name": "diabetes uden retinopati (ny patient)"
+  "name": "diabetes uden retinopati"
 }

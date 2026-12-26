@@ -1,0 +1,11 @@
+{
+  "description": "Konjunktivit: konsultation. Også kaldet CUStdUspecKonj.",
+  "macros": {
+    "Anamnese": "Symptomer: Rødme og irritation OD/OS/OU\nVarighed: 00 uger\nI bedring: Ja/Nej\nTidligere: Okulært rask.",
+    "Andre undersøkelser": "",
+    "Funn": "Eksterna: Naturlig\nStilling: Naturlig\nLejring: Naturlig\nMotilitet: Naturlig\n\nSpl.: Ingen blepharitis, konjunktival hyperæmi OD/OS/OU, klare cornea uden infiltrater, dybe og reaktionsløse forkamre.\n\nOft. i mydriasis: Klart indblik, velafgrænsede papiller, naturlige centra. ",
+    "Tiltak": "Kan komme igen ved behov. ",
+    "Vurdering": "Uspecifikke gener. Forsøger kort beh. med TEKST 00 x dgl. i 00 dage"
+  },
+  "name": "uspecifik konjunktivitis, konsultation."
+}

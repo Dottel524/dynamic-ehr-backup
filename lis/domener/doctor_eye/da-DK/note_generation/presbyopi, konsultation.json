@@ -1,0 +1,11 @@
+{
+  "description": "Presbyopi: konsultation. Også kaldet CUStdPresby.",
+  "macros": {
+    "Anamnese": "Symptomer: Godt syn på lang afstand, mindre godt syn tættere på.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OU: Blege bulbi, klare cornea, dybe og reaktionsløse forkamre, iris naturlige, ingen/begyndende/let/moderat/svær katarakt.\n\nOft. i mydriasis: Klart indblik, velafgrænsede papiller, naturlige centra.",
+    "Tiltak": "Ktrl. ved behov.",
+    "Vurdering": "Presbyopi. God visus. Normal øjenundersøgelse. Beroliges og rådgives om brillebrug mm. "
+  },
+  "name": "presbyopi, konsultation"
+}
