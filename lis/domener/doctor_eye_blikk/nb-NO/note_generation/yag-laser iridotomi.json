@@ -9,7 +9,7 @@
     "Lab": "I dråpeanestesi gjøres YAG-laseriridotomi oppad OD/OS.  00 mJ x 00 Burst 00, får en liten åpning. Ukomplisert. ",
     "Prosedyre": "CXX99 Annen øyeundersøkelse\nCHC05 Laseriridotomi\nCXDP00 Fotografisk opptak av øyets ytre deler",
     "Takst": "3ad, 4b1, 4e, 400, 407, las, 404a*2, 405a*2",
-    "Vurdering": "YAG-laseriridotomi oppad høyre/venstre øye. Liten åpning. Kontroll om 00 mnd med tomografi fremre segment."
+    "Vurdering": "Ukomplisert YAG-laseriridotomi oppad høyre/venstre øye. Liten åpning. Kontroll om 00 mnd med tomografi fremre segment."
   },
   "name": "yag-laser iridotomi"
 }
