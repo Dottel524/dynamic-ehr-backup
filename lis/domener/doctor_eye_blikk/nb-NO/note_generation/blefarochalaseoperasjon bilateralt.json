@@ -1,7 +1,7 @@
 {
   "description": "Blefarochalaseoperasjon bilat (diagnose: løs hud på øyelokk). Med standardtekst for anamnese, vurdering, andre us. Også kalt blefarochalaseoperasjon bilat, slapphud, overskuddshud øvre øyelokk, øyelokksoperasjon.",
   "macros": {
-    "Anamnese": "Kommer til planlagt blefarochalaseoperasjon begge øvre øyelokk.",
+    "Anamnese": "Kommer til planlagt blefarochalaseoperasjon begge øvre øyelokk. Plaget med tyngsfølelse samt oppadrettet synskygge grunnet hengende øyelokkshud",
     "Andre undersøkelser": "I lokalanestesi: Operatio pro blefarochalasis palp sup bilateralt. Fjerner noe fett bilateralt. Prolene 6-0 fortløpende, tape over suturene. Ukomplisert.",
     "Andre us": "",
     "Diagnose": "H02.3 Løs hud på øyelokk",
