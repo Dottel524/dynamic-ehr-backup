@@ -3,7 +3,7 @@
   "macros": {
     "Anamnese": "Ændret udflåd. \n\nDebut og varighed: TEKST.\nUdflåd (farve og konsistens): TEKST.\nLugt: ja/nej \nAndre symptomer (kløe, svie, dysuri, blødningsforstyrrelser, nedre mavesmerter): TEKST.\nPrævention: TEKST.\nNy partner / risiko for STI: ja/nej.\nGraviditetsmulighed: ja/nej ",
     "Andre undersøkelser": "",
-    "Funn": "GU: VVP nat. \nFluor: gråhvidt homogent/hytteostlignende karakter. \nU",
+    "Funn": "GU: VVP nat. \nGråhvidt homogent flour: ja/nej.\nHytteostlignende udflåd: ja/nej. \nMuko\nBlødning: ja/nej.",
     "Tiltak": "",
     "Vurdering": ""
   },
