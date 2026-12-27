@@ -1,11 +1,11 @@
 {
   "description": "Fjernelse af Nexplanon (p-stav) fra overarmen under sterile forhold med xylocain og adrenalin, evt. sutur og information. Også kaldet fjernelse af p-stav, præventionsimplantat.",
   "macros": {
-    "Anamnese": "Under sterile forhold og i dække af xylocain + adrenalin fjernes ukompliceret nexplanon fra ve. overarm.\n2 sutur prolene 4-0.\ninformation om kontakt ved tegn på infektion.\nsuturfjernelse om 1 uge.\nTid til ny nexplanon om 1 md. kondom indtil da.",
+    "Anamnese": "Fjernelse af p-stav (Nexplanon).\nSide: Højre/venstre overarm.\nCAVE: Ingen kendte. \n\nInformeret om proceduren samt risici (hæmatom, lokal infektion, arvæv og lille risiko for nerveskade). \nInformeret om ophør af præventiv effekt straks efter fjernelse (hvis ikke ny p-stav anlægges). ",
     "Andre undersøkelser": "",
-    "Funn": "",
-    "Tiltak": "",
-    "Vurdering": ""
+    "Funn": "P-staven palperes tydeligt subdermalt på højre/venstre overarm før indgreb: ja/nej ",
+    "Tiltak": "Distale ende af p-staven lokaliseres og markeres. Hud desinficeres og lokalbedøves med 000 mL lidocain 10 mg/mL med/uden adrenalin (injiceret under distale ende).\nDer foretages en ca. 2 mm longitudinel incision svt. distale ende.\nP-staven skubbes frem, fattes med pean og udtages i sin helhed.\n\nKontrolleret at p-staven er fjernet hel (måler 4 cm): ja/nej.\nPåsættes steristrips, plaster og trykforbinding.\n\nNy prævention: TEKST. \nInformeret om fjernelse af trykforbinding efter 24 timer og plaster efter 3-5 dage.\nVarslet om ny kontakt ved tegn på lokal infektion eller vedvarende føleforstyrrelser eller smerter i armen",
+    "Vurdering": "Samtykker til fjernelse."
   },
   "name": "nexplanon fjernelse"
 }

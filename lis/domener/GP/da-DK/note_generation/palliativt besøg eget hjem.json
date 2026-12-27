@@ -1,11 +1,11 @@
 {
   "description": "Sygebesøg ved palliation i patientens eget hjem: sygehistorie, behandling, ønske om dødssted, funktionsniveau, hjælpemidler, bolig, netværk, økonomi, religion, smerter, kvalme, tarmfunktion og terminaltilskud. Også kaldet palliativ indsats, terminal pleje, hjemmebesøg.",
   "macros": {
-    "Anamnese": "Sygebesøg palliation\n\nSygehistorie: TEKST\n",
+    "Anamnese": "Sygebesøg palliation\n\nDeltagere (patient, pårørende, hjemmesygeplejerske): TEKST.\nAktuel fase: Tidlig palliativ/sen palliativ/terminal fase.\nGrundsygdom og aktuel status: TEKST.\n\nSymptomscreening: \n- Smerter: ja/nej. \n- Dyspnø. hoste, sekretraslen: ja/nej.\n- Kvalme, opkastning, mundtørhed. mundsvamp: ja/nej.\n- Obstipation, diarré, vandladningsgener: ja/nej.\n- Træthed, appetitløshed, vægttab: ja/nej.\n- Angst, uro, søvnbesvær, tegn på delirium: ja/nej.\n- Pårørendes trivsel og behov for støtte eller plejeorlov: TEKST.\n\nØnsket pleje- og dødssted: eget hjem/hospice/aflastning/uafklaret.\nIndlæggelse ved akut forværring: ja/nej.\nFravalg af genoplivning ved hjertestop: ja/nej jvf. patientens ønske/lægefagligt vurdering. ",
     "Andre undersøkelser": "",
-    "Funn": "",
-    "Tiltak": "Behandling: TEKST\n\nHvor vil pt gerne dø henne: TEKST\n\nAktuel problemstilling: TEKST\n\nFunktionsniveau: TEKST\n\nHjælpemidler: TEKST\n\nBoligsituation: TEKST\n\nNetværk: TEKST\n\nØkonomisk situation: TEKST\n\nReligion\n\nSmerter: TEKST\n\nKvalme: TEKST\n\nTarmfunktion: TEKST\n\nTerminaltilskud ansøgt: ja",
-    "Vurdering": ""
+    "Funn": "AT: VKO/træt/somnolent/konfus.\nErnærings- og hydreringstilstand: TEKST.",
+    "Tiltak": "Plan og medicinjusteringer: TEKST.\nKorrespondance til hjemmesygepleje eller næste kontakt: TEKST.",
+    "Vurdering": "Medicingennemgang og seponering af uhensigtsmæssig forebyggende medicin: ja/nej (FMK ajourført).\nTerminaltilskud ansøgt: ja/nej.\nTerminalerklæring udfyldt til kommunen: ja/nej.\nTryghedskasse: ja/nej.\nHenvisning til specialiseret palliativt team eller hospice: ja/nej.\n"
   },
   "name": "palliativt besøg eget hjem"
 }

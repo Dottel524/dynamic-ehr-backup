@@ -1,11 +1,11 @@
 {
   "description": "Anlæggelse af spiral (hormon- eller kobberspiral): urin-hCG, CT-test, sterilt og ukompliceret oplæg i kavitet (cm), blødning, information om bivirkninger og kontrol. Også kaldet IUD, hormonspiral, Kyleena, Mirena, kobberspiral.",
   "macros": {
-    "Anamnese": "Anlæggelse af spiral: Mirena/Jaydess/Kyleena/kobberspiral. \nUrin Hcg\nCT test - svar på mail\nAnlægges ukompliceret med steril teknik i 00 cm dyb kavitet.\nBlødning: TEKST\n\nInfo om kontakt ved feber fortsat blødning og vedvarende smerter uden effekt af panodil og ipren og at der kan forekomme pletblødning den første uges tid efter oplægning af spiralen. I denne periode frarådes samleje, brug af tampon samt karbad og badning i svømmehal\nInden oplægning informeret om bivirkninger, risiko for infektion blødning og meget lille risiko for perforation. Frarådes brug af menstruationskop\nKommer om 3 mdr til kontrol\n \nPt. er informeret om risiko for infektion, ",
+    "Anamnese": "Anlæggelse af spiral: Mirena/Jaydess/Kyleena/kobberspiral. \nTaget Panodil og Ipren forud for anlæggelse: ja/nej.\n\nInformation og samtykke:\nInformeret om proceduren, virkning samt risici (infektion, blødning, udstødelse og risiko for perforation) og ændret blødningsmønster.\nSamtykker til GU og spiraloplægning. \n\nForud for anlæggelse:\nNegativ graviditetstest: ja/nej. \nNegativ podning for klamydia og gonoré: ja/nej.\n\n",
     "Andre undersøkelser": "",
-    "Funn": "",
-    "Tiltak": "",
-    "Vurdering": ""
+    "Funn": "GU: VVP: nat. Der gribes om forreste portiolæbe med klotang. Cervix aftørres. \nLivmoderhulen udmåles til 000 cm. Dybdemarkør justeres. Udløsningsmekanisme kontrolleres. Spiralen opføres og udløses. Snorene klippes ca. 2-3 cm uden for orificium.",
+    "Tiltak": "Informeres vedr. menstruationslignende smerter og brug af håndkøbsanalgetika samt evt. kontrol af spiralsnorene efter 3 måneder.\n\nVarslet om ny kontakt ved feber, tiltagende nedre mavesmerter eller ildelugtende udflåd. ",
+    "Vurdering": "Spiralfjernelse om 000 år. \n"
   },
   "name": "spiral – anlæggelse"
 }

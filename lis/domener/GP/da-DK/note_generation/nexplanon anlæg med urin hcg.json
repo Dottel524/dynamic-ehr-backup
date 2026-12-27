@@ -1,11 +1,11 @@
 {
   "description": "Anlæggelse af Nexplanon (p-stav) efter urin-hCG: information og samtykke, lokalbedøvelse med xylocain og adrenalin i ikke-dominante overarm, information om hæmatom og infektion. Også kaldet p-stav, prævention, implantat, Implanon.",
   "macros": {
-    "Anamnese": "Informeret om og ønsker nexplanon. lægges ukompliceret i ikke dominante overarm efter LA med xylocain+adrenalin\ninfo om hæmatom/infektion. kontakt hertil i tilfælde heraf.\n\nUrin Hcg\nNexplanon LOT: TEKST skiftes om 3 år\nPt er informeret om hyppigste og alvorlige bivirkninger og samtykker til behandling",
+    "Anamnese": "Anlæggelse af p-stav (Nexplanon).\nSide: højre/venstre overarm (ikke-dominante arm).\nCAVE: Ingen kendte.\n\nInformation og samtykke:\nInformeret om proceduren, virkning samt risici (hæmatom, lokal infektion, arvæv, sjælden risiko for dyb placering eller migration) og ændret blødningsmønster.\n\nForud for anlæggelse:\nNegativ graviditetstest / udelukket graviditet: ja/nej.",
     "Andre undersøkelser": "",
     "Funn": "",
-    "Tiltak": "",
-    "Vurdering": ""
+    "Tiltak": "Indstikssted markeres på medialsiden af overarmen (8-10 cm proksimalt for mediale epikondyl, 3-5 cm posteriort for sulcus bicipitalis).\nHud desinficeres og lokalbedøves med 000 mL lidocain 10 mg/mL med/uden adrenalin.\n\nP-staven anlægges subdermalt under synets vejledning uden komplikationer.\nStaven palperes tydeligt subdermalt efter anlæggelse: ja/nej.\nPåsættes steristrips, plaster og trykforbinding.\n\nSkal skiftes/fjernes om 3 år. Udlevering af patientkort.\nInformeret om fjernelse af trykforbinding efter 24 timer og plaster efter 3-5 dage, samt evt. brug af supplerende prævention de første 7 dage (hvis anlagt uden for dag 1-5 i cyklus).\n\nVarslet om ny kontakt ved tegn på lokal infektion, føleforstyrrelser eller smerter i armen eller hvis p-staven ikke længere kan palperes.\n",
+    "Vurdering": "Samtykker til anlæggelse."
   },
   "name": "nexplanon anlæg med urin hcg"
 }
