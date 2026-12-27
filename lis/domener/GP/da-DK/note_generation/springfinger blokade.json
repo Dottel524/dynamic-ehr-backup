@@ -1,11 +1,11 @@
 {
   "description": "Patient med springfinger (triggerfinger): symptomer, objektiv undersøgelse og blokade med steroid. Også kaldet fingerlåsning, senekneb, tendovaginitis, steroidinjektion i fingeren.",
   "macros": {
-    "Anamnese": "Springfinger\nSymptomer",
+    "Anamnese": "Springfinger på 000 finger på højre/venstre hånd. \n\nDebut og varighed: TEKST.\nBelastning eller traume: TEKST.\nKlik eller aflåsning ved fleksion eller ekstension: ja/nej.\nCAVE: ingen kendte. ",
     "Andre undersøkelser": "",
-    "Funn": "Obj\nSpringfinger demonstreres af patient\nØmhed over caput metacarpi og A1 pulley ved palpation.\nEfter afspritning anlægges blokade med steroid og lidokain i vinkel på 45 grader i niveau med den proksimale bøjefure, uden modstand og med sikker afstand til senen.\n\nForbindes med plaster og patienten anbefales at holde hånden i ro resten af dagen.\n\nInfo om mulige bivirkninger med  lokal irritation, misfarvning og let indtrækning af huden.\nInfo om tegn til infektion.\nIgen vmb",
-    "Tiltak": "",
-    "Vurdering": ""
+    "Funn": "Inspektion (hævelse, fejlstilling, strækkedefekt): ja/nej.\nPalpation: ømhed og udfyldning svt. A1-pulley i håndfladen: ja/nej.\nFunktion (aflåsning): ja/nej.\nNeurovaskulære forhold: ia/afvigende.",
+    "Tiltak": "Efter afspritning anlægges blokade med TEKST i vinkel på 45 grader i niveau med den proksimale bøjefure, uden modstand og med sikker afstand til senen.\n\nForbindes med plaster og patienten anbefales at holde hånden i ro resten af dagen.\n\nInformeret om effekt inden for 1-4 uger samt mulige bivirkninger. Infektionsvarslet og anbefalet ny kontakt ved manglende effekt efter 4-6 uger.",
+    "Vurdering": "Springfinger svt. 000 finger på højre/venstre hånd. \nSamtykker til anlæggelse af blokade. "
   },
   "name": "springfinger blokade"
 }
