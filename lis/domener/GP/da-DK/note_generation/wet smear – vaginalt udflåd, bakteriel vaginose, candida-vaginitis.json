@@ -1,11 +1,11 @@
 {
   "description": "Patient med vaginalt udflåd: farve, konsistens, lugt, varighed, prævention, gynækologisk undersøgelse, wetsmear (leukocytter, clue-celler, svampe) og evt. CT-prøve. Også kaldet udflåd, bakteriel vaginose, svamp, candida, vaginitis.",
   "macros": {
-    "Anamnese": "Ændret udflåd. \n\nDebut og varighed: TEKST.\nUdflåd (farve og konsistens): TEKST.\nLugt: ja/nej \nAndre symptomer (kløe, svie, dysuri, blødningsforstyrrelser, nedre mavesmerter): TEKST.\nPrævention: TEKST.\nNy partner / risiko for STI: ja/nej.\nGraviditetsmulighed: ja/nej ",
-    "Andre undersøkelser": "",
-    "Funn": "GU: VVP nat. \nGråhvidt homogent flour: ja/nej.\nHytteostlignende udflåd: ja/nej. \nMuko\nBlødning: ja/nej.",
-    "Tiltak": "",
-    "Vurdering": ""
+    "Anamnese": "Ændret udflåd. \n\nDebut og varighed: TEKST.\nUdflåd (farve og konsistens): TEKST.\nLugt: ja/nej.\nAndre symptomer (kløe, svie, dysuri, blødningsforstyrrelser, nedre mavesmerter): TEKST.\nPrævention: TEKST.\nNy partner / risiko for STI: ja/nej.\nGraviditetsmulighed: ja/nej.\nSamtykker til GU: ja/nej. ",
+    "Andre undersøkelser": "Podning for klamydia og gonorre: ja/nej. ",
+    "Funn": "GU: VVP naturlig/afvigende. \nGråhvidt homogent fluor: ja/nej.\npH > 4,5: ja/nej.\nSnifftest: positiv/negativ.\nHytteostlignende udflåd: ja/nej. \nMukopurulent sekret: ja/nej.\nBlødning: ja/nej.\nPalpation og udfyldninger: ia/afvigende. \nRokkeømhed: ia/afvigende. ",
+    "Tiltak": "Der gøres følgende: \nTEKST. \nInformeret om forløb, bivirkninger og samtykker. Ved manglende bedring, feber eller nedre mavesmerter bør pt. tage ny kontakt. ",
+    "Vurdering": "Bakteriel vaginose/candidavaginitis/cervicitis. "
   },
   "name": "wet smear – vaginalt udflåd, bakteriel vaginose, candida-vaginitis"
 }

@@ -1,11 +1,11 @@
 {
   "description": "Objektiv undersøgelse ved ankeldistorsion: hævelse, bevægelighed, skuffeløshed, ømhed af proksimale fibula, squeezetest, Ottawa ankle rules og vurdering. Også kaldet forstuvet ankel, vrikket fod, ankelskade.",
   "macros": {
-    "Anamnese": "",
+    "Anamnese": "Højre/Venstre ankelsmerter.\n\nTidspunkt for traume: TEKST.\nTraumemekanisme (inversion, eversion/rotation, andet): TEKST.\nStøttefunktion lige efter traumet (kunne gå 4 skridt): ja/nej.\nHævelse og misfarvning: ja/nej.\nTidligere ankelskader og instabilitet: ia/afvigende.",
     "Andre undersøkelser": "",
-    "Funn": "TEKST ankel med hævelse sv til TEKST.\nFri bevægelighed, ingen skuffeløshed.\nIngen ømhed af proximale fibula, squeezetest negativ. Ingen direkte/indirekte ømhed sv til laterale/mediale malleol.\nIngen direkte/indirekte ømhed sv til 5. metatars og os naviculare\n\nIngen mistanke om fraktur.\n\nRåd POLICE, forbinding og øvelser via sportnetdoc.dk/patienthåndbogen øvelser.\nIgen ved vedvarende gener\n\nVideovejledt træning på: TEKST\nhttps://www.sundhed.dk/borger/patienthaandbogen/knogler-muskler-og-led/oevelsesfilm/\n\nhttps://www.hvidovrehospital.dk/afdelinger-og-klinikker/Akutmodtagelsen/undersoegelse-og-behandling/Sider/Genoptraening-efter-forstuvet-ankel.aspx",
-    "Tiltak": "",
-    "Vurdering": ""
+    "Funn": "Inspektion (hæmatom, hævelse, fejlstilling, sår): ia/afvigende.\nStøttefunktion (4 skridt uden hjælp): ja/nej.\nBevægelighed og stabilitet: TEKST.\nPalpationsømhed:\n- Bagkant eller spids af laterale malleol (distale 6 cm): ja/nej.\n- Bagkant eller spids af mediale malleol (distale 6 cm): ja/nej.\n- Basis af 5. metatarsal: ja/nej.\n- Os naviculare: ja/nej.\nHøj fibulaømhed: ja/nej.\nNeurovaskulære forhold: ia/afvigende. ",
+    "Tiltak": "Opfordrer pt. til RICE-principper, evt. støttebind, smertestillende i håndkøb, tidlig mobilisering efter smertegrænse. \n\nVed manglende bedring efter 1-2 uger, fortsat manglende støttefunktion eller tiltagende hævelse eller smerter bør pt. tage ny kontakt. ",
+    "Vurdering": "Indikation for røntgenbillede af højre/venstre ankel: ja/nej.\nKonklusion: TEKST. "
   },
   "name": "objektiv undersøgelse – ankel, distorsion"
 }

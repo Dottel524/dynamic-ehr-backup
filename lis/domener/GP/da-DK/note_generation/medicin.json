@@ -1,10 +1,10 @@
 {
   "description": "Fornyet medicin; passer med udleveringsinterval. Også kaldet receptfornyelse, medicinfornyelse.",
   "macros": {
-    "Anamnese": "Fornyet medicin. Passer med udleveringsinterval.",
+    "Anamnese": "Receptfornyelse.\n\nPræparat(er): TEKST.\nPasser med udleveringsinterval: ja/nej.\nUændret tilstand, ingen nye bivirkninger: ja/nej.\nJævnlig årskontrol: ja/nej (ved nej: udskrevet mindste pakning og opfordret til tidsbestilling).",
     "Andre undersøkelser": "",
     "Funn": "",
-    "Tiltak": "",
+    "Tiltak": "FMK ajourført. ",
     "Vurdering": ""
   },
   "name": "medicin"

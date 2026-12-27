@@ -1,11 +1,11 @@
 {
   "description": "Resultat af lungefunktionsundersøgelse: FVC, FEV1 og FEV1/FVC før og efter reversibilitetstest med stigning i procent. Også kaldet spirometri, lungefunktionsmåling, reversibilitet.",
   "macros": {
-    "Anamnese": "FVC: 0,0 ( 00 - 00 ) %\nFEV1: 0,0 ( 00 - 00 ) %\nFEV1/FVC: 0,0\nPost\nFVC: 0,0 ( 00 - 00 ) % - stigning på 00 %\nFEV1: 0,0 ( 00 - 00 ) % - stigning på 00 %\nFEV1/FVC: 0,0\n\nEvt tidligere LUFU: TEKST",
+    "Anamnese": "Indikation: diagnostik/kontrol/præoperativt. \nPause med bronkodilator: ja/nej.\nTeknik og kooperation: god/suboptimalt. ",
     "Andre undersøkelser": "",
-    "Funn": "",
+    "Funn": "Præ-bronkodilatator:\nFVC: 0,00 L (00 % af forv.)\nFEV1: 0,00 L (00 % af forv.)\nFEV1/FVC: 0,00\n\nPost-bronkodilatator (præparat og dosis): TEKST.\nFVC: 0,00 L (00 % af forv.) – ændring: +000 mL (+00 %)\nFEV1: 0,00 L (00 % af forv.) – ændring: +000 mL (+00 %)\nFEV1/FVC: 0,00. \n\nObs. signifikant reversibilitet ≥ 12 % og ≥ 200 mL: ja/nej.",
     "Tiltak": "",
-    "Vurdering": ""
+    "Vurdering": "Normal/restriktivt/obstruktivt mønster."
   },
   "name": "lungefunktion"
 }
