@@ -1,11 +1,11 @@
 {
   "description": "Vortebehandling hos sygeplejerske: placering, antal behandlinger i konsultationen, hård hud fjernes, kryobehandling 6x6 sek per vorte og ny tid om en uge. Også kaldet fryse vorter, kryoterapi, plantarvorter, virusvorter.",
   "macros": {
-    "Anamnese": "Behandling for vorte - placering: TEKST\nAntal behandlinger i kons: TEKST\nHård hud fjernes. Cryo 6x6 sek/vorte.\nIgen om en uge\nOpfordres til hjemmebehandling: fjernelse af hård hud x 2 - behandling efter indlægsseddel.",
+    "Anamnese": "Vortebehandling\n\nDebut: TEKST.\nSymptomer: TEKST. \nLokalisation og antal: TEKST. \nTidligere behandling: TEKST.",
     "Andre undersøkelser": "",
-    "Funn": "",
-    "Tiltak": "",
-    "Vurdering": ""
+    "Funn": "Verruca vulgaris svt. TEKST. ",
+    "Tiltak": "Samtykker til behandling. \nFjernelse af hyperkeratotisk hud: ja/nej.\nSekventiel kryoterapi: ja/nej. \n\nOpfordret til kontinuerlig hjemmebehandling (beskæring og lokalbehandling) og informeret om forløb og bivirkninger. \nBehov for ny vurdering og behandling: ja/nej. \nInfektionsvarslet. ",
+    "Vurdering": "Verruca vulgaris svt. TEKST. "
   },
   "name": "vortebehandling – sygeplejerske"
 }

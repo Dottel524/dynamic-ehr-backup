@@ -1,11 +1,11 @@
 {
   "description": "Patient med ondt i halsen og mistanke om tonsillit: symptomer, objektiv undersøgelse (rødme, belægning, glandler), Centor-kriterier, strep A-test, diagnose streptokoktonsillit og behandling med penicillin. Også kaldet halsbetændelse, angina, mandelbetændelse.",
   "macros": {
-    "Anamnese": "Symptom: TEKST",
-    "Andre undersøkelser": "",
-    "Funn": "Objektivt: AT god.  ingen trismus. c.oris: Rødme og hævelse af tonsil , med hvidlig belægning. Uvula midtstillet, ingen sideforskel. ømme glandler på halsen\nAntal Centor kriterier opfyldt: TEKST\nStrep. A: positiv",
-    "Tiltak": "P: TEKST rp: primcillin 800 mg x 4 i 5 dage\nInformeret om bivirkninger og samtykker, ivmf. om 2-3 dage.",
-    "Vurdering": "V: streptokoktonsillit"
+    "Anamnese": "Halssmerter gennem 000 dage.  Synkesmerter, men upåvirket væskeindtag: ja/nej. \nAndre symptomer: TEKST. \nCAVE: TEKST. \n\nCentorkriterier: \nFeber over 38° C: ja/nej.\nTonsilbelægninger: ja/nej. \nAngulær lymfadenit: ja/nej\nFravær af hoste: ja/nej",
+    "Andre undersøkelser": "Strep A: positiv/negativ. ",
+    "Funn": "AT (upåvirket, fri respiration): ia/afvigende.\nCavum oris: tonsiller med/uden rødme, hævelse eller belægninger. Ingen peritonsillær asymmetri. Ingen trismus.\nSt. c: ia\nSt. p: ia/afvigende. \nLymfeadenopati: ia/afvigende. ",
+    "Tiltak": "Rp. Primcillin 800 mg x 4 dagligt i 5 dage\nInformeret om bivirkninger og samtykker. Rådet om rigeligt væske og smertestillende i håndkøb ved behov. Ved akut forværring eller manglende bedring i løbet af 2-3 dage bør pt. tage ny kontakt.",
+    "Vurdering": "Streptokoktonsillit."
   },
   "name": "tonsillit"
 }
