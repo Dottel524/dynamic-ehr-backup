@@ -1,0 +1,11 @@
+{
+  "description": "Phako: kontrol. Også kaldet efter grå stær op bilat.",
+  "macros": {
+    "Anamnese": "Kontrol efter kataraktoperation OD/OS/OU.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OD/OS/OU i mydriasis: Reaktionsløs pseudofaki, ingen iritis, IOL på plads.\nFF + OCT i mydriasis OD/OS/OU: Naturlige papiller, kar og centra.",
+    "Tiltak": "(Ingen kontrol)/(Ktrl. om 00 mnd.)",
+    "Vurdering": "Reaktionsløs pseudofaki."
+  },
+  "name": "kontrol efter grå stær"
+}

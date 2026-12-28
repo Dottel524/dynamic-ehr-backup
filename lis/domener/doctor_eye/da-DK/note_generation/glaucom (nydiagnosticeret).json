@@ -1,0 +1,11 @@
+{
+  "description": "Glaukom: konsultation. Også kaldet glaucom ny.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Diskuterer behandling, bivirkninger, risici samt konsekvenser af at undlade behandling.\nPt. accepterer, at vi begynder behandling.\nRp. Øjendråber TEKST  00 dråber 00 gange dgl.\nRp. tenskontrol om 00 uger.",
+    "Vurdering": "Glaucoma simplex OD/OS/OU.\nDer er indikation for behandling. Ingen kontraindikationer for prostaglandinanaloger.\n\nJf. Sundhedsstyrelsens retningslinjer er pt. informeret om, at sygdommen indebærer en risiko for udvikling af kikkertsyn og varig synsskade. Jeg har understreget, at førstnævnte er yderst sjælden, når behandling og opfølgende kontroller overholdes. Behandlingen er medicinsk og eventuelt laserbehandling eller operation. Behandlingen er livslang, og effekten skal følges af øjenlæge med som minimum måling af trykket i øjet og synsfeltundersøgelse.\n\nHer på klinikken vil pt. yderligere blive fulgt med undersøgelse af synsnerven, foto af nethinden og OCT (optisk kohærenstomografi)."
+  },
+  "name": "glaucom (nydiagnosticeret)"
+}

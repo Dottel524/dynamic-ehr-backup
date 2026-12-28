@@ -1,0 +1,11 @@
+{
+  "description": "Øjenbryn: konsultation. Også kaldet Eyebrow ptose.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Externa: Brow ptose OD/OS/OU.\nSupercilier: Et bryns bredde under knoglekanten.\nDermatochalasis: Ingen/Let/Moderat/Svær.\nMRD (til lågrand/nedhængende hud): > 3 mm.",
+    "Tiltak": "Pt. informeres om, at operationen må foretages i privat regi for egen regning.",
+    "Vurdering": "Pt. opfylder således ikke kriterierne for brynoperation i offentligt regi.\nEndoskopisk brow lift hos plastikkirurg vil for denne pt. være den bedste løsning."
+  },
+  "name": "eyebrow ptose (opfylder ikke krav til offentlig op)"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Efterstær: konsultation. Også kaldet efterstær.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Pt. informeres om, at der er efterstær.\nEfterstær forklares, og pt. medgives pjece.\nPt. oplyses om, at efterstæren kan fjernes med laser.\nPt. vil få dryppet øjet med pupiludvidende dråber, og efter ca. 20 min. kan indgrebet foretages.\nIndgrebet foregår i lokalbedøvelse med øjendråber.\nDer er en lille risiko for nethindeløsning.\nPt. har givet samtykke til, at indgrebet må foretages.\nPt. får tid til YAG-membranektomi OD/OS/OU (fjernelse af efterstæren).",
+    "Vurdering": ""
+  },
+  "name": "efterstær udvidet information om yag-op."
+}
