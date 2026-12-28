@@ -4,8 +4,8 @@
     "Anamnese": "",
     "Andre undersøkelser": "",
     "Funn": "",
-    "Tiltak": "Pt informeres om, at han hun har grå stær\nFår udleveret piece om grå stær\nSynet kan bedres til 1.0 med briller\nOpfylder synskrav til kørekort også uden briller, men briller tilrådes alligevel.\nI første omgang Observatio, der er ikke indikation for operation endnu.\nKontrol",
-    "Vurdering": ""
+    "Tiltak": "Pt. informeres om grå stær og får udleveret pjece.\n\nSyn kan bedres med briller: Ja/Nej\nBriller tilrådes: Ja/Nej\nKørekort: Synskrav opfyldt/(ikke opfyldt) med/uden briller.\n\nI første omgang observation og ktrl. om 00 mdr.",
+    "Vurdering": "Grå stær OD/OS/OU.\nDer er ikke indikation for operation endnu."
   },
   "name": "grå stær"
 }

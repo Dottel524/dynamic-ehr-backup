@@ -1,9 +1,9 @@
 {
-  "description": "Glaukom: undersøgelse. Også kaldet CUStdScreenGlau.",
+  "description": "Glaukomscreening, screening for grøn stær, grøn stær-kontrol, glaukomkontrol, glaukomundersøgelse, trykmåling, synsfeltsundersøgelse, OCT af synsnerven, øjenbundsundersøgelse, familiær disposition for grøn stær",
   "macros": {
     "Anamnese": "Screening for grøn stær pga. familiær disposition.\nTidligere oftalmologisk: TEKST\nSymptomer: TEKST",
     "Andre undersøkelser": "",
-    "Funn": "Spl. OU: Blege bulbi, klare cornea, dybe og reaktionsløse forkamre, iris naturlige, ingen/begyndende/let/moderat/svær katarakt.\n\nOft. + fundusfoto i mydriasis OU: Klart indblik, velafgrænsede papiller, naturligt kartræ, naturlige centra uden ødem, periferi uden patologi, huller eller rifter.\n\nAuto-perimetri: valid, ingen forandringer",
+    "Funn": "Spl. OU: Blege bulbi, klare corneae, dybe og reaktionsløse forkamre, naturlig iris, ingen/begyndende/let/moderat/svær katarakt.\nOft. + fundusfoto i mydriasis OU: Klart indblik, velafgrænsede papiller, naturligt kartræ, naturlige centra uden ødem, periferi tilliggende uden patologi, huller eller rifter.\nOCT OU: Naturligt nervefiberlag (RNFL) og ganglioncellelag (GCL).\nComputerperimetri OU: Valid, normal undersøgelse.",
     "Tiltak": "Ktrl. om 1 år.",
     "Vurdering": "Ingen tegn til grøn stær."
   },
