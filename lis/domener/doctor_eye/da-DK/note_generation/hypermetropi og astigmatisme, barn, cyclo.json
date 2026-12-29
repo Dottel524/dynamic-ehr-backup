@@ -1,0 +1,11 @@
+{
+  "description": "Hypermetropi: undersøgelse. Også kaldet hypermetropi målt i cyclo.",
+  "macros": {
+    "Anamnese": "Barn kommer med forælder. Undersøges i cycloplegi. ",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. og oft. OU i cycloplegi: Naturlige forhold.",
+    "Tiltak": "Forældrene informeres om tilstanden, amblyopi og mulig klapbehandling.\nPjece om barnets syn og brillerecept udleveres.\n(Ingen ktrl.)/(Ktrl om 00 mnd)",
+    "Vurdering": "Let/Moderat/Svær hypermetropi og astigmatisme. Brilleindikation.\nAmblyopi: Ingen/OD/OS/OU."
+  },
+  "name": "hypermetropi og astigmatisme, barn, cyclo"
+}

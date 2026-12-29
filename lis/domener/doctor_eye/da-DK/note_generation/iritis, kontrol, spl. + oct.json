@@ -1,0 +1,11 @@
+{
+  "description": "Iritis: kontrol. Også kaldet irit, spl +OCT.",
+  "macros": {
+    "Anamnese": "Kommer til ktrl. af iritis OD/OS.\nSymptomer: Ingen/TEKST",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OD/OS: \nIngen/Let/Moderat/Svær hyperæmi. \nDilaterede iriskar: Ja/Nej. \nLysvej: Ingen/Let/Moderat/Svær. \nSynekier: Ingen/TEKST.\n\nOCT: Normal/TEKST.",
+    "Tiltak": "Behandling: TEKST.\nUdtrapning: TEKST.\nKtrl om 00 uger.",
+    "Vurdering": "Iritis OD/OS i bedring/TEKST."
+  },
+  "name": "iritis, kontrol, spl. + oct"
+}

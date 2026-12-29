@@ -1,0 +1,11 @@
+{
+  "description": "Konjunktivitis: konsultation. Også kaldet inflam.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OU: Let/Moderat/Svær chemosis og let/moderat/svær hyperæmi. Ingen lissaminfarvning. Enkelte/Flere tilstoppede meibomske kirteludførselsgange og let skum på øjenlågsranden.",
+    "Tiltak": "Pt. instrueres i varme omslag og lågrandshygiejne.\nSteroidholdige øjendråber TEKST 00 x dgl. OU i 00 dage, herefter udtrapning til ophør.\nDerefter kunstige tårer TEKST 00 x dgl. OU.\n\n(Ingen ktrl.)/(Ktrl om 00 mnd)",
+    "Vurdering": "Kronisk konjunktivitis OU på baggrund af meibomsk kirteldysfunktion og alder."
+  },
+  "name": "kronisk konjunktivitis ved meibomsk kirteldysfunktion"
+}

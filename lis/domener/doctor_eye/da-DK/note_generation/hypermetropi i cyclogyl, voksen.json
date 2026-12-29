@@ -1,0 +1,11 @@
+{
+  "description": "Hypermetropi: undersøgelse. Også kaldet hypermetropi i cyclo 2.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. og oft. i mydriasis OU: Naturlige forhold.",
+    "Tiltak": "Forklarer om hypermetropi (langsynethed) og astigmatisme (bygningsfejl).\nMedgives recept på briller.\n(Ingen ktrl.)/(Ktrl om 00 mnd)",
+    "Vurdering": "Undersøgelse i cycloplegi viser let/moderat/svær hypermetropi og astigmatisme.\nDa der er synsgener, er der brilleindikation.\nVisus kan optimeres fuldt med passende korrektion."
+  },
+  "name": "hypermetropi i cyclogyl, voksen"
+}

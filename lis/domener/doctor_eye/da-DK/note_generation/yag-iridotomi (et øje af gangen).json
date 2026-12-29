@@ -1,0 +1,11 @@
+{
+  "description": "Iridotomi: operation. Også kaldet Iridotomi.",
+  "macros": {
+    "Anamnese": "Kommer til YAG-iridotomi OD/OS pga. TEKST.",
+    "Andre undersøkelser": "",
+    "Funn": "Gennemgående iridotomi med pænt flow.",
+    "Tiltak": "YAG-iridotomi OD/OS i dråbeanæstesi med TEKST.\n00 skud à 00 mJ.\nEfter indgrebet dryppes med TEKST.\n\nKtrl. og YAG-iridotomi OD/OS i morgen/TEKST.",
+    "Vurdering": ""
+  },
+  "name": "yag-iridotomi (et øje af gangen)"
+}

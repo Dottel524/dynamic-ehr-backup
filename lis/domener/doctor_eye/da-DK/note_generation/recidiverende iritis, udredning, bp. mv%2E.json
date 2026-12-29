@@ -1,0 +1,12 @@
+{
+  "description": "Uveitt: kontrol. Også kaldet iritis blodprøver.",
+  "macros": {
+    "Anamnese": "Udredning indiceret pga. recidiverende iritis OD/OS/OU.\nSystemiske symptomer (led, ryg, tarm, hud, lunger): Ingen/TEKST.",
+    "Andre undersøkelser": "Rtg. af thorax.",
+    "Funn": "",
+    "Lab": "Hb, SR, CRP, HLA-B27, ACE og syfilisserologi.\nSupplerende (fx borrelia, toxoplasma): Ingen/TEKST.",
+    "Tiltak": "Pt. informeres om udredningen.\nVed positive fund eller fortsat recidiv henvises til reumatolog/TEKST.",
+    "Vurdering": "Vurdering\nUnilateral/Bilateral non-granulomatøs/granulomatøs anterior uveitis. Udredning indiceret pga. recidiv."
+  },
+  "name": "recidiverende iritis, udredning, bp. mv."
+}
