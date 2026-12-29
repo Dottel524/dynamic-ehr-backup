@@ -1,14 +1,14 @@
 {
   "description": "1 dags kontroll katarakt (diagnose: status med intraokulært linseimplantat). Med standardtekst for anamnese, vurdering, funn. Også kalt 1 dags kontroll katarakt, grå stær, kataraktoperasjon, linseoperasjon, oppfølging, kontrolltime.",
   "macros": {
-    "Anamnese": "Møte til førstegangskontroll etter katarakt operasjon høyre/venstre øye DD.MM.YYYY. Ingen smerter.",
+    "Anamnese": "Møte til førstegangskontroll etter katarakt operasjon OD/OS/OU DD.MM.YYYY. Ingen smerter.",
     "Andre undersøkelser": "Visus: OD: 00, OS: 00\nAutorefraktor: OD: 00, OS: 00  ",
     "Diagnose": "Z96.1 Status med intraokulært linseimplantat",
-    "Funn": "OD/OS\nGENERELT: Ingenting å bemerke externa. Blekt øye.\nKORNEA: Klar, blank jevnt speilende. Tette snitt.\nCAM. ANT: Normal postop. reaksjon.\nPUPILLE: Runde.\nLINSE: Pseudofakos på plass.\nOFTALMOSKOPI: Godt innsyn til pene, velavgrensede papiller, normalt karforløp. Pene forhold i makula.\nNormal sentral fundus.\nGAT (trykk): 00 mmHg.",
+    "Funn": "OD/OS/OU\nGENERELT: Ingenting å bemerke externa. Blekt øye.\nKORNEA: Klar, blank jevnt speilende. Tette snitt.\nCAM. ANT: Normal postop. reaksjon.\nPUPILLE: Runde.\nLINSE: Pseudofakos på plass.\nOFTALMOSKOPI: Godt innsyn til pene, velavgrensede papiller, normalt karforløp. Pene forhold i makula.\nNormal sentral fundus.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
     "Kontakttype": "Konsultasjon – Kontroll",
     "Prosedyre": "CXX99 Annen øyeundersøkelse",
     "Takst": "3ad, 400, 409",
-    "Vurdering": "Fredelige forhold etter kataraktoperasjon av høyre/venstre øye. Anbefales å dryppe som avtalt med Spersadex og Voltaren øyedråper. Har time til operasjon av det andre øyet."
+    "Vurdering": "Fredelige forhold etter kataraktoperasjon OD/OS/OU. Anbefales å dryppe som avtalt med Spersadex og Voltaren øyedråper. Har time til operasjon av det andre øyet."
   },
   "name": "1 dags kontroll katarakt"
 }

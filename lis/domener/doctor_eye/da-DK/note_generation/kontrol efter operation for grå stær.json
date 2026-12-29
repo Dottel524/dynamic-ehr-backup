@@ -1,0 +1,11 @@
+{
+  "description": "Phako: kontrol. Også kaldet efter grå stær op bilat.",
+  "macros": {
+    "Anamnese": "Kommer til ktrl. efter kataraktoperation OD/OS/OU.\nSynet bedre: Ja/Nej.\nBriller: Ingen/Læsebriller/TEKST.\nGener: Ingen/TEKST.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OD/OS/OU: Bleg bulbus, klar cornea, dybt og reaktionsløst forkammer, IOL in situ, ingen iritis.\nOft. + FF + OCT i mydriasis: Naturlig papil, kar og makula.",
+    "Tiltak": "(Ingen kontrol)/(Ktrl. om 00 mnd.)",
+    "Vurdering": "Velplaceret IOL og rolige postoperative forhold."
+  },
+  "name": "kontrol efter operation for grå stær"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Glaukom: kontrol. Også kaldet konklusion Glaucombeh.",
+  "macros": {
+    "Anamnese": "Kommer til kontrol af behandling for grøn stær.  ",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Pt. informeres igen om, at grøn stær er en kronisk sygdom, der kan medføre blindhed. Risikoen mindskes betydeligt, når trykket sænkes, og det er derfor vigtigt at overholde den daglige øjendrypning.\n\nBehandling: Uændret/TEKST.\n\nKtrl om 00 mnd med computerperimetri.",
+    "Vurdering": "Glaukom OD/OS/OU. Tensniveau: Tilfredsstillende/Utilfredsstillende."
+  },
+  "name": "glaukombehandling, kontrol"
+}

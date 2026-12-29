@@ -5,3 +5,4 @@
 {"id": "yj5hcw6p81", "name": "1 dags kontroll katarakt", "profile": "blikk", "status": "Ferdig", "ts": "2026-12-17T19:15:35Z", "user": "sasah"}
 {"id": "kp0wzr46v1", "name": "1 dags kontroll katarakt", "profile": "blikk", "target": "qpfnwaw6t4", "ts": "2026-12-19T14:47:13Z", "type": "delete", "user": "sasah"}
 {"comment": "- lagt til ekstra opplysninger som var i førstegangskontroll etter katarakt operasjon fra ifocus (visus, AR og tilleggsopplysninger på oftlamoskopi.", "id": "7qg9me2g30", "name": "1 dags kontroll katarakt", "profile": "blikk", "ts": "2026-12-26T21:41:04Z", "user": "sasah"}
+{"comment": "- lagt til ekstra opplysninger som var i førstegangskontroll etter katarakt operasjon fra ifocus (visus, AR og tilleggsopplysninger på oftlamoskopi ++ endret til OD/OS/OU", "id": "o2mo0hdpib", "name": "1 dags kontroll katarakt", "profile": "blikk", "target": "7qg9me2g30", "ts": "2026-12-29T19:51:47Z", "type": "edit", "user": "sasah"}
