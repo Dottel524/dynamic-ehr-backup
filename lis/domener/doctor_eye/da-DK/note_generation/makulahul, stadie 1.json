@@ -1,0 +1,11 @@
+{
+  "description": "Makulahull: undersøgelse. Også kaldet maculært hul, st 1.",
+  "macros": {
+    "Anamnese": "Subjektive formforandringer: Ingen/TEKST.",
+    "Andre undersøkelser": "",
+    "Funn": "Oft. + fundusfoto + OCT OU i mydriasis: Naturlige papiller og kar. Makulahul, stadie 1, OD/OS. Andet øjes centrum: Naturligt/TEKST.",
+    "Tiltak": "Pt. informeres om at være opmærksom på formforandringer, fx bogstaver, der hopper eller ses skæve.\n\nKtrl om 00 mnd, før ved behov.",
+    "Vurdering": "Makulahul, stadie 1, OD/OS."
+  },
+  "name": "makulahul, stadie 1"
+}

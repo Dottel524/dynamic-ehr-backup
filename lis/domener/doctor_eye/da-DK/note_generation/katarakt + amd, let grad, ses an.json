@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt/AMD: undersøgelse. Også kaldet let cat+AMD.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OD/OS/OU i mydriasis: Let katarakt.\nOft. + fundusfoto i mydriasis OD/OS/OU: Klart indblik, naturlige papiller og kar. Druser i makula forenelige med tør AMD.",
+    "Tiltak": "Pt. informeres om begge tilstande og tilrådes at se tiden an med operation for grå stær.\nPt. kontakter straks øjenlæge ved nye synsforstyrrelser, fx skæve linjer eller en plet centralt i synsfeltet.\n\n(Ingen ktrl.)/(Ktrl om 00 mnd.)",
+    "Vurdering": "Let katarakt (grå stær) og let tør AMD (alderspletter på nethinden) OD/OS/OU. Katarakt ses an."
+  },
+  "name": "katarakt + amd, let grad, ses an"
+}

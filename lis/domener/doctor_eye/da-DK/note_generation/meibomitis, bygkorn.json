@@ -1,0 +1,11 @@
+{
+  "description": "Meibomitt: konsultation. Også kaldet meibomitis 3.",
+  "macros": {
+    "Anamnese": "Kendt allergi over for øjenmedicin: Nej/TEKST.",
+    "Andre undersøkelser": "",
+    "Funn": "Øvre/Nedre øjenlåg OD/OS: Rødt, hævet, varmt og let fortykket. \nPustop: Ja/Nej.\nSekret: Ja/Nej\nChemosis: Ingen/Let/Moderat/Svær. \nHyperæmi: Let/Moderat/Svær. ",
+    "Tiltak": "Pt. informeres om tilstanden og anbefales varme omslag.\nBehandling: TEKST. Informeret om bivirkninger og samtykker.\n\nEr informeret om at kontakte læge ved tiltagende hævelse, feber, smerter ved øjenbevægelser eller synspåvirkning.",
+    "Vurdering": "Meibomitis, øvre/nedre øjenlåg OD/OS."
+  },
+  "name": "meibomitis, bygkorn"
+}

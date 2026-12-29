@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: undersøgelse. Også kaldet let cataract ,ingen DM.",
+  "macros": {
+    "Anamnese": "Diabetes type 1/type 2. Ingen væsentlige synsgener.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OU: Blege bulbi, klare cornea, dybe og reaktionsløse forkamre, naturlig iris.\n\nKatarakt OD: Ingen/Begyndende/Let. OS: Ingen/Begyndende/Let.\n\nOft. + FF + OCT OU i mydriasis: Klart indblik, velafgrænsede papiller, naturlige kar og centra, periferi tilliggende. Ingen diabetisk retinopati eller makulopati.",
+    "Tiltak": "Pt. informeres om, at der kan henvises til operation ved tiltagende gener.\nKtrl om 00 mnd.",
+    "Vurdering": "Let grå stær OD/OS/OU uden betydning for synet. Ingen diabetisk retinopati eller makulopati."
+  },
+  "name": "katarakt, let, samtidig diabetes uden -pati"
+}

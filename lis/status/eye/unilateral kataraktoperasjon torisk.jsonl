@@ -4,3 +4,4 @@
 {"id": "bp93sar4b8", "name": "kataraktoperasjon torisk fbv od/os", "profile": "eye", "status": "Ferdig", "ts": "2026-12-17T19:08:55Z", "user": "sasah"}
 {"comment": "Endret fra kun OD til både OD/OS, vurdere å slette OS forløpet. fjerne kode om hø side?", "id": "ppnwwpmlp7", "name": "kataraktoperasjon torisk fbv od/os", "profile": "eye", "target": "eptv7dryxg", "ts": "2026-12-17T19:10:30Z", "type": "edit", "user": "sasah"}
 {"from": "kataraktoperasjon torisk fbv od/os", "name": "kataraktoperasjon torisk unilateral", "profile": "eye", "ts": "2026-12-25T12:28:52Z", "type": "rename", "user": "sasah"}
+{"from": "kataraktoperasjon torisk unilateral", "name": "unilateral kataraktoperasjon torisk", "profile": "eye", "ts": "2026-12-29T20:03:36Z", "type": "rename", "user": "sasah"}

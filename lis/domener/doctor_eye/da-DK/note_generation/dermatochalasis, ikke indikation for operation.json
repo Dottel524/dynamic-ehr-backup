@@ -1,0 +1,11 @@
+{
+  "description": "Dermatochalasis: konsultation. Også kaldet Kun let dermatochalasis.",
+  "macros": {
+    "Anamnese": "Kommer til vurdering af dermatochalasis.",
+    "Andre undersøkelser": "",
+    "Funn": "Let dermatochalasis OD/OS/OU. Afstanden fra hudkant til pupillens centrum er klart over 3 mm. Naturlig, stor øjenspalte.",
+    "Tiltak": "Pt. informeres om, at der skal være en vis mængde overskydende hud, for at øjnene fortsat kan lukkes efter en operation.\nOperation af kosmetiske årsager frarådes, da selv en lille lukkedefekt kan give tørre øjne.",
+    "Vurdering": "De objektive kriterier for operation i offentligt regi er ikke opfyldt. Ikke indikation for operation."
+  },
+  "name": "dermatochalasis, ikke indikation for operation"
+}

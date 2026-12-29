@@ -1,0 +1,11 @@
+{
+  "description": "Dermatochalasis: operation. Også kaldet kriterie.",
+  "macros": {
+    "Anamnese": "Kommer til vurdering af dermatochalasis.\nGener: Indskrænket synsfelt/TEKST.\nAllergi: Ingen/TEKST.\nMedicin: TEKST.",
+    "Andre undersøkelser": "",
+    "Funn": "Svært synsgenerende dermatochalasis OD/OS/OU. Cilier dækket af overskydende hud.\nAfstand fra hudkant til pupillens centrum: 00 mm.",
+    "Tiltak": "Pt. informeres om, at operationen kan medføre ardannelse.\nPt. får tid til operation OD/OS/OU.\nRecept på antibiotisk øjensalve TEKST til suturområdet 3 x dgl. efter operationen.",
+    "Vurdering": "Pt. opfylder kriterierne for operation i offentligt regi."
+  },
+  "name": "dermatochalasis, vurdering, opfylder krav til offentlig op"
+}
