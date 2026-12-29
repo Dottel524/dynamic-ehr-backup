@@ -1,10 +1,10 @@
 {
   "description": "Hypermetropi: undersøgelse. Også kaldet hypermetropi i cyclo 2.",
   "macros": {
-    "Anamnese": "Undersøgelsen viser let hypermetropi og astigmatisme",
+    "Anamnese": "",
     "Andre undersøkelser": "",
-    "Funn": "spl iM+ Oft i M: nat\nForklarer om hypermetropi (langsynethed)og astigmatisme (bygningsfejl)\nDa der er synsgener, er der brilleindikation\nVisus kan optimeres fuldt med passende korrektion.",
-    "Tiltak": "Medgives recept på brille",
+    "Funn": "Spl. og oft. i mydriasis OU: Naturlige forhold.",
+    "Tiltak": "",
     "Vurdering": ""
   },
   "name": "hypermetropi i cyclo 2"

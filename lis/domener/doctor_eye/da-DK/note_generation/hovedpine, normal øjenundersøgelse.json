@@ -1,0 +1,11 @@
+{
+  "description": "Hovedpine: undersøgelse. Også kaldet Hovedpine 3.",
+  "macros": {
+    "Anamnese": "Hovedpine gennem 00 uger.",
+    "Andre undersøkelser": "",
+    "Funn": "Objektivt: \nEksterna: Naturlig\nStilling: Naturlig\nLejring: Naturlig\nMotilitet: Naturlig\nPupilreaktion: Naturlig, ingen RAPD\n\nSynsfeltsundersøgelse: Normal\n\nSpl. OU: Naturlig.\n\n90D + FF + OCT: Klart indblik, naturlige papiller uden tegn på ødem, naturlig karstatus, naturlig periferi og centra.",
+    "Tiltak": "Ingen ktrl./Ktrl om 00 mnd. ",
+    "Vurdering": "Normal øjenstatus inkl. synsfelt."
+  },
+  "name": "hovedpine, normal øjenundersøgelse"
+}
