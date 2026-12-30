@@ -1,7 +1,7 @@
 {
   "description": "Notatmal (diagnose: hornhinnesår). Med standardtekst for anamnese, vurdering, funn, lab. Også kalt notatmal.",
   "macros": {
-    "Anamnese": "Økende utfordringer med kontaktlinsene og bruker dem stadig mindre grunnet irritasjon. Opplever også redusert syn sammenlignet med tidligere. Angir seg fra tidligere øyefrisk.",
+    "Anamnese": "Økende utfordringer med kontaktlinsene og bruker dem stadig mindre grunnet irritasjon.\nRedusert syn: ja/nei. \nTidligere øyesykdommer: TEKST.",
     "Diagnose": "H16.0 Hornhinnesår",
     "Funn": "GENERELT: Bleke øyne, normale forhold med hensyn til øynenes stilling, leie og bevegelighet.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT:  Fredelige forhold i fremre kammer OU, normal dybde og innhold..\nIRIS: Normale tegninger og farge.\nLINSE: På plass og normale.\nOFTALMOSKOPI: Godt innsyn til pene, velavgrensede papiller, normalt karforløp. Pene forhold i makula og ingen sikre forandringer ellers i fundus OU.\nGAT (trykk): OD 00 mmHg, OS 00 mmHg.",
     "Kontakttype": "Konsultasjon – Kontroll",
