@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: kontrol. Også kaldet tiltagende brunesc.",
+  "macros": {
+    "Anamnese": "Subjektivt:\nIngen/Lette/Moderate/Svære synsgener. \nØnske om operation: Ja/Nej.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OU i mydriasis: Tiltagende brunescerende katarakt.\nOft. OU i mydriasis: Ikke/Let/Moderat/Svært sløret indblik. Naturlige, aldersvarende fundi.",
+    "Tiltak": "Pt. informeres om, at den grå stær er tiltaget og operation drøftes.\nPjece om grå stær udleveres.\n\nKtrl. om 00 mdr.",
+    "Vurdering": "Tiltagende brunescerende katarakt OD/OS/OU."
+  },
+  "name": "brunescerende katarakt, tiltagende"
+}

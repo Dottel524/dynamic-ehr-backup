@@ -1,0 +1,11 @@
+{
+  "description": "Glaukom: behandling. Også kaldet Skifter til Ganfort.",
+  "macros": {
+    "Anamnese": "Astma eller svær KOL: Nej.\nBradykardi, AV-blok eller hjertesvigt: Nej.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Skifter til øjendråber Ganfort x 1 dgl. OD/OS/OU. Nuværende beh. seponeres.\n\nPt. informeres om bivirkninger: Hyppigt røde øjne, desuden irritation, hovedpine, længere vipper og mørkere hud omkring øjnene, evt. varig mørkfarvning af iris. Sjældnere åndenød, overfølsomhed og hjerterytmeforstyrrelser.\nPt. er indforstået med planen og samtykker.\n\nKtrl. om 00 mdr.",
+    "Vurdering": "Kan skifte behandling til Ganfort.\nIngen kontraindikationer for Ganfort."
+  },
+  "name": "skifte glaukombehandling til ganfort"
+}

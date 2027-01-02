@@ -1,11 +1,11 @@
 {
   "description": "Tørre øjne: konsultation. Også kaldet CUTørreØjne.",
   "macros": {
-    "Anamnese": "Symptomer: Brændende og sviende fornemmelse OD/OS/OU.",
+    "Anamnese": "Symptomer: Tørre og sviende øjne.\nKendt allergi over for øjenmedicin: Nej.\n\nDryppes med lokalbedøvende øjendråber og fluorescein. Pt. informeres om bivirkninger, herunder nedsat følsomhed, og om ikke at gnide øjnene i 30 min.",
     "Andre undersøkelser": "",
-    "Funn": "Spl. OD/OS/OU: Let/Moderat/Svært hyperæmiske bulbi, klare cornea med let/moderat/Svær tørhed, forkamre dybe og reaktionsløse, ingen/begyndende/let/moderat/svær katarakt. ",
-    "Tiltak": " Rp. viskøse dråber TEKST + øjenlågsmassage",
-    "Vurdering": "Tørre øjne."
+    "Funn": "Spl. OU: \nHyperæmi: Ingen/Let/Moderat/Svær\nBUT: Ikke/Let/Moderat/Svært nedsat\nFlu: Negativ/TEKST\nSekret: Intet.\n\nMeibomske kirtler: Naturlige/Tilstoppede. \nTårepunkter: Naturlige.\nNaturlig kammerdybde, ingen tåresø.\n\nIngen/Begyndende/Let/Moderat/Svær katarakt.",
+    "Tiltak": "Pt. informeres om, at tårefilmen spaltes for hurtigt og ikke beskytter hornhinden optimalt. Informationsark udleveres.\n\nOpstarter beh. TEKST 00 x dgl. i 00 dage.\nKunstige tårer:(Nej/(TEKST x 00 dgl.)\n \nØjenlågsmassage og omega-3-rig kost eller tilskud anbefales.\n\n(Ingen ktrl.)/(Ktrl. om 00 mdr.)",
+    "Vurdering": "Tørre øjne OD/OS/OU."
   },
   "name": "tørre øjne, konsultation"
 }

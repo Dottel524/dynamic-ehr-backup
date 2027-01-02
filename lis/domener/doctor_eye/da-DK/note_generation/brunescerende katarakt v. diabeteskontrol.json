@@ -3,9 +3,10 @@
   "macros": {
     "Anamnese": "",
     "Andre undersøkelser": "",
-    "Funn": "Spl. i mydriasis:  Let/Moderat/Svær brunescerende katarakt OD/OS/OU\nOft. i mydriasis + FF: Naturlige/TEKST alderssvarende papiller og kar. Naturlige/TEKST centra.\n\nIngen/Lette/Moderate/Svære diabetesforandringer.",
-    "Tiltak": "Ktrl. om  00/1/2 år inkl. diabeteskontrol.\n\nKopi af dagens notat til e.l.",
-    "Vurdering": "Brunescerende katarakt. Ingen/(Der er) operationsindikation.\nDiabetisk retinopati: Ingen/Let/Moderat/Svær\n\n"
+    "Funn": "Spl. i mydriasis:  Let/Moderat/Svær brunescerende katarakt OD/OS/OU\nOft. i mydriasis + FF: Naturlige alderssvarende papiller og kar. Naturlige centra.\n\nIngen/Lette/Moderate/Svære diabetesforandringer.",
+    "Korrespondanse": "Kopi af dagens notat til e.l.",
+    "Tiltak": "Ktrl. om 00 år inkl. diabeteskontrol.",
+    "Vurdering": "Brunescerende katarakt. Operationsindikation: Ja/Nej\nDiabetisk retinopati: Ingen/Let/Moderat/Svær\n\n"
   },
   "name": "brunescerende katarakt v. diabeteskontrol"
 }

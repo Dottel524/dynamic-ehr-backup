@@ -1,0 +1,11 @@
+{
+  "description": "Skele: undersøgelse. Også kaldet Skele 1.",
+  "macros": {
+    "Anamnese": "Kommer til skeleundersøgelse.",
+    "Andre undersøkelser": "",
+    "Funn": "Eksterna: Naturlig.\nPupilreaktion OU: Naturlig.\n\nCover test: Ortofori/Exofori/Esofori/TEKST. Opretning: Naturlig/TEKST.\nManifest skelen: Ja/Nej. Vertikal komponent: Ja/Nej\n\nMotilitet: Naturlig/TEKST. Ingen pareser, restriktioner, diplopi i yderstilling eller nystagmus.\nKonvergens: Naturlig/TEKST.\n\nFusion: 00 prismedioptrier basis ud.\nTNO: 00 buesekunder.\n\n",
+    "Tiltak": "(Ingen ktrl.)/(Ktrl. om 00 mdr.)",
+    "Vurdering": "Konklusion: TEKST."
+  },
+  "name": "skeleundersøgelse, konsultation"
+}

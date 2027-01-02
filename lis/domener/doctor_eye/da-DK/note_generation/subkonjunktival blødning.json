@@ -1,0 +1,11 @@
+{
+  "description": "Subkonjunktival blødning: konsultation. Også kaldet subconj hæm.",
+  "macros": {
+    "Anamnese": "Traume: Ja/Nej\nBlodfortyndende medicin: Ja/Nej",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OD/OS/OU: Subkonjunktival blødning. I øvrigt naturligt forreste øjenafsnit.",
+    "Tiltak": "Pt. informeres om tilstanden. Ingen behandling. Blødningen forventes at svinde i løbet af 1-3 uger.",
+    "Vurdering": "Fredelig subkonjunktival blødning OD/OS/OU."
+  },
+  "name": "subkonjunktival blødning"
+}

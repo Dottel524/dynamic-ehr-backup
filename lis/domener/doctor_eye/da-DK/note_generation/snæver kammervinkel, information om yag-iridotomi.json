@@ -1,0 +1,11 @@
+{
+  "description": "Trangvinkel: behandling. Også kaldet snæver vinkel.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Gonioskopi: Snæver kammervinkel OD/OS/OU.",
+    "Tiltak": "Pt. informeres om, at trykket kan stige ved pupiludvidelse.\nForebyggende behandling er YAG-iridotomi, hvor der med laser laves en overløbskanal i iris. Det foregår i dråbebedøvelse, med ét øje ad gangen.\nMulige bivirkninger er forbigående trykstigning, irritation, let blødning og lysfænomener.\n\nEfterbeh.: Øjendråber TEKST 00 x dgl. i det behandlede øje i 00 dage. Recept laves. \n\nPt. kontakter straks øjenlæge ved smerter, rødt øje, sløret syn, farveringe om lys, hovedpine eller kvalme.\nPt. er indforstået med planen og samtykker..",
+    "Vurdering": "Latent snæver kammervinkel OD/OS/OU. Indikation for YAG-iridotomi."
+  },
+  "name": "snæver kammervinkel, information om yag-iridotomi"
+}
