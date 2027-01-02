@@ -1,0 +1,8 @@
+{
+  "description": "scc",
+  "macros": {
+    "Anamnese": "Henvendelsesårsag: kendt/nyopstået element sv.t. TEKST (ofte soludsat hud, øre, læbe, håndryg, skalp).\nForandringer (hurtig vækst, størrelse, form): ja/nej over 000 uger/måneder.\nSymptomer (smerte/ømhed, blødning, sår der ikke vil hele): ja/nej.\nRisikofaktorer (hudtype, UV, aktiniske keratoser, tidl. hudkræft, immunsuppression, kronisk sår eller ar): TEKST.",
+    "Funn": "Ved dermoskopisk undersøgelse ses karakteristiske tegn på planocellulært karcinom, herunder fokale glomerulære kar, rosetter, keratinperler med hvide cirkler samt hvide skæl. Lesionen fremstår med brunlige og gullige klumper fordelt radialt i periferien. "
+  },
+  "name": "scc"
+}

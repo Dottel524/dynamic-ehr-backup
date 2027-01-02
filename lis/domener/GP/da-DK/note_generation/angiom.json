@@ -1,0 +1,10 @@
+{
+  "description": "angiom",
+  "macros": {
+    "Anamnese": "Angiom:\n\nHenvendelsesårsag: kendt/nyopstået element sv.t. TEKST (ofte trunkus, ekstremiteter).\nForandringer (størrelse, form, farve): ja/nej over 000 uger/måneder/år.\nEruptivt forløb (pludseligt udbrud af mange elementer): ja/nej, TEKST.\nSymptomer (blødning efter traume, irritation, kløe): ja/nej.",
+    "Funn": "Sv.t. TEKST ses dermoskopisk velafgrænset element på 000 mm. Der ses udelukkende rødlige/blåviolette lacuner afgrænset af septae. Symmetrisk og organiseret. Ingen kliniske eller dermoskopiske tegn på malignitet.\n",
+    "Tiltak": "Pt. informeret om at genhenvende sig ved ændring i størrelse, form eller overflade. ",
+    "Vurdering": "Angiom\n"
+  },
+  "name": "angiom"
+}

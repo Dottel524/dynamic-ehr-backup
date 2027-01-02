@@ -9,3 +9,5 @@
 {"comment": "Spør øyelege - flette med \"Barn henvisning normal status\"?", "id": "thdpuv4os6", "name": "barneundersøkelse", "profile": "blikk", "target": "l35n909mnk", "ts": "2026-12-21T13:29:57Z", "type": "edit", "user": "jstra"}
 {"from": "barneundersøkelse", "name": "barneundersøkelse normal status", "profile": "blikk", "ts": "2026-12-27T21:25:08Z", "type": "rename", "user": "sasah"}
 {"comment": "Har flettet med det andre forløpet med normal status barn.", "id": "mfnzlot0tl", "name": "barneundersøkelse normal status", "profile": "blikk", "ts": "2026-12-28T21:07:06Z", "user": "sasah"}
+{"id": "op9nrhfa4r", "name": "barneundersøkelse normal status", "profile": "blikk", "target": "alz2hdd6g7", "ts": "2027-01-02T20:24:49Z", "type": "delete", "user": "sasah"}
+{"id": "jf6hre1u9f", "name": "barneundersøkelse normal status", "profile": "blikk", "target": "cev5a11fni", "ts": "2027-01-02T20:24:55Z", "type": "delete", "user": "sasah"}

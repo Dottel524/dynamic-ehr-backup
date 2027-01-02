@@ -1,11 +1,11 @@
 {
   "description": "BK_barn (diagnose: undersøkelse av øyne og syn). Med standardtekst for anamnese, vurdering, funn. Også kalt bk_barn, barneundersøkelse, øyeundersøkelse hos barn.",
   "macros": {
-    "Anamnese": "Henvist fra TEKST  for øyeundersøkelse grunnet TEKST. Kommer i følge med mor/far/foresatt.\nMistanke om redusert syn: ja/nei.\nSkjeling: ja/nei. \nDobbeltsyn: ja/nei. \nHodepine: ja/nei.\nTidligere sykdommer: TEKST. Normal/forsinket utvikling.",
+    "Anamnese": "Henvist fra TEKST  for øyeundersøkelse grunnet TEKST. Kommer i følge med mor/far/foresatt.\nMistanke om redusert syn: ja/nei. Skjeling: ja/nei. Dobbeltsyn: ja/nei. Hodepine: ja/nei. Normal/forsinket utvikling.\nTidligere sykdommer: TEKST.",
     "Diagnose": "Z01.0 Undersøkelse av øyne og syn",
-    "Funn": "GENERELT: Rettstilte øyne. \nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Optomap: Normal papille og macula, tilliggende netthinne. Klare medier, god rød refleks. \n\nIOP palperes normal.\nNormal motilitet.\nCover test: Ortofori.\nCover-uncover test: Ingen sikker innstillingsbevegelse.\nLanges stereotest: +++.\nVisus uten korreksjon, Leas test: OD: 00 OS: 00.\nAutorefraktor uten cyclo: 00-00.\nAutorefraktor med cyclo: 00-00.\nCycloskia: OD: +00/-00 x 000. OS: +00/-00 x 000.",
+    "Funn": "OU\nGENERELT: Rettstilte øyne. Ingenting å bemerke externa.\nKORNEA: Klar, blank jevnt speilende.\nCAM. ANT: Normal dybde og innhold.\nIRIS: Normale tegninger og farge.\nLINSEN: På plass og normal.\nOFTALMOSKOPI: Optomap: Normal papille og macula, tilliggende netthinne. Klare medier, god rød refleks. \n\nIOP palperes normal.\nNormal motilitet.\nCover test: Ortofori.\nCover-uncover test: Ingen sikker innstillingsbevegelse.\nLanges stereotest: +++.\nSamsyn (Lang II): Ser en/to/alle figurer.\nVisus uten korreksjon, Leas test: OD: 0,0 OS: 0,0.\nAutorefraktor uten cyclo: OD +0,00/-0,00 x 000, OS +0,00/-0,00 x 000.\nAutorefraktor med cyclo: OD +0,00/-0,00 x 000, OS +0,00/-0,00 x 000.\nCycloskia: OD +0,00/-0,00 x 000, OS +0,00/-0,00 x 000.",
     "Prosedyre": "CXX99 Annen øyeundersøkelse",
-    "Vurdering": "Ingen/Lett langsyn, bra syn og ser ikke behov for briller pt. Avsluttes herfra, tar kontakt hvis behov."
+    "Vurdering": "Normalt visus, samsyn, og ingen manifest strabisme. Ser ikke behov for briller. Avsluttes, kontroll ved behov."
   },
   "name": "barneundersøkelse normal status"
 }

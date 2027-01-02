@@ -1,0 +1,11 @@
+{
+  "description": "bcc",
+  "macros": {
+    "Anamnese": "BCC\n\nHenvendelsesårsag: kendt/nyopstået element sv.t. TEKST.\nForandringer (størrelse, form, farve): ja/nej over 000 uger/måneder/år.\nSymptomer (sår der ikke vil hele, blødning, skorpedannelse): ja/nej.\nRisikofaktorer (hudtype, UV, solskader, tidl. hudkræft, immunsuppression): TEKST.",
+    "Andre undersøkelser": "Dermoskopiske fund (BCC-markører):\n- Forgrenede (arboriserende) kar: ja/nej.\n- Blågrå ovale reder (ovoid nests): ja/nej.\n- Bladlignende eller hjullignende strukturer: ja/nej.\n- Skinnende hvide pletter, striber: ja/nej.",
+    "Funn": "Sv.t. TEKST ses element på 000 mm. \nAfgrænsning og form: velafgrænset/diffust, fladt/nodulært.\nPerlemorsskinnende voldgravskant: ja/nej.\nUlceration eller skorpedannelse: ja/nej.",
+    "Tiltak": "Henvist til dermatolog. ",
+    "Vurdering": "Klinisk og dermatoskopisk mistanke om BCC. "
+  },
+  "name": "bcc"
+}

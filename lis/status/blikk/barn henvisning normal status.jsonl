@@ -3,3 +3,5 @@
 {"id": "7rm8z5eei7", "name": "barn henvisning normal status", "profile": "blikk", "status": "Avklaring", "ts": "2026-12-05T13:35:52Z", "user": "sasah"}
 {"id": "xjec1fsbsq", "name": "barn henvisning normal status", "profile": "blikk", "target": "7klyif5b24", "ts": "2026-12-19T14:25:20Z", "type": "delete", "user": "sasah"}
 {"id": "h12ou2gmvl", "name": "barn henvisning normal status", "profile": "blikk", "status": "Ferdig", "ts": "2026-12-19T14:25:23Z", "user": "sasah"}
+{"id": "qmfea3ezck", "name": "barn henvisning normal status", "profile": "blikk", "status": "Avklaring", "ts": "2027-01-02T20:25:02Z", "user": "sasah"}
+{"comment": "Slette? Forløp\"barneundersøkelse normal status\" er mer utfyllende + har flettet forløpene.", "id": "3rbx94e1zv", "name": "barn henvisning normal status", "profile": "blikk", "ts": "2027-01-02T20:25:27Z", "user": "sasah"}

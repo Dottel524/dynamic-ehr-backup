@@ -1,0 +1,9 @@
+{
+  "description": "dermatofibrom",
+  "macros": {
+    "Anamnese": "Dermatofibrom\n\nHenvendelsesårsag: kendt/nyopstået element sv.t. TEKST (ofte underekstremiteter).\nForandringer (størrelse, form, farve): ja/nej over 000 uger/måneder/år.\nSymptomer (kløe, irritation, smerte, blødning, ulceration): ja/nej.\nForudgående traume eller insektstik: ja/nej. ",
+    "Funn": "Sv.t. TEKST ses en fast tumor på 000 mm med \"dimple sign\". Dermoskopisk et fint netværk der forsvinder i periferien. Central arlignende opklaring. Elementet er symmetrisk og organiseret. Ingen væsentlige farveskift i den pigmenterede del af elementet.",
+    "Vurdering": "Ingen klinisk eller dermoskopisk malignitetstegn.\nForeneligt med dermatofibrom."
+  },
+  "name": "dermatofibrom"
+}

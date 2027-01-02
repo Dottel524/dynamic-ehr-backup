@@ -1,0 +1,10 @@
+{
+  "description": "intradermalt nævus",
+  "macros": {
+    "Anamnese": "Intradermalt nævus\n\nHenvendelsesårsag: kendt/nyopstået element sv.t. TEKST (ofte ansigt, hals, trunkus).\nForandringer (størrelse, form, farve): ja/nej over 000 uger/måneder/år.\nSymptomer (kløe, irritation/friktion, blødning, ulceration): ja/nej.\nRisikofaktorer (hudtype, UV, disposition, tidl. hudkræft): TEKST.",
+    "Funn": "Sv.t. TEKST ses dermoskopisk velafgrænset, blødt element på 000 mm. Kar og pigmentering er symmetrisk og organiseret og respekterer elementets afgrænsning. Ingen væsentlige farveskift i den pigmenterede del af elementet. ",
+    "Tiltak": "Pt. informeret om at genhenvende sig ved ændring i størrelse, form, farve eller overflade. ",
+    "Vurdering": "Ingen kliniske eller dermoskopiske tegn på malignitet.\nForeneligt med intradermalt nævus. \n"
+  },
+  "name": "intradermalt nævus"
+}
