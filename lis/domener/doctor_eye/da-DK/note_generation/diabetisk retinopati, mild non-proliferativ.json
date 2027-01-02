@@ -1,12 +1,12 @@
 {
-  "description": "Diabetisk retinopati: undersøgelse. Også kaldet mild non proliferativ.",
+  "description": "Diabetisk retinopati, mild non-proliferativ, NPDR, simplex retinopati, baggrundsretinopati, diabetiske øjenforandringer, diabetesretinopati, tidlig diabetisk retinopati, mild retinopati",
   "macros": {
     "Anamnese": "Diabetes type: 00",
     "Andre undersøkelser": "",
-    "Funn": "90D + FF + OCT OU: Naturlige papiller og kar. \nSmå og mellemstore hæmoragier indenfor og omkring karbuerne. Ingen karnydannelse (NVD/NVE).",
+    "Funn": "Oft. og FF OU i mydriasis: Klart indblik, naturlige papiller, kar og centra.\nOCT: (Ikke foretaget)/(Naturlige forhold)/TEKST.\n\nSmå/Mellemstore hæmoragier (inden for karbuerne)/(uden for karbuerne)/(inden for og uden for karbuerne).\n\nIngen karnydannelse eller CME.",
     "Korrespondanse": "Kopi af dagens notat til e.l.",
     "Tiltak": "Pt. tilrådes ktrl. af blodsukker og blodtryk. \nKtrl. om 00 mdr.",
-    "Vurdering": "Begyndende mild non-proliferativ diabetisk retinopati OU."
+    "Vurdering": "Mild non-proliferativ diabetisk retinopati (simplex) OD/OS/OU."
   },
   "name": "diabetisk retinopati, mild non-proliferativ"
 }

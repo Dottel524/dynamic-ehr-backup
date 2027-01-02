@@ -1,0 +1,11 @@
+{
+  "description": "Tørre øjne, sicca-syndrom, okulær tørhed, tørhed i øjnene, keratoconjunctivitis sicca, KCS, Schirmers test, tåreproduktionstest, tårefilmstest",
+  "macros": {
+    "Anamnese": "Kommer til undersøgelse for tørre øjne.",
+    "Andre undersøkelser": "",
+    "Funn": "Schirmers test: OD 00 mm, OS 00 mm efter 5 min.\nFlu: Negativ/TEKST\nFarvning med Rose Bengal/(Lissamin grøn): Negativ/TEKST",
+    "Tiltak": "Pt. informeres om resultatet.\nKunstige tårer: TEKST 00 x dgl.\n\n(Ingen ktrl.)/(Ktrl. om 00 mdr.)",
+    "Vurdering": "Tåreproduktion: Ikke/Let/Moderat/Svært nedsat OD/OS/OU."
+  },
+  "name": "tørre øjne, schirmers test"
+}
