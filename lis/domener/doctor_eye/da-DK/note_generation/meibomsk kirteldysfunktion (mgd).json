@@ -1,0 +1,10 @@
+{
+  "description": "Meibomsk kirteldysfunktion (MGD), meibomkirteldysfunktion, dysfunktion af meibomske kirtler, meibomit, meibomitis, tilstoppede meibomske kirtler, kirtelpropper i øjenlågene, fordampningsøjne, evaporativt tørt øje, bagre blefaritis",
+  "macros": {
+    "Anamnese": "Symptomer: TEKST.\nLægemiddelallergi: Ingen",
+    "Funn": "Spl. OU: Blege bulbi, klare cornea, dybe og reaktionsløse forkamre, naturlig iris, ingen/begyndende/let/moderat/svær katarakt.\nTilstoppede meibomske kirtler med propper: Let/Moderat/Svær.\nHyperæmi: Ingen/Let/Moderat/Svær. \nSkæl i cilier: Ja/Nej. \nBUT: Normal/Nedsat. \nIngen flu eller chemosis.\nFundusfoto og OCT: (Ikke foretaget)/(Naturlige forhold)",
+    "Tiltak": "Pt. informeres om, at kirtlernes olie er for tyk, så tårefilmen fordamper for hurtigt og ikke beskytter hornhinden. Informationsmateriale udleveres.\n\nVarme omslag og lågrandsrens morgen og aften.\nFisk i kosten eller omega-3-tilskud tilrådes. \nVed skærmarbejde: lavtsiddende skærm og hyppige blink.\n\nBeh. med kunstige tårer: TEKST 00 x dgl.",
+    "Vurdering": "MGD OU.\nBlefaritis: Ja/Nej. \nTørre øjne: Ja/Nej."
+  },
+  "name": "meibomsk kirteldysfunktion (mgd)"
+}
