@@ -1,0 +1,11 @@
+{
+  "description": "Sarkoidose: undersøgelse. Også kaldet Sarcoidose.",
+  "macros": {
+    "Anamnese": "Kommer til øjenundersøgelse pga. sarkoidose.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OU i mydriasis: Naturlig kammerdybde. Ingen lysvej, præcipitater, irisnoduli eller konjunktivale granulomer.\nIngen/Begyndende/Let/Moderat/Svær katarakt.\n\nFF og OCT OU: Naturlige papiller, kar og centra.\nIngen periflebitis eller retinale granulomer.",
+    "Tiltak": "Pt. kontakter øjenlæge ved rødme, smerter, lysskyhed, flyvere eller synsnedsættelse.\n\n(Ingen ktrl.)/(Ktrl. om 00 mdr.)",
+    "Vurdering": "Naturlige, aldersvarende øjenforhold.\nIngen tegn på okulær påvirkning af sarkoidose."
+  },
+  "name": "sarkoidose, øjenundersøgelse uden øjenpåvirkning"
+}

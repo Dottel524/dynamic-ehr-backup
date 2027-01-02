@@ -1,0 +1,11 @@
+{
+  "description": "Konjunktivitis med udtalt inflammation, rødt øje, øjenbetændelse, conjunctivitis, inflammeret øje, irriteret øje, røde øjne, øjenirritation, bindehindebetændelse, øjeninflammation",
+  "macros": {
+    "Anamnese": "Kendt allergi over for øjenmedicin: Ingen.\nDryppes med lokalbedøvende øjendråber og fluorescein. Pt. informeres om bivirkninger, herunder nedsat følsomhed, og om ikke at gnide øjne i 30 min.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OD/OS/OU: Let/Moderat/Svær hyperæmi. BUT: Normal/Nedsat. Flu: Negativ/TEKST.\nIntet sekret eller lysvej. Naturlig kammerdybde og aldersvarende linser.\n\nVendt øvre øjenlåg: Let/Moderat/Svær hyperæmi. Follikler: Ja/Nej",
+    "Tiltak": "Beh.: TEKST 00 x dgl. på afficeret øje i 00 dage.\nSalve til natten: Kloramfenikol.\n\nPt. informeres om sjældne bivirkninger som corneaerosion og trykforhøjelse.\nPt. er indforstået med planen og samtykker.\n\n(Ingen ktrl.)/(Ktrl. om 00 mdr.)",
+    "Vurdering": "Konjunktivitis OD/OS/OU med udtalt inflammation."
+  },
+  "name": "konjunktivitis med udtalt inflammation, rødt øje"
+}

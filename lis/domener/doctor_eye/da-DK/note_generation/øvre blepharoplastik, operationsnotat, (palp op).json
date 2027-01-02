@@ -1,0 +1,11 @@
+{
+  "description": "Øvre blepharoplastik, operationsnotat, øvre øjenlågsplastik, øjenlågsoperation, øvre øjenlågskirurgi, øvre øjenlågsreduktion, dermatochalasisoperation, øvre blefaroplastik, øjenlågsplastik",
+  "macros": {
+    "Anamnese": "Kommer til operation for dermatochalasis OD/OS/OU.\n\nDe fem trin til sikring mod forveksling er gennemført: mundtlig identifikation, informeret samtykke, markering af operationssted, entydig mærkning og time-out.",
+    "Andre undersøkelser": "",
+    "Funn": "",
+    "Tiltak": "Infiltrationsanæstesi: TEKST, 00 ml OD/OS/OU.\n\nØvre blepharoplastik OD/OS/OU.\nFjernet hud: OD 00 mm, OS 00 mm.\nHudsutur: TEKST.\nAntibiotisk salve på cikatricen: Kloramfenikol.\n\nKomplikationer: Ingen. \n\nPt. er informeret om isbehandling 15 min. pr. time, i alt 3 gange.\nPt. kontakter straks læge ved tiltagende hævelse, stærke smerter eller synspåvirkning.\n\nSuturfjernelse om 00 dage.",
+    "Vurdering": ""
+  },
+  "name": "øvre blepharoplastik, operationsnotat, (palp op)"
+}

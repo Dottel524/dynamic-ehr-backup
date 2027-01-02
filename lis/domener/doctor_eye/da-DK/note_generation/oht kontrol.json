@@ -3,7 +3,7 @@
   "macros": {
     "Anamnese": "Kontrol af okulær hypertension.",
     "Andre undersøkelser": "",
-    "Funn": "Spl. OU: Blege bulbi, klare cornea, dybe og reaktionsløse forkamre, iris naturlige, ingen/begyndende/let/moderat/svær katarakt.\n\nFunduskopi + pOCT: Velafgrænsede vitale papiller med normal neurobræmme og RNFL-tykkelse.\n\nAutoperimetri OU: Valid, ingen glaukomatøse forandringer.",
+    "Funn": "Spl. OU: Blege bulbi, klare cornea, dybe og reaktionsløse forkamre, iris naturlige, ingen/begyndende/let/moderat/svær katarakt.\nFunduskopi + pOCT: Velafgrænsede vitale papiller med normal neurobræmme og RNFL-tykkelse.\nAutoperimetri OU: Valid, ingen glaukomatøse forandringer.",
     "Tiltak": "Fortsætter aktuel behandling TEKST.\n\nKtrl. om 00 mnd/år.",
     "Vurdering": "Tilfredsstillende tension. Ingen glaukomatøse forandringer."
   },

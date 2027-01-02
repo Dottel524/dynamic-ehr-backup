@@ -1,0 +1,11 @@
+{
+  "description": "AMD: konsultation. Også kaldet Nucleær cataract og AMD.",
+  "macros": {
+    "Anamnese": "Rygning: Nuværende/Tidligere/Aldrig ryger.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OU i mydriasis: Let/Moderat/Svær nukleær katarakt.\nOft. og FF OU i mydriasis: Klart indblik, naturlige papiller og kar. Druser i makula forenelige med tør AMD.",
+    "Tiltak": "Pt. informeres om tilstanden, og pjece om AMD fra Værn om Synet udleveres.\nHøjdosis vitamintilskud og bivirkninger drøftes. Endnu ikke indiceret. Rygestop anbefales ved aktuel rygning.\nPt. kontakter straks øjenlæge ved nye synsforstyrrelser, fx skæve linjer eller en central plet.\n\nKtrl. om 00 mdr.",
+    "Vurdering": "Nukleær katarakt og tør AMD OU.\nNedsat visus overvejende pga. AMD."
+  },
+  "name": "nukleær katarakt og tør amd"
+}

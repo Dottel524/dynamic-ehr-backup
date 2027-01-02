@@ -1,2 +1,5 @@
 {"id": "2jolthy9i1", "name": "per tø ktr (pj)", "profile": "eye", "status": "Ferdig", "ts": "2026-12-10T16:31:57Z", "user": "sasah"}
 {"from": "per tø ktr (pj)", "name": "kontroll tørre øyne", "profile": "eye", "ts": "2026-12-10T16:32:14Z", "type": "rename", "user": "sasah"}
+{"comment": "Lagt til FBUT fra \"kontroll tørre øyne 2\"", "id": "tbg8c4ob9r", "name": "kontroll tørre øyne", "profile": "eye", "ts": "2027-01-02T10:15:23Z", "user": "sasah"}
+{"comment": "- Lagt til FBUT fra \"kontroll tørre øyne 2\"\n- endret layout slik at det blir likt for forløp fra blikk", "id": "sct12rvyp9", "name": "kontroll tørre øyne", "profile": "eye", "target": "tbg8c4ob9r", "ts": "2027-01-02T10:27:21Z", "type": "edit", "user": "sasah"}
+{"comment": "- Lagt til FBUT fra \"kontroll tørre øyne 2\"\n- endret layout slik at det blir likt for forløp fra blikk\n- gjort oSS mer utfyllende\n- lagt til subjektiv refraksjon fra andre tørre lyne kontroll", "id": "2ayme9x7hq", "name": "kontroll tørre øyne", "profile": "eye", "target": "tbg8c4ob9r", "ts": "2027-01-02T10:37:29Z", "type": "edit", "user": "sasah"}

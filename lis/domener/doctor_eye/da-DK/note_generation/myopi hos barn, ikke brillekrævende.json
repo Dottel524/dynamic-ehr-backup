@@ -1,0 +1,11 @@
+{
+  "description": "Myopi: konsultation. Også kaldet myopi, ikke briller.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Eksterna, stilling, lejring, motilitet og konvergens: Naturlige.\nPupiller runde og egale med naturlig reaktion for direkte og indirekte belysning.\nSpl. og FF OU: Naturlige forhold.",
+    "Tiltak": "Grundig information om nærsynethed.\nPauser ved nærarbejde og skærm anbefales efter 20-20-20-reglen: hvert 20. minut ses der i 20 sekunder på noget ca. 6m (20 feet) væk.\nTilrådes min. 2 timers udeliv dagligt.\n\n(Ingen ktrl.)/(Ktrl. om 00 mdr.)",
+    "Vurdering": "Simpel myopi, endnu ikke brillekrævende."
+  },
+  "name": "myopi hos barn, ikke brillekrævende"
+}

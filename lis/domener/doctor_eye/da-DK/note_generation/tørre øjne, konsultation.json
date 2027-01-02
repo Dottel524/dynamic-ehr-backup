@@ -4,8 +4,8 @@
     "Anamnese": "Symptomer: Brændende og sviende fornemmelse OD/OS/OU.",
     "Andre undersøkelser": "",
     "Funn": "Spl. OD/OS/OU: Let/Moderat/Svært hyperæmiske bulbi, klare cornea med let/moderat/Svær tørhed, forkamre dybe og reaktionsløse, ingen/begyndende/let/moderat/svær katarakt. ",
-    "Tiltak": "",
-    "Vurdering": "Tørre øjne. Rp. viskøse dråber + øjenlågsmassage"
+    "Tiltak": " Rp. viskøse dråber TEKST + øjenlågsmassage",
+    "Vurdering": "Tørre øjne."
   },
   "name": "tørre øjne, konsultation"
 }

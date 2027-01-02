@@ -1,0 +1,11 @@
+{
+  "description": "Myopi: undersøgelse. Også kaldet myopi-cyclogyl.",
+  "macros": {
+    "Anamnese": "Dryppes med cyclogyl.",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. og FF OU i cycloplegi: Naturlige forhold.",
+    "Tiltak": "Brillerecept udleveres.\nTilrådes min. 2 timers udeliv dagligt.\n\nKtrl. om 00 mdr.",
+    "Vurdering": "Brillekrævende let/moderat/svær myopi. \nAstigmatisme: Ja/Nej."
+  },
+  "name": "myopi hos barn, brillekrævende, cyclogyl"
+}

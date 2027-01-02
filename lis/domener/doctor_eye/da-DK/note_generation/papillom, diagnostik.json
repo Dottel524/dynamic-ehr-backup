@@ -1,0 +1,11 @@
+{
+  "description": "Papillom, diagnostik, øjenlågspapillom, øjenlågsvorte, vorte på øjenlåg, papillom på øjenlåg, øjenlågsforandring, øjenlågstumor, øjenlågsdiagnostik, øjenundersøgelse",
+  "macros": {
+    "Anamnese": "Medicin: Ingen/TEKST.",
+    "Andre undersøkelser": "",
+    "Funn": "Papillom på øvre/nedre øjenlåg OD/OS, 00 mm.",
+    "Tiltak": "Pt. informeres om, at et papillom er en virusbetinget vorte, og om indgrebets art.\nDer er en meget lille risiko for blødning og en risiko for infektion.\n\nPt. giver informeret samtykke og får operationstid.\n\nRecept på kloramfenikol øjensalve til efterbehandling gives.",
+    "Vurdering": "Papillom. Indikation for kirurgisk fjernelse."
+  },
+  "name": "papillom, diagnostik"
+}

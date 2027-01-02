@@ -1,0 +1,11 @@
+{
+  "description": "Katarakt: konsultation. Også kaldet op. moden cataract.",
+  "macros": {
+    "Anamnese": "",
+    "Andre undersøkelser": "",
+    "Funn": "Spl. OU i mydriasis: Naturlig kammerdybde, tiltagende katarakt.\nFF og OCT OU i mydriasis: Sløret indblik, naturlige fundi.",
+    "Tiltak": "Henvisning til operation drøftes, og pt. ønsker det.\nPjece om grå stær fra Værn om Synet udleveres.\n\nHenvises med informeret samtykke til TEKST mhp. phako OD/OS/OU.",
+    "Vurdering": "Operationsmoden katarakt (grå stær) OD/OS/OU."
+  },
+  "name": "katarakt, kontrol, henvises til operation"
+}
