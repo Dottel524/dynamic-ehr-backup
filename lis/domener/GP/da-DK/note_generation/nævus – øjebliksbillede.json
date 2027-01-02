@@ -1,11 +1,11 @@
 {
   "description": "Vurdering af nævi: ingen malignitetssuspekte nævi, og information om at undersøgelsen er et øjebliksbillede og at forandringer, vækst og sårdannelse bør give henvendelse. Også kaldet modermærke, modermærkekontrol, hudkontrol.",
   "macros": {
-    "Anamnese": "",
-    "Andre undersøkelser": "",
-    "Funn": "",
-    "Tiltak": "",
-    "Vurdering": "Vurdering: Ingen malignitetssuspekte nævi\nOplyses at der er tale om et øjebliksbillede og ved forandringer vækst og sårdannelse bør det undersøges igen."
+    "Anamnese": "Nævus:\n\nHenvendelsesårsag: kontrol/nyopstået. \nLokalisation: TEKST.\nForandringer (størrelse, form, farve): ja/nej over TEKST uger/måneder/år.\nSymptomer (kløe, svie, ulceration, blødning): ja/nej. \nRisikofaktorer (hudtype, UV, disposition, tidl. hudkræft): TEKST. ",
+    "Andre undersøkelser": "Dermatoskopi: TEKST. ",
+    "Funn": "Lokalisation og størrelse: element svt. TEKST, måler 000 mm. \nAsymmetri: ja/nej.\nBorder (velafgrænset og regelmæssig): ja/nej.\nColor: ensartet/flerfarvet.\nDiameter < 6 mm: ja/nej.\nElevation: flad/eleveret/stilket/glat/ulcereret/skorpedækket. ",
+    "Tiltak": "Ingen indikation for fjernelse eller videre henvisning; patienten er beroliget og informeret om solbeskyttelse samt selvobservation (ABCDE-regler) og ny kontakt ved ændringer. ",
+    "Vurdering": "Ingen malignitetssuspekte nævi.\n"
   },
   "name": "nævus – øjebliksbillede"
 }

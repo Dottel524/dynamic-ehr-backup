@@ -1,11 +1,11 @@
 {
   "description": "Objektiv psykisk undersøgelse ved depression: fremtoning, mimik, psykomotorik, stemningsleje, reaktivitet, tankeindhold og suicidalrisiko. Også kaldet depressionsundersøgelse, psyk objektivt, stemningsleje.",
   "macros": {
-    "Anamnese": "",
-    "Andre undersøkelser": "",
-    "Funn": "Venlig imødekommende, nat mimik/psykomotorik og medsving i samtalen.\nNat stemningsleje. Ikke globalt nedtrykt.\nNaturlig reaktivitet og variabelt stemningsleje - kan glæde sig og har gode dage\nNat tankegang uden tankeforstyrrelser eller øvrige produktive psykotiske symptomer.\nSuicidalrisiko ikke øget",
+    "Anamnese": "Depression\n\nVarighed > 2 uger: ja/nej. \nUdløsende belastning: TEKST.\nTidligere depression: ja/nej. \nKernesymptomer: \n- Nedtrykthed: ja/nej.\n- Nedsat lyst og interesse: ja/nej. \n- Nedsat energi: ja/nej.\nLedsagesymptomer:\n- Nedsat selvtillid: ja/nej.\n- Selvbebrejdelser: ja/nej.\n- Koncentrationsbesvær: ja/nej.\n- Søvnforstyrrelse: ja/nej. \n- Appetit- og vægtændring: ja/nej. \nSomatik (blodprøver og andre somatiske årsager udelukket): ja/nej.\nRusmidler: ja/nej.\nPsykose og suicidalitet: TEKST.\n",
+    "Andre undersøkelser": "MDI-score: 000. ",
+    "Funn": "Kontakt og fremtræden: naturlig kontakt og øjenkontakt ja/nej. Velsoigneret ja/nej.\nMimik og kropssprog: naturlig/nedsat mimik. \nPsykomotorik: rolig/hæmmet/urolig. \nStemning og affekt: neutral/forsænket/ængstelig/irritabel. \nTale og tankegang: naturligt/langsomt taletempo.\nPsykotiske symptomer (hallucinationer eller vrangforestillinger): ja/nej, TEKST.\nKognition og indsigt: intakt koncentration og overblik ja/nej. \nBevaret sygdomsindsigt ja/nej. ",
     "Tiltak": "",
-    "Vurdering": ""
+    "Vurdering": "Let/Moderat/Svær depression. "
   },
   "name": "objektiv undersøgelse – psykisk, depression"
 }
